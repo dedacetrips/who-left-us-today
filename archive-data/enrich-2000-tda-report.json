@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Colin Vaughan",
+    "id": "2000-colin_vaughan",
+    "new": false,
+    "filled": {
+      "country": "澳大利亚;加拿大",
+      "identity": "澳大利亚裔加拿大电视记者、建筑师、城市活动家",
+      "summary": "澳大利亚裔加拿大电视记者、建筑师和城市活动家，因心脏病去世。",
+      "bio": "Colin Vaughan（1931年－2000年1月1日），澳大利亚裔加拿大电视记者、建筑师和城市活动家，享年68岁，因心脏病发作去世。",
+      "causeOfDeath": "心脏病发作",
+      "causeCategory": "疾病",
+      "fields": [
+        "传媒",
+        "科技"
+      ],
+      "source": "https://thedeathsarchive.com/people/colin-vaughan-2000"
+    }
+  },
+  {
+    "name": "Bernhard Wicki",
+    "id": "2000-bernhard_wicki",
+    "new": false,
+    "filled": {
+      "country": "奥地利",
+      "identity": "奥地利演员、电影导演",
+      "summary": "奥地利演员和电影导演。",
+      "bio": "Bernhard Wicki（1919年－2000年1月5日），奥地利演员和电影导演，享年80岁。",
+      "fields": [
+        "文艺",
+        "影视"
+      ],
+      "source": "https://thedeathsarchive.com/people/bernhard-wicki-2000"
+    }
+  },
+  {
+    "name": "Xie Bingying",
+    "id": "2000-xie_bingying",
+    "new": false,
+    "filled": {
+      "country": "中国",
+      "identity": "中国军人、作家",
+      "summary": "中国女兵与作家，以记述国民革命军军旅生涯的自传闻名。",
+      "bio": "谢冰莹（1906年9月5日－2000年1月5日），原名谢鸣岗，字风宝，湖南新化人，中国军人和作家。1926年入黄埔军校，参加北伐，任战地宣传队员；1927年将战...",
+      "fields": [
+        "文艺",
+        "军政"
+      ],
+      "source": "https://thedeathsarchive.com/people/xie-bingying-2000"
+    }
+  },
+  {
+    "name": "Spyros Markezinis",
+    "id": "2000-tda-spyrosmarkezinis",
+    "new": true,
+    "filled": {
+      "country": "希腊",
+      "identity": "希腊政治家、前总理",
+      "summary": "希腊政治家，1973年短暂出任希腊总理。",
+      "bio": "Spyros Markezinis（1909年4月22日－2000年1月4日），希腊政治家，长期任希腊议会议员，1973年在军政府\"民主化转型\"期间短暂出任希腊...",
+      "fields": [
+        "军政"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Spyros_Markezinis",
+      "source": "https://thedeathsarchive.com/people/spyros-markezinis-2000",
+      "_new_record": true
+    }
+  },
+  {
+    "name": "Goseki Kojima",
+    "id": "2000-tda-gosekikojima",
+    "new": true,
+    "filled": {
+      "country": "日本",
+      "identity": "日本漫画家",
+      "summary": "日本漫画家。",
+      "bio": "小岛刚夕（1928年－2000年1月5日），日本漫画家，享年71岁。",
+      "fields": [
+        "文艺"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Goseki_Kojima",
+      "source": "https://thedeathsarchive.com/people/goseki-kojima-2000",
+      "_new_record": true
+    }
+  },
+  {
+    "name": "Bernard Braine",
+    "id": "2000-tda-bernardbraine",
+    "new": true,
+    "filled": {
+      "country": "英国",
+      "identity": "英国政治家",
+      "summary": "英国政治家。",
+      "bio": "Bernard Braine（1916年－2000年1月5日），英国政治家，享年85岁。",
+      "fields": [
+        "军政"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Braine",
+      "source": "https://thedeathsarchive.com/people/bernard-braine-2000",
+      "_new_record": true
+    }
+  }
+]

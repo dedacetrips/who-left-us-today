@@ -1,0 +1,413 @@
+{
+  "_note": "2000年1月 TDA 详情页抓取数据（WebFetch 通道）。字段：nameOrig(匹配键), identity(英文身份), causeEn(死因原文), wiki(来源页), bio(生平英文原文/摘要)。逐批追加。",
+  "_license": "The Deaths Archive / Wikipedia CC BY-SA 4.0",
+  "people": {
+    "Colin Vaughan": {
+      "identityEn": "Australian-Canadian television journalist, architect, and urban activist",
+      "causeEn": "heart attack",
+      "wiki": "https://en.wikipedia.org/wiki/Colin_Vaughan",
+      "bioEn": "Colin Vaughan (1931-2000), Australian-Canadian television journalist, architect and urban activist."
+    },
+    "Bernhard Wicki": {
+      "identityEn": "Austrian actor and film director",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Bernhard_Wicki",
+      "bioEn": "Bernhard Wicki (1919-2000), Austrian actor and film director."
+    },
+    "Xie Bingying": {
+      "identityEn": "Chinese soldier and writer",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Xie_Bingying",
+      "bioEn": "Xie Bingying (1906-2000), born Xie Minggang, Chinese soldier and writer, known for her autobiographies of life as a soldier in the Nationalist Army."
+    },
+    "Henry Pleasants": {
+      "identityEn": "American music critic and intelligence officer",
+      "causeEn": "ruptured aorta",
+      "wiki": "https://en.wikipedia.org/wiki/Henry_Pleasants_(music_critic)",
+      "bioEn": "Henry Pleasants (1910-2000), American music critic and intelligence officer,伦敦《国际先驱论坛报》音乐评论员30年，曾在伯尔尼任CIA站长，著有《现代音乐的痛苦》。逝于伦敦，主动脉破裂。"
+    },
+    "Louis Mucci": {
+      "identityEn": "American jazz trumpeter",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Lou_Mucci",
+      "bioEn": "Louis Raphael Mucci (1909-2000), American jazz trumpeter. 少年时吹上低音号，10岁即登台，后转小号，1938-39年加入Glenn Miller乐团，二战期间与Benny Goodman等合作，1950年代为CBS室内乐手，并与Miles Davis合作至1960年代初。",
+      "date": "2000-01-04",
+      "age": 90
+    },
+    "Adam Yarmolinsky": {
+      "identityEn": "American academic, author and government official",
+      "causeEn": "leukemia",
+      "wiki": "https://en.wikipedia.org/wiki/Adam_Yarmolinsky",
+      "bioEn": "Adam Yarmolinsky (1922-2000), American academic, educator, author and government official. 曾在肯尼迪、约翰逊、卡特政府任职，任国防部长麦克纳马拉助理，是越战早期批评者。耶鲁法学院毕业，后任马里兰大学公共政策教授。逝于乔治城大学医院，白血病。"
+    },
+    "Vic Schoen": {
+      "identityEn": "American bandleader, arranger and composer",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Vic_Schoen",
+      "bioEn": "Vic Schoen (1916-2000), American bandleader, arranger and composer."
+    },
+    "Don Martin": {
+      "identityEn": "American cartoonist (MAD Magazine)",
+      "causeEn": "cancer",
+      "wiki": "https://en.wikipedia.org/wiki/Don_Martin",
+      "bioEn": "Don Martin (1931-2000), American cartoonist whose best-known work was published in Mad magazine from 1956 to 1988, promoted as \"Mad's Maddest Artist\".",
+      "date": "2000-01-06",
+      "age": 68
+    },
+    "Klaus Wennemann": {
+      "identityEn": "German television and film actor",
+      "causeEn": "lung cancer",
+      "wiki": "https://en.wikipedia.org/wiki/Klaus_Wennemann",
+      "bioEn": "Klaus Wennemann (1940-2000), German television and film actor.",
+      "date": "2000-01-07",
+      "age": 59
+    },
+    "Andy Spognardi": {
+      "identityEn": "American baseball player (Boston Red Sox)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Andy_Spognardi",
+      "bioEn": "Andrea Ettore Spognardi（1908-2000），美国职业棒球运动员，1932赛季效力于波士顿红袜队，担任内野手。17场比赛中击球率.294，防守率.981。生于波士顿，卒于波士顿，享年91岁。"
+    },
+    "Keith Wallace": {
+      "identityEn": "British boxer and Olympian (1980)",
+      "causeEn": "cancer",
+      "wiki": "https://en.wikipedia.org/wiki/Keith_Wallace_(boxer)",
+      "bioEn": "Keith Wallace（1961-2000），英国拳击手，1980年莫斯科奥运会蝇量级选手，曾获1980、1981年英格兰业余拳击协会蝇量级冠军，后转职业并获英联邦蝇量级冠军。因癌症去世，享年38岁。"
+    },
+    "Al Schrecker": {
+      "identityEn": "American basketball player",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Al_Schrecker",
+      "bioEn": "Albert L. Schrecker（1917-2000），美国职业篮球运动员，1944-45赛季效力于匹兹堡突袭者队，唯一一场比赛得7分。"
+    },
+    "John Milner": {
+      "identityEn": "American baseball player (New York Mets, Pittsburgh Pirates, Montreal Expos)",
+      "causeEn": "lung cancer",
+      "wiki": "https://en.wikipedia.org/wiki/John_Milner",
+      "bioEn": "John Milner（1949-2000），美国职业棒球运动员，曾效力于纽约大都会、匹兹堡海盗、蒙特利尔博览会队。因肺癌去世，享年50岁。"
+    },
+    "Edward H. Kruse": {
+      "identityEn": "American politician, member of the United States House of Representatives",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Edward_H._Kruse",
+      "bioEn": "Edward H. Kruse（1918-2000），美国政治家，1949-1951年任美国众议院议员。"
+    },
+    "Jaroslav Kadavý": {
+      "identityEn": "Czech Olympic skier (1948)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Jaroslav_Kadav%C3%BD",
+      "bioEn": "Jaroslav Kadavý（1912-2000），捷克高山滑雪运动员，曾参加1948年冬季奥运会。"
+    },
+    "Alfred Bohrmann": {
+      "identityEn": "German astronomer",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Alfred_Bohrmann",
+      "bioEn": "Alfred Bohrmann（1904-2000），德国天文学家、小行星发现者。1927年获海德堡大学博士学位，1924-1969年在海德堡王座山天文台工作，发现9颗小行星，发表700多篇小行星观测报告。小行星1635 Bohrmann以其命名。"
+    },
+    "Maurice Hallam": {
+      "identityEn": "English cricket player",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Maurice_Hallam",
+      "bioEn": "Maurice Hallam（1931-2000），英国板球运动员。"
+    },
+    "Oliver Bowen": {
+      "identityEn": "Canadian engineer",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Oliver_Bowen",
+      "bioEn": "Oliver Bowen（1942-2000），加拿大工程师，主持设计并建造卡尔加里首条轻轨线路CTrain。1984年任卡尔加里市交通局长至1998年退休。2009年卡尔加里市以其命名最大的轻轨维护设施。出身于阿尔伯塔省非裔拓荒者家庭。"
+    },
+    "Larry Bearnarth": {
+      "identityEn": "American Major League Baseball player (New York Mets, Milwaukee Brewers)",
+      "causeEn": "heart attack",
+      "wiki": "https://en.wikipedia.org/wiki/Larry_Bearnarth",
+      "bioEn": "Larry Bearnarth（1940-2000），美国职业棒球运动员，曾效力于纽约大都会、密尔沃基酿酒人队。因心脏病发作去世，享年59岁。"
+    },
+    "Gerda Paumgarten": {
+      "identityEn": "Austrian alpine skier and world champion",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Gerda_Paumgarten",
+      "bioEn": "Gerda Paumgarten（1907-2000），奥地利高山滑雪运动员、世界冠军。"
+    },
+    "Stan Patrick": {
+      "identityEn": "American NBA basketball player",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Stan_Patrick",
+      "bioEn": "Stan Patrick（1922-2000），美国NBA篮球运动员。"
+    },
+    "Spyros Markezinis": {
+      "identityEn": "Greek politician, Prime Minister",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Spyros_Markezinis",
+      "bioEn": "Spyros Markezinis（1909-2000），希腊政治家、前总理，1973年军政府民主化转型期间短暂出任总理。",
+      "age": 90,
+      "date": "2000-01-04"
+    },
+    "Goseki Kojima": {
+      "identityEn": "Japanese manga artist",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Goseki_Kojima",
+      "bioEn": "小岛刚夕（1928-2000），日本漫画家。",
+      "age": 71,
+      "date": "2000-01-05"
+    },
+    "Bernard Braine": {
+      "identityEn": "British politician",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Bernard_Braine",
+      "bioEn": "Bernard Braine（1914-2000），英国政治家。",
+      "age": 85,
+      "date": "2000-01-05"
+    },
+    "Liu Songsheng": {
+      "identityEn": "Chinese Olympic footballer (1948)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Liu_Songsheng",
+      "bioEn": "刘松生（1916-2000），中国足球运动员，曾参加1948年伦敦奥运会。"
+    },
+    "Alex Bartolome": {
+      "identityEn": "Filipino rapist",
+      "causeEn": "execution by lethal injection",
+      "wiki": "https://en.wikipedia.org/wiki/Alex_Bartolome",
+      "bioEn": "Alex Bartolome（1958-2000），菲律宾罪犯，因强奸罪被判死刑，2000年1月4日以注射方式处决。"
+    },
+    "Tony Steponovich": {
+      "identityEn": "American football player and coach",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Tony_Steponovich",
+      "bioEn": "Anthony John Steponovich（1907-2000），美国橄榄球运动员及教练。1930年效力于NFL明尼阿波利斯红夹克队和法兰克福黄夹克队，1948-1949年任河滨初级学院橄榄球队主教练。南加州大学校友，1929年随队赢得太平洋海岸联盟冠军。"
+    },
+    "K. L. Shrimali": {
+      "identityEn": "Indian politician and educationist",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/K._L._Shrimali",
+      "bioEn": "K. L. Shrimali（1909-2000），印度政治家、教育家。"
+    },
+    "Kumar Ponnambalam": {
+      "identityEn": "Sri Lankan Tamil lawyer and politician",
+      "causeEn": "assassinated",
+      "wiki": "https://en.wikipedia.org/wiki/Kumar_Ponnambalam",
+      "bioEn": "Kumar Ponnambalam（1938-2000），斯里兰卡泰米尔族律师和政治家，2000年1月5日遇刺身亡，享年61岁。"
+    },
+    "Makhmud Esambayev": {
+      "identityEn": "Soviet and Russian actor and dancer",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Makhmud_Esambayev",
+      "bioEn": "Makhmud Esambayev（1924-2000），苏联及俄罗斯演员、舞蹈家，车臣裔，被誉为最著名的舞蹈家之一。"
+    },
+    "Gary Albright": {
+      "identityEn": "American professional wrestler",
+      "causeEn": "heart attack",
+      "wiki": "https://en.wikipedia.org/wiki/Gary_Albright",
+      "bioEn": "Gary Albright（1963-2000），美国职业摔角手，因心脏病发作去世，享年36岁。"
+    },
+    "Rodica Simion": {
+      "identityEn": "Romanian-American mathematician",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Rodica_Simion",
+      "bioEn": "Rodica Eugenia Simion（1955-2000），罗马尼亚裔美国数学家，乔治华盛顿大学哥伦比亚学院数学教授。研究组合数学，是排列模式研究的先驱和非交叉划分专家。1974年毕业于布加勒斯特大学，1981年获宾夕法尼亚大学博士学位。"
+    },
+    "Dorian Shainin": {
+      "identityEn": "American quality consultant, aeronautics engineer, and author",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Dorian_Shainin",
+      "bioEn": "Dorian Shainin（1914-2000），美国质量顾问、航空工程师和作家。"
+    },
+    "Bernice Petkere": {
+      "identityEn": "American songwriter",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Bernice_Petkere",
+      "bioEn": "Bernice Petkere（1901-2000），美国词曲作者，被欧文·柏林称为\"叮砰巷女王\"。1931年首支发表歌曲《Starlight》由平·克劳斯贝录制，另创作《Lullaby of the Leaves》《Close Your Eyes》等名曲。"
+    },
+    "Bob McFadden": {
+      "identityEn": "American voice actor, singer and impressionist",
+      "causeEn": "amyotrophic lateral sclerosis",
+      "wiki": "https://en.wikipedia.org/wiki/Bob_McFadden",
+      "bioEn": "Robert McFadden（1923-2000），美国配音演员、歌手和模仿艺人，以众多动画配音闻名，包括《Milton the Monster》《Cool McCool》和《ThunderCats》中的Snarf。因肌萎缩侧索硬化症（渐冻症）去世，享年76岁。"
+    },
+    "Ken Keyworth": {
+      "identityEn": "English football player",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Ken_Keyworth",
+      "bioEn": "Ken Keyworth（1934-2000），英国足球运动员，1950-60年代效力于莱斯特城等队，是狐狸队的高效前锋，连续三个赛季（1961-64）为俱乐部最佳射手，参加1961和1963年足总杯决赛。"
+    },
+    "Dorothy Damaschke": {
+      "identityEn": "American baseball player",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Dorothy_Damaschke",
+      "bioEn": "Dorothy Damaschke（1917-2000），美国棒球运动员。"
+    },
+    "Robert B. Crosby": {
+      "identityEn": "American politician",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Robert_B._Crosby",
+      "bioEn": "Robert B. Crosby（1911-2000），美国政治家。"
+    },
+    "Teddy Brenner": {
+      "identityEn": "American boxing matchmaker and promoter",
+      "causeEn": "Parkinson's disease",
+      "wiki": "https://en.wikipedia.org/wiki/Teddy_Brenner",
+      "bioEn": "Teddy Brenner（1918-2000），美国拳击比赛组织者和推广人，麦迪逊广场花园拳击部门总裁，策划了弗雷泽vs阿里的\"世纪之战\"等经典赛事，1993年入选国际拳击名人堂。因帕金森病去世。"
+    },
+    "Hopper Read": {
+      "identityEn": "English cricketer",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Hopper_Read",
+      "bioEn": "Hopper Read（1910-2000），英国板球运动员。"
+    },
+    "Pete Morin": {
+      "identityEn": "Canadian ice hockey player (Montreal Canadiens)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Pete_Morin",
+      "bioEn": "Pete Morin（1915-2000），加拿大冰球运动员，效力于蒙特利尔加拿大人队。"
+    },
+    "Turid Balke": {
+      "identityEn": "Norwegian actress, playwright and artist",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Turid_Balke",
+      "bioEn": "Turid Balke（1921-2000），挪威演员、剧作家和艺术家。"
+    },
+    "Alexey Vyzmanavin": {
+      "identityEn": "Russian chess Grandmaster",
+      "causeEn": "heart attack",
+      "wiki": "https://en.wikipedia.org/wiki/Alexey_Vyzmanavin",
+      "bioEn": "Alexey Vyzmanavin（1959-2000），俄罗斯国际象棋特级大师，因心脏病发作去世，享年40岁。"
+    },
+    "Clarence Tommerson": {
+      "identityEn": "American football player (Pittsburgh Pirates)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Clarence_Tommerson",
+      "bioEn": "Clarence Leonard Tommerson（1915-2000），美国职业橄榄球运动员，1938年效力于NFL匹兹堡海盗队，打半卫位置。"
+    },
+    "Ajit Pratap Singh": {
+      "identityEn": "Indian politician",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Ajit_Pratap_Singh",
+      "bioEn": "Ajit Pratap Singh（1917-2000），印度政治家。"
+    },
+    "Horst Seemann": {
+      "identityEn": "German film director and screenwriter",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Horst_Seemann",
+      "bioEn": "Horst Seemann（1937-2000），德国电影导演和编剧。"
+    },
+    "Malvina Polo": {
+      "identityEn": "American film actress and concert pianist",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Malvina_Polo",
+      "bioEn": "Malvina Polo（1903-2000），美国电影演员和音乐会钢琴家，演员Eddie Polo之女，1920年代出演五部电影，婚后退出影坛。"
+    },
+    "Sven-Pelle Pettersson": {
+      "identityEn": "Swedish Olympic swimmer and water polo player",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Sven-Pelle_Pettersson",
+      "bioEn": "Sven-Pelle Pettersson（1911-2000），瑞典游泳运动员和水球运动员，曾参加1928和1936年奥运会。"
+    },
+    "Edward Pain": {
+      "identityEn": "Australian Olympic rower (1952)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Edward_Pain",
+      "bioEn": "Edward Pain（1925-2000），澳大利亚赛艇运动员，曾参加1952年赫尔辛基奥运会。"
+    },
+    "Kjeld Østrøm": {
+      "identityEn": "Danish rower and Olympian (1956)",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Kjeld_%C3%98str%C3%B8m",
+      "bioEn": "Kjeld Østrøm（1933-2000），丹麦赛艇运动员，曾参加1956年墨尔本奥运会。"
+    },
+    "Thomas Jamison MacBride": {
+      "identityEn": "American jurist, United States district judge",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Thomas_Jamison_MacBride",
+      "bioEn": "Thomas Jamison MacBride（1914-2000），美国联邦地区法官。1961年由肯尼迪总统提名任加州北区联邦地区法院法官，1966年转任东区法院，1967-1979年任首席法官。二战期间在麦克阿瑟第七舰队任情报官。"
+    },
+    "Byron L. Johnson": {
+      "identityEn": "American economist and politician",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Byron_L._Johnson",
+      "bioEn": "Byron L. Johnson（1917-2000），美国经济学家和政治家，1959-1961年任科罗拉多州第二选区联邦众议员，后任科罗拉多大学经济学教授。"
+    },
+    "Michael Rex Horne": {
+      "identityEn": "English structural engineer, scientist and academic",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Michael_Horne_(engineer)",
+      "bioEn": "Michael Rex Horne（1921-2000），英国结构工程师、科学家和学者。"
+    },
+    "Leonard F. Chapman, Jr.": {
+      "identityEn": "United States Marine Corps general",
+      "causeEn": "cancer",
+      "wiki": "https://en.wikipedia.org/wiki/Leonard_F._Chapman_Jr.",
+      "bioEn": "Leonard F. Chapman Jr.（1914-2000），美国海军陆战队上将，因癌症去世，享年86岁。"
+    },
+    "Zainal Abidin": {
+      "identityEn": "Indonesian actor",
+      "causeEn": null,
+      "wiki": "https://en.wikipedia.org/wiki/Zainal_Abidin_(actor)",
+      "bioEn": "Zainal Abidin（1928-2000），印度尼西亚演员。"
+    },
+    "Robert McG. Thomas, Jr.": {
+      "identityEn": "American journalist and obituarist (The New York Times)",
+      "causeEn": "abdominal cancer",
+      "wiki": "https://en.wikipedia.org/wiki/Robert_McG._Thomas_Jr.",
+      "bioEn": "Robert McGill Thomas Jr.（1939-2000），美国记者，长期任职于《纽约时报》，以撰写讣告闻名。他扩展了传统讣告形式，为无名者、边缘人物立传，30多篇讣告收录于1997年《The Last Word》。因腹部癌症去世，享年60岁。"
+    }
+  },
+  "_identityCn": {
+    "Andy Spognardi": "美国棒球运动员（波士顿红袜队）",
+    "Keith Wallace": "英国拳击手、奥运选手",
+    "Al Schrecker": "美国篮球运动员",
+    "John Milner": "美国棒球运动员",
+    "Edward H. Kruse": "美国政治家、前众议员",
+    "Jaroslav Kadavý": "捷克奥运滑雪运动员",
+    "Alfred Bohrmann": "德国天文学家",
+    "Maurice Hallam": "英国板球运动员",
+    "Oliver Bowen": "加拿大工程师、卡尔加里轻轨设计者",
+    "Larry Bearnarth": "美国棒球运动员",
+    "Gerda Paumgarten": "奥地利高山滑雪世界冠军",
+    "Stan Patrick": "美国NBA篮球运动员",
+    "Spyros Markezinis": "希腊政治家、前总理",
+    "Goseki Kojima": "日本漫画家",
+    "Bernard Braine": "英国政治家",
+    "Liu Songsheng": "中国奥运足球运动员",
+    "Alex Bartolome": "菲律宾罪犯",
+    "Tony Steponovich": "美国橄榄球运动员、教练",
+    "K. L. Shrimali": "印度政治家、教育家",
+    "Kumar Ponnambalam": "斯里兰卡律师、政治家",
+    "Makhmud Esambayev": "苏联/俄罗斯演员、舞蹈家",
+    "Gary Albright": "美国职业摔角手",
+    "Rodica Simion": "罗马尼亚裔美国数学家",
+    "Dorian Shainin": "美国质量顾问、航空工程师、作家",
+    "Bernice Petkere": "美国词曲作者",
+    "Bob McFadden": "美国配音演员、歌手",
+    "Ken Keyworth": "英国足球运动员",
+    "Dorothy Damaschke": "美国棒球运动员",
+    "Robert B. Crosby": "美国政治家",
+    "Teddy Brenner": "美国拳击比赛组织者",
+    "Hopper Read": "英国板球运动员",
+    "Pete Morin": "加拿大冰球运动员",
+    "Turid Balke": "挪威演员、剧作家、艺术家",
+    "Alexey Vyzmanavin": "俄罗斯国际象棋特级大师",
+    "Clarence Tommerson": "美国橄榄球运动员",
+    "Ajit Pratap Singh": "印度政治家",
+    "Horst Seemann": "德国电影导演、编剧",
+    "Malvina Polo": "美国电影演员、钢琴家",
+    "Sven-Pelle Pettersson": "瑞典奥运游泳、水球运动员",
+    "Edward Pain": "澳大利亚奥运赛艇运动员",
+    "Kjeld Østrøm": "丹麦奥运赛艇运动员",
+    "Thomas Jamison MacBride": "美国联邦法官",
+    "Byron L. Johnson": "美国经济学家、政治家",
+    "Michael Rex Horne": "英国结构工程师、学者",
+    "Leonard F. Chapman, Jr.": "美国海军陆战队上将",
+    "Zainal Abidin": "印度尼西亚演员",
+    "Robert McG. Thomas, Jr.": "美国记者、《纽约时报》讣告作者"
+  },
+  "_failed": [
+    "Tom Fears",
+    "Diether Krebs",
+    "W. D. Borrie",
+    "Dick Pabich",
+    "Charles M. Allen"
+  ],
+  "_excluded": {
+    "Celia": "非人类实体：最后一只纯种比利牛斯山羊（动物），按规则排除"
+  }
+}

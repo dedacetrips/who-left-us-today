@@ -8,6 +8,7 @@
 用法: python3.11 scripts/build_archive_preview.py
 """
 import os
+import json
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(BASE, 'archive.html')
@@ -22,8 +23,10 @@ assert needle in s, '未找到索引脚本标签'
 idx = open(IDX, encoding='utf-8').read()
 s = s.replace(needle, '<!-- 内联索引 -->\n<script>\n' + idx + '\n</script>')
 
-# 2) 在页面主脚本之前内联全部年度数据
-years = list(range(2013, 2027))
+# 2) 在页面主脚本之前内联全部年度数据（年份从索引自动读取）
+idx_text = open(IDX, encoding='utf-8').read()
+idx_obj = json.loads(idx_text[idx_text.find('{') : idx_text.rfind('}') + 1])
+years = sorted(int(y['year']) for y in idx_obj['years'])
 blocks = []
 for y in years:
     p = os.path.join(BASE, 'archive-data', f'{y}.js')

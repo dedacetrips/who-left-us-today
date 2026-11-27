@@ -1,0 +1,79 @@
+{
+  "source": "thedeathsarchive.com/deaths/2000/01/DD (WebFetch 逐日抓取)",
+  "note": "1月日期页部分抓取，成功日：1,4,5,6,7；失败日(JS渲染/空)：2,3,8",
+  "days": {
+    "01": [
+      {"name":"Colin Vaughan","age":68,"url":"https://thedeathsarchive.com/people/colin-vaughan-2000"},
+      {"name":"Andy Spognardi","age":91,"url":"https://thedeathsarchive.com/people/andy-spognardi-2000"},
+      {"name":"Liu Songsheng","age":83,"url":"https://thedeathsarchive.com/people/liu-songsheng-2000"},
+      {"name":"Gerda Paumgarten","age":92,"url":"https://thedeathsarchive.com/people/gerda-paumgarten-2000"},
+      {"name":"Stan Patrick","age":77,"url":"https://thedeathsarchive.com/people/stan-patrick-2000"},
+      {"name":"Dick Pabich","age":44,"url":"https://thedeathsarchive.com/people/dick-pabich-2000"},
+      {"name":"Maurice Hallam","age":68,"url":"https://thedeathsarchive.com/people/maurice-hallam-2000"},
+      {"name":"Oliver Bowen","age":57,"url":"https://thedeathsarchive.com/people/oliver-bowen-2000"},
+      {"name":"W. D. Borrie","age":86,"url":"https://thedeathsarchive.com/people/w-d-borrie-2000"},
+      {"name":"Larry Bearnarth","age":59,"url":"https://thedeathsarchive.com/people/larry-bearnarth-2000"}
+    ],
+    "04": [
+      {"name":"Keith Wallace","age":38,"url":"https://thedeathsarchive.com/people/keith-wallace-2000"},
+      {"name":"Al Schrecker","age":82,"url":"https://thedeathsarchive.com/people/al-schrecker-2000"},
+      {"name":"Henry Pleasants","age":89,"url":"https://thedeathsarchive.com/people/henry-pleasants-2000"},
+      {"name":"Louis Mucci","age":90,"url":"https://thedeathsarchive.com/people/louis-mucci-2000"},
+      {"name":"John Milner","age":50,"url":"https://thedeathsarchive.com/people/john-milner-2000"},
+      {"name":"Spyros Markezinis","age":90,"url":"https://thedeathsarchive.com/people/spyros-markezinis-2000"},
+      {"name":"Edward H. Kruse","age":81,"url":"https://thedeathsarchive.com/people/edward-h-kruse-2000"},
+      {"name":"Diether Krebs","age":52,"url":"https://thedeathsarchive.com/people/diether-krebs-2000"},
+      {"name":"Jaroslav Kadavý","age":87,"url":"https://thedeathsarchive.com/people/jaroslav-kadavy-2000"},
+      {"name":"Tom Fears","age":77,"url":"https://thedeathsarchive.com/people/tom-fears-2000"},
+      {"name":"Alfred Bohrmann","age":95,"url":"https://thedeathsarchive.com/people/alfred-bohrmann-2000"},
+      {"name":"Alex Bartolome","age":41,"url":"https://thedeathsarchive.com/people/alex-bartolome-2000"},
+      {"name":"Charles M. Allen","age":83,"url":"https://thedeathsarchive.com/people/charles-m-allen-2000"}
+    ],
+    "05": [
+      {"name":"Adam Yarmolinsky","age":77,"url":"https://thedeathsarchive.com/people/adam-yarmolinsky-2000"},
+      {"name":"Bernhard Wicki","age":80,"url":"https://thedeathsarchive.com/people/bernhard-wicki-2000"},
+      {"name":"Tony Steponovich","age":92,"url":"https://thedeathsarchive.com/people/tony-steponovich-2000"},
+      {"name":"K. L. Shrimali","age":90,"url":"https://thedeathsarchive.com/people/k-l-shrimali-2000"},
+      {"name":"Vic Schoen","age":83,"url":"https://thedeathsarchive.com/people/vic-schoen-2000"},
+      {"name":"Hopper Read","age":89,"url":"https://thedeathsarchive.com/people/hopper-read-2000"},
+      {"name":"Kumar Ponnambalam","age":61,"url":"https://thedeathsarchive.com/people/kumar-ponnambalam-2000"},
+      {"name":"Pete Morin","age":84,"url":"https://thedeathsarchive.com/people/pete-morin-2000"},
+      {"name":"Goseki Kojima","age":71,"url":"https://thedeathsarchive.com/people/goseki-kojima-2000"},
+      {"name":"Bernard Braine","age":85,"url":"https://thedeathsarchive.com/people/bernard-braine-2000"},
+      {"name":"Xie Bingying","age":93,"url":"https://thedeathsarchive.com/people/xie-bingying-2000"},
+      {"name":"Turid Balke","age":78,"url":"https://thedeathsarchive.com/people/turid-balke-2000"}
+    ],
+    "06": [
+      {"name":"Alexey Vyzmanavin","age":40,"url":"https://thedeathsarchive.com/people/alexey-vyzmanavin-2000"},
+      {"name":"Clarence Tommerson","age":84,"url":"https://thedeathsarchive.com/people/clarence-tommerson-2000"},
+      {"name":"Robert McG. Thomas, Jr.","age":60,"url":"https://thedeathsarchive.com/people/robert-mcg-thomas-jr-2000"},
+      {"name":"Ajit Pratap Singh","age":82,"url":"https://thedeathsarchive.com/people/ajit-pratap-singh-2000"},
+      {"name":"Horst Seemann","age":62,"url":"https://thedeathsarchive.com/people/horst-seemann-2000"},
+      {"name":"Malvina Polo","age":96,"url":"https://thedeathsarchive.com/people/malvina-polo-2000"},
+      {"name":"Sven-Pelle Pettersson","age":88,"url":"https://thedeathsarchive.com/people/sven-pelle-pettersson-2000"},
+      {"name":"Edward Pain","age":74,"url":"https://thedeathsarchive.com/people/edward-pain-2000"},
+      {"name":"Kjeld Østrøm","age":66,"url":"https://thedeathsarchive.com/people/kjeld-str-m-2000"},
+      {"name":"Don Martin","age":68,"url":"https://thedeathsarchive.com/people/don-martin-2000"},
+      {"name":"Thomas Jamison MacBride","age":85,"url":"https://thedeathsarchive.com/people/thomas-jamison-macbride-2000"},
+      {"name":"Byron L. Johnson","age":82,"url":"https://thedeathsarchive.com/people/byron-l-johnson-2000"},
+      {"name":"Michael Rex Horne","age":78,"url":"https://thedeathsarchive.com/people/michael-rex-horne-2000"},
+      {"name":"Leonard F. Chapman, Jr.","age":86,"url":"https://thedeathsarchive.com/people/leonard-f-chapman-jr-2000"},
+      {"name":"Celia","age":null,"url":"https://thedeathsarchive.com/people/celia-2000"}
+    ],
+    "07": [
+      {"name":"Klaus Wennemann","age":59,"url":"https://thedeathsarchive.com/people/klaus-wennemann-2000"},
+      {"name":"Rodica Simion","age":44,"url":"https://thedeathsarchive.com/people/rodica-simion-2000"},
+      {"name":"Dorian Shainin","age":85,"url":"https://thedeathsarchive.com/people/dorian-shainin-2000"},
+      {"name":"Bernice Petkere","age":98,"url":"https://thedeathsarchive.com/people/bernice-petkere-2000"},
+      {"name":"Bob McFadden","age":76,"url":"https://thedeathsarchive.com/people/bob-mcfadden-2000"},
+      {"name":"Ken Keyworth","age":65,"url":"https://thedeathsarchive.com/people/ken-keyworth-2000"},
+      {"name":"Makhmud Esambayev","age":75,"url":"https://thedeathsarchive.com/people/makhmud-esambayev-2000"},
+      {"name":"Dorothy Damaschke","age":82,"url":"https://thedeathsarchive.com/people/dorothy-damaschke-2000"},
+      {"name":"Robert B. Crosby","age":88,"url":"https://thedeathsarchive.com/people/robert-b-crosby-2000"},
+      {"name":"Teddy Brenner","age":81,"url":"https://thedeathsarchive.com/people/teddy-brenner-2000"},
+      {"name":"Gary Albright","age":36,"url":"https://thedeathsarchive.com/people/gary-albright-2000"},
+      {"name":"Zainal Abidin","age":71,"url":"https://thedeathsarchive.com/people/zainal-abidin-2000"}
+    ]
+  },
+  "failed_days": ["02","03","08"]
+}

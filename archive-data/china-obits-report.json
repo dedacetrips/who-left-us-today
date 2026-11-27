@@ -1,0 +1,3912 @@
+[
+ {
+  "id": "20130113-chia-chiao-lin",
+  "name": "林家翘",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心脏衰竭",
+  "causeCategory": "疾病",
+  "source": "清华大学讣告 / 中国青年报"
+ },
+ {
+  "id": "20130210-zhuang-zedong",
+  "name": "庄则栋",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "直肠癌（转移至肝、肺）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网 / 国家体育总局"
+ },
+ {
+  "id": "20130221-zheng-cao",
+  "name": "曹铮",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌（抗病近5年后复发）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民网转新民晚报"
+ },
+ {
+  "id": "20130303-song-wenfei",
+  "name": "宋汶霏",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "子宫癌",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20130316-kong-ngai",
+  "name": "江毅",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20130409-zao-wou-ki",
+  "name": "赵无极",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（晚年患阿尔茨海默病）",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20130613-newton-lai",
+  "name": "黎汉持",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "急性肺炎",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20130620-wu-zhengyi",
+  "name": "吴征镒",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 新华社 / 人民网"
+ },
+ {
+  "id": "20130621-zhang-guangdou",
+  "name": "张光斗",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "清华大学 / 新华社"
+ },
+ {
+  "id": "20130625-lau-kar-leung",
+  "name": "刘家良",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "香港电影金像奖 / 中国新闻网 / 新华社"
+ },
+ {
+  "id": "20130702-hugh-lee",
+  "name": "李国修",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "大肠癌（转移至肝）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民网"
+ },
+ {
+  "id": "20130805-lin-chieh-liang",
+  "name": "林杰梁",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "不明肺炎引发败血性休克及多重器官衰竭",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 全民健康基金会"
+ },
+ {
+  "id": "20130827-chen-liting",
+  "name": "陈鲤庭",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "人民网 / 新华网 / 中国新闻网"
+ },
+ {
+  "id": "20131005-wang-kenan",
+  "name": "王克楠",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "车祸",
+  "causeCategory": "意外",
+  "source": "人民网 / 新华社"
+ },
+ {
+  "id": "20131012-lin-youren",
+  "name": "林友仁",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "百度百科 / 维基百科"
+ },
+ {
+  "id": "20131208-hung-sin-nui",
+  "name": "红线女",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 广东粤剧院 / 中国戏剧家协会"
+ },
+ {
+  "id": "20131229-c-t-hsia",
+  "name": "夏志清",
+  "year": 2013,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "哥伦比亚大学 / 中国作家网 / 澎湃新闻"
+ },
+ {
+  "id": "20140204-wu-ma",
+  "name": "午马",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "香港电影金像奖 / 中国新闻网 / 新华社"
+ },
+ {
+  "id": "20140220-lu-xuechang",
+  "name": "路学长",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发心脏病",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民网"
+ },
+ {
+  "id": "20140304-wu-tianming",
+  "name": "吴天明",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心肌梗塞",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网"
+ },
+ {
+  "id": "20140326-chu-teh-chun",
+  "name": "朱德群",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（长年脑血栓）",
+  "causeCategory": "疾病",
+  "source": "人民网 / 法兰西艺术院"
+ },
+ {
+  "id": "20140501-chou-meng-tieh",
+  "name": "周梦蝶",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺炎合并败血症、多重器官衰竭（胆结石手术后并发症）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 央视网 / 新华社"
+ },
+ {
+  "id": "20140909-tang-yijie",
+  "name": "汤一介",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肝癌",
+  "causeCategory": "疾病",
+  "source": "北京大学 / 新华社 / 人民日报"
+ },
+ {
+  "id": "20140912-tsao-yung-ho",
+  "name": "曹永和",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "多重器官衰竭（因感冒肺炎住院后）",
+  "causeCategory": "疾病",
+  "source": "中央社 / 曹永和文教基金会"
+ },
+ {
+  "id": "20140927-zhang-xianliang",
+  "name": "张贤亮",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效（癌症晚期）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网 / 央视网"
+ },
+ {
+  "id": "20140930-xu-lizhi",
+  "name": "许立志",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "跳楼自杀",
+  "causeCategory": "自杀",
+  "source": "中国青年报 / 人民网 / 新华网"
+ },
+ {
+  "id": "20141018-sidney-shapiro",
+  "name": "沙博理",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（家中安详辞世，具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "央视网 / 中国外文局"
+ },
+ {
+  "id": "20141120-han-pao-teh",
+  "name": "汉宝德",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "病逝",
+  "causeCategory": "疾病",
+  "source": "澎湃新闻 / 中国建筑学会"
+ },
+ {
+  "id": "20141121-wang-kun",
+  "name": "王昆",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发脑溢血",
+  "causeCategory": "疾病",
+  "source": "中国东方演艺集团讣告 / 中国新闻网"
+ },
+ {
+  "id": "20141130-go-seigen",
+  "name": "吴清源",
+  "year": 2014,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 人民网 / 中国围棋协会"
+ },
+ {
+  "id": "20150116-yao-beina",
+  "name": "姚贝娜",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "乳腺癌复发（多器官衰竭）",
+  "causeCategory": "疾病",
+  "source": "华谊音乐讣告 / 新华社 / 中国新闻网"
+ },
+ {
+  "id": "20150118-yasuaki-taiho",
+  "name": "陈大丰",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "急性骨髓性白血病（血癌）复发",
+  "causeCategory": "疾病",
+  "source": "公视新闻网 / 中国时报 / 维基百科（大丰泰昭）"
+ },
+ {
+  "id": "20150318-zhao-dayu",
+  "name": "赵达裕",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肝癌",
+  "causeCategory": "疾病",
+  "source": "央视网 / 人民网"
+ },
+ {
+  "id": "20150327-george-wang",
+  "name": "王玨",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心脏衰竭（此前因肺炎、食物呛入气管多次就医）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 维基百科（其子演员王道所述）"
+ },
+ {
+  "id": "20150426-wang-guozhen",
+  "name": "汪国真",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肝癌",
+  "causeCategory": "疾病",
+  "source": "中国艺术研究院 / 新华社 / 人民网"
+ },
+ {
+  "id": "20150428-xu-guangxian",
+  "name": "徐光宪",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华网 / 科学技术部 / 北京大学"
+ },
+ {
+  "id": "20150503-su-wenmao",
+  "name": "苏文茂",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺病（肺部感染）",
+  "causeCategory": "疾病",
+  "source": "人民网 / 新华网"
+ },
+ {
+  "id": "20150520-paul-liao",
+  "name": "廖伟志",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺腺癌",
+  "causeCategory": "疾病",
+  "source": "中央社 / 百度百科"
+ },
+ {
+  "id": "20150601-shone-an",
+  "name": "安钧璨",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肝癌复发并发症",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20150705-yu-chenghui",
+  "name": "于承惠",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺病",
+  "causeCategory": "疾病",
+  "source": "人民网 / 海外网"
+ },
+ {
+  "id": "20150712-cheng-siwei",
+  "name": "成思危",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国人大网 / 人民网"
+ },
+ {
+  "id": "20150718-yang-ko-han",
+  "name": "杨可涵",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "抑郁症自杀",
+  "causeCategory": "自杀",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20150801-hong-yuanshuo",
+  "name": "洪元硕",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "癌症（直肠癌）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民政协网"
+ },
+ {
+  "id": "20150829-luo-lan",
+  "name": "罗兰",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心肺衰竭（晚年患阿兹海默症、肺炎）",
+  "causeCategory": "疾病",
+  "source": "新华网 / 央视网"
+ },
+ {
+  "id": "20150924-wang-zhongshu",
+  "name": "王仲殊",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（病故）",
+  "causeCategory": "疾病",
+  "source": "中国社会科学院考古研究所讣告"
+ },
+ {
+  "id": "20151025-cao-ying",
+  "name": "草婴",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心肺衰竭（另患败血症、前列腺癌）",
+  "causeCategory": "疾病",
+  "source": "新华网 / 央广网"
+ },
+ {
+  "id": "20151115-guo-jie",
+  "name": "郭洁",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民网 / 新华网"
+ },
+ {
+  "id": "20151121-fan-xuji",
+  "name": "范绪箕",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "上海交通大学 / 上海华东医院"
+ },
+ {
+  "id": "20151206-ko-chun-hsiung",
+  "name": "柯俊雄",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20151223-chen-luyun",
+  "name": "陈鹭芸",
+  "year": 2015,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "结肠癌",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网"
+ },
+ {
+  "id": "20160120-chang-yung-fa",
+  "name": "张荣发",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心力衰竭（年高引发心肺器官衰竭）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国新闻网 / 中国时报"
+ },
+ {
+  "id": "20160211-zeng-xuelin",
+  "name": "曾雪麟",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "尿毒症",
+  "causeCategory": "疾病",
+  "source": "人民网 / 澎湃新闻 / 南方都市报"
+ },
+ {
+  "id": "20160212-yan-su",
+  "name": "阎肃",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效（脑梗后昏迷）",
+  "causeCategory": "疾病",
+  "source": "中国空军 / 人民网 / 解放军报"
+ },
+ {
+  "id": "20160217-liu-wan-lai",
+  "name": "刘万来",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺病、糖尿病（家中安详去世）",
+  "causeCategory": "疾病",
+  "source": "自由时报 / 维基百科（刘万来）"
+ },
+ {
+  "id": "20160220-xie-jialin",
+  "name": "谢家麟",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "新华社 / 科学技术部 / 中国科学院高能物理研究所"
+ },
+ {
+  "id": "20160304-ge-cunzhuang",
+  "name": "葛存壮",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "脑梗引发心脏衰竭",
+  "causeCategory": "疾病",
+  "source": "央视新闻 / 人民网 / 中国新闻网"
+ },
+ {
+  "id": "20160304-zhou-xiaoyan",
+  "name": "周小燕",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "直肠癌",
+  "causeCategory": "疾病",
+  "source": "新浪新闻（弟子廖昌永证实）/ 央视网"
+ },
+ {
+  "id": "20160307-min-enze",
+  "name": "闵恩泽",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 新华社 / 科学网"
+ },
+ {
+  "id": "20160322-song-wencong",
+  "name": "宋文骢",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中航工业 / 新华社 / 人民网"
+ },
+ {
+  "id": "20160323-kao-ching-yuen",
+  "name": "高清愿",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺炎引发呼吸衰竭",
+  "causeCategory": "疾病",
+  "source": "百度百科 / 第一财经 / 台海网（统一企业证实）"
+ },
+ {
+  "id": "20160414-liang-sili",
+  "name": "梁思礼",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 新华社 / 人民网"
+ },
+ {
+  "id": "20160414-xu-caidong",
+  "name": "徐采栋",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 新华社 / 九三学社中央"
+ },
+ {
+  "id": "20160420-yu-songlie",
+  "name": "余松烈",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "中国工程院院士馆 / 科普时报"
+ },
+ {
+  "id": "20160425-mei-baojiu",
+  "name": "梅葆玖",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "支气管痉挛",
+  "causeCategory": "疾病",
+  "source": "人民网 / 新华社"
+ },
+ {
+  "id": "20160429-chen-zhongshi",
+  "name": "陈忠实",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华网 / 新华社"
+ },
+ {
+  "id": "20160503-fan-lichu",
+  "name": "范立础",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "同济大学讣告 / 中国工程院"
+ },
+ {
+  "id": "20160503-gao-shan",
+  "name": "高山",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中国地质大学 / 湖北日报"
+ },
+ {
+  "id": "20160519-hu-hongwen",
+  "name": "胡宏纹",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "南京大学 / 中国科学院"
+ },
+ {
+  "id": "20160521-ku-chin-shui",
+  "name": "古金水",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "血癌（多发性骨髓瘤）合并肺炎引发败血性休克",
+  "causeCategory": "疾病",
+  "source": "公视新闻 / 联合报 / 花莲县文化局"
+ },
+ {
+  "id": "20160525-yang-jiang",
+  "name": "杨绛",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "人民网 / 人民日报 / 新华社"
+ },
+ {
+  "id": "20160527-chen-nengkuan",
+  "name": "陈能宽",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中国工程物理研究院 / 科技日报"
+ },
+ {
+  "id": "20160527-wang-shizhen",
+  "name": "王世真",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 北京协和医院 / 中华核医学与分子影像杂志"
+ },
+ {
+  "id": "20160527-wang-you-theng",
+  "name": "王又曾",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "车祸（美国加州连环追撞，当场身亡）",
+  "causeCategory": "意外",
+  "source": "中国台湾网 / 凤凰网 / 深圳商报"
+ },
+ {
+  "id": "20160530-david-tod-roy",
+  "name": "芮效卫",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肌萎缩性脊髓侧索硬化症（渐冻人症，ALS）",
+  "causeCategory": "疾病",
+  "source": "中国青年网转人民网 / BBC中文网 / 维基百科"
+ },
+ {
+  "id": "20160601-wang-jui",
+  "name": "王瑞",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌并发急性心肺衰竭",
+  "causeCategory": "疾病",
+  "source": "中央通讯社 / 新民网 / 百度百科"
+ },
+ {
+  "id": "20160617-wang-sichao",
+  "name": "王思潮",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发脑溢血",
+  "causeCategory": "疾病",
+  "source": "紫金山天文台讣告 / 中国新闻网"
+ },
+ {
+  "id": "20160623-jin-yaqin",
+  "name": "金雅琴",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "癌症（结肠癌转移膀胱癌）",
+  "causeCategory": "疾病",
+  "source": "北京人艺 / 中国青年报 / 北京晚报"
+ },
+ {
+  "id": "20160901-kerson-huang",
+  "name": "黄克孙",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "癌症",
+  "causeCategory": "疾病",
+  "source": "MIT物理系讣告 / 百度百科 / 联合早报"
+ },
+ {
+  "id": "20160907-kitty-xu-ting",
+  "name": "徐婷",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "淋巴瘤",
+  "causeCategory": "疾病",
+  "source": "央视新闻 / 人民网 / 央广网"
+ },
+ {
+  "id": "20160916-qiao-renliang",
+  "name": "乔任梁",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "抑郁症自杀",
+  "causeCategory": "自杀",
+  "source": "人民网 / 人民日报"
+ },
+ {
+  "id": "20161003-cai-qirui",
+  "name": "蔡启瑞",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "厦门大学讣告 / 中国科学院"
+ },
+ {
+  "id": "20161101-zhang-benren",
+  "name": "张本仁",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国地质大学 / 中国科学院"
+ },
+ {
+  "id": "20161121-you-xiaozeng",
+  "name": "游效曾",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "南京大学讣告 / 中国科学院"
+ },
+ {
+  "id": "20161231-tyrus-wong",
+  "name": "黄齐耀",
+  "year": 2016,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "自然死亡",
+  "causeCategory": "疾病",
+  "source": "纽约时报 / 中国侨网"
+ },
+ {
+  "id": "20170101-alfonso-wong",
+  "name": "王家禧",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "年老器官衰竭",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 联合早报 / 香港轻新闻"
+ },
+ {
+  "id": "20170103-barbara-fei",
+  "name": "费明仪",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "病逝（长期患冠心病，多次手术）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 香港01 / 中央驻港联络办悼文"
+ },
+ {
+  "id": "20170202-su-hongjun",
+  "name": "苏洪钧",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院国家天文台讣告 / 百度百科"
+ },
+ {
+  "id": "20170212-ren-xinmin",
+  "name": "任新民",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "国家航天局 / 新华社 / 人民网"
+ },
+ {
+  "id": "20170217-su-qiang",
+  "name": "苏锵",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中山大学 / 中国科学院 / 央广网"
+ },
+ {
+  "id": "20170220-huang-feili",
+  "name": "黄飞立",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "中央音乐学院 / 人民网 / 中国新闻网"
+ },
+ {
+  "id": "20170307-xu-zuyao",
+  "name": "徐祖耀",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "上海交通大学 / 中国科学院 / 澎湃新闻"
+ },
+ {
+  "id": "20170320-li-li-hua",
+  "name": "李丽华",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "未公开",
+  "causeCategory": "未公开",
+  "source": "香港电影资料馆 / 维基百科"
+ },
+ {
+  "id": "20170326-chen-uen",
+  "name": "郑问",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心肌梗塞",
+  "causeCategory": "疾病",
+  "source": "维基百科（郑问）/ 澎湃新闻 / 中时新闻网"
+ },
+ {
+  "id": "20170415-yang-jie",
+  "name": "杨洁",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心脏病（医治无效）",
+  "causeCategory": "疾病",
+  "source": "央视新闻 / 人民网 / 新华社"
+ },
+ {
+  "id": "20170422-lee-chi-chun",
+  "name": "李季准",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺炎导致心肺衰竭（晚年患阿兹海默症）",
+  "causeCategory": "疾病",
+  "source": "联合新闻网 / 人间福报 / 中国台湾网"
+ },
+ {
+  "id": "20170428-lin-yi-han",
+  "name": "林奕含",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "抑郁症自杀（上吊）",
+  "causeCategory": "自杀",
+  "source": "央视网 / 中国青年网"
+ },
+ {
+  "id": "20170507-wu-wenjun",
+  "name": "吴文俊",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 央视网 / 中国科学院"
+ },
+ {
+  "id": "20170509-qian-qichen",
+  "name": "钱其琛",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网 / 外交部"
+ },
+ {
+  "id": "20170515-chu-ke-liang",
+  "name": "猪哥亮",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "大肠癌末期引发肝衰竭",
+  "causeCategory": "疾病",
+  "source": "央广网 / 中国青年网"
+ },
+ {
+  "id": "20170516-yu-so-chow",
+  "name": "于素秋",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺炎",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 国际在线"
+ },
+ {
+  "id": "20170613-chi-po-lin",
+  "name": "齐柏林",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "直升机航拍失事坠机",
+  "causeCategory": "意外",
+  "source": "新华社 / 中国台湾网"
+ },
+ {
+  "id": "20170618-shih-chun-jen",
+  "name": "施纯仁",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "血压过低送医急救无效（到院前已无呼吸心跳）",
+  "causeCategory": "疾病",
+  "source": "中央社 / 上报 / 搜狗百科"
+ },
+ {
+  "id": "20170704-shen-panwen",
+  "name": "申泮文",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "南开大学 / 中国科学院"
+ },
+ {
+  "id": "20170705-chen-xuejun",
+  "name": "陈学俊",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 西安交通大学"
+ },
+ {
+  "id": "20170808-ke-jun",
+  "name": "柯俊",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 北京科技大学 / 新华社"
+ },
+ {
+  "id": "20170901-gin-d-wong",
+  "name": "黄振捷",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "未公开",
+  "causeCategory": "未公开",
+  "source": "纽约时报中文网 / 有方（据洛杉矶时报）"
+ },
+ {
+  "id": "20170915-nan-rendong",
+  "name": "南仁东",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "中国科学院国家天文台 / 新华社"
+ },
+ {
+  "id": "20171016-yan-shunkai",
+  "name": "严顺开",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "脑梗并发心梗（住院8年）",
+  "causeCategory": "疾病",
+  "source": "人民网 / 央广网"
+ },
+ {
+  "id": "20171024-fu-quanxiang",
+  "name": "傅全香",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病（2007年脑溢血后长期卧病）",
+  "causeCategory": "疾病",
+  "source": "上海越剧院讣告 / 新华社"
+ },
+ {
+  "id": "20171025-lu-guanqiu",
+  "name": "鲁冠球",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病（官方未公开具体病种）",
+  "causeCategory": "疾病",
+  "source": "万向集团官网讣告 / 上交所公告"
+ },
+ {
+  "id": "20171104-cheng-ching-wen",
+  "name": "郑清文",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "急性心肌梗塞",
+  "causeCategory": "疾病",
+  "source": "自由时报 / 公视新闻网 / 明报月刊"
+ },
+ {
+  "id": "20171111-huang-shisong",
+  "name": "黄士松",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国气象局 / 南京大学 / 百度百科"
+ },
+ {
+  "id": "20171214-gao-bolong",
+  "name": "高伯龙",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 国防科技大学"
+ },
+ {
+  "id": "20171214-yu-guangzhong",
+  "name": "余光中",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "中风并发肺部感染",
+  "causeCategory": "疾病",
+  "source": "人民网 / 新华社 / 中国新闻网"
+ },
+ {
+  "id": "20171216-tu-an",
+  "name": "屠岸",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "中国作家网 / 新华社 / 人民政协网"
+ },
+ {
+  "id": "20171221-tong-zhipeng",
+  "name": "童志鹏",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国电子科技集团"
+ },
+ {
+  "id": "20171222-wang-panyuan",
+  "name": "王攀元",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺炎（肺部等器官衰竭）",
+  "causeCategory": "疾病",
+  "source": "中央社 / 人间福报 / 形而上画廊年表"
+ },
+ {
+  "id": "20171226-shang-chuan",
+  "name": "商传",
+  "year": 2017,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "中国社会科学院 / 中国明史学会 / 澎湃新闻"
+ },
+ {
+  "id": "20180202-su-bai",
+  "name": "宿白",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "北京大学讣告 / 国家文物局"
+ },
+ {
+  "id": "20180206-jao-tsung-i",
+  "name": "饶宗颐",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "无疾而终",
+  "causeCategory": "未公开",
+  "source": "香港大学饶宗颐学术馆 / 新华社 / 人民网"
+ },
+ {
+  "id": "20180309-hao-bailin",
+  "name": "郝柏林",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "复旦大学 / 中国科学院"
+ },
+ {
+  "id": "20180316-huang-wenpan",
+  "name": "黄文攀",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "交通事故（自驾车祸）",
+  "causeCategory": "意外",
+  "source": "新华社 / 中国新闻网"
+ },
+ {
+  "id": "20180318-li-ao",
+  "name": "李敖",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "脑干肿瘤",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 新华社 / 人民网"
+ },
+ {
+  "id": "20180403-anna-chennault",
+  "name": "陈香梅",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "中风并发症",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 华盛顿邮报"
+ },
+ {
+  "id": "20180502-wang-danfeng",
+  "name": "王丹凤",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺部感染",
+  "causeCategory": "疾病",
+  "source": "上影集团讣告 / 三联生活周刊"
+ },
+ {
+  "id": "20180529-wang-da-hong",
+  "name": "王大闳",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "中风后卧病（睡梦中安详辞世）",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 中央社"
+ },
+ {
+  "id": "20180605-lu-chunling",
+  "name": "陆春龄",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国新闻网"
+ },
+ {
+  "id": "20180609-zhang-junzhao",
+  "name": "张军钊",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "中国电影导演协会讣告 / 中国新闻网"
+ },
+ {
+  "id": "20180622-yan-jizhou",
+  "name": "严寄洲",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺部感染引发多器官功能衰竭",
+  "causeCategory": "疾病",
+  "source": "解放军总医院 / 法制晚报"
+ },
+ {
+  "id": "20180702-liu-boli",
+  "name": "刘伯里",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 北京师范大学"
+ },
+ {
+  "id": "20180711-ji-chunhua",
+  "name": "计春华",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌晚期",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 浙江在线 / 浙江大学医学院附属第一医院"
+ },
+ {
+  "id": "20180730-zhou-yaohe",
+  "name": "周尧和",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "百度百科 / 上海交通大学 / 西北工业大学"
+ },
+ {
+  "id": "20180907-chang-baohua",
+  "name": "常宝华",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "人民日报海外版 / 央广网 / 中国新闻网"
+ },
+ {
+  "id": "20180911-shan-tianfang",
+  "name": "单田芳",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "央视网 / 人民网"
+ },
+ {
+  "id": "20180915-zhu-xu",
+  "name": "朱旭",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "北京人民艺术剧院 / 中国新闻网"
+ },
+ {
+  "id": "20180920-wang-mengshu",
+  "name": "王梦恕",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 北京交通大学 / 新华社"
+ },
+ {
+  "id": "20180923-charles-k-kao",
+  "name": "高锟",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "香港中文大学 / 诺贝尔奖官网 / 新华社"
+ },
+ {
+  "id": "20180927-min-naiben",
+  "name": "闵乃本",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 南京大学"
+ },
+ {
+  "id": "20180928-shi-shengjie",
+  "name": "师胜杰",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "人民网 / 光明日报 / 黑龙江省曲艺团"
+ },
+ {
+  "id": "20180928-zang-tianshuo",
+  "name": "臧天朔",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肝癌",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网 / 北京晚报"
+ },
+ {
+  "id": "20181025-li-yong",
+  "name": "李咏",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "癌症",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 央视新闻 / 中国传媒大学"
+ },
+ {
+  "id": "20181030-jin-yong",
+  "name": "金庸",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "香港《明报》 / 新华社 / 中国作家网"
+ },
+ {
+  "id": "20181102-chen-chuangtian",
+  "name": "陈创天",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "中国科学院理化技术研究所讣告 / 光明日报"
+ },
+ {
+  "id": "20181105-li-xifan",
+  "name": "李希凡",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺部感染",
+  "causeCategory": "疾病",
+  "source": "中国作家网 / 封面新闻"
+ },
+ {
+  "id": "20181106-deng-qidong",
+  "name": "邓起东",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中国地震局 / 人民日报"
+ },
+ {
+  "id": "20181107-wang-huanyu",
+  "name": "王焕玉",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "大面积心梗（作学术报告时突发）",
+  "causeCategory": "疾病",
+  "source": "中科院高能物理研究所 / 新华社"
+ },
+ {
+  "id": "20181107-xie-shileng",
+  "name": "谢世楞",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 百度百科"
+ },
+ {
+  "id": "20181114-liu-xuyi",
+  "name": "刘绪贻",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "多器官衰竭（脑血管疾病）",
+  "causeCategory": "疾病",
+  "source": "武汉大学讣告 / 长江日报"
+ },
+ {
+  "id": "20181130-chang-guitian",
+  "name": "常贵田",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "央视新闻 / 人民网 / 中国新闻网"
+ },
+ {
+  "id": "20181202-zhang-ouying",
+  "name": "张欧影",
+  "year": 2018,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "央视网 / 央广网 / 中国新闻网"
+ },
+ {
+  "id": "20190101-tu-mingjing",
+  "name": "涂铭旌",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "百度百科 / 中国工程院院士馆 / 四川大学"
+ },
+ {
+  "id": "20190102-gu-fangzhou",
+  "name": "顾方舟",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国医学科学院北京协和医学院 / 新华社 / 人民政协网"
+ },
+ {
+  "id": "20190115-bai-hua",
+  "name": "白桦",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国新闻网"
+ },
+ {
+  "id": "20190116-yu-min",
+  "name": "于敏",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 科学网 / 科普中国"
+ },
+ {
+  "id": "20190119-liang-jingkui",
+  "name": "梁敬魁",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中科院物理所 / 百度百科"
+ },
+ {
+  "id": "20190203-ruan-xueyu",
+  "name": "阮雪榆",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "上海交通大学 / 百度百科 / 九三学社上海市委"
+ },
+ {
+  "id": "20190221-e-dongchen",
+  "name": "鄂栋臣",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "武汉大学讣告 / 中国新闻网 / 中国网"
+ },
+ {
+  "id": "20190222-sun-wei",
+  "name": "孙伟",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "东南大学 / 南京晨报"
+ },
+ {
+  "id": "20190222-wang-yening",
+  "name": "王业宁",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "南京大学 / 中国科学院 / 光明日报"
+ },
+ {
+  "id": "20190305-chu-shijian",
+  "name": "褚时健",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 人民网 / 云南日报"
+ },
+ {
+  "id": "20190307-shen-ziyin",
+  "name": "沈自尹",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效（2017年起患病，病情恶化救治无效）",
+  "causeCategory": "疾病",
+  "source": "复旦大学附属华山医院 / 光明日报 / 科学网"
+ },
+ {
+  "id": "20190416-xia-suisheng",
+  "name": "夏穗生",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "华中科技大学同济医院 / 人民日报 / 中国新闻网"
+ },
+ {
+  "id": "20190509-yuan-baohua",
+  "name": "袁宝华",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国人民大学"
+ },
+ {
+  "id": "20190511-rong-baisheng",
+  "name": "容柏生",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 人民网 / 中国日报"
+ },
+ {
+  "id": "20190513-hu-jinqing",
+  "name": "胡进庆",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "多脏器衰竭（帕金森病等老年并发症）",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网 / 央视网"
+ },
+ {
+  "id": "20190516-i-m-pei",
+  "name": "贝聿铭",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 中国新闻网 / 人民政协网"
+ },
+ {
+  "id": "20190523-zhang-shiping",
+  "name": "张士平",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "邹平县委宣传部讣告 / 人民日报 / 中国青年网"
+ },
+ {
+  "id": "20190528-li-hengde",
+  "name": "李恒德",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "清华大学材料学院 / 光明日报 / 人民网"
+ },
+ {
+  "id": "20190603-tang-dingyuan",
+  "name": "汤定元",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院上海技术物理研究所 / 科技日报"
+ },
+ {
+  "id": "20190614-ning-bin",
+  "name": "宁滨",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "交通事故（赴世界交通大会途中车祸）",
+  "causeCategory": "意外",
+  "source": "北京交通大学新闻网 / 人民日报"
+ },
+ {
+  "id": "20190619-peng-xiaolian",
+  "name": "彭小莲",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "乳腺癌复发",
+  "causeCategory": "疾病",
+  "source": "上海文联 / 南方都市报"
+ },
+ {
+  "id": "20190801-zha-quanxing",
+  "name": "查全性",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 武汉大学 / 湖北省人民政府"
+ },
+ {
+  "id": "20190806-zhuo-renxi",
+  "name": "卓仁禧",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 武汉大学"
+ },
+ {
+  "id": "20190810-wu-ningkun",
+  "name": "巫宁坤",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "中国作家网 / 清华校友总会 / 南方人物周刊"
+ },
+ {
+  "id": "20190815-qin-hanzhang",
+  "name": "秦含章",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "呼吸道感染引发器官衰竭",
+  "causeCategory": "疾病",
+  "source": "科技日报 / 江南大学"
+ },
+ {
+  "id": "20190826-chen-jiayong",
+  "name": "陈家镛",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院过程工程研究所 / 中国科学院"
+ },
+ {
+  "id": "20190831-wang-buxuan",
+  "name": "王补宣",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "清华大学 / 科学网 / 百度百科"
+ },
+ {
+  "id": "20190905-ji-guobiao",
+  "name": "季国标",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 光明日报 / 新华社"
+ },
+ {
+  "id": "20190910-li-ping",
+  "name": "李玶",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 光明日报 / 中国青年网"
+ },
+ {
+  "id": "20190914-wu-yigong",
+  "name": "吴贻弓",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 人民网 / 上海电影家协会"
+ },
+ {
+  "id": "20190921-shuping-wang",
+  "name": "王淑平",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发心脏病（在美国犹他州，抢救无效）",
+  "causeCategory": "疾病",
+  "source": "BBC中文网 / 中央社"
+ },
+ {
+  "id": "20191001-wen-chuanyuan",
+  "name": "文传源",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "北京航空航天大学 / 光明日报 / 百度百科"
+ },
+ {
+  "id": "20191004-han-qiwei",
+  "name": "韩其为",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "中国水利水电科学研究院讣告 / 中国工程院"
+ },
+ {
+  "id": "20191004-hu-yamei",
+  "name": "胡亚美",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "北京儿童医院讣告 / 新华社"
+ },
+ {
+  "id": "20191005-zhang-siying",
+  "name": "张嗣瀛",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世（具体病种未公开）",
+  "causeCategory": "疾病",
+  "source": "东北大学讣告 / 光明日报"
+ },
+ {
+  "id": "20191120-du-ruiqing",
+  "name": "杜瑞清",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "西安外国语大学 / 百度百科"
+ },
+ {
+  "id": "20191123-liu-shahe",
+  "name": "流沙河",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "喉癌",
+  "causeCategory": "疾病",
+  "source": "人民网 / 人民日报 / 光明日报"
+ },
+ {
+  "id": "20191201-michael-lai",
+  "name": "黎小田",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌（末期，全身转移）",
+  "causeCategory": "疾病",
+  "source": "新京报 / 联合早报 / 香港媒体"
+ },
+ {
+  "id": "20191204-chen-xingbi",
+  "name": "陈星弼",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "电子科技大学 / 中国科学院 / 光明日报"
+ },
+ {
+  "id": "20191209-ji-zhe",
+  "name": "吉喆",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺癌",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民日报"
+ },
+ {
+  "id": "20191214-meng-zhizhong",
+  "name": "孟执中",
+  "year": 2019,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发疾病",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 百度百科 / 中国航天报"
+ },
+ {
+  "id": "20200116-zhao-zhongxiang",
+  "name": "赵忠祥",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "鳞状细胞癌",
+  "causeCategory": "疾病",
+  "source": "人民网 / 央广网 / 央视新闻"
+ },
+ {
+  "id": "20200119-fang-shouxian",
+  "name": "方守贤",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "中国科学院高能物理研究所讣告 / 中国新闻网 / 人民日报"
+ },
+ {
+  "id": "20200214-sun-ruyong",
+  "name": "孙儒泳",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发心梗",
+  "causeCategory": "疾病",
+  "source": "华南师范大学 / 中国科学院动物研究所 / 人民日报"
+ },
+ {
+  "id": "20200319-li-daozeng",
+  "name": "李道增",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "清华大学讣告 / 中国工程院"
+ },
+ {
+  "id": "20200411-liu-dehai",
+  "name": "刘德海",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中央音乐学院 / 人民网"
+ },
+ {
+  "id": "20200412-yu-mingfang",
+  "name": "郁铭芳",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "东华大学讣告 / 东华大学材料科学与工程学院"
+ },
+ {
+  "id": "20200421-fang-keli",
+  "name": "方克立",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "中国共产党新闻网 / 中国社会科学院研究生院讣告"
+ },
+ {
+  "id": "20200503-zhang-qianer",
+  "name": "张干二",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "厦门大学《沉痛悼念张乾二院士》/ 光明日报"
+ },
+ {
+  "id": "20200520-wan-weixing",
+  "name": "万卫星",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效（肿瘤）",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中科院地质与地球物理研究所讣告"
+ },
+ {
+  "id": "20200626-chen-peiqiu",
+  "name": "陈佩秋",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国作家网 / 中国新闻网 / 澎湃新闻"
+ },
+ {
+  "id": "20200627-yu-lan",
+  "name": "于蓝",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "病逝（晚年与癌症抗争多年）",
+  "causeCategory": "疾病",
+  "source": "中国共产党新闻网《于蓝同志逝世》/ 中国电影报"
+ },
+ {
+  "id": "20200628-shen-jilan",
+  "name": "申纪兰",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国人大网 / 全国总工会"
+ },
+ {
+  "id": "20200702-xu-qifeng",
+  "name": "许其凤",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效（肺癌）",
+  "causeCategory": "疾病",
+  "source": "人民日报 / 光明日报 / 中国工程院"
+ },
+ {
+  "id": "20200721-li-jijun",
+  "name": "李吉均",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "兰州大学讣告 / 中国科学院 / 科普湖南"
+ },
+ {
+  "id": "20200724-zheng-shouren",
+  "name": "郑守仁",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效（癌症）",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 水利部 / 人民日报"
+ },
+ {
+  "id": "20200926-dai-yuanben",
+  "name": "戴元本",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中科院理论物理所讣告"
+ },
+ {
+  "id": "20201017-zhang-lina",
+  "name": "张俐娜",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "武汉大学讣告 / 人民日报 / 澎湃新闻"
+ },
+ {
+  "id": "20201107-hou-feng",
+  "name": "侯锋",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 人民日报 / 科学网"
+ },
+ {
+  "id": "20201121-chen-ailian",
+  "name": "陈爱莲",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "胃癌骨转移",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国歌剧舞剧院 / 人民日报"
+ },
+ {
+  "id": "20201215-feng-duan",
+  "name": "冯端",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病逝世",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 南京大学 / 科学网"
+ },
+ {
+  "id": "20201228-zou-deci",
+  "name": "邹德慈",
+  "year": 2020,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中国共产党新闻网"
+ },
+ {
+  "id": "20210109-rong-zi",
+  "name": "蓉子",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "国立台湾文学馆 / 中国时报 / 百度百科"
+ },
+ {
+  "id": "20210128-wang-shouguan",
+  "name": "王绶琯",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院国家天文台 / 新华社 / 人民网"
+ },
+ {
+  "id": "20210207-cheng-rongshi",
+  "name": "程镕时",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 人民日报 / 央视新闻"
+ },
+ {
+  "id": "20210302-zhou-yulin",
+  "name": "周毓麟",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 光明日报 / 人民日报"
+ },
+ {
+  "id": "20210312-zhou-youyuan",
+  "name": "周又元",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 国家天文台 / 光明日报"
+ },
+ {
+  "id": "20210322-peng-shilu",
+  "name": "彭士禄",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 新华社 / 人民网"
+ },
+ {
+  "id": "20210522-wu-mengchao",
+  "name": "吴孟超",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 人民日报 / 中国军网"
+ },
+ {
+  "id": "20210522-yuan-longping",
+  "name": "袁隆平",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "多器官功能衰竭",
+  "causeCategory": "疾病",
+  "source": "新华网 / 新华社 / 人民日报"
+ },
+ {
+  "id": "20210616-huang-xiling",
+  "name": "黄熙龄",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院讣告 / 光明网"
+ },
+ {
+  "id": "20210617-xu-yuanchong",
+  "name": "许渊冲",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 新华每日电讯 / 北京大学"
+ },
+ {
+  "id": "20210627-jiang-jingshan",
+  "name": "姜景山",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院国家空间科学中心讣告 / 中国新闻网"
+ },
+ {
+  "id": "20210806-wang-wenjuan",
+  "name": "王文娟",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "上海越剧院 / 新华社 / 人民日报"
+ },
+ {
+  "id": "20210825-zheng-zhemin",
+  "name": "郑哲敏",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 科学技术部 / 中国科学院力学研究所"
+ },
+ {
+  "id": "20211001-zhang-hanxin",
+  "name": "张涵信",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "光明日报 / 人民日报 / 科学网"
+ },
+ {
+  "id": "20211005-ye-keming",
+  "name": "叶可明",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "上海建工集团讣告 / 新华社"
+ },
+ {
+  "id": "20211102-li-zehou",
+  "name": "李泽厚",
+  "year": 2021,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "中国新闻网 / 新华社 / 中国社会科学院"
+ },
+ {
+  "id": "20220101-xu-xingchu",
+  "name": "徐性初",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 大连理工大学 / 人民网"
+ },
+ {
+  "id": "20220306-mao-yongze",
+  "name": "毛用泽",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 光明日报"
+ },
+ {
+  "id": "20220313-li-guangxi",
+  "name": "李光羲",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "突发脑梗",
+  "causeCategory": "疾病",
+  "source": "人民网 / 中央歌剧院 / 光明网"
+ },
+ {
+  "id": "20220316-chen-jingxiong",
+  "name": "陈敬熊",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院讣告 / 中国航天科工集团"
+ },
+ {
+  "id": "20220320-wen-shengchang",
+  "name": "文圣常",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中国海洋大学讣告 / 人民网"
+ },
+ {
+  "id": "20220403-jin-di",
+  "name": "金迪",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "人民日报 / 澎湃新闻 / 新京报"
+ },
+ {
+  "id": "20220406-yu-guocong",
+  "name": "余国琮",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "天津大学讣告 / 光明日报"
+ },
+ {
+  "id": "20220412-hua-wenyi",
+  "name": "华文漪",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病（睡梦中逝世）",
+  "causeCategory": "疾病",
+  "source": "人民日报 / 上海昆剧团 / 上观新闻"
+ },
+ {
+  "id": "20220419-pan-jiluan",
+  "name": "潘际銮",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "清华大学 / 人民网 / 中国新闻网"
+ },
+ {
+  "id": "20220509-qin-yi",
+  "name": "秦怡",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 上海电影制片厂 / 中国电影家协会"
+ },
+ {
+  "id": "20220608-lan-tianye",
+  "name": "蓝天野",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "北京人民艺术剧院 / 新华社 / 人民网"
+ },
+ {
+  "id": "20220703-ni-kuang",
+  "name": "倪匡",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "香港作家联会 / 中国新闻网 / 新华社"
+ },
+ {
+  "id": "20220712-xu-xurong",
+  "name": "徐叙瑢",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 北京交通大学 / 中国科学家博物馆"
+ },
+ {
+  "id": "20220715-meng-zhaozhen",
+  "name": "孟兆祯",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院 / 北京林业大学讣告 / 澎湃新闻"
+ },
+ {
+  "id": "20220717-yang-fujia",
+  "name": "杨福家",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 复旦大学 / 中国新闻网"
+ },
+ {
+  "id": "20220729-zhang-xingqian",
+  "name": "张兴钤",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中国工程物理研究院讣告"
+ },
+ {
+  "id": "20220922-ren-rongrong",
+  "name": "任溶溶",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 中国作家网 / 新华网"
+ },
+ {
+  "id": "20221104-yang-shuzi",
+  "name": "杨叔子",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 华中科技大学讣告"
+ },
+ {
+  "id": "20221108-tang-youqi",
+  "name": "唐有祺",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 新华社 / 人民日报"
+ },
+ {
+  "id": "20221115-jin-tielin",
+  "name": "金铁霖",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国音乐学院讣告 / 人民日报 / 中国新闻网"
+ },
+ {
+  "id": "20221125-li-jingfei",
+  "name": "李靖飞",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肾衰竭（此前三次中风）",
+  "causeCategory": "疾病",
+  "source": "人民日报健康客户端 / 中国新闻周刊"
+ },
+ {
+  "id": "20221218-xi-xi",
+  "name": "西西",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心脏衰竭",
+  "causeCategory": "疾病",
+  "source": "中国作家网 / 香港艺术发展局"
+ },
+ {
+  "id": "20221223-zhang-youshang",
+  "name": "张友尚",
+  "year": 2022,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院分子细胞科学卓越创新中心讣告 / 中国科学院"
+ },
+ {
+  "id": "20230205-hsing-yun",
+  "name": "星云法师",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "佛光山 / 中国新闻网 / 中国台湾网"
+ },
+ {
+  "id": "20230227-li-yining",
+  "name": "厉以宁",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "北京大学光华管理学院 / 人民日报 / 新华社"
+ },
+ {
+  "id": "20230306-wang-xiaomo",
+  "name": "王小谟",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病（癌症）",
+  "causeCategory": "疾病",
+  "source": "中国电子科技集团 / 科技日报 / 人民日报"
+ },
+ {
+  "id": "20230606-lu-yuanjiu",
+  "name": "陆元九",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 新华社 / 国家国防科技工业局"
+ },
+ {
+  "id": "20230613-huang-yongyu",
+  "name": "黄永玉",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "央视新闻 / 光明网 / 人民政协网"
+ },
+ {
+  "id": "20230705-coco-lee",
+  "name": "李玟",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "抑郁症",
+  "causeCategory": "疾病",
+  "source": "华纳音乐讣告 / 新华社 / 中国新闻网"
+ },
+ {
+  "id": "20231112-zhong-wanxie",
+  "name": "钟万勰",
+  "year": 2023,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国新闻网 / 人民网 / 大连理工大学讣告"
+ },
+ {
+  "id": "20240202-hu-hesheng",
+  "name": "胡和生",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 复旦大学讣告 / 人民日报"
+ },
+ {
+  "id": "20240225-zong-qinghou",
+  "name": "宗庆后",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "娃哈哈集团讣告 / 央视网 / 经济日报"
+ },
+ {
+  "id": "20240328-ma-shitu",
+  "name": "马识途",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 四川省作家协会 / 人民网"
+ },
+ {
+  "id": "20240501-chen-junwu",
+  "name": "陈俊武",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 中国石化 / 新华社"
+ },
+ {
+  "id": "20240504-han-zhenxiang",
+  "name": "韩祯祥",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国科学院 / 浙江大学讣告"
+ },
+ {
+  "id": "20240611-wang-yongzhi",
+  "name": "王永志",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 新华每日电讯 / 求是网"
+ },
+ {
+  "id": "20240623-zhang-xuelei",
+  "name": "张学雷",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肝硬化导致休克",
+  "causeCategory": "疾病",
+  "source": "上报 / 篮球笔记 / NOWnews 报道（前中华男篮总教练）"
+ },
+ {
+  "id": "20240702-chung-ying-cheng",
+  "name": "成中英",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "新冠肺炎引发呼吸障碍，医治无效",
+  "causeCategory": "疾病",
+  "source": "北京中英书院讣告 / 夏威夷大学 / 联合早报"
+ },
+ {
+  "id": "20240712-zhang-cunhao",
+  "name": "张存浩",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民日报"
+ },
+ {
+  "id": "20240717-cheng-pei-pei",
+  "name": "郑佩佩",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "皮质基底节变性（非典型帕金森综合征）",
+  "causeCategory": "疾病",
+  "source": "经纪公司讣告 / 澎湃新闻 / 中国新闻网"
+ },
+ {
+  "id": "20240804-tsung-dao-lee",
+  "name": "李政道",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "新华社 / 上海交通大学李政道研究所 / 中国日报"
+ },
+ {
+  "id": "20240817-zhou-guangzhao",
+  "name": "周光召",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网 / 中国科学院"
+ },
+ {
+  "id": "20240824-hu-ping-chuan",
+  "name": "胡炳权",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "《乒乓世界》杂志 / 澎湃新闻 / 徐寅生悼念"
+ },
+ {
+  "id": "20240910-kong-xianjing",
+  "name": "孔宪京",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国工程院讣告 / 大连理工大学讣告"
+ },
+ {
+  "id": "20241020-dong-zhiming",
+  "name": "董枝明",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "未公开",
+  "causeCategory": "未公开",
+  "source": "中国科学院古脊椎动物与古人类研究所 / 自贡恐龙博物馆悼念文 / 澎湃新闻"
+ },
+ {
+  "id": "20241124-chia-ying-yeh",
+  "name": "叶嘉莹",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "南开大学 / 新华社 / 人民日报"
+ },
+ {
+  "id": "20241204-chiung-yao",
+  "name": "琼瑶",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source"
+  ],
+  "causeOfDeath": null,
+  "causeCategory": null,
+  "source": "中国新闻网 / 新华社 / 人民网"
+ },
+ {
+  "id": "20241219-xie-fang",
+  "name": "谢芳",
+  "year": 2024,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "心梗及心肺肾衰竭",
+  "causeCategory": "疾病",
+  "source": "新华社 / 中国电影集团公司 / 中国电影家协会"
+ },
+ {
+  "id": "20250111-qiu-dahong",
+  "name": "邱大洪",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "新华社 / 大连理工大学讣告"
+ },
+ {
+  "id": "20250206-huang-xuhua",
+  "name": "黄旭华",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "中国军网 / 新华社 / 湖北省人民政府"
+ },
+ {
+  "id": "20250517-zhu-yuanyuan",
+  "name": "朱媛媛",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "癌症",
+  "causeCategory": "疾病",
+  "source": "中国国家话剧院讣告 / 新华社 / 央视网"
+ },
+ {
+  "id": "20250709-yang-shaohua",
+  "name": "杨少华",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "肺衰竭（肺部旧疾复发）",
+  "causeCategory": "疾病",
+  "source": "天津市曲艺团讣告 / 新华社 / 中国新闻网"
+ },
+ {
+  "id": "20250801-zhou-heng",
+  "name": "周恒",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病医治无效",
+  "causeCategory": "疾病",
+  "source": "光明日报 / 天津大学 / 中国科学院"
+ },
+ {
+  "id": "20250911-yu-menglong",
+  "name": "于朦胧",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "饮酒后意外坠楼身亡（警方已排除刑事嫌疑）",
+  "causeCategory": "意外",
+  "source": "于朦胧工作室公告 / 于朦胧母亲公开信 / 北京警方通报 / 南方都市报"
+ },
+ {
+  "id": "20251018-yang-chen-ning",
+  "name": "杨振宁",
+  "year": 2025,
+  "fields": [
+   "bio",
+   "source",
+   "causeOfDeath",
+   "causeCategory"
+  ],
+  "causeOfDeath": "因病",
+  "causeCategory": "疾病",
+  "source": "新华社 / 人民网 / 清华大学"
+ }
+]
