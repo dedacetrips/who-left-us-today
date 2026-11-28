@@ -24,6 +24,8 @@ archive-data/history-backup-*/
 
 # 2026 合并前本地备份（不入库）
 archive-data/2026-before-merge-backup.js
+archive-data/2026.before-*.js
+archive-data/2026-before-*.js
 
 # 自包含预览页（完整版 66MB / 轻量版 8MB，仅本地预览，不入库）
 archive-preview.html
