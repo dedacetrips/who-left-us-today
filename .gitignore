@@ -58,3 +58,4 @@ snap.yaml
 # identityCN 写回前快照
 archive-data/2026.js.before-identitycn-*.js
 archive-data/2026.js.before-identityen-*.js
+archive-data/20??.js.before-identitycn-*.js

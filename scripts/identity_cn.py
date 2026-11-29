@@ -164,6 +164,17 @@ EXTRA = {
  'game designer':'游戏设计师','designer':'设计师',
  'academic and teacher':'学者、教师','academic teacher':'学者、教师',
  'journalist and writer':'记者、作家','film editor':'电影剪辑师','editor':'编辑',
+ 'neurologist':'神经学家','gymnast':'体操运动员','sportscaster':'体育解说员',
+ 'radio personality':'广播名人','filmmaker':'电影人','burlesque dancer':'滑稽舞演员',
+ 'cardiac surgeon':'心脏外科医生','tv presenter':'电视主持人','television presenter':'电视主持人',
+ 'figure skating coach':'花样滑冰教练','handballer':'手球运动员','equestrian':'马术运动员',
+ 'naval officer':'海军军官','production designer':'美术设计师','curator':'策展人',
+ 'investigative journalist':'调查记者','magazine executive editor':'杂志执行主编',
+ 'settler and chief rabbi':'定居者、首席拉比','chief rabbi':'首席拉比','settler':'定居者',
+ 'skeptic':'怀疑论者','soldier':'军人','artist':'艺术家','singer and songwriter':'歌手、词曲作者',
+ 'football coach and footballer':'足球教练、足球运动员','football manager and player':'足球经理、球员',
+ 'rugby union':'橄榄球联盟','academic and mathematician':'学者、数学家',
+ 'austrian-american':'奥地利裔美国','swiss':'瑞士','indigenous australians activist':'澳大利亚原住民活动家',
  'politician and trade unionist':'政治人物、工会活动家','trade unionist':'工会活动家',
  'footballer and manager':'足球运动员、教练','hockey player':'冰球运动员',
  'beach volleyball player':'沙滩排球运动员','handball player':'手球运动员',
@@ -189,6 +200,8 @@ OVERRIDE_CN = {
  'Eric Adriko, Ugandan politician and academic administrator, deputy prime minister and chancellor of Muni University.':
    '乌干达政治家、学者和教育管理者，曾任副总理、穆尼大学校长',
  'Gustavo Meza': '智利演员，国家表演与视听艺术奖得主',
+ 'Indian patron-in-chief of the supreme Shia ullama board and president of Tehrik-e-Nafaz-e-Fiqah-e-Jafaria':
+   '印度什叶派最高神职委员会首席赞助人、贾法里亚教法实施运动主席',
 }
 
 # ── 清洗长句 ──
@@ -241,8 +254,16 @@ def translate(identity, summary_cn='', fields=None):
     if not s:
         s = raw.lower().strip()
     nation = ''
-    # 先抽国别形容词
-    for pat, zh in _NATION_RE:
+    # 先处理复合国别（Austrian-American → 奥地利裔美国），避免只匹配后半
+    m_combo = re.match(r'^([a-z]+(?:-[a-z]+)?)-([a-z]+)\b', s)
+    if m_combo:
+        part1, part2 = m_combo.group(1), m_combo.group(2)
+        if part1 in NATION and part2 in NATION:
+            nation = NATION[part1] + '裔' + NATION[part2]
+            s = s[m_combo.end():].strip()
+    # 再抽国别形容词
+    if not nation:
+      for pat, zh in _NATION_RE:
         if pat.search(s):
             nation = zh
             s = pat.sub('', s, count=1)
