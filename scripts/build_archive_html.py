@@ -581,14 +581,22 @@ function loadObits(cb){
   };
   document.head.appendChild(s);
 }
+function obitText(o){
+  if (LANG==="en") return (o.textEn || o.text || "");
+  return (o.textCN || o.text || "");
+}
 function obitHTML(o){
   const en = LANG==="en";
+  const body = obitText(o);
   if (o.level === "无公开讣告"){
-    const m = (o.text||"").match(/\*\*说明\*\*：([^\n]+)/);
+    const m = body.match(en ? /\*\*Note\*\*:\s*([^\n]+)/ : /\*\*说明\*\*：([^\n]+)/);
     const lead = en ? "No public obituary found. " : "未检索到公开讣告。";
     return `<p class="obit-none">${lead}${m ? mdInline(m[1].trim()) : ""}</p>`;
   }
-  const lines = (o.text||"").split(/\n+/).map(s => s.trim()).filter(Boolean);
+  if (en && !o.textEn){
+    return `<div class="obit-body"><p>${en?"English translation not yet available.":""}</p></div>`;
+  }
+  const lines = body.split(/\n+/).map(s => s.trim()).filter(Boolean);
   let out = "", list = [];
   const flush = () => {
     if (list.length){ out += `<ul class="obit-list">${list.map(x => `<li>${mdInline(x)}</li>`).join("")}</ul>`; list = []; }
@@ -599,7 +607,9 @@ function obitHTML(o){
     else { flush(); out += `<p>${mdInline(s)}</p>`; }
   });
   flush();
-  return `<div class="obit-body">${out}</div>${o.source ? `<div class="obit-src">${en?"Source":"来源"}：${escHtml(o.source)}</div>` : ""}`;
+  let src = o.source || "";
+  if (en && src.trim()==="（无）") src = "(none)";
+  return `<div class="obit-body">${out}</div>${src ? `<div class="obit-src">${en?"Source":"来源"}：${escHtml(src)}</div>` : ""}`;
 }
 function bindObit(x){
   const btn = $("#obitBtn"), wrap = $("#obitWrap"), inner = $("#obitInner");
@@ -613,7 +623,7 @@ function bindObit(x){
       label.textContent = closedLabel();
       return;
     }
-    if (inner.dataset.ready === "1"){
+    if (inner.dataset.ready === LANG){
       wrap.classList.add("open"); btn.dataset.state = "open";
       label.textContent = openLabel();
       return;
@@ -623,7 +633,7 @@ function bindObit(x){
       const o = window.OBITS && window.OBITS[x.id];
       if (!o){ label.textContent = LANG==="en" ? "Obituary unavailable" : "讣告暂不可用"; return; }
       inner.innerHTML = obitHTML(o);
-      inner.dataset.ready = "1";
+      inner.dataset.ready = LANG;
       inner.dataset.lv = o.level === "无公开讣告" ? "C" : "AB";
       lv.textContent = o.level;
       wrap.classList.add("open"); btn.dataset.state = "open";

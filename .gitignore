@@ -59,3 +59,7 @@ snap.yaml
 archive-data/2026.js.before-identitycn-*.js
 archive-data/2026.js.before-identityen-*.js
 archive-data/20??.js.before-identitycn-*.js
+
+# 讣告双语：写回前快照与分批翻译底稿
+data/obits.js.before-bilingual-*
+scripts/obits_work/
