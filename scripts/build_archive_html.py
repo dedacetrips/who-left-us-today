@@ -243,10 +243,10 @@ function trCountry(c){
 function trField(f){ return (LANG==="en" && I18N.field[f]) ? I18N.field[f] : f; }
 function trCat(c){ return (LANG==="en" && I18N.category[c]) ? I18N.category[c] : c; }
 function trCause(c){ return (LANG==="en" && I18N.cause[c]) ? I18N.cause[c] : c; }
-/* 身份字段：英文模式用 nameOrig 已有的英文身份 + 国别形容；中文模式原样。
-   数据 identity 在英文模式若含中文，退回用 field 英译拼装（保证不出现中文残留）。 */
+/* 身份字段：中文模式优先用 identityCN（若无则退回原 identity）；
+   英文模式用 nameOrig 已有的英文身份 + 国别形容；含中文时退回 field 英译拼装。 */
 function trIdentity(r){
-  if (LANG!=="en") return r.r || "";
+  if (LANG!=="en") return (r.idcn || r.r || "");
   const raw = r.r || "";
   if (raw && !/[\u4e00-\u9fff]/.test(raw)) return raw;
   // 含中文：用「国别 + 领域标签」拼英文，避免中文残留
@@ -255,7 +255,14 @@ function trIdentity(r){
   return [nation, fields].filter(Boolean).join(" — ") || "—";
 }
 /* 简介：英文用 summary（已英文化），中文用 summaryCN */
-function trSummary(x){ return (LANG==="en") ? (x.summaryEn||"") : (x.summaryCn||""); }
+function trSummary(x){
+  if (LANG==="en") return (x.summaryEn||"");
+  const cn = (x.summaryCn||"").trim();
+  const idc = (x.idcn||"").trim();
+  // 中文模式：简介与身份重复时不显示（避免「演员 / 演员」两行）
+  if (cn && idc && (cn===idc || (cn.length<=14 && (idc.includes(cn)||cn.includes(idc))))) return "";
+  return cn;
+}
 /* 姓名：英文模式优先显示原文名 */
 function trName(x){ return (LANG==="en" && x.o) ? x.o : x.n; }
 
@@ -371,7 +378,7 @@ function finishLoad(arr, meta){
   RAW = arr;
   DATA = arr.map(x => ({
     d: x.date, n: x.name, o: x.nameOrig || "", age: x.age || 0, c: x.country || "",
-    f: x.fields || [], r: x.identity || "", id: x.id,
+    f: x.fields || [], r: x.identity || "", idcn: x.identityCN || "", id: x.id,
     summaryEn: x.summary || "", summaryCn: x.summaryCN || "",
     bio: x.bio || "", facts: x.facts || [],
     obit: x.obit || null, portrait: x.portrait || null,

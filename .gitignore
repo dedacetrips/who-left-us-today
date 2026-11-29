@@ -54,3 +54,6 @@ archive-data/summary-manual-en-*.json
 archive-data/summary-manual-list.txt
 .playwright-cli/
 snap.yaml
+
+# identityCN 写回前快照
+archive-data/2026.js.before-identitycn-*.js
