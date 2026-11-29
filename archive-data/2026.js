@@ -1,5 +1,167 @@
-// 2026 年逝世人物（已合并线上精选表完整字段，2026-11-28 增量更新；summary 英文化 + summaryCN 中文简介）
+// 2026 年逝世人物（已合并线上精选表完整字段，2026-11-29 增量更新；summary 英文化 + summaryCN 中文简介）
 window.ARCHIVE_2026 = [
+  {
+    "id": "20261128-eric-adriko",
+    "date": "2026-11-28",
+    "name": "Eric Adriko",
+    "nameOrig": "Eric Adriko",
+    "country": "乌干达",
+    "age": 85,
+    "fields": [
+      "军政"
+    ],
+    "identity": "Eric Adriko, Ugandan politician and academic administrator, deputy prime minister and chancellor of Muni University.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / eric-adriko",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261128-gustavo-meza",
+    "date": "2026-11-28",
+    "name": "Gustavo Meza",
+    "nameOrig": "Gustavo Meza",
+    "country": "智利",
+    "age": 88,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "Gustavo Meza, Chilean actor, National Prize for Performing and Audiovisual Arts.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / gustavo-meza",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261128-ciro-fernandes",
+    "date": "2026-11-28",
+    "name": "Ciro Fernandes",
+    "nameOrig": "Ciro Fernandes",
+    "country": "巴西",
+    "age": 84,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "Ciro Fernandes, Brazilian engraver and visual artist.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / ciro-fernandes",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261128-p-b-sahasranaman",
+    "date": "2026-11-28",
+    "name": "P. B. Sahasranaman",
+    "nameOrig": "P. B. Sahasranaman",
+    "country": "印度",
+    "age": 68,
+    "fields": [
+      "社科"
+    ],
+    "identity": "P. B. Sahasranaman, Lawyer.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / p-b-sahasranaman",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261128-oluranti-adebule",
+    "date": "2026-11-28",
+    "name": "Oluranti Adebule",
+    "nameOrig": "Oluranti Adebule",
+    "country": "尼日利亚",
+    "age": 56,
+    "fields": [
+      "军政",
+      "科技"
+    ],
+    "identity": "Oluranti Adebule, Nigerian economist and politician, senator and deputy governor of Lagos State.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / oluranti-adebule",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261128-alfredo-escalera",
+    "date": "2026-11-28",
+    "name": "Alfredo Escalera",
+    "nameOrig": "Alfredo Escalera",
+    "country": "波多黎各",
+    "age": 74,
+    "fields": [
+      "体育"
+    ],
+    "identity": "Alfredo Escalera, Puerto Rican boxer.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / alfredo-escalera",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261128-doug-gjertsen",
+    "date": "2026-11-28",
+    "name": "Doug Gjertsen",
+    "nameOrig": "Doug Gjertsen",
+    "country": "美国",
+    "age": 58,
+    "fields": [
+      "体育"
+    ],
+    "identity": "Doug Gjertsen, American swimmer, Olympic champion.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / doug-gjertsen",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
   {
     "id": "20261127-george-heyman",
     "date": "2026-11-27",
@@ -361,6 +523,121 @@ window.ARCHIVE_2026 = [
     "summaryCN": "儒道佛三教关系研究的代表学者，把「新仁学」写进当代中国哲学。"
   },
   {
+    "id": "20261127-shenda-roman",
+    "date": "2026-11-27",
+    "name": "Shenda Román",
+    "nameOrig": "Shenda Román",
+    "country": "智利",
+    "age": 98,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "Shenda Román, Actress.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / shenda-roman",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261127-soproniuk-fedir-oleksiiovich",
+    "date": "2026-11-27",
+    "name": "Fedir Soproniuk",
+    "nameOrig": "Fedir Soproniuk",
+    "country": "乌克兰",
+    "age": 80,
+    "fields": [
+      "科技"
+    ],
+    "identity": "Fedir Soproniuk, Ukrainian mathematician.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / soproniuk-fedir-oleksiiovich",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261127-jorn-hjorting",
+    "date": "2026-11-27",
+    "name": "Jørn Hjorting",
+    "nameOrig": "Jørn Hjorting",
+    "country": "丹麦",
+    "age": 95,
+    "fields": [
+      "其他"
+    ],
+    "identity": "Jørn Hjorting, Danish radio and television host.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / jorn-hjorting",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261127-vasiliy-danilov",
+    "date": "2026-11-27",
+    "name": "Vasiliy Danilov",
+    "nameOrig": "Vasiliy Danilov",
+    "country": "俄罗斯",
+    "age": 85,
+    "fields": [
+      "体育"
+    ],
+    "identity": "Vasiliy Danilov, Russian footballer.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / vasiliy-danilov",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261127-andrew-hutchison",
+    "date": "2026-11-27",
+    "name": "Andrew Hutchison",
+    "nameOrig": "Andrew Hutchison",
+    "country": "加拿大",
+    "age": 88,
+    "fields": [
+      "宗教"
+    ],
+    "identity": "Andrew Hutchison, Canadian Anglican bishop.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / andrew-hutchison",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
     "id": "20261126-juary",
     "date": "2026-11-26",
     "name": "Juary",
@@ -668,6 +945,75 @@ window.ARCHIVE_2026 = [
     "causeCategory": "疾病",
     "wikipedia": null,
     "summaryCN": "「庄户院里的兰香草」，登台一万四千余场的山东戏曲名角。"
+  },
+  {
+    "id": "20261126-markus-gilli",
+    "date": "2026-11-26",
+    "name": "Markus Gilli",
+    "nameOrig": "Markus Gilli",
+    "country": "瑞士",
+    "age": 71,
+    "fields": [
+      "传媒"
+    ],
+    "identity": "Markus Gilli, Swiss journalist and television presenter.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / markus-gilli",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261126-alexey-shebarshin",
+    "date": "2026-11-26",
+    "name": "Alexey Shebarshin",
+    "nameOrig": "Alexey Shebarshin",
+    "country": "俄罗斯",
+    "age": 67,
+    "fields": [
+      "军政"
+    ],
+    "identity": "Alexey Shebarshin, Politician, diplomat.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / alexey-shebarshin",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
+  },
+  {
+    "id": "20261126-vladimir-savelyev",
+    "date": "2026-11-26",
+    "name": "Vladimir Savelyev",
+    "nameOrig": "Vladimir Savelyev",
+    "country": "俄罗斯",
+    "age": 79,
+    "fields": [
+      "军政"
+    ],
+    "identity": "Vladimir Savelyev, Trade unionist, politician.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / vladimir-savelyev",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
   },
   {
     "id": "20261125-pete-edochie",
@@ -1158,6 +1504,30 @@ window.ARCHIVE_2026 = [
     "causeCategory": "疾病",
     "wikipedia": null,
     "summaryCN": "从朱元璋心态切入明初政治史，一篇论文被历史写作者反复引用。"
+  },
+  {
+    "id": "20261125-james-l-manley",
+    "date": "2026-11-25",
+    "name": "James L. Manley",
+    "nameOrig": "James L. Manley",
+    "country": "美国",
+    "age": 76,
+    "fields": [
+      "科技",
+      "医药"
+    ],
+    "identity": "James L. Manley, American biologist.",
+    "summary": null,
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / james-l-manley",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null
   },
   {
     "id": "20261124-michael-carttiss",
@@ -2317,6 +2687,32 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null
+  },
+  {
+    "id": "20261123-liu-hui",
+    "date": "2026-11-23",
+    "name": "刘辉",
+    "nameOrig": "Liu Hui",
+    "country": "中国",
+    "age": 73,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "中国作家·文学评论家 · 京味儿文学作家",
+    "summary": "Beijing-based writer who chronicled old Beijing in the bestselling 'Those Things About Old Beijing' series.",
+    "summaryCN": "以《老北京那些事儿》系列留住了胡同烟火的城市记忆，京味儿文学的代表写作者。",
+    "bio": "刘辉（1954 年 5 月 9 日—2026 年 11 月 23 日），笔名文军，生于北京，祖籍四川南充，中国作家协会会员、中国散文学会会员、中华诗词学会会员、北京作家协会会员、北京市民间艺术家协会会员、北京东城作家协会理事、北京残疾人写作学会名誉会长。曾任中国萧军研究会常务理事、《新国风》诗刊副主编、华语红色诗歌促进会副会长、《法制晚报》「京味儿」专栏作家。数十年深耕京味儿题材，代表作《老北京那些事儿》系列丛书由当代中国出版社出版，曾跻身西单图书大厦畅销书榜，中央人民广播电台、北京人民广播电台连续三年在黄金时段播诵，新浪网将《老北京那些事儿 2》列为 2011 年最佳销售书籍。他擅长以地道京韵铺陈老北京饮食玩物、百业行当、巷陌民生，并为柯岩、鲁煤、峭岩等数十位作家诗人作序评文，2015 年获萧军研究会等七家机构联合颁发的诗歌评论金奖。2026 年 11 月 23 日 23 时 23 分因病医治无效在北京逝世，享年 73 岁；11 月 28 日在北京东郊殡仪馆举行遗体告别仪式。",
+    "facts": [
+      "1954 年 5 月生于北京，祖籍四川南充，笔名文军",
+      "中国作家协会会员，《新国风》诗刊原副主编、《法制晚报》京味儿专栏作家",
+      "代表作《老北京那些事儿》系列丛书，曾连续三年在中央/北京人民广播电台播诵",
+      "为柯岩、鲁煤、峭岩等数十位作家诗人作序评文，2015 年获诗歌评论金奖",
+      "2026 年 11 月 23 日因病在北京逝世，享年 73 岁"
+    ],
+    "source": "中国西部文学·东方之子悼念专辑 / 搜狐网《京韵留痕，文星永忆》",
+    "verified": "manual",
+    "causeOfDeath": "因病医治无效",
+    "causeCategory": "疾病"
   },
   {
     "id": "20261122-geoff-henke",
