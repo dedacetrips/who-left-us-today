@@ -144,6 +144,10 @@ __EXTRA_CSS__
     <div class="brand-name" id="brandName">今天谁离开了我们</div>
   </div>
   <div class="topbar-spacer"></div>
+  <nav class="topnav" aria-label="站点导航">
+    <a href="index.html" id="navToday">今天</a>
+    <a href="services.html" id="navServices">生命服务图谱</a>
+  </nav>
   <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
     <button type="button" data-lang="zh" class="on">中文</button>
     <button type="button" data-lang="en">EN</button>
@@ -791,6 +795,8 @@ function applyStaticI18n(){
   document.documentElement.lang = LANG==="en" ? "en" : "zh-CN";
   $("#langSwitch").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.lang===LANG));
   $("#brandName") && ($("#brandName").textContent = LANG==="en" ? "Who Left Us Today" : "今天谁离开了我们");
+  $("#navToday") && ($("#navToday").textContent = LANG==="en" ? "Today" : "今天");
+  $("#navServices") && ($("#navServices").textContent = LANG==="en" ? "Life Services" : "生命服务图谱");
   const heroS = $(".hero-statement"); if (heroS) heroS.textContent = LANG==="en" ? I18N.heroEN : I18N.heroCN;
   const heroSign = $(".hero-sign"); if (heroSign) heroSign.textContent = LANG==="en" ? "— MingMingStudio" : "——冥冥之中团队";
   const kicker = $(".hero-kicker"); if (kicker) kicker.textContent = "WHO LEFT US . TODAY";

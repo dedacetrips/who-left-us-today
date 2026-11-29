@@ -65,6 +65,9 @@ body::before{
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .topbar-spacer{flex:1}
+.topnav{display:flex;align-items:center;gap:16px}
+.topnav a{color:var(--ink-2);font-size:12px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid transparent;transition:.2s;white-space:nowrap;padding:3px 0}
+.topnav a:hover,.topnav a.on{color:var(--ink);border-bottom-color:var(--ink)}
 .icon-btn{
   width:34px;height:34px;border:1px solid var(--line-2);background:transparent;
   color:var(--ink);cursor:pointer;display:grid;place-items:center;
@@ -470,6 +473,10 @@ body::before{
     <div class="brand-name">今天谁离开了我们</div>
   </div>
   <div class="topbar-spacer"></div>
+  <nav class="topnav" aria-label="站点导航">
+    <a href="archive.html">历史档案</a>
+    <a href="services.html">生命服务图谱</a>
+  </nav>
 </header>
 
 <main class="wrap">
