@@ -54,3 +54,13 @@ with open(OUT, 'w', encoding='utf-8') as f:
     f.write('window.ARCHIVE_INDEX = ' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(f'\n总条数: {total}')
 print(f'索引已写入: {os.path.relpath(OUT, BASE)} ({os.path.getsize(OUT)} B)')
+
+# 索引/年度分片变更后自动刷新 SRI 清单，避免前端 integrity 校验失败
+try:
+    import sys as _sys
+    if os.path.dirname(os.path.abspath(__file__)) not in _sys.path:
+        _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_sri
+    build_sri.build()
+except Exception as _e:
+    print(f'[WARN] SRI 清单刷新失败（不影响索引）: {_e}')

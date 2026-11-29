@@ -32,7 +32,7 @@ for y in years:
     p = os.path.join(BASE, 'archive-data', f'{y}.js')
     blocks.append(f'<!-- 内联 {y} -->\n<script>\n' + open(p, encoding='utf-8').read() + '\n</script>')
 
-marker = '<script>\n/* ═══════════ 历史档案页 ═══════════'
+marker = '<script src="data/sri-manifest.js"></script>'
 assert marker in s, '未找到主脚本标记'
 s = s.replace(marker, '\n'.join(blocks) + '\n\n' + marker)
 

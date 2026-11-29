@@ -28,7 +28,7 @@ assert needle in s
 s = s.replace(needle, '<!-- 内联索引（精简） -->\n<script>\nwindow.ARCHIVE_INDEX = '
               + json.dumps(idx_lite, ensure_ascii=False, separators=(',', ':')) + ';\n</script>')
 
-marker = '<script>\n/* ═══════════ 历史档案页 ═══════════'
+marker = '<script src="data/sri-manifest.js"></script>'
 assert marker in s
 blocks = []
 for y in keep:

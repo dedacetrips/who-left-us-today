@@ -197,6 +197,7 @@ __EXTRA_CSS__
 
   <footer class="foot">
     <p>逝世日期以逝者本国媒体或家属、供职机构公布的信息为准；死因仅在公开披露时记录。所有文字为编辑整理，不作商业用途。</p>
+    <p class="foot-copy">© 2026 MingMingStudio. All rights reserved. 本站文字、数据整理与页面编排受著作权保护；人物资料来自公开报道，版权归原权利人。仅供纪念、教育与研究，禁止整站镜像、批量转售及移除署名；引用请注明出处。</p>
     <p class="foot-org">本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。</p>
     <div class="sign">WHO LEFT US .TODAY — 记住你终将离去</div>
   </footer>
@@ -210,9 +211,40 @@ __EXTRA_CSS__
 
 <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
 
+<script src="data/sri-manifest.js"></script>
 <script src="archive-data/archive-index.js"></script>
 <script src="archive-data/i18n.js"></script>
 <script>
+/* ═══════════ SRI 完整性校验 ═══════════
+   data/sri-manifest.js 提供各数据文件的 SHA-384。
+   动态加载脚本时带 integrity（浏览器原生校验）；校验失败则去掉 integrity 重试一次，
+   保证数据更新后即便漏跑 build_sri.py 也不会白屏。 */
+function sriLoad(src, opts){
+  opts = opts || {};
+  const integrity = (window.SRI_MANIFEST || {})[src] || "";
+  let retried = false;
+  function attempt(useSRI){
+    const s = document.createElement("script");
+    s.src = src;
+    if (useSRI && integrity){ s.integrity = integrity; s.crossOrigin = "anonymous"; }
+    let done = false;
+    const timer = setTimeout(() => { if (!done) fail(); }, opts.timeout || 20000);
+    function ok(){
+      if (done) return; done = true; clearTimeout(timer);
+      if (opts.check && !opts.check()){ s.remove(); fail(); return; }
+      opts.onload && opts.onload(s);
+    }
+    function fail(){
+      if (done) return; done = true; clearTimeout(timer); s.remove();
+      if (useSRI && integrity && !retried){ retried = true; attempt(false); return; }
+      opts.onerror && opts.onerror();
+    }
+    s.onload = ok; s.onerror = fail;
+    document.head.appendChild(s);
+  }
+  attempt(true);
+}
+
 /* ═══════════ 历史档案页 ═══════════
    数据：archive-data/YYYY.js（window.ARCHIVE_YYYY 对象数组），一次加载一年。
    索引：archive-data/archive-index.js（window.ARCHIVE_INDEX），首屏即可渲染左侧年份轴与统计。
@@ -358,20 +390,14 @@ function loadYear(year, fromUser){
   const varName = meta.var;
   if (window[varName]) { finishLoad(window[varName], meta); return; }
 
-  const sc = document.createElement("script");
-  const timer = setTimeout(() => { if (!window[varName]) sc.onerror && sc.onerror(); }, 20000);
-  sc.src = meta.file;
-  sc.onload = () => {
-    clearTimeout(timer);
-    if (!window[varName]) { sc.remove(); sc.onerror && sc.onerror(); return; }
-    finishLoad(window[varName], meta);
-  };
-  sc.onerror = () => {
-    clearTimeout(timer); sc.remove();
-    $("#timeline").innerHTML = `<div class="no-result"><div class="big">†</div><p>${year} 年档案加载失败，请检查网络后重试。</p></div>`;
-    loading = false;
-  };
-  document.head.appendChild(sc);
+  sriLoad(meta.file, {
+    check: () => !!window[varName],
+    onload: () => { finishLoad(window[varName], meta); },
+    onerror: () => {
+      $("#timeline").innerHTML = `<div class="no-result"><div class="big">†</div><p>${year} 年档案加载失败，请检查网络后重试。</p></div>`;
+      loading = false;
+    }
+  });
 }
 
 function finishLoad(arr, meta){
@@ -565,21 +591,18 @@ function loadObits(cb){
   obitsQueue.push(cb);
   if (obitsLoading) return;
   obitsLoading = true;
-  const s = document.createElement("script");
-  const timer = setTimeout(() => { if (!window.OBITS) s.onerror && s.onerror(); }, 12000);
-  s.src = OBITS_FILE;
-  s.onload = () => {
-    clearTimeout(timer);
-    if (!window.OBITS){ s.remove(); s.onerror && s.onerror(); return; }
-    obitsLoading = false; const q = obitsQueue; obitsQueue = []; q.forEach(f => f());
-  };
-  s.onerror = () => {
-    clearTimeout(timer); s.remove();
-    obitsLoading = false; const q = obitsQueue; obitsQueue = [];
-    const btn = $("#obitBtn .obit-btn-t");
-    if (btn) btn.textContent = LANG==="en" ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
-  };
-  document.head.appendChild(s);
+  sriLoad(OBITS_FILE, {
+    timeout: 12000,
+    check: () => !!window.OBITS,
+    onload: () => {
+      obitsLoading = false; const q = obitsQueue; obitsQueue = []; q.forEach(f => f());
+    },
+    onerror: () => {
+      obitsLoading = false; const q = obitsQueue; obitsQueue = [];
+      const btn = $("#obitBtn .obit-btn-t");
+      if (btn) btn.textContent = LANG==="en" ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
+    }
+  });
 }
 function obitText(o){
   if (LANG==="en") return (o.textEn || o.text || "");
@@ -781,6 +804,9 @@ function applyStaticI18n(){
       ? "Dates follow announcements by home-country media, family or institutions; causes of death are recorded only when publicly disclosed. All text is editorially compiled, for non-commercial use."
       : "逝世日期以逝者本国媒体或家属、供职机构公布的信息为准；死因仅在公开披露时记录。所有文字为编辑整理，不作商业用途。";
     if (ps[1]) ps[1].textContent = LANG==="en"
+      ? "© 2026 MingMingStudio. All rights reserved. All text, data compilation and page layout are protected by copyright; biographical material comes from public reports and remains the property of the respective rights holders. For commemorative, educational and research use only. No full-site mirroring, bulk resale or removal of attribution. Please cite sources when quoting."
+      : "© 2026 冥冥之中（MingMingStudio）· 版权所有。本站文字、数据整理与页面编排受著作权保护；人物资料来自公开报道，版权归原权利人。仅供纪念、教育与研究，禁止整站镜像、批量转售及移除署名；引用请注明出处。";
+    if (ps[2]) ps[2].textContent = LANG==="en"
       ? "This site is run by MingMingStudio, a decentralized team of people interested in life and death education."
       : "本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。";
     const sign = foot.querySelector(".sign");

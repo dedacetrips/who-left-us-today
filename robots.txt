@@ -1,0 +1,19 @@
+# robots.txt — 今天谁离开了我们 / Who Left Us Today
+# 站点：https://dedacetrips.github.io/who-left-us-today/
+# 允许抓取公开页面；禁止抓取体积巨大的预览页、备份与构建底稿。
+
+User-agent: *
+Allow: /
+Disallow: /data/*.backup-*.js
+Disallow: /data/before-*.js
+Disallow: /data/obits.js.before-*
+Disallow: /data/noise-clean-backup-*/
+Disallow: /archive-data/*.before-*
+Disallow: /archive-preview.html
+Disallow: /archive-preview-lite.html
+Disallow: /i18n-preview.html
+Disallow: /preview-*.html
+Disallow: /scripts/
+Disallow: /*.md$
+
+Sitemap: https://dedacetrips.github.io/who-left-us-today/sitemap.xml

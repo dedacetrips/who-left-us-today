@@ -106,6 +106,12 @@ def main():
 if __name__ == "__main__":
     try:
         main()
+        # 分片变更后自动刷新 SRI 清单，避免前端 integrity 校验失败
+        try:
+            import build_sri
+            build_sri.build()
+        except Exception as e:
+            print(f"[WARN] SRI 清单刷新失败（不影响分片）: {e}", file=sys.stderr)
     except Exception as e:
         print(f"失败: {e}", file=sys.stderr)
         sys.exit(1)
