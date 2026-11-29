@@ -36,13 +36,18 @@ a{color:inherit}
 .hero{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:72px 20px 40px}
 .kicker{font-family:var(--mono);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);line-height:1.25;margin:0 0 20px}
-.hero-sub{color:var(--ink-2);max-width:640px;font-size:15px;margin:0}
+.hero-sub{color:var(--ink-2);max-width:680px;font-size:15px;margin:0}
+.hero-sub b{color:var(--ink);font-weight:400;border-bottom:1px solid var(--line-2)}
 .hero-note{color:var(--ink-4);font-size:12.5px;margin-top:14px}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);
+  margin-top:26px;border:1px solid var(--line)}
+.stage{background:var(--paper-2);padding:12px 14px}
+.stage i{font-family:var(--mono);font-style:normal;font-size:9.5px;letter-spacing:.18em;color:var(--ink-4);display:block;margin-bottom:4px}
+.stage b{font-family:var(--serif);font-weight:400;font-size:14px;color:var(--ink-2);display:block;line-height:1.4}
 
 /* ── 筛选 ── */
-.filterbar{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 20px 6px;
-  position:sticky;top:61px;background:rgba(0,0,0,.92);backdrop-filter:blur(12px);
-  padding-top:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.filterbar{max-width:1060px;margin:0 auto;padding:14px 20px;position:sticky;top:61px;z-index:30;
+  background:rgba(0,0,0,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .chip{font-size:13px;color:var(--ink-2);background:var(--paper-2);border:1px solid var(--line-2);
   padding:7px 15px;cursor:pointer;transition:all .18s ease;font-family:var(--sans)}
@@ -59,19 +64,23 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);lin
 
 /* ── 列表 ── */
 main{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:8px 20px 40px}
-.group-title{font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-3);
-  margin:44px 0 6px;display:flex;align-items:center;gap:14px}
+.group-title{font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);
+  margin:48px 0 6px;display:flex;align-items:center;gap:14px}
 .group-title::after{content:"";flex:1;height:1px;background:var(--line)}
-.group-desc{color:var(--ink-4);font-size:13px;margin:0 0 18px;max-width:720px}
+.group-title span{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--ink-4)}
+.group-desc{color:var(--ink-4);font-size:13px;margin:0 0 18px;max-width:760px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.card{border:1px solid var(--line);background:var(--paper-2);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;transition:border-color .18s}
+.card{border:1px solid var(--line);background:var(--paper-2);padding:18px 18px 16px;display:flex;flex-direction:column;gap:9px;transition:border-color .18s}
 .card:hover{border-color:var(--line-2)}
-.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.card-region{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-4);border:1px solid var(--line-2);padding:3px 8px;white-space:nowrap}
-.card h3{font-family:var(--serif);font-weight:400;font-size:17px;margin:0;line-height:1.4}
-.card p{font-size:13px;color:var(--ink-3);margin:0;line-height:1.7}
-.card .pt{color:var(--ink-2);font-size:12.5px;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
-.card .pt::before{content:"亮点 · ";color:var(--ink-4);font-family:var(--mono);font-size:10px;letter-spacing:.1em}
+.card-top{display:flex;align-items:flex-start;gap:10px}
+.card-id{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--ink-4);border:1px solid var(--line-2);
+  padding:2px 7px;flex:0 0 auto;margin-top:3px;line-height:1.4}
+.card h3{font-family:var(--serif);font-weight:400;font-size:16.5px;margin:0;line-height:1.45;flex:1}
+.card p{font-size:13px;color:var(--ink-3);margin:0;line-height:1.75}
+.card .meta{margin:auto 0 0;padding-top:9px;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:4px}
+.card .meta div{display:flex;gap:9px;font-size:12px;line-height:1.6}
+.card .meta dt{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--ink-4);flex:0 0 56px;padding-top:1px}
+.card .meta dd{margin:0;color:var(--ink-3)}
 .no-result{display:none;text-align:center;padding:70px 0;color:var(--ink-3)}
 .no-result .big{font-family:var(--serif);font-size:44px;color:var(--ink-4);margin-bottom:10px}
 
@@ -84,6 +93,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   .filterbar{top:57px}
   .grid{grid-template-columns:1fr}
   .hero{padding-top:52px}
+  .card .meta dt{flex:0 0 50px}
 }
 </style>
 </head>
@@ -99,14 +109,15 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 
 <section class="hero">
   <p class="kicker">Life &amp; Death Service Atlas</p>
-  <h1>与死亡、告别和生命教育有关的<br>创新服务</h1>
-  <p class="hero-sub">围绕人生终局的服务正在被重新设计：生前规划、临终关怀、殡葬仪式、安葬方式、数字纪念、哀悼科技与生命教育。这里整理国内外值得了解的代表性实践。</p>
-  <p class="hero-note">信息整理自公开报道与研究文献 · 更新于 2026 年 11 月 · 仅供了解与教育目的</p>
+  <h1>从生命教育到哀伤支持<br>三十二项核心服务</h1>
+  <p class="hero-sub">把人生终局拆成 <b>六个阶段</b>，再把每个阶段拆成可独立实施的服务单元——每一项说明它是什么、为谁而做、以什么形式展开。服务在前端，告别才不至于仓促。</p>
+  <p class="hero-note">依据项目《核心服务项目实施手册》整理 · 六大阶段 32 项服务 · 本页只讲服务，不列机构名录</p>
+  <div class="stages" id="stages"></div>
 </section>
 
 <div class="filterbar">
   <div class="chips" id="chips"></div>
-  <div class="search"><input id="kw" type="search" placeholder="搜索服务名称、关键词……（如：AI、海葬、安宁）" autocomplete="off"></div>
+  <div class="search"><input id="kw" type="search" placeholder="搜索服务名称、对象或形式……（如：预嘱、桌游、居家、纪念）" autocomplete="off"></div>
   <div class="count" id="count"></div>
 </div>
 
@@ -126,111 +137,109 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 
 <script>
 /* ═══ 数据 ═══
-   g: 分组 | n: 名称 | r: region cn/en | d: 简介 | p: 亮点 | u: 来源链接(可选) */
+   六大阶段 · 32 项服务。id: S1..S32 | g: 阶段 | n: 名称 | d: 服务介绍 | o: 服务对象 | f: 服务形式 */
 const GROUPS = [
-  {k:"生前规划", d:"把身后事前置成人生事：在还来得及的时候，安排好告别与传承。"},
-  {k:"临终关怀", d:"科技与人文并行，帮助末期患者在有限的日子里维持自主、尊严与生活质素。"},
-  {k:"殡葬仪式", d:"告别不再只是标准流程，而是个性化的生命叙事。"},
-  {k:"安葬方式", d:"节地生态成为主流方向，全球出现多种回归自然的新形态。"},
-  {k:"数字纪念", d:"云端纪念馆成为「可迭代、可共享的情感基础设施」，把烧纸钱变为存故事。"},
-  {k:"哀悼科技", d:"AI 让思念有了形状——也带来同意权、哀伤真实性与法律空白的争议。"},
-  {k:"生命教育", d:"从禁忌到公共议题：死亡咖啡馆、高校课程、社区对话正在打破沉默。"},
+  {k:"生命教育普及", stage:"阶段一", sub:"健康 / 成长", d:"在这一阶段谈死亡，是为了活得清醒：分龄课程、生死桌游、死亡咖啡馆、生命故事与器官捐献倡导。"},
+  {k:"生前规划", stage:"阶段二", sub:"衰老 / 预立", d:"趁意识清楚时把话说定：生前预嘱、生前契约、遗嘱登记与终活规划，把决策权留在自己手上。"},
+  {k:"安宁疗护", stage:"阶段三", sub:"疾病终末期", d:"以症状控制与舒适照护为底线，向上承接心理、精神与社会支持——让最后一段路少痛、少慌。"},
+  {k:"临终陪伴与传承", stage:"阶段四", sub:"濒死 / 临终", d:"陪伴与整理并行：导乐式守候、人生回顾、传承物件、家属沟通与临终指导。"},
+  {k:"殡葬服务", stage:"阶段五", sub:"身后 / 告别", d:"把流程做成服务：一站式帮办、线上办理、明码标价、生态安葬与个性化告别。"},
+  {k:"哀伤支持与延续", stage:"阶段六", sub:"哀伤 / 延续", d:"死亡不是关系的终点：热线抚慰、丧亲辅导、纪念仪式，以及把受助者变成陪伴者。"},
 ];
 
 const ITEMS = [
-  /* ── 生前规划 ── */
-  {g:"生前规划",n:"福寿园「生前契约」规划传承服务",r:"中国",d:"模块化、可动态调整的生前契约：基础保障（临终陪伴、殡仪基础）＋个性定制（殡仪策划、生命晶石、数字纪念）＋家庭传承（家徽设计、人生回忆录、家风建设），从供给侧思维转向需求侧关怀。",p:"契约可随家庭需求变化动态调整，回应临终混乱、未竟遗憾、情绪无人照护三大痛点。"},
-  {g:"生前规划",n:"爱佑汇「互联网＋殡葬」",r:"中国",d:"一站式殡葬服务平台：生前契约保险化（分期支付、对冲通胀）、在线告别仪式、二维码扫墓、遗嘱订立、基因保存、愿望清单。",p:"以金融杠杆＋互联网思维改造传统殡葬，主打消费透明化。"},
-  {g:"生前规划",n:"Pre-need Funeral 殡葬保险",r:"美国",d:"19 世纪起源于英国，以保险形式在生前锁定殡葬安排与价格，可分期、可转让，美国市场渗透率约 98%。",p:"把「身后事」变成可从容规划的金融产品，免除家人后顾之忧。"},
-  {g:"生前规划",n:"Eternos · 生前录制 AI 分身",r:"美国",d:"用户在世时录制 25 小时以上对话，训练专属 AI 分身；家人可在其身后继续「访问」其人生故事。最低订阅 25 美元。",p:"严格禁止在无本人同意的情况下建立虚拟化身，以「本人授权」作为伦理底线。"},
-  {g:"生前规划",n:"Cake / Everplans 数字遗产规划",r:"美国",d:"帮助人们生前整理遗嘱、数字资产、照护意愿与身后事务清单，向家人提供一站式指引。",p:"让「数字身后事」和实体身后事一样有清单可循。"},
+  /* ── 阶段一 · 生命教育普及 ── */
+  {id:"S1",g:"生命教育普及",n:"分龄生命教育课程",d:"按学前—小学—中学—高校—成人分段设计。学前融入日常作息与体验活动；中小学通过护蛋、植物养育、辩论、手语操等体验式活动，配合校长信箱、广播站形成校园浸润；高校以通识课、生死学专门课、慕课形式开展；并延伸至社区与家长群体。",o:"幼儿、中小学生、大学生、家长与社区居民",f:"学科渗透 + 独立课程 + 校本活动 + 慕课公开课"},
+  {id:"S2",g:"生命教育普及",n:"生命桌游 / 生死桌游",d:"以桌游机制引导参与者在模拟情境中做取舍：从「查出癌症到末期」的故事里，对最重要的人、财物、活动、身体部位与价值观权衡排序，最后用黏土制作自己的墓碑，完成对死亡的解构与面对。常用于医护培训、师资培训与青年教育。",o:"医护与安宁疗护从业者、师资学员、青年与学生",f:"工作坊（常与安宁咖啡馆、生死教育课组合）"},
+  {id:"S3",g:"生命教育普及",n:"死亡咖啡馆",d:"提供安全、开放、非劝导的空间，让人们在轻松氛围中谈论死亡。明确不是治疗小组，不提供心理咨询，而是把死亡从禁忌变成可谈论的日常话题。分享不限丧亲，也涉及关系断联、宠物离世、死亡本质、安宁疗护。",o:"公众（高中生至 60 岁以上老人）、丧亲者、从业者",f:"线下茶话会、线上会议；带领人需受训并完成督导认证"},
+  {id:"S4",g:"生命教育普及",n:"死亡即兴戏剧工作坊",d:"以即兴戏剧「以终为始」地做觉察与疗愈：角色扮演、冥界职场剧场、观后戏剧体验，把死亡议题转化为可体验、可表达的剧场练习。已延伸至带领人培训体系。",o:"成人、职场人群、生命教育从业者",f:"体验工作坊 + 带领人认证培训（多城市巡回）"},
+  {id:"S5",g:"生命教育普及",n:"生死教育绘本营",d:"以生死主题绘本为载体，带领家长理解生死教育的核心理念与教学方法，帮助家长和孩子面对生命的真实与脆弱。多在「生命花店」等生活化场景中开展，每周固定场次。",o:"家长与儿童（亲子）",f:"每周固定场次、沉浸式绘本阅读与讨论"},
+  {id:"S6",g:"生命教育普及",n:"生命故事与真人图书馆",d:"把「人」当作可借阅的「书」，由癌症病友、临终者家属、志愿者作为「真人图书」回应提问；或由家属在追思会中围绕逝者主线布置场地、翻拍老照片、整理生平，让故事在讲述中逐渐完整。",o:"学生、公众、丧亲家属",f:"真人图书馆、生命故事分享、追思会叙事"},
+  {id:"S7",g:"生命教育普及",n:"器官 / 遗体捐献倡导与登记",d:"面向青年与公众开展造血干细胞、无偿献血、人体器官（遗体、组织）捐献知识宣讲，并设置现场登记环节，把理念从纸面转化为真实选择。",o:"大学生、社区居民",f:"主题课堂 + 游园互动 + 现场志愿登记"},
+  {id:"S8",g:"生命教育普及",n:"生死教育师资培训与认证",d:"培养专业带领人并建立分级认证。典型如「先导作业—先导课—集中培训—上路课—实践认证」五阶段模式，以及初阶/中阶/高阶师资证照制度。",o:"教师、医护、社工、志愿者、生命教育从业者",f:"集中培训 + 督导 + 考核认证"},
 
-  /* ── 临终关怀 ── */
-  {g:"临终关怀",n:"香港伊利沙伯医院 VR「带病人回家」",r:"中国香港",d:"职业治疗师利用工余时间到病人惦念的地方拍 360° 影片，用成本约十港元的卡纸手机架在病床前，帮末期病人「回家看看」，已服务 20 余名病人。",p:"小成本、大体验：服务的不仅是病人，更是让夫妻把握时间道谢、道爱、道别。"},
-  {g:"临终关怀",n:"安宁疗护「四道人生」",r:"中国",d:"国家卫健委《安宁疗护实践指南》推动病房标准实践：道谢、道爱、道歉、道别；「十五五」规划明确提出扩大安宁疗护服务供给。",p:"不是放弃治疗，而是给予生命最后的温柔与尊重。"},
-  {g:"临终关怀",n:"临终导乐 End-of-life Doula",r:"美国",d:"兴起的非医疗陪护职业：专注患者的情绪、精神与心理需求，填补医疗体系在人文照护上的空白。",p:"医疗之外的「人手」：陪聊天、协助完成心愿、支持家属。"},
-  {g:"临终关怀",n:"VR Genie / Rendever 虚拟心愿",r:"美国",d:"为临终患者定制「虚拟出行」——重返母校、看升旗、回到故乡；社区 VR 被研究证实可缓解癌症患者的身体与情绪痛苦。",p:"用沉浸式体验冲破病床的物理边界，焦虑指数平均下降 37%。"},
-  {g:"临终关怀",n:"Illumia Health 数据驱动居家姑息",r:"美国",d:"用算法识别高风险姑息治疗患者，护士主导的团队 24/7 居家响应，争取 60 分钟内响应。",p:"把患者「死于临终关怀」（而非急诊）的比例提高到 70-75%，减少不必要的住院。"},
-  {g:"临终关怀",n:"Music & Memory 个性化歌单",r:"美国",d:"非营利组织为临终与失智患者创建个性化音乐播放列表，用熟悉的歌曲唤醒积极记忆与情绪。",p:"音乐是最便宜、最温和的非药物疗法，已成美国养老机构标配。"},
+  /* ── 阶段二 · 生前规划 ── */
+  {id:"S9",g:"生前规划",n:"生前预嘱",d:"让本人在意识清楚时，预先书面表达生命末期是否接受生命支持系统、插管、心肺复苏等医疗措施，以及身后事安排。核心是「我的死亡谁做主」，避免家属在情绪中替患者决策。深圳已通过地方立法赋予法律效力。",o:"中老年人、慢性病/重症患者、关注自主权的大众",f:"「我的五个愿望」问卷、注册签署、公证/律师见证、区块链存证"},
+  {id:"S10",g:"生前规划",n:"生前契约",d:"本人在生前预先购买并锁定殡葬服务内容与价格，身后由约定机构兑现。价值在于「用现在的价格约定未来的服务」，减轻家属临时决策与经济压力。预付费通常进入信托专户管理。",o:"中老年人、希望提前规划者、特殊困难群体（常由公益赠送）",f:"基础保障 / 个性定制 / 家庭传承类套餐，可单独或组合"},
+  {id:"S11",g:"生前规划",n:"遗嘱登记与遗产整理",d:"提供遗嘱咨询、登记、保管与见证：通过人脸识别、身份验证、精神评估、密室登记、指纹扫描、现场影像、专业见证、文件存档与保密保管保障真实性，并接入司法电子证据云平台做区块链备案。也含财物逐笔记录与财产/保险/税务分配整理。",o:"老年人、独身/无子女者、有传承需求家庭",f:"公益登记保管 + 公证 / 司法存证"},
+  {id:"S12",g:"生前规划",n:"终活规划 / 终活笔记",d:"借鉴日本「终活」理念：在健康时梳理人生、分配遗产、准备葬礼和墓地，写下「终活笔记」，并把临终前的愿望逐项实现。焦点其实是「活着的当下」。国内常与生前预嘱、生前契约、遗嘱登记打包提供。",o:"退休与高龄人群、独居者",f:"规划指引、终活笔记模板、终活旅行团 / 工作坊"},
 
-  /* ── 殡葬仪式 ── */
-  {g:"殡葬仪式",n:"AI 数字人告别仪式",r:"中国",d:"郑州、兰州福寿园等用 AI 复原逝者音容与习惯性小动作，在告别仪式上「亲口」嘱托家人；提供 AI 追思、老照片修复、人生微电影。",p:"成本已降至传统视频的 1/5，90% 用户体验后表示「更释然」。"},
-  {g:"殡葬仪式",n:"南京「96444」智慧殡葬平台",r:"中国",d:"殡、葬、祭、管四大模块数据打通：接运进度在线查询、礼厅在线预约、火化信息公示；智能机器人运送遗体与骨灰。",p:"全流程公开透明，杜绝信息黑箱与中介加价。"},
-  {g:"殡葬仪式",n:"归丛 / 生命咖啡馆告别空间",r:"中国",d:"上海「归丛」把殡葬空间做成城市公共空间：可以喝咖啡、聊死亡、办告别；附设死亡咖啡馆常态化活动。",p:"让「走进殡仪场所」不再是禁忌，而是日常生命对话的一部分。"},
-  {g:"殡葬仪式",n:"After · AI 身后事务代办",r:"美国",d:"用 AI 秒出讣告，并代办繁杂的身后行政事务：账户注销、订阅退订、抚恤申领等。",p:"家属在悲痛期最不需要做的，就是打几十个客服电话。"},
-  {g:"殡葬仪式",n:"个性化殡仪策划",r:"美国",d:"草坪告别、游戏主题葬礼、生前自录告别视频——葬礼正在从「标准流程」走向「个人叙事」。",p:"告别式的主角是逝者的一生，而不是仪程表。"},
+  /* ── 阶段三 · 安宁疗护 ── */
+  {id:"S13",g:"安宁疗护",n:"安宁疗护评估与收治",d:"对终末期患者评估是否符合收治标准，制定照护方案并协调转介。国家层面以《安宁疗护实践指南（2025 年版）》为规范，明确以终末期患者和家属为中心、多学科协作，含疼痛及症状控制、舒适照护、心理/精神/社会支持。",o:"预期生存期有限的终末期患者",f:"住院病区、社区卫生服务中心、居家上门；多级转介联动"},
+  {id:"S14",g:"安宁疗护",n:"疼痛与症状控制（宁养服务）",d:"安宁疗护的首要任务：控制疼痛及呼吸困难等症状。对贫困晚期癌症患者，有全国性免费上门镇痛项目——医护、社工、义工跨专业团队提供家居探访、疼痛控制、门诊、电话咨询、心理辅导与家属照护指导。",o:"贫困晚期癌症患者（宁养院免费）",f:"免费上门 + 门诊 + 电话咨询；标准化操作流程"},
+  {id:"S15",g:"安宁疗护",n:"舒适照护与护理指导",d:"在症状控制之外，提供生活照护、压疮护理、肢体按摩、营养支持、翻身与皮肤清洁、紧急情况处理，并指导家属掌握照护技能。",o:"失能 / 半失能终末期患者及其家属",f:"住院护理 + 居家上门 + 家属赋能培训"},
+  {id:"S16",g:"安宁疗护",n:"心理、精神与社会支持",d:"关注患者与家属的心理状态、家庭关系、社会支持与精神需求，由社工、心理治疗师、志愿者、宗教/文化资源共同参与。社工的「社会心理档案」与医疗病历、护理记录并列录入电子病历。",o:"终末期患者及其家庭",f:"联合大查房、个案工作、家庭会议、音乐 / 香薰 / 园艺疗法"},
+  {id:"S17",g:"安宁疗护",n:"居家安宁疗护（上门服务）",d:"由家庭医生团队或宁养院上门，为不愿或不便往返医院的终末期患者提供在家照护：疼痛评估与用药指导、伤口/压疮护理、营养支持、家属照护培训、心理支持，并定期回访。",o:"居家终末期患者，尤其高龄、失能、经济困难者",f:"定期上门 + 远程会诊 + 家属培训 + 临终指导"},
+  {id:"S18",g:"安宁疗护",n:"四道人生",d:"引导患者在生命最后阶段完成「道谢、道歉、道爱、道别」四件事，把想说的话说出来，减少遗憾、安顿关系。常与生前预嘱签署、家属陪伴结合。",o:"临终患者及其家属",f:"社工 / 医护引导的沟通仪式"},
 
-  /* ── 安葬方式 ── */
-  {g:"安葬方式",n:"海葬 / 江葬（常态化）",r:"中国",d:"新《殡葬管理条例》鼓励节地生态安葬。杭州钱塘江撒江 2026 年报名 800 余户创新高，按需常态化分批开展，每例补贴 2000 元。",p:"2024 年全国生态安葬 19.47 万例，较 2019 年增长 67%。"},
-  {g:"安葬方式",n:"树葬 / 花葬 / 草坪葬",r:"中国",d:"骨灰装入可降解容器深埋，上面种树植草，立小铜牌供祭奠。郑州河南福寿园已连续举办 19 年，各地补贴 1000-4000 元不等。",p:"「树下小铜牌刻着名字」——补贴之外，也要补上「磕头的地方」。"},
-  {g:"安葬方式",n:"人体堆肥 Natural Organic Reduction",r:"美国",d:"遗体与木屑、稻草在微生物作用下约 1-2 个月分解为土壤，家属可领回「人生土壤」种树。华盛顿、加州等已立法，Recompose、Return Home 为代表。",p:"把死亡变成一段真实的养分循环。"},
-  {g:"安葬方式",n:"碱性水解 Aquamation",r:"美国/南非",d:"以碱性水溶液温和分解遗体，无明火，碳排放约为火葬的 1/10；大主教 Desmond Tutu 即选择此方式。",p:"心理冲击相对最小的「新葬法」，留下的骨灰形态与火化相近。"},
-  {g:"安葬方式",n:"太空葬 / 生态骨灰瓮 / 骨灰钻石",r:"国际",d:"Celestis 把骨灰送入轨道或深空；西班牙 Bios Urn 可降解骨灰瓮内含种子，骨灰直接长成一棵树；Algordanza 用骨灰碳元素合成纪念钻。",p:"「安葬」正在变成一种纪念品的再创作。"},
-  {g:"安葬方式",n:"新加坡撒骨灰渡轮",r:"新加坡",d:"国家环境局试点合乘渡轮海撒服务，每次申请 50 新元；此前已开放指定内陆撒骨灰园。约 42% 受访者表示倾向撒骨灰。",p:"政府基础设施级的海撒供给，降低门槛也保证庄重。"},
+  /* ── 阶段四 · 临终陪伴与传承 ── */
+  {id:"S19",g:"临终陪伴与传承",n:"临终导乐陪伴",d:"借鉴欧美「死亡导乐」模式，为临终者提供持续、全天可及的陪伴：协助预先护理计划与遗嘱、导引式冥想与芳香舒缓、生命回顾、身故后身体照护。与殡仪馆的核心差异是「连续性与全天支持」。国内尚处起步，多由社工、志愿者、安宁疗护团队承担相近职能。",o:"临终者及家属（含婴儿丧失家庭）",f:"一对一陪伴、居家守候、告别仪式设计"},
+  {id:"S20",g:"临终陪伴与传承",n:"人生回顾与生命纪念册",d:"通过深度访谈与叙事引导，帮助临终者梳理一生、整合记忆、安放未了心愿，并整理成「生命纪念册」或短传记。也借助文学（如《伊凡·伊里奇之死》）作为媒介，引导换位思考与意义建构。",o:"临终者及家属",f:"人生回顾访谈、叙事分享疗程、纪念册编撰"},
+  {id:"S21",g:"临终陪伴与传承",n:"传承项目 / 生命纪念品",d:"把生命的故事与情感转化为可留存、可传承的物件：书信盒、生命晶石、生命纪念馆、生命纪念册等。让逝者「在精神上继续陪伴」。",o:"临终者及其未来家庭成员",f:"书信 / 视频留存、生命晶石制作、数字纪念馆"},
+  {id:"S22",g:"临终陪伴与传承",n:"家属沟通与临终指导",d:"在患者病情恶化前，向家属说明可能出现的生命体征变化、如何保持环境安静舒适、如何做心理准备；并通过家庭会议协调医患与家属的意见冲突。",o:"临终患者家属、照护者",f:"家庭会议、临终指导、哀伤预立沟通"},
 
-  /* ── 数字纪念 ── */
-  {g:"数字纪念",n:"温州「数智纪念碑」",r:"中国",d:"云祭扫、生平志撰写、老物件数字化；多地分布式备份＋区块链存证，承诺 30 年以上稳定存储。核心服务免费，仅个性化设计收费。",p:"把「烧纸钱」变为「存故事」，墓碑占地压缩 70% 以上。"},
-  {g:"数字纪念",n:"云祭扫平台",r:"中国",d:"2026 年清明首日全国 857 个网络祭扫平台服务 26.62 万人次；唐山「7·28 纪念网」累计创建数字纪念馆 1900 余个。",p:"异地子女随时表达哀思，思念无界。"},
-  {g:"数字纪念",n:"StoryFile 互动影像纪念",r:"美国",d:"生前录制多角度问答影像，葬礼上以「全息对话」形式与在场者互动；家属日后仍可向影像提问。",p:"「确保个人故事不至于消逝」——保存记忆，而非制造数字幽灵。"},
-  {g:"数字纪念",n:"Eleven Labs 声音纪念",r:"美国",d:"上传一段亲人语音（哪怕只是病榻上的一条留言），克隆其声音生成新的讯息，延续未竟的对话。月费约 22 美元。",p:"「音调几乎一模一样，感觉就像他真的还在。」"},
+  /* ── 阶段五 · 殡葬服务 ── */
+  {id:"S23",g:"殡葬服务",n:"遗体接运与殡仪一站式帮办",d:"为治丧家属提供遗体接运、存放、火化、骨灰寄存、死亡证明衔接、补贴申报等全流程代办与帮办，让家属「少跑腿、不奔波」。突出「白事管家」专属帮办与热线即时响应。",o:"治丧家属，尤其特殊困难群体",f:"热线帮办 + 线上预约 + 全程代办 + 绿色通道"},
+  {id:"S24",g:"殡葬服务",n:"智慧殡葬线上办理",d:"把殡葬刚需业务搬到线上：接运预约、存放/火化预约、政策与收费查询、补贴申领、进度查询、服务评价。实现「线上一网办、线下一号通」，诉求全程留痕、闭环处置。",o:"治丧家属、殡葬服务机构",f:"微信小程序、数字平台、热线联动"},
+  {id:"S25",g:"殡葬服务",n:"惠民减免与明码标价",d:"对困难群体减免基本殡葬服务费，并逐步扩大到户籍居民全民普惠；同时公开服务项目、收费标准与政策依据，取消面议收费、压缩非基本服务项目。",o:"困难群众、全体户籍居民",f:"费用减免、补贴直达、收费清单公示"},
+  {id:"S26",g:"殡葬服务",n:"生态安葬",d:"推广树葬、花葬、花坛葬、草坪葬、森林葬、江葬/海葬、骨灰撒散、骨灰格位等节地生态安葬方式，配套奖励补助与集体安葬活动。",o:"选择节地生态安葬的家庭",f:"集体生态安葬 + 补助激励 + 公益品牌项目"},
+  {id:"S27",g:"殡葬服务",n:"个性化告别与追思会策划",d:"以逝者为主角设计告别或追思仪式：根据遗物、爱好与生平布置场地、制作生平短片、安排亲友讲述与告别发言。区别于追悼会，追思会更强调逝者的「主角」身份。",o:"希望个性化告别的家庭",f:"生前自办追悼会、身后追思会、主题礼仪策划"},
+  {id:"S28",g:"殡葬服务",n:"生平短片与数字纪念",d:"在告别仪式中播放逝者生平短片与本人录制的告别发言，或建设数字纪念馆、云追思、VR 纪念空间，让记忆以多媒体形式留存。",o:"治丧家庭、希望远程追思的亲友",f:"生平短片、数字纪念馆、云祭扫"},
 
-  /* ── 哀悼科技 ── */
-  {g:"哀悼科技",n:"HereAfter AI",r:"美国",d:"源自儿子为父亲制作的「Dadbot」：用 91,970 字录音人生故事驱动对话机器人，家人可随时「问爸爸」。",p:"哀悼科技的先驱之作——趁还来得及，把故事录下来。"},
-  {g:"哀悼科技",n:"Silicon Intelligence / Super Brain",r:"中国",d:"用照片、视频、聊天记录训练逝者数智人，2024 年各约 1,000 名客户，平板虚拟形象售价 700-1,400 美元。",p:"中国是全球「AI 复活」商业化最快的市场。"},
-  {g:"哀悼科技",n:"韩国 MBC《Meeting You》",r:"韩国",d:"纪录片节目用 VR 与动作捕捉重建逝去亲人，让母亲与病逝的女儿在虚拟世界「重逢」，引发全民讨论。",p:"技术的温度与争议，都在这场重逢里被放大。"},
-  {g:"哀悼科技",n:"日本 NHK「AI 美空云雀」",r:"日本",d:"用数十年的影像与录音资料，让已故国宝级歌手「重新登台」演唱。",p:"数字永生的文化级示范，也引发对「谁有权复活谁」的追问。"},
-  {g:"哀悼科技",n:"电商低价「AI 复活」及其争议",r:"中国",d:"9.9 元起即可用一张照片、一段音频生成逝者数字形象；已故茶界泰斗「AI 代言」引发家族授权纠纷，暴露同意权与人格利益保护的法律真空。",p:"提醒：逝者数字形象的使用，必须先回答「谁授权、为谁好」。"},
-
-  /* ── 生命教育 ── */
-  {g:"生命教育",n:"死亡咖啡馆 Death Café（中国化）",r:"中国",d:"陌生人围坐，一边喝咖啡一边谈死亡。截至 2025 年已培训全国 79 城 841 位学员、认证 267 位带领人，累计活动过千场、参与过万人次。",p:"上海手牵手「安宁课堂＋死亡咖啡馆」双轨模式成为社会创新典型案例。"},
-  {g:"生命教育",n:"上海「摆渡人」生命咖啡馆",r:"中国",d:"殡葬机构开设的城市公共空间：以「用故事换咖啡」运营，原创「重启人生」卡牌，帮助人们以更轻松的方式重新审视生命。",p:"面向更年轻人群的公共生命教育——不再谈「死」色变。"},
-  {g:"生命教育",n:"北大「死亡的社会学思考」",r:"中国",d:"开设 10 年的本科生通识课，每学期近 200 人选课、约三分之二选不上；期末课题包括数字哀悼、AI 丧亲疗愈、数字遗产继承。",p:"「死亡素养」= 倾听、共情、改变——播下一颗种子。"},
-  {g:"生命教育",n:"余姚中学「无名逝者之墓」",r:"中国",d:"浙江余姚中学师生为 54 袋无人认领的逝者骨灰举行安葬仪式；小学生为枯萎盆栽写悼词——把生命尊严落成可操作的仪式。",p:"生命教育不止于课本，而在一次次真实的告别里。"},
-  {g:"生命教育",n:"Death Café 全球运动",r:"英国",d:"2011 年源自英国，已传播至 72 个国家、累计举办 11000 余场，强调安全、开放、非评判的对话场域。",p:"一场关于死亡的「谈话革命」。"},
-  {g:"生命教育",n:"Death Over Dinner 餐桌对话",r:"美国",d:"把生死话题搬进晚餐聚会：主人准备话题卡，宾客在餐桌上聊死亡、临终与告别，全球已举办数千场。",p:"死亡值得一张餐桌的时间，而不只是一句忌讳。"},
-  {g:"生命教育",n:"End Well Project",r:"美国",d:"联结设计、科技、医疗与照护界的年度大会与社区，主张「为死亡与临终重新设计」，孵化大量临终关怀创新。",p:"用设计思维对待生命尽头。"},
+  /* ── 阶段六 · 哀伤支持与延续 ── */
+  {id:"S29",g:"哀伤支持与延续",n:"悲伤抚慰热线",d:"在殡葬服务热线中设专门的悲伤抚慰功能，由专业社工为失去亲人的家属提供个案服务，把「打一个电话」变成办理事务与获得情绪支持的统一入口。",o:"刚经历丧亲的家属",f:"24 小时热线、社工接听、个案转介"},
+  {id:"S30",g:"哀伤支持与延续",n:"丧亲陪伴与哀伤辅导",d:"为丧亲者提供持续的陪伴与专业辅导，帮助其经历哀伤过程、重建生活。关键理念是「哀伤辅导不是解决悲伤，而是理解悲伤」。",o:"丧亲家属、临终患者照护者",f:"个案辅导、电话跟进、支持小组、纪念仪式"},
+  {id:"S31",g:"哀伤支持与延续",n:"纪念仪式与和解空间",d:"通过仪式与空间设计帮助生者安放哀伤：如为遗体捐献者举办「真心英雄」纪念仪式、颁发证书；或建设和解花园、眼泪池、心愿池，以水流象征悲伤需经洗涤、沉淀、过滤、流动而迈向和解。",o:"丧亲家属、遗体捐献者家属、社区",f:"纪念仪式、和解花园、节庆共祭"},
+  {id:"S32",g:"哀伤支持与延续",n:"志愿者转化与生命教育反哺",d:"把受助者转化为陪伴者：丧亲家属在走出哀伤后，用自己的经历去关怀其他重病患者家属；学生志愿者经培训后进入社区、殡仪馆开展生命教育。形成「服务—沉淀案例—反哺教育」的闭环。",o:"丧亲家属、大学生、社区志愿者",f:"志愿者培训、同伴支持、实践基地、案例库共建"},
 ];
 
 /* ═══ 渲染 ═══ */
 const $=s=>document.querySelector(s);
 let activeG="全部", kw="";
 
-const REGION_CN={cn:"中国","中国香港":"中国香港",sg:"新加坡",jp:"日本",kr:"韩国",en:"美国",uk:"英国",intl:"国际"};
+function renderStages(){
+  $("#stages").innerHTML=GROUPS.map(g=>
+    `<div class="stage"><i>${g.stage} · ${g.sub}</i><b>${g.k}</b></div>`).join("");
+}
+function match(x,q){
+  if(!q) return true;
+  return (x.n+" "+x.d+" "+x.o+" "+x.f+" "+x.id).toLowerCase().includes(q);
+}
 function renderChips(){
   const counts={}; ITEMS.forEach(x=>counts[x.g]=(counts[x.g]||0)+1);
   const items=[{k:"全部",n:ITEMS.length}].concat(GROUPS.map(g=>({k:g.k,n:counts[g.k]||0})));
   $("#chips").innerHTML=items.map(it=>
-    `<button class="chip ${it.k===activeG?"on":""}" data-g="${it.k}">${it.k}<small>${it.n}</small></button>`).join("");
+    `<button class="chip ${it.k===activeG?"on":""}" data-g="${esc(it.k)}">${esc(it.k)}<small>${it.n}</small></button>`).join("");
   document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{activeG=b.dataset.g;renderAll();}));
 }
 function renderAll(){
   renderChips();
   kw=$("#kw").value.trim().toLowerCase();
-  const q=kw;
-  const html=[];
+  const q=kw, html=[];
   GROUPS.forEach(g=>{
     if(activeG!=="全部"&&activeG!==g.k) return;
-    const its=ITEMS.filter(x=>x.g===g.k &&
-      (!q || (x.n+x.d+x.p+(x.r||"")).toLowerCase().includes(q)));
+    const its=ITEMS.filter(x=>x.g===g.k && match(x,q));
     if(!its.length) return;
-    html.push(`<h2 class="group-title">${g.k}</h2>`);
-    html.push(`<p class="group-desc">${g.d}</p>`);
+    html.push(`<h2 class="group-title">${esc(g.stage)} · ${esc(g.k)}<span>${esc(g.sub)}</span></h2>`);
+    html.push(`<p class="group-desc">${esc(g.d)}</p>`);
     html.push(`<div class="grid">`+its.map(x=>
       `<article class="card">
-        <div class="card-top"><h3>${esc(x.n)}</h3><span class="card-region">${esc(x.r)}</span></div>
+        <div class="card-top"><span class="card-id">${esc(x.id)}</span><h3>${esc(x.n)}</h3></div>
         <p>${esc(x.d)}</p>
-        <div class="pt">${esc(x.p)}</div>
+        <dl class="meta">
+          <div><dt>服务对象</dt><dd>${esc(x.o)}</dd></div>
+          <div><dt>服务形式</dt><dd>${esc(x.f)}</dd></div>
+        </dl>
       </article>`).join("")+`</div>`);
   });
-  const shown=html.length?$("#list").innerHTML=html.join(""):"";
   $("#list").innerHTML=html.join("");
   $("#empty").style.display=html.length?"none":"block";
-  const total=ITEMS.filter(x=>(activeG==="全部"||x.g===activeG)&&
-    (!q||(x.n+x.d+x.p+(x.r||"")).toLowerCase().includes(q))).length;
-  $("#count").textContent=`${total} services shown`;
+  const total=ITEMS.filter(x=>(activeG==="全部"||x.g===activeG)&&match(x,q)).length;
+  $("#count").textContent=`${total} services shown · 六大阶段 32 项`;
 }
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 $("#kw").addEventListener("input",renderAll);
+renderStages();
 renderAll();
 </script>
 </body>
