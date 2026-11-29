@@ -1,0 +1,555 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归档页 i18n 字段对照表</title>
+<style>
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:1080px;margin:40px auto;padding:0 20px;color:#1a1a1a;line-height:1.6}
+h1{font-size:24px;border-bottom:2px solid #111;padding-bottom:12px}
+h2{font-size:18px;margin-top:38px;border-left:4px solid #111;padding-left:10px}
+.cnt{font-size:12px;color:#888;font-weight:normal}
+.note{font-size:13px;color:#666;background:#f6f6f6;padding:10px 14px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+th,td{border:1px solid #ddd;padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0f0f0;position:sticky;top:0}
+td.zh{width:42%;color:#333}
+td.en{color:#1a4f8a}
+tr:nth-child(even) td{background:#fafafa}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style></head><body>
+<h1>归档页 i18n 结构化字段对照表</h1>
+<p class="note">国家 998 种 = 176 基础国家/地区 + 822 种分号拼接的多重国籍组合；前端按「;」拆分后逐段翻译。生平 bio、简介 summary、要点 facts、讣告长文本保留中文。</p>
+<section><h2>国家 / 地区（基础值） <span class="cnt">175</span></h2>
+
+<table><thead><tr><th>中文</th><th>English</th></tr></thead><tbody>
+<tr><td class="zh">东帝汶</td><td class="en">Timor-Leste</td></tr>
+<tr><td class="zh">中国</td><td class="en">China</td></tr>
+<tr><td class="zh">中国台湾</td><td class="en">Taiwan, China</td></tr>
+<tr><td class="zh">中国澳门</td><td class="en">Macao, China</td></tr>
+<tr><td class="zh">中国香港</td><td class="en">Hong Kong, China</td></tr>
+<tr><td class="zh">中非</td><td class="en">Central African Republic</td></tr>
+<tr><td class="zh">丹麦</td><td class="en">Denmark</td></tr>
+<tr><td class="zh">乌克兰</td><td class="en">Ukraine</td></tr>
+<tr><td class="zh">乌兹别克斯坦</td><td class="en">Uzbekistan</td></tr>
+<tr><td class="zh">乌干达</td><td class="en">Uganda</td></tr>
+<tr><td class="zh">乌拉圭</td><td class="en">Uruguay</td></tr>
+<tr><td class="zh">乍得</td><td class="en">Chad</td></tr>
+<tr><td class="zh">也门</td><td class="en">Yemen</td></tr>
+<tr><td class="zh">亚美尼亚</td><td class="en">Armenia</td></tr>
+<tr><td class="zh">以色列</td><td class="en">Israel</td></tr>
+<tr><td class="zh">伊拉克</td><td class="en">Iraq</td></tr>
+<tr><td class="zh">伊朗</td><td class="en">Iran</td></tr>
+<tr><td class="zh">俄罗斯</td><td class="en">Russia</td></tr>
+<tr><td class="zh">保加利亚</td><td class="en">Bulgaria</td></tr>
+<tr><td class="zh">克罗地亚</td><td class="en">Croatia</td></tr>
+<tr><td class="zh">冈比亚</td><td class="en">The Gambia</td></tr>
+<tr><td class="zh">冰岛</td><td class="en">Iceland</td></tr>
+<tr><td class="zh">几内亚</td><td class="en">Guinea</td></tr>
+<tr><td class="zh">列支敦士登</td><td class="en">Liechtenstein</td></tr>
+<tr><td class="zh">刚果</td><td class="en">Congo</td></tr>
+<tr><td class="zh">利比亚</td><td class="en">Libya</td></tr>
+<tr><td class="zh">加拿大</td><td class="en">Canada</td></tr>
+<tr><td class="zh">加纳</td><td class="en">Ghana</td></tr>
+<tr><td class="zh">加蓬</td><td class="en">Gabon</td></tr>
+<tr><td class="zh">匈牙利</td><td class="en">Hungary</td></tr>
+<tr><td class="zh">北马其顿</td><td class="en">North Macedonia</td></tr>
+<tr><td class="zh">南苏丹</td><td class="en">South Sudan</td></tr>
+<tr><td class="zh">南非</td><td class="en">South Africa</td></tr>
+<tr><td class="zh">博茨瓦纳</td><td class="en">Botswana</td></tr>
+<tr><td class="zh">卡塔尔</td><td class="en">Qatar</td></tr>
+<tr><td class="zh">卢旺达</td><td class="en">Rwanda</td></tr>
+<tr><td class="zh">卢森堡</td><td class="en">Luxembourg</td></tr>
+<tr><td class="zh">印度</td><td class="en">India</td></tr>
+<tr><td class="zh">印度尼西亚</td><td class="en">Indonesia</td></tr>
+<tr><td class="zh">危地马拉</td><td class="en">Guatemala</td></tr>
+<tr><td class="zh">厄瓜多尔</td><td class="en">Ecuador</td></tr>
+<tr><td class="zh">厄立特里亚</td><td class="en">Eritrea</td></tr>
+<tr><td class="zh">叙利亚</td><td class="en">Syria</td></tr>
+<tr><td class="zh">古巴</td><td class="en">Cuba</td></tr>
+<tr><td class="zh">吉尔吉斯斯坦</td><td class="en">Kyrgyzstan</td></tr>
+<tr><td class="zh">哈萨克斯坦</td><td class="en">Kazakhstan</td></tr>
+<tr><td class="zh">哥伦比亚</td><td class="en">Colombia</td></tr>
+<tr><td class="zh">哥斯达黎加</td><td class="en">Costa Rica</td></tr>
+<tr><td class="zh">喀麦隆</td><td class="en">Cameroon</td></tr>
+<tr><td class="zh">土耳其</td><td class="en">Turkey</td></tr>
+<tr><td class="zh">圣马力诺</td><td class="en">San Marino</td></tr>
+<tr><td class="zh">圭亚那</td><td class="en">Guyana</td></tr>
+<tr><td class="zh">坦桑尼亚</td><td class="en">Tanzania</td></tr>
+<tr><td class="zh">埃及</td><td class="en">Egypt</td></tr>
+<tr><td class="zh">埃塞俄比亚</td><td class="en">Ethiopia</td></tr>
+<tr><td class="zh">塔吉克斯坦</td><td class="en">Tajikistan</td></tr>
+<tr><td class="zh">塞内加尔</td><td class="en">Senegal</td></tr>
+<tr><td class="zh">塞尔维亚</td><td class="en">Serbia</td></tr>
+<tr><td class="zh">塞拉利昂</td><td class="en">Sierra Leone</td></tr>
+<tr><td class="zh">塞浦路斯</td><td class="en">Cyprus</td></tr>
+<tr><td class="zh">墨西哥</td><td class="en">Mexico</td></tr>
+<tr><td class="zh">多哥</td><td class="en">Togo</td></tr>
+<tr><td class="zh">多米尼加</td><td class="en">Dominican Republic</td></tr>
+<tr><td class="zh">奥地利</td><td class="en">Austria</td></tr>
+<tr><td class="zh">委内瑞拉</td><td class="en">Venezuela</td></tr>
+<tr><td class="zh">孟加拉国</td><td class="en">Bangladesh</td></tr>
+<tr><td class="zh">安哥拉</td><td class="en">Angola</td></tr>
+<tr><td class="zh">安提瓜和巴布达</td><td class="en">Antigua and Barbuda</td></tr>
+<tr><td class="zh">安道尔</td><td class="en">Andorra</td></tr>
+<tr><td class="zh">尼加拉瓜</td><td class="en">Nicaragua</td></tr>
+<tr><td class="zh">尼日利亚</td><td class="en">Nigeria</td></tr>
+<tr><td class="zh">尼泊尔</td><td class="en">Nepal</td></tr>
+<tr><td class="zh">巴勒斯坦</td><td class="en">Palestine</td></tr>
+<tr><td class="zh">巴基斯坦</td><td class="en">Pakistan</td></tr>
+<tr><td class="zh">巴巴多斯</td><td class="en">Barbados</td></tr>
+<tr><td class="zh">巴布亚新几内亚</td><td class="en">Papua New Guinea</td></tr>
+<tr><td class="zh">巴拉圭</td><td class="en">Paraguay</td></tr>
+<tr><td class="zh">巴拿马</td><td class="en">Panama</td></tr>
+<tr><td class="zh">巴林</td><td class="en">Bahrain</td></tr>
+<tr><td class="zh">巴西</td><td class="en">Brazil</td></tr>
+<tr><td class="zh">布基纳法索</td><td class="en">Burkina Faso</td></tr>
+<tr><td class="zh">布隆迪</td><td class="en">Burundi</td></tr>
+<tr><td class="zh">希腊</td><td class="en">Greece</td></tr>
+<tr><td class="zh">帕劳</td><td class="en">Palau</td></tr>
+<tr><td class="zh">德国</td><td class="en">Germany</td></tr>
+<tr><td class="zh">意大利</td><td class="en">Italy</td></tr>
+<tr><td class="zh">所罗门群岛</td><td class="en">Solomon Islands</td></tr>
+<tr><td class="zh">拉脱维亚</td><td class="en">Latvia</td></tr>
+<tr><td class="zh">挪威</td><td class="en">Norway</td></tr>
+<tr><td class="zh">捷克</td><td class="en">Czech Republic</td></tr>
+<tr><td class="zh">摩尔多瓦</td><td class="en">Moldova</td></tr>
+<tr><td class="zh">摩洛哥</td><td class="en">Morocco</td></tr>
+<tr><td class="zh">摩纳哥</td><td class="en">Monaco</td></tr>
+<tr><td class="zh">斐济</td><td class="en">Fiji</td></tr>
+<tr><td class="zh">斯威士兰</td><td class="en">Eswatini</td></tr>
+<tr><td class="zh">斯洛伐克</td><td class="en">Slovakia</td></tr>
+<tr><td class="zh">斯洛文尼亚</td><td class="en">Slovenia</td></tr>
+<tr><td class="zh">斯里兰卡</td><td class="en">Sri Lanka</td></tr>
+<tr><td class="zh">新加坡</td><td class="en">Singapore</td></tr>
+<tr><td class="zh">新西兰</td><td class="en">New Zealand</td></tr>
+<tr><td class="zh">日本</td><td class="en">Japan</td></tr>
+<tr><td class="zh">智利</td><td class="en">Chile</td></tr>
+<tr><td class="zh">朝鲜</td><td class="en">North Korea</td></tr>
+<tr><td class="zh">柬埔寨</td><td class="en">Cambodia</td></tr>
+<tr><td class="zh">格鲁吉亚</td><td class="en">Georgia</td></tr>
+<tr><td class="zh">比利时</td><td class="en">Belgium</td></tr>
+<tr><td class="zh">毛里塔尼亚</td><td class="en">Mauritania</td></tr>
+<tr><td class="zh">毛里求斯</td><td class="en">Mauritius</td></tr>
+<tr><td class="zh">沙特阿拉伯</td><td class="en">Saudi Arabia</td></tr>
+<tr><td class="zh">法国</td><td class="en">France</td></tr>
+<tr><td class="zh">波兰</td><td class="en">Poland</td></tr>
+<tr><td class="zh">波多黎各</td><td class="en">Puerto Rico</td></tr>
+<tr><td class="zh">波黑</td><td class="en">Bosnia and Herzegovina</td></tr>
+<tr><td class="zh">泰国</td><td class="en">Thailand</td></tr>
+<tr><td class="zh">津巴布韦</td><td class="en">Zimbabwe</td></tr>
+<tr><td class="zh">洪都拉斯</td><td class="en">Honduras</td></tr>
+<tr><td class="zh">海地</td><td class="en">Haiti</td></tr>
+<tr><td class="zh">澳大利亚</td><td class="en">Australia</td></tr>
+<tr><td class="zh">爱尔兰</td><td class="en">Ireland</td></tr>
+<tr><td class="zh">爱沙尼亚</td><td class="en">Estonia</td></tr>
+<tr><td class="zh">牙买加</td><td class="en">Jamaica</td></tr>
+<tr><td class="zh">特立尼达和多巴哥</td><td class="en">Trinidad and Tobago</td></tr>
+<tr><td class="zh">玻利维亚</td><td class="en">Bolivia</td></tr>
+<tr><td class="zh">瑙鲁</td><td class="en">Nauru</td></tr>
+<tr><td class="zh">瑞典</td><td class="en">Sweden</td></tr>
+<tr><td class="zh">瑞士</td><td class="en">Switzerland</td></tr>
+<tr><td class="zh">白俄罗斯</td><td class="en">Belarus</td></tr>
+<tr><td class="zh">百慕大</td><td class="en">Bermuda</td></tr>
+<tr><td class="zh">直布罗陀</td><td class="en">Gibraltar</td></tr>
+<tr><td class="zh">科威特</td><td class="en">Kuwait</td></tr>
+<tr><td class="zh">科特迪瓦</td><td class="en">Ivory Coast</td></tr>
+<tr><td class="zh">科索沃</td><td class="en">Kosovo</td></tr>
+<tr><td class="zh">秘鲁</td><td class="en">Peru</td></tr>
+<tr><td class="zh">突尼斯</td><td class="en">Tunisia</td></tr>
+<tr><td class="zh">立陶宛</td><td class="en">Lithuania</td></tr>
+<tr><td class="zh">约旦</td><td class="en">Jordan</td></tr>
+<tr><td class="zh">纳米比亚</td><td class="en">Namibia</td></tr>
+<tr><td class="zh">缅甸</td><td class="en">Myanmar</td></tr>
+<tr><td class="zh">罗马尼亚</td><td class="en">Romania</td></tr>
+<tr><td class="zh">美国</td><td class="en">United States</td></tr>
+<tr><td class="zh">老挝</td><td class="en">Laos</td></tr>
+<tr><td class="zh">肯尼亚</td><td class="en">Kenya</td></tr>
+<tr><td class="zh">芬兰</td><td class="en">Finland</td></tr>
+<tr><td class="zh">苏里南</td><td class="en">Suriname</td></tr>
+<tr><td class="zh">英国</td><td class="en">United Kingdom</td></tr>
+<tr><td class="zh">荷兰</td><td class="en">Netherlands</td></tr>
+<tr><td class="zh">莫桑比克</td><td class="en">Mozambique</td></tr>
+<tr><td class="zh">菲律宾</td><td class="en">Philippines</td></tr>
+<tr><td class="zh">萨尔瓦多</td><td class="en">El Salvador</td></tr>
+<tr><td class="zh">萨摩亚</td><td class="en">Samoa</td></tr>
+<tr><td class="zh">葡萄牙</td><td class="en">Portugal</td></tr>
+<tr><td class="zh">蒙古</td><td class="en">Mongolia</td></tr>
+<tr><td class="zh">西撒哈拉</td><td class="en">Western Sahara</td></tr>
+<tr><td class="zh">西班牙</td><td class="en">Spain</td></tr>
+<tr><td class="zh">贝宁</td><td class="en">Benin</td></tr>
+<tr><td class="zh">赞比亚</td><td class="en">Zambia</td></tr>
+<tr><td class="zh">越南</td><td class="en">Vietnam</td></tr>
+<tr><td class="zh">阿塞拜疆</td><td class="en">Azerbaijan</td></tr>
+<tr><td class="zh">阿富汗</td><td class="en">Afghanistan</td></tr>
+<tr><td class="zh">阿尔及利亚</td><td class="en">Algeria</td></tr>
+<tr><td class="zh">阿尔巴尼亚</td><td class="en">Albania</td></tr>
+<tr><td class="zh">阿曼</td><td class="en">Oman</td></tr>
+<tr><td class="zh">阿根廷</td><td class="en">Argentina</td></tr>
+<tr><td class="zh">阿联酋</td><td class="en">United Arab Emirates</td></tr>
+<tr><td class="zh">阿鲁巴</td><td class="en">Aruba</td></tr>
+<tr><td class="zh">韩国</td><td class="en">South Korea</td></tr>
+<tr><td class="zh">马尔代夫</td><td class="en">Maldives</td></tr>
+<tr><td class="zh">马拉维</td><td class="en">Malawi</td></tr>
+<tr><td class="zh">马来西亚</td><td class="en">Malaysia</td></tr>
+<tr><td class="zh">马绍尔群岛</td><td class="en">Marshall Islands</td></tr>
+<tr><td class="zh">马耳他</td><td class="en">Malta</td></tr>
+<tr><td class="zh">马达加斯加</td><td class="en">Madagascar</td></tr>
+<tr><td class="zh">马里</td><td class="en">Mali</td></tr>
+<tr><td class="zh">黎巴嫩</td><td class="en">Lebanon</td></tr>
+<tr><td class="zh">黑山</td><td class="en">Montenegro</td></tr>
+</tbody></table></section>
+<div class="two">
+<section><h2>领域标签 <span class="cnt">11</span></h2>
+
+<table><thead><tr><th>中文</th><th>English</th></tr></thead><tbody>
+<tr><td class="zh">传媒</td><td class="en">Media</td></tr>
+<tr><td class="zh">体育</td><td class="en">Sports</td></tr>
+<tr><td class="zh">其他</td><td class="en">Other</td></tr>
+<tr><td class="zh">军政</td><td class="en">Politics & Military</td></tr>
+<tr><td class="zh">医药</td><td class="en">Medicine</td></tr>
+<tr><td class="zh">商业</td><td class="en">Business</td></tr>
+<tr><td class="zh">宗教</td><td class="en">Religion</td></tr>
+<tr><td class="zh">影视</td><td class="en">Film & TV</td></tr>
+<tr><td class="zh">文艺</td><td class="en">Arts & Literature</td></tr>
+<tr><td class="zh">社科</td><td class="en">Social Sciences</td></tr>
+<tr><td class="zh">科技</td><td class="en">Science & Tech</td></tr>
+</tbody></table></section>
+<section><h2>死因分类 <span class="cnt">6</span></h2>
+
+<table><thead><tr><th>中文</th><th>English</th></tr></thead><tbody>
+<tr><td class="zh">意外</td><td class="en">Accident</td></tr>
+<tr><td class="zh">意外事故</td><td class="en">Accident</td></tr>
+<tr><td class="zh">暴力冲突</td><td class="en">Violence / Conflict</td></tr>
+<tr><td class="zh">未公开</td><td class="en">Undisclosed</td></tr>
+<tr><td class="zh">疾病</td><td class="en">Illness</td></tr>
+<tr><td class="zh">自杀</td><td class="en">Suicide</td></tr>
+</tbody></table></section>
+</div>
+<section><h2>死因 <span class="cnt">258</span></h2>
+
+<table><thead><tr><th>中文</th><th>English</th></tr></thead><tbody>
+<tr><td class="zh">不明肺炎引发败血性休克及多重器官衰竭</td><td class="en">Septic shock and multi-organ failure from pneumonia of unknown cause</td></tr>
+<tr><td class="zh">中风</td><td class="en">Stroke</td></tr>
+<tr><td class="zh">中风后卧病（睡梦中安详辞世）</td><td class="en">Bedridden after stroke, died peacefully in sleep</td></tr>
+<tr><td class="zh">中风并发症</td><td class="en">Stroke complications</td></tr>
+<tr><td class="zh">中风并发肺部感染</td><td class="en">Stroke with lung infection</td></tr>
+<tr><td class="zh">主动脉破裂</td><td class="en">Aortic rupture</td></tr>
+<tr><td class="zh">乙型肝炎</td><td class="en">Hepatitis B</td></tr>
+<tr><td class="zh">乳腺癌</td><td class="en">Breast cancer</td></tr>
+<tr><td class="zh">乳腺癌复发</td><td class="en">Breast cancer relapse</td></tr>
+<tr><td class="zh">乳腺癌复发（多器官衰竭）</td><td class="en">Breast cancer relapse (organ failure)</td></tr>
+<tr><td class="zh">交通事故</td><td class="en">Traffic accident</td></tr>
+<tr><td class="zh">交通事故（自驾车祸）</td><td class="en">Traffic accident (car crash)</td></tr>
+<tr><td class="zh">交通事故（赴世界交通大会途中车祸）</td><td class="en">Traffic accident en route to transport conference</td></tr>
+<tr><td class="zh">住宅火灾</td><td class="en">House fire</td></tr>
+<tr><td class="zh">公交车事故</td><td class="en">Bus accident</td></tr>
+<tr><td class="zh">刺伤</td><td class="en">Stabbing</td></tr>
+<tr><td class="zh">前列腺癌</td><td class="en">Prostate cancer</td></tr>
+<tr><td class="zh">副肿瘤性天疱疮</td><td class="en">Paraneoplastic pemphigus</td></tr>
+<tr><td class="zh">动力伞坠毁</td><td class="en">Paramotor crash</td></tr>
+<tr><td class="zh">动脉粥样硬化性心血管病</td><td class="en">Atherosclerotic cardiovascular disease</td></tr>
+<tr><td class="zh">医学并发症</td><td class="en">Medical complications</td></tr>
+<tr><td class="zh">协助自杀</td><td class="en">Assisted suicide</td></tr>
+<tr><td class="zh">吸入性肺炎</td><td class="en">Aspiration pneumonia</td></tr>
+<tr><td class="zh">吸入烟雾</td><td class="en">Smoke inhalation</td></tr>
+<tr><td class="zh">呼吸衰竭</td><td class="en">Respiratory failure</td></tr>
+<tr><td class="zh">呼吸道感染引发器官衰竭</td><td class="en">Organ failure from respiratory infection</td></tr>
+<tr><td class="zh">哮喘发作</td><td class="en">Asthma attack</td></tr>
+<tr><td class="zh">唾液腺癌</td><td class="en">Salivary gland cancer</td></tr>
+<tr><td class="zh">喉癌</td><td class="en">Laryngeal cancer</td></tr>
+<tr><td class="zh">器官衰竭</td><td class="en">Organ failure</td></tr>
+<tr><td class="zh">因病</td><td class="en">Illness</td></tr>
+<tr><td class="zh">因病医治无效</td><td class="en">Died of illness despite treatment</td></tr>
+<tr><td class="zh">因病医治无效（2017年起患病，病情恶化救治无效）</td><td class="en">Died of illness since 2017</td></tr>
+<tr><td class="zh">因病医治无效（癌症晚期）</td><td class="en">Died of illness (advanced cancer)</td></tr>
+<tr><td class="zh">因病医治无效（癌症）</td><td class="en">Died of illness (cancer)</td></tr>
+<tr><td class="zh">因病医治无效（肺癌）</td><td class="en">Died of illness (lung cancer)</td></tr>
+<tr><td class="zh">因病医治无效（肿瘤）</td><td class="en">Died of illness (tumor)</td></tr>
+<tr><td class="zh">因病医治无效（脑梗后昏迷）</td><td class="en">Died of illness after cerebral infarction</td></tr>
+<tr><td class="zh">因病逝世</td><td class="en">Died of illness</td></tr>
+<tr><td class="zh">因病逝世（具体病种未公开）</td><td class="en">Died of illness (undisclosed)</td></tr>
+<tr><td class="zh">因病逝世（家中安详辞世，具体病种未公开）</td><td class="en">Died of illness at home (undisclosed)</td></tr>
+<tr><td class="zh">因病逝世（晚年患阿尔茨海默病）</td><td class="en">Died of illness (Alzheimer's in later life)</td></tr>
+<tr><td class="zh">因病逝世（病故）</td><td class="en">Died of illness</td></tr>
+<tr><td class="zh">因病逝世（长年脑血栓）</td><td class="en">Died of illness (long-standing cerebral thrombosis)</td></tr>
+<tr><td class="zh">因病（2007年脑溢血后长期卧病）</td><td class="en">Illness (bedridden since 2007 hemorrhage)</td></tr>
+<tr><td class="zh">因病（官方未公开具体病种）</td><td class="en">Illness (undisclosed)</td></tr>
+<tr><td class="zh">因病（癌症）</td><td class="en">Illness (cancer)</td></tr>
+<tr><td class="zh">因病（睡梦中逝世）</td><td class="en">Illness (died in sleep)</td></tr>
+<tr><td class="zh">地雷</td><td class="en">Landmine</td></tr>
+<tr><td class="zh">地震</td><td class="en">Earthquake</td></tr>
+<tr><td class="zh">坠楼身亡（因病厌世）</td><td class="en">Fall from building amid illness</td></tr>
+<tr><td class="zh">坦克炮火</td><td class="en">Tank fire</td></tr>
+<tr><td class="zh">处决</td><td class="en">Execution</td></tr>
+<tr><td class="zh">多发性硬化</td><td class="en">Multiple sclerosis</td></tr>
+<tr><td class="zh">多器官功能衰竭</td><td class="en">Multiple organ failure</td></tr>
+<tr><td class="zh">多器官衰竭</td><td class="en">Multiple organ failure</td></tr>
+<tr><td class="zh">多器官衰竭与肺炎</td><td class="en">Organ failure and pneumonia</td></tr>
+<tr><td class="zh">多器官衰竭（脑血管疾病）</td><td class="en">Organ failure from cerebrovascular disease</td></tr>
+<tr><td class="zh">多脏器衰竭（帕金森病等老年并发症）</td><td class="en">Multi-organ failure (Parkinson's complications)</td></tr>
+<tr><td class="zh">多重器官衰竭（因感冒肺炎住院后）</td><td class="en">Multi-organ failure after pneumonia</td></tr>
+<tr><td class="zh">大肠癌末期引发肝衰竭</td><td class="en">Liver failure from terminal colorectal cancer</td></tr>
+<tr><td class="zh">大肠癌（转移至肝）</td><td class="en">Colorectal cancer (metastasized to liver)</td></tr>
+<tr><td class="zh">大面积心梗（作学术报告时突发）</td><td class="en">Massive myocardial infarction during a lecture</td></tr>
+<tr><td class="zh">头部受伤</td><td class="en">Head injury</td></tr>
+<tr><td class="zh">子宫内膜癌</td><td class="en">Endometrial cancer</td></tr>
+<tr><td class="zh">子宫癌</td><td class="en">Uterine cancer</td></tr>
+<tr><td class="zh">安乐死</td><td class="en">Euthanasia</td></tr>
+<tr><td class="zh">尤文肉瘤</td><td class="en">Ewing sarcoma</td></tr>
+<tr><td class="zh">尿毒症</td><td class="en">Uremia</td></tr>
+<tr><td class="zh">尿路感染</td><td class="en">Urinary tract infection</td></tr>
+<tr><td class="zh">帕金森病</td><td class="en">Parkinson's disease</td></tr>
+<tr><td class="zh">帕金森病、痴呆与跌倒</td><td class="en">Parkinson's, dementia and fall</td></tr>
+<tr><td class="zh">帕金森病痴呆与跌倒</td><td class="en">Parkinson's dementia and fall</td></tr>
+<tr><td class="zh">年老器官衰竭</td><td class="en">Age-related organ failure</td></tr>
+<tr><td class="zh">并发症</td><td class="en">Complications</td></tr>
+<tr><td class="zh">心力衰竭</td><td class="en">Heart failure</td></tr>
+<tr><td class="zh">心力衰竭（年高引发心肺器官衰竭）</td><td class="en">Heart failure (age-related organ failure)</td></tr>
+<tr><td class="zh">心梗及心肺肾衰竭</td><td class="en">Infarction with cardiopulmonary and kidney failure</td></tr>
+<tr><td class="zh">心肌梗塞</td><td class="en">Myocardial infarction</td></tr>
+<tr><td class="zh">心肺肾疾病</td><td class="en">Cardiopulmonary and kidney disease</td></tr>
+<tr><td class="zh">心肺衰竭（另患败血症、前列腺癌）</td><td class="en">Cardiopulmonary failure (also sepsis and prostate cancer)</td></tr>
+<tr><td class="zh">心肺衰竭（晚年患阿兹海默症、肺炎）</td><td class="en">Cardiopulmonary failure (Alzheimer's and pneumonia in later life)</td></tr>
+<tr><td class="zh">心肺骤停</td><td class="en">Cardiopulmonary arrest</td></tr>
+<tr><td class="zh">心肾疾病</td><td class="en">Heart and kidney disease</td></tr>
+<tr><td class="zh">心脏动脉瘤</td><td class="en">Cardiac aneurysm</td></tr>
+<tr><td class="zh">心脏手术</td><td class="en">Heart surgery</td></tr>
+<tr><td class="zh">心脏手术并发症</td><td class="en">Complications of heart surgery</td></tr>
+<tr><td class="zh">心脏病</td><td class="en">Heart disease</td></tr>
+<tr><td class="zh">心脏病发作</td><td class="en">Heart attack</td></tr>
+<tr><td class="zh">心脏病（医治无效）</td><td class="en">Heart disease (treatment failed)</td></tr>
+<tr><td class="zh">心脏缺陷</td><td class="en">Heart defect</td></tr>
+<tr><td class="zh">心脏衰竭</td><td class="en">Heart failure</td></tr>
+<tr><td class="zh">心脏衰竭（此前因肺炎、食物呛入气管多次就医）</td><td class="en">Heart failure (prior pneumonia and aspiration)</td></tr>
+<tr><td class="zh">心脏骤停</td><td class="en">Cardiac arrest</td></tr>
+<tr><td class="zh">心衰与慢阻肺</td><td class="en">Heart failure and COPD</td></tr>
+<tr><td class="zh">心衰与肾病</td><td class="en">Heart failure and kidney disease</td></tr>
+<tr><td class="zh">急性呼吸衰竭</td><td class="en">Acute respiratory failure</td></tr>
+<tr><td class="zh">急性心肌梗塞</td><td class="en">Acute myocardial infarction</td></tr>
+<tr><td class="zh">急性肺炎</td><td class="en">Acute pneumonia</td></tr>
+<tr><td class="zh">急性骨髓性白血病（血癌）复发</td><td class="en">Relapsed acute myeloid leukemia</td></tr>
+<tr><td class="zh">急性髓系白血病</td><td class="en">Acute myeloid leukemia</td></tr>
+<tr><td class="zh">意外酒精中毒</td><td class="en">Accidental alcohol poisoning</td></tr>
+<tr><td class="zh">感染性休克</td><td class="en">Septic shock</td></tr>
+<tr><td class="zh">慢性阻塞性肺病</td><td class="en">COPD</td></tr>
+<tr><td class="zh">慢阻肺并发症</td><td class="en">COPD complications</td></tr>
+<tr><td class="zh">战争</td><td class="en">War</td></tr>
+<tr><td class="zh">手术并发症</td><td class="en">Surgical complications</td></tr>
+<tr><td class="zh">抑郁症</td><td class="en">Depression</td></tr>
+<tr><td class="zh">抑郁症自杀</td><td class="en">Suicide amid depression</td></tr>
+<tr><td class="zh">抑郁症自杀（上吊）</td><td class="en">Suicide by hanging amid depression</td></tr>
+<tr><td class="zh">摩托车事故</td><td class="en">Motorcycle accident</td></tr>
+<tr><td class="zh">支气管痉挛</td><td class="en">Bronchospasm</td></tr>
+<tr><td class="zh">支气管肺炎</td><td class="en">Bronchopneumonia</td></tr>
+<tr><td class="zh">新冠病毒感染</td><td class="en">COVID-19 infection</td></tr>
+<tr><td class="zh">新冠肺炎引发呼吸障碍，医治无效</td><td class="en">COVID-19 respiratory failure</td></tr>
+<tr><td class="zh">无疾而终</td><td class="en">Died without illness</td></tr>
+<tr><td class="zh">未公开</td><td class="en">Undisclosed</td></tr>
+<tr><td class="zh">术后并发症</td><td class="en">Post-operative complications</td></tr>
+<tr><td class="zh">极限跳伞事故</td><td class="en">Skydiving accident</td></tr>
+<tr><td class="zh">枪击</td><td class="en">Gunshot</td></tr>
+<tr><td class="zh">枪战</td><td class="en">Shootout</td></tr>
+<tr><td class="zh">横纹肌肉瘤</td><td class="en">Rhabdomyosarcoma</td></tr>
+<tr><td class="zh">武装袭击</td><td class="en">Armed attack</td></tr>
+<tr><td class="zh">殴打致死</td><td class="en">Beaten to death</td></tr>
+<tr><td class="zh">注射死刑</td><td class="en">Lethal injection</td></tr>
+<tr><td class="zh">注射死刑处决</td><td class="en">Execution by lethal injection</td></tr>
+<tr><td class="zh">流感</td><td class="en">Influenza</td></tr>
+<tr><td class="zh">消化道出血</td><td class="en">Gastrointestinal bleeding</td></tr>
+<tr><td class="zh">淋巴瘤</td><td class="en">Lymphoma</td></tr>
+<tr><td class="zh">溺水</td><td class="en">Drowning</td></tr>
+<tr><td class="zh">火灾</td><td class="en">Fire</td></tr>
+<tr><td class="zh">火车事故</td><td class="en">Train accident</td></tr>
+<tr><td class="zh">疾病（未详）</td><td class="en">Illness (unspecified)</td></tr>
+<tr><td class="zh">病逝</td><td class="en">Died of illness</td></tr>
+<tr><td class="zh">病逝（晚年与癌症抗争多年）</td><td class="en">Died after years of cancer</td></tr>
+<tr><td class="zh">病逝（长期患冠心病，多次手术）</td><td class="en">Died of illness (coronary disease, multiple surgeries)</td></tr>
+<tr><td class="zh">痴呆</td><td class="en">Dementia</td></tr>
+<tr><td class="zh">痴呆与帕金森病</td><td class="en">Dementia and Parkinson's disease</td></tr>
+<tr><td class="zh">痴呆并发症</td><td class="en">Dementia complications</td></tr>
+<tr><td class="zh">痴呆相关并发症</td><td class="en">Dementia-related complications</td></tr>
+<tr><td class="zh">癌症</td><td class="en">Cancer</td></tr>
+<tr><td class="zh">癌症（直肠癌）</td><td class="en">Cancer (rectal)</td></tr>
+<tr><td class="zh">癌症（结肠癌转移膀胱癌）</td><td class="en">Cancer (colon with bladder metastasis)</td></tr>
+<tr><td class="zh">癫痫发作</td><td class="en">Seizure</td></tr>
+<tr><td class="zh">白血病</td><td class="en">Leukemia</td></tr>
+<tr><td class="zh">皮肤癌</td><td class="en">Skin cancer</td></tr>
+<tr><td class="zh">皮质基底节变性（非典型帕金森综合征）</td><td class="en">Corticobasal degeneration</td></tr>
+<tr><td class="zh">皮质基底节综合征</td><td class="en">Corticobasal syndrome</td></tr>
+<tr><td class="zh">直升机事故</td><td class="en">Helicopter accident</td></tr>
+<tr><td class="zh">直升机失事</td><td class="en">Helicopter crash</td></tr>
+<tr><td class="zh">直升机航拍失事坠机</td><td class="en">Helicopter crash during aerial filming</td></tr>
+<tr><td class="zh">直肠癌</td><td class="en">Rectal cancer</td></tr>
+<tr><td class="zh">直肠癌（转移至肝、肺）</td><td class="en">Rectal cancer (metastasized to liver and lungs)</td></tr>
+<tr><td class="zh">短暂患病</td><td class="en">Brief illness</td></tr>
+<tr><td class="zh">空袭</td><td class="en">Air strike</td></tr>
+<tr><td class="zh">空难</td><td class="en">Plane crash</td></tr>
+<tr><td class="zh">突发心梗</td><td class="en">Sudden myocardial infarction</td></tr>
+<tr><td class="zh">突发心脏病</td><td class="en">Sudden heart attack</td></tr>
+<tr><td class="zh">突发心脏病（在美国犹他州，抢救无效）</td><td class="en">Sudden heart attack in Utah, US</td></tr>
+<tr><td class="zh">突发疾病</td><td class="en">Sudden illness</td></tr>
+<tr><td class="zh">突发脑梗</td><td class="en">Sudden cerebral infarction</td></tr>
+<tr><td class="zh">突发脑溢血</td><td class="en">Sudden cerebral hemorrhage</td></tr>
+<tr><td class="zh">糖尿病</td><td class="en">Diabetes</td></tr>
+<tr><td class="zh">糖尿病与心脏病</td><td class="en">Diabetes and heart disease</td></tr>
+<tr><td class="zh">糖尿病与肺癌</td><td class="en">Diabetes and lung cancer</td></tr>
+<tr><td class="zh">糖尿病并发症</td><td class="en">Diabetes complications</td></tr>
+<tr><td class="zh">结直肠癌</td><td class="en">Colorectal cancer</td></tr>
+<tr><td class="zh">结肠癌</td><td class="en">Colon cancer</td></tr>
+<tr><td class="zh">肉瘤</td><td class="en">Sarcoma</td></tr>
+<tr><td class="zh">肌萎缩侧索硬化症</td><td class="en">ALS</td></tr>
+<tr><td class="zh">肌萎缩性脊髓侧索硬化症（渐冻人症，ALS）</td><td class="en">Amyotrophic lateral sclerosis (ALS)</td></tr>
+<tr><td class="zh">肝病</td><td class="en">Liver disease</td></tr>
+<tr><td class="zh">肝癌</td><td class="en">Liver cancer</td></tr>
+<tr><td class="zh">肝癌复发并发症</td><td class="en">Complications of liver cancer relapse</td></tr>
+<tr><td class="zh">肝硬化导致休克</td><td class="en">Shock from cirrhosis</td></tr>
+<tr><td class="zh">肝细胞癌</td><td class="en">Hepatocellular carcinoma</td></tr>
+<tr><td class="zh">肝衰竭</td><td class="en">Liver failure</td></tr>
+<tr><td class="zh">肠梗阻</td><td class="en">Bowel obstruction</td></tr>
+<tr><td class="zh">肠癌</td><td class="en">Bowel cancer</td></tr>
+<tr><td class="zh">股骨骨折</td><td class="en">Femur fracture</td></tr>
+<tr><td class="zh">肺气肿</td><td class="en">Emphysema</td></tr>
+<tr><td class="zh">肺炎</td><td class="en">Pneumonia</td></tr>
+<tr><td class="zh">肺炎与前列腺癌</td><td class="en">Pneumonia and prostate cancer</td></tr>
+<tr><td class="zh">肺炎合并败血症、多重器官衰竭（胆结石手术后并发症）</td><td class="en">Pneumonia with sepsis and organ failure after gallstone surgery</td></tr>
+<tr><td class="zh">肺炎导致心肺衰竭（晚年患阿兹海默症）</td><td class="en">Cardiopulmonary failure from pneumonia (Alzheimer's)</td></tr>
+<tr><td class="zh">肺炎引发呼吸衰竭</td><td class="en">Respiratory failure from pneumonia</td></tr>
+<tr><td class="zh">肺炎（肺部等器官衰竭）</td><td class="en">Pneumonia with organ failure</td></tr>
+<tr><td class="zh">肺病</td><td class="en">Lung disease</td></tr>
+<tr><td class="zh">肺病、糖尿病（家中安详去世）</td><td class="en">Lung disease and diabetes (died at home)</td></tr>
+<tr><td class="zh">肺病（肺部感染）</td><td class="en">Lung disease (infection)</td></tr>
+<tr><td class="zh">肺癌</td><td class="en">Lung cancer</td></tr>
+<tr><td class="zh">肺癌并发急性心肺衰竭</td><td class="en">Lung cancer with acute cardiopulmonary failure</td></tr>
+<tr><td class="zh">肺癌晚期</td><td class="en">Advanced lung cancer</td></tr>
+<tr><td class="zh">肺癌（抗病近5年后复发）</td><td class="en">Lung cancer (relapsed after ~5 years)</td></tr>
+<tr><td class="zh">肺癌（末期，全身转移）</td><td class="en">Terminal lung cancer with metastasis</td></tr>
+<tr><td class="zh">肺纤维化</td><td class="en">Pulmonary fibrosis</td></tr>
+<tr><td class="zh">肺腺癌</td><td class="en">Lung adenocarcinoma</td></tr>
+<tr><td class="zh">肺衰竭（肺部旧疾复发）</td><td class="en">Lung failure (relapse)</td></tr>
+<tr><td class="zh">肺部感染</td><td class="en">Lung infection</td></tr>
+<tr><td class="zh">肺部感染引发多器官功能衰竭</td><td class="en">Organ failure from lung infection</td></tr>
+<tr><td class="zh">肾病</td><td class="en">Kidney disease</td></tr>
+<tr><td class="zh">肾癌</td><td class="en">Kidney cancer</td></tr>
+<tr><td class="zh">肾衰竭</td><td class="en">Kidney failure</td></tr>
+<tr><td class="zh">肾衰竭（此前三次中风）</td><td class="en">Kidney failure after three strokes</td></tr>
+<tr><td class="zh">胃癌</td><td class="en">Stomach cancer</td></tr>
+<tr><td class="zh">胃癌骨转移</td><td class="en">Stomach cancer with bone metastasis</td></tr>
+<tr><td class="zh">胆管癌</td><td class="en">Bile duct cancer</td></tr>
+<tr><td class="zh">胰腺癌</td><td class="en">Pancreatic cancer</td></tr>
+<tr><td class="zh">胶质母细胞瘤</td><td class="en">Glioblastoma</td></tr>
+<tr><td class="zh">胸腔积液</td><td class="en">Pleural effusion</td></tr>
+<tr><td class="zh">胸部感染</td><td class="en">Chest infection</td></tr>
+<tr><td class="zh">脊髓损伤</td><td class="en">Spinal cord injury</td></tr>
+<tr><td class="zh">脑出血</td><td class="en">Cerebral hemorrhage</td></tr>
+<tr><td class="zh">脑动脉瘤</td><td class="en">Brain aneurysm</td></tr>
+<tr><td class="zh">脑干肿瘤</td><td class="en">Brainstem tumor</td></tr>
+<tr><td class="zh">脑损伤</td><td class="en">Brain injury</td></tr>
+<tr><td class="zh">脑梗并发心梗（住院8年）</td><td class="en">Cerebral infarction with myocardial infarction</td></tr>
+<tr><td class="zh">脑梗引发心脏衰竭</td><td class="en">Heart failure after cerebral infarction</td></tr>
+<tr><td class="zh">脑梗死</td><td class="en">Cerebral infarction</td></tr>
+<tr><td class="zh">脑癌</td><td class="en">Brain cancer</td></tr>
+<tr><td class="zh">脑膜炎</td><td class="en">Meningitis</td></tr>
+<tr><td class="zh">腹膜炎</td><td class="en">Peritonitis</td></tr>
+<tr><td class="zh">腹部癌症</td><td class="en">Abdominal cancer</td></tr>
+<tr><td class="zh">膝关节手术</td><td class="en">Knee surgery</td></tr>
+<tr><td class="zh">自杀</td><td class="en">Suicide</td></tr>
+<tr><td class="zh">自然死亡</td><td class="en">Natural causes</td></tr>
+<tr><td class="zh">自行车事故</td><td class="en">Bicycle accident</td></tr>
+<tr><td class="zh">船只相撞</td><td class="en">Vessel collision</td></tr>
+<tr><td class="zh">药物成瘾</td><td class="en">Drug addiction</td></tr>
+<tr><td class="zh">药物过量</td><td class="en">Drug overdose</td></tr>
+<tr><td class="zh">血压过低送医急救无效（到院前已无呼吸心跳）</td><td class="en">Low blood pressure, resuscitation failed</td></tr>
+<tr><td class="zh">血癌（多发性骨髓瘤）合并肺炎引发败血性休克</td><td class="en">Septic shock from pneumonia with multiple myeloma</td></tr>
+<tr><td class="zh">血管性痴呆</td><td class="en">Vascular dementia</td></tr>
+<tr><td class="zh">袭击</td><td class="en">Attack</td></tr>
+<tr><td class="zh">袭击伤</td><td class="en">Injuries from attack</td></tr>
+<tr><td class="zh">警方执法事件</td><td class="en">Police enforcement incident</td></tr>
+<tr><td class="zh">谋杀</td><td class="en">Murder</td></tr>
+<tr><td class="zh">败血症</td><td class="en">Sepsis</td></tr>
+<tr><td class="zh">赛车事故</td><td class="en">Racing accident</td></tr>
+<tr><td class="zh">跌倒</td><td class="en">Fall</td></tr>
+<tr><td class="zh">跌倒并发症</td><td class="en">Complications from a fall</td></tr>
+<tr><td class="zh">跌倒致头部受伤</td><td class="en">Head injury from fall</td></tr>
+<tr><td class="zh">路易体痴呆</td><td class="en">Lewy body dementia</td></tr>
+<tr><td class="zh">跳楼自杀</td><td class="en">Suicide by falling</td></tr>
+<tr><td class="zh">车祸</td><td class="en">Car crash</td></tr>
+<tr><td class="zh">车祸（美国加州连环追撞，当场身亡）</td><td class="en">Car crash (multi-vehicle collision in California)</td></tr>
+<tr><td class="zh">运动神经元病</td><td class="en">Motor neurone disease</td></tr>
+<tr><td class="zh">进行性核上性麻痹</td><td class="en">Progressive supranuclear palsy</td></tr>
+<tr><td class="zh">遇刺</td><td class="en">Assassination</td></tr>
+<tr><td class="zh">遇害</td><td class="en">Murdered</td></tr>
+<tr><td class="zh">间皮瘤</td><td class="en">Mesothelioma</td></tr>
+<tr><td class="zh">阵亡</td><td class="en">Killed in action</td></tr>
+<tr><td class="zh">阿尔茨海默病</td><td class="en">Alzheimer's disease</td></tr>
+<tr><td class="zh">雪崩</td><td class="en">Avalanche</td></tr>
+<tr><td class="zh">饮酒后意外坠楼身亡（警方已排除刑事嫌疑）</td><td class="en">Accidental fall after drinking</td></tr>
+<tr><td class="zh">骨癌</td><td class="en">Bone cancer</td></tr>
+<tr><td class="zh">骨髓瘤</td><td class="en">Myeloma</td></tr>
+<tr><td class="zh">鳞状细胞癌</td><td class="en">Squamous cell carcinoma</td></tr>
+</tbody></table></section>
+<section><h2>界面文案 <span class="cnt">62</span></h2>
+
+<table><thead><tr><th>中文</th><th>English</th></tr></thead><tbody>
+<tr><td class="zh">WHO LEFT US . TODAY</td><td class="en">WHO LEFT US . TODAY</td></tr>
+<tr><td class="zh">WHO LEFT US . TODAY — 记住你终将离去</td><td class="en">WHO LEFT US . TODAY — Remember, you too will depart</td></tr>
+<tr><td class="zh">WHO LEFT US .TODAY</td><td class="en">WHO LEFT US .TODAY</td></tr>
+<tr><td class="zh">享年</td><td class="en">Age</td></tr>
+<tr><td class="zh">今天谁离开了我们</td><td class="en">Who Left Us Today</td></tr>
+<tr><td class="zh">伊壁鸠鲁说</td><td class="en">Epicurus said</td></tr>
+<tr><td class="zh">位</td><td class="en">people</td></tr>
+<tr><td class="zh">全部</td><td class="en">All</td></tr>
+<tr><td class="zh">关闭</td><td class="en">Close</td></tr>
+<tr><td class="zh">冥冥之中团队</td><td class="en">MingMingStudio</td></tr>
+<tr><td class="zh">前一位</td><td class="en">Previous</td></tr>
+<tr><td class="zh">加载中…</td><td class="en">Loading…</td></tr>
+<tr><td class="zh">加载更多</td><td class="en">Load more</td></tr>
+<tr><td class="zh">卒日</td><td class="en">Date of death</td></tr>
+<tr><td class="zh">历史档案</td><td class="en">Archive</td></tr>
+<tr><td class="zh">后一位</td><td class="en">Next</td></tr>
+<tr><td class="zh">回到顶部</td><td class="en">Back to top</td></tr>
+<tr><td class="zh">国家地区</td><td class="en">Country / Region</td></tr>
+<tr><td class="zh">在当前年份搜索姓名、国家地区或身份…</td><td class="en">Search name, country or identity in this year…</td></tr>
+<tr><td class="zh">岁</td><td class="en">years old</td></tr>
+<tr><td class="zh">已显示全部</td><td class="en">All shown</td></tr>
+<tr><td class="zh">平均</td><td class="en">avg.</td></tr>
+<tr><td class="zh">年</td><td class="en"></td></tr>
+<tr><td class="zh">年份导航</td><td class="en">Year navigation</td></tr>
+<tr><td class="zh">年平均享年</td><td class="en">average age</td></tr>
+<tr><td class="zh">年档案加载失败，请检查网络后重试。</td><td class="en">archive failed to load. Check your connection and retry.</td></tr>
+<tr><td class="zh">年逝者数</td><td class="en">deaths that year</td></tr>
+<tr><td class="zh">收起</td><td class="en">Collapse</td></tr>
+<tr><td class="zh">收起讣告</td><td class="en">Collapse obituary</td></tr>
+<tr><td class="zh">星期一</td><td class="en">Monday</td></tr>
+<tr><td class="zh">星期三</td><td class="en">Wednesday</td></tr>
+<tr><td class="zh">星期二</td><td class="en">Tuesday</td></tr>
+<tr><td class="zh">星期五</td><td class="en">Friday</td></tr>
+<tr><td class="zh">星期六</td><td class="en">Saturday</td></tr>
+<tr><td class="zh">星期四</td><td class="en">Thursday</td></tr>
+<tr><td class="zh">星期日</td><td class="en">Sunday</td></tr>
+<tr><td class="zh">月</td><td class="en"></td></tr>
+<tr><td class="zh">未公开</td><td class="en">Undisclosed</td></tr>
+<tr><td class="zh">未标注</td><td class="en">Not marked</td></tr>
+<tr><td class="zh">未检索到公开讣告。</td><td class="en">No public obituary found.</td></tr>
+<tr><td class="zh">未详</td><td class="en">Unknown</td></tr>
+<tr><td class="zh">本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。</td><td class="en">This site is run by MingMingStudio, a decentralized team of people interested in life and death education.</td></tr>
+<tr><td class="zh">条 · 已显示</td><td class="en"> · shown</td></tr>
+<tr><td class="zh">条记录 · 已显示</td><td class="en">records · shown</td></tr>
+<tr><td class="zh">来源</td><td class="en">Source</td></tr>
+<tr><td class="zh">查看</td><td class="en">View</td></tr>
+<tr><td class="zh">查看条目</td><td class="en">View entry</td></tr>
+<tr><td class="zh">正在加载</td><td class="en">Loading</td></tr>
+<tr><td class="zh">正在加载档案…</td><td class="en">Loading archive…</td></tr>
+<tr><td class="zh">死因</td><td class="en">Cause of death</td></tr>
+<tr><td class="zh">没有找到符合条件的人。</td><td class="en">No one matched.</td></tr>
+<tr><td class="zh">生平要点</td><td class="en">Key facts</td></tr>
+<tr><td class="zh">维基百科</td><td class="en">Wikipedia</td></tr>
+<tr><td class="zh">讣告加载失败，点击重试</td><td class="en">Obituary failed to load, tap to retry</td></tr>
+<tr><td class="zh">讣告情况</td><td class="en">Obituary</td></tr>
+<tr><td class="zh">讣告暂不可用</td><td class="en">Obituary unavailable</td></tr>
+<tr><td class="zh">记住你终将离去</td><td class="en">Remember, you too will depart</td></tr>
+<tr><td class="zh">试试换个关键词，或点回「全部」。</td><td class="en">Try another keyword or tap “All”.</td></tr>
+<tr><td class="zh">资料来源</td><td class="en">Source</td></tr>
+<tr><td class="zh">逝世日期</td><td class="en">Date of death</td></tr>
+<tr><td class="zh">逝世日期以逝者本国媒体或家属、供职机构公布的信息为准；死因仅在公开披露时记录。所有文字为编辑整理，不作商业用途。</td><td class="en">Dates follow announcements by home-country media, family or institutions; causes of death are recorded only when publicly disclosed. All text is editorially compiled, for non-commercial use.</td></tr>
+<tr><td class="zh">阅读讣告原文</td><td class="en">Read obituary</td></tr>
+</tbody></table></section>
+</body></html>

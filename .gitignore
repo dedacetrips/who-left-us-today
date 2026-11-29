@@ -48,3 +48,9 @@ archive-data/dbpedia-china-2013-2025/
 preview-china-enrich.html
 
 preview-china-obits.html
+
+# 简介翻译中间产物（分片及清单，合并结果 summary-manual-all.json 保留入库）
+archive-data/summary-manual-en-*.json
+archive-data/summary-manual-list.txt
+.playwright-cli/
+snap.yaml
