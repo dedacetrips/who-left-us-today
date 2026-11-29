@@ -673,11 +673,11 @@ function trCountry(c){
 function trField(f){ return (LANG==="en" && I18N.field[f]) ? I18N.field[f] : f; }
 function trCat(c){ return (LANG==="en" && I18N.category[c]) ? I18N.category[c] : c; }
 function trCause(c){ return (LANG==="en" && I18N.cause[c]) ? I18N.cause[c] : c; }
-/* 身份字段：中文模式优先用 identityCN（若无则退回原 identity）；
-   英文模式用 nameOrig 已有的英文身份 + 国别形容；含中文时退回 field 英译拼装。 */
+/* 身份字段：中文模式优先 identityCN；英文模式优先 identityEn（已剥离人名）；
+   无对应字段时回退原 identity；英文模式含中文时用「国别 + 领域」拼装。 */
 function trIdentity(r){
   if (LANG!=="en") return (r.idcn || r.r || "");
-  const raw = r.r || "";
+  const raw = (r.iden || r.r || "");
   if (raw && !/[\u4e00-\u9fff]/.test(raw)) return raw;
   // 含中文：用「国别 + 领域标签」拼英文，避免中文残留
   const nation = trCountry(r.c).split(",")[0].trim();
@@ -808,7 +808,7 @@ function finishLoad(arr, meta){
   RAW = arr;
   DATA = arr.map(x => ({
     d: x.date, n: x.name, o: x.nameOrig || "", age: x.age || 0, c: x.country || "",
-    f: x.fields || [], r: x.identity || "", idcn: x.identityCN || "", id: x.id,
+    f: x.fields || [], r: x.identity || "", idcn: x.identityCN || "", iden: x.identityEn || "", id: x.id,
     summaryEn: x.summary || "", summaryCn: x.summaryCN || "",
     bio: x.bio || "", facts: x.facts || [],
     obit: x.obit || null, portrait: x.portrait || null,

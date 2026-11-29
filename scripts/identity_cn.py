@@ -290,3 +290,45 @@ if __name__ == '__main__':
     ]
     for t in tests:
         print(f'{t[0][:60]:62s} => {translate(*t)}')
+
+
+# ── 英文身份清洗：去掉重复人名 ──
+def clean_identity_en(identity, name=''):
+    """生成去掉人名的英文身份（用于卡片显示，姓名已单独展示）。
+    规则：
+    1. 保留完整机构名（不像中文版删 of University）
+    2. 名字重复两次（Name, Name, xxx）→ 去一个
+    3. "Name died on X. He was a Y" → 提取 Y
+    4. "Name, xxx, died on ..." → 去掉 died on 后叙述，再剥离名字
+    5. 无逗号 / 异常短串 → 原样
+    """
+    s = (identity or '').strip().rstrip('.').strip()
+    if not s:
+        return ''
+    # 特殊：Name died on ... He/She was a Y  → 提取 Y
+    m = re.search(r'\b(?:He|She|They)\s+was\s+(a|an|the)\s+(.+?)(?:[,.]|\s+who\b|\s+known\b|$)', s, flags=re.I)
+    if m and re.search(r'\bdied on\b', s[:m.start()], re.I):
+        s = m.group(2).strip()
+        s = re.sub(r'\s+', ' ', s).strip(',. ')
+        s = re.sub(r'^(a|an|the)\s+', '', s, flags=re.I)
+        return s
+    # 去掉 died on 及其后叙述
+    s = re.split(r',?\s*died on\b', s, flags=re.I)[0]
+    s = re.split(r',?\s*he was\b', s, flags=re.I)[0]
+    s = re.split(r',?\s*aged \d+', s, flags=re.I)[0]
+    s = re.sub(r'\([^)]*\)', '', s)  # 去括号（作品/球队名）
+    s = s.rstrip(',. ').strip()
+    # 名字重复两次：A, A, rest -> rest
+    m = re.match(r'^(.+?)\s*,\s*\1\s*,\s*(.+)$', s, flags=re.I)
+    if m:
+        s = m.group(2)
+    else:
+        head, rest = split_name(s)
+        if rest and len(rest.strip()) >= 2:
+            s = rest.strip()
+    # 无效身份（纯数字/符号）
+    if re.fullmatch(r'[\d\s\-–—.,]+', s or ''):
+        return ''
+    s = re.sub(r'\s+', ' ', s).strip(',. ')
+    s = re.sub(r'^(a|an|the)\s+', '', s, flags=re.I)
+    return s
