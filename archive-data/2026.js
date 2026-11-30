@@ -365,6 +365,38 @@ window.ARCHIVE_2026 = [
     "identityEn": "Chinese oil painter and art educator, professor at the Central Academy of Fine Arts, among the first generation of oil painters of New China"
   },
   {
+    "id": "20261128-xuan-ying",
+    "date": "2026-11-28",
+    "name": "玄英",
+    "nameOrig": "Xuan Ying",
+    "country": "中国",
+    "age": 98,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "中国共产党党员、一级导演、陕西人民艺术剧院离休老干部。",
+    "summary": "从革命文艺宣传到扎根三秦拓荒话剧，参与创排多部载入陕西话剧史册的经典剧目。",
+    "summaryCN": "从革命烽火中走来的老文艺战士，扎根陕西话剧七十余载，参与创排《野火春风斗古城》《高山下的花环》等经典剧目。",
+    "bio": "玄英，1928 年 11 月生于山东泰安，1948 年 11 月参加革命工作。先后在新安旅行团、华东新旅歌舞剧团、南京市文工团、南京市文化局艺术科等革命文艺团体从事文艺宣传工作。1958 年 12 月调入陕西人民艺术剧院，长期奋战在剧目创作排演、人才培育一线，1988 年 6 月经组织批准离休。他参与创排《野火春风斗古城》《霓虹灯下的哨兵》《于无声处》《高山下的花环》等载入陕西话剧史册的经典剧目，还担任话剧《驯悍记》导演，多次参加省级以上重大文艺会演。他崇尚质朴自然的艺术表达，执着追寻人物本真与生活实感；德艺双馨、淡泊谦和，把培育青年文艺人才当作义不容辞的使命，手把手扶持一代代青年演职人员成长。2026 年 11 月 28 日 17 时 31 分在上海安详辞世，享年 98 周岁。",
+    "facts": [
+      "1928 年 11 月生于山东泰安，1948 年 11 月参加革命工作",
+      "先后在新安旅行团、华东新旅歌舞剧团、南京市文工团从事文艺宣传",
+      "1958 年 12 月调入陕西人民艺术剧院，1988 年 6 月离休",
+      "参与创排《野火春风斗古城》《霓虹灯下的哨兵》《于无声处》《高山下的花环》，执导《驯悍记》",
+      "2026 年 11 月 28 日在上海辞世，享年 98 周岁"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "陕西人民艺术剧院讣告（2026-11-30）/ 澎湃新闻、凤凰网、北京日报",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "中国话剧导演，陕西人民艺术剧院一级导演、离休老干部",
+    "identityEn": "Chinese theatre director, first-class director and retired cadre of the Shaanxi People's Art Theatre"
+  },
+  {
     "id": "20261127-george-heyman",
     "date": "2026-11-27",
     "name": "George Heyman",
@@ -6531,6 +6563,38 @@ window.ARCHIVE_2026 = [
     "summaryCN": null,
     "identityCN": "日本棒球运动员",
     "identityEn": "Japanese former professional baseball player"
+  },
+  {
+    "id": "20261117-wang-wenxue",
+    "date": "2026-11-17",
+    "name": "王文学",
+    "nameOrig": "Wang Wenxue",
+    "country": "中国",
+    "age": 93,
+    "fields": [
+      "医药"
+    ],
+    "identity": "北京大学第三医院原副院长、放射病专家、教授。",
+    "summary": "我国放射病诊治与核辐射医学应急领域的开拓者之一，北医三院五瓣梅花院徽雏形的设计者，逝世后无偿捐献眼角膜。",
+    "summaryCN": "我国放射病诊治、核辐射医学应急领域开拓者之一，从医六十余载，逝世后捐献眼角膜，把光明留在人间。",
+    "bio": "王文学，北京大学第三医院原副院长、放射病专家、教授。1962 年从北京医学院毕业后扎根北医三院，从医六十余载。作为我国放射病诊治、核辐射医学应急领域的开拓者之一，他数十年深耕这一冷门却至关重要的专业领域，长期承担国家核应急医疗保障、放射职业病鉴定等重要工作，为国家公共卫生安全筑牢医疗防线。他潜心治学、笔耕不辍，沉淀下扎实深厚的学术成果。如今广为人知的北医三院五瓣梅花院徽，雏形便出自他手，蛇杖环绕数字「3」、双手托举守护的构图寄托着他对医院的深情。他为人谦和淳朴、豁达向善，行事低调。告别之际，他选择无偿捐献眼角膜。2026 年 11 月 17 日凌晨在北京安详辞世，享年 93 岁。",
+    "facts": [
+      "1962 年毕业于北京医学院，此后长期任职于北京大学第三医院，曾任副院长",
+      "我国放射病诊治、核辐射医学应急领域开拓者之一，承担国家核应急医疗保障等工作",
+      "北医三院五瓣梅花院徽雏形设计者",
+      "逝世后无偿捐献眼角膜",
+      "2026 年 11 月 17 日辞世，享年 93 岁"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "北京大学第三医院《九秩医者 留光人间》（2026-11-30）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "中国放射病专家、北京大学第三医院原副院长、教授",
+    "identityEn": "Chinese radiation medicine expert, former vice president and professor of Peking University Third Hospital"
   },
   {
     "id": "20261116-danny-rubinstein",
