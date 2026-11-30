@@ -876,5 +876,761 @@ window.OBITS = {
   "textEn": "According to the obituary published on the \"Changyu Wine\" WeChat account: Sun Liqiang, a member of the Communist Party of China and former Party secretary and chairman of Yantai Changyu Group, died in Yantai on November 25, 2026, after illness, aged 79. The farewell ceremony was held on November 27 at the Songbai Hall of the Fushan Funeral Home in Yantai.\n\nSun was born on May 8, 1947, in Fushan, Yantai. He began work in 1970 and joined the Communist Party in December 1971. A delegate to the 10th and 11th National People's Congresses, he was named a national model worker and received the National May 1 Labor Medal. He started as a storekeeper at the Fushan Paper Mill and held a series of posts, including deputy Party secretary of the Fushan Phosphate Fertilizer Factory, deputy secretary of the Fushan County Party Committee, and Party secretary and director of the Yantai Monosodium Glutamate Factory.\n\nIn 1989 the century-old Changyu was in deep trouble: four of its six production lines were idle, over 7,000 tons of finished goods were stockpiled, and losses exceeded four million yuan by year's end. Sun took charge at that critical moment, pushing market-oriented internal reforms, building a professional sales force and reshaping the marketing system, which reversed the losses. He secured self-managed import and export rights, led the B-share listing in 1997 and the A-share issuance in 2000, making Changyu the first wine company in China listed with both A and B shares.\n\nOver more than two decades as chairman, he combined technical upgrading with industrial expansion, building eight domestic chateaus in Beijing, Xinjiang, Ningxia, Shaanxi, Liaoning and Yantai, acquiring six overseas chateaus and lifting Changyu into the world's fourth-largest wine enterprise. Changyu described him as \"an outstanding leader who guided the century-old brand out of hardship and onto the world stage.\"\n\nSource: Changyu Wine official WeChat obituary; reported by The Paper, November 30, 2026.",
   "source": "张裕葡萄酒公众号讣告 / 澎湃新闻（2026-11-30）",
   "text": "据「张裕葡萄酒」微信公众号发布的讣告：2026 年 11 月 25 日，中国共产党党员，烟台张裕集团有限公司原党委书记、董事长孙利强同志，因病医治无效，在烟台与世长辞，享年 79 岁。11 月 27 日，孙利强告别仪式在烟台市福山殡仪馆松柏厅举行。\n\n孙利强 1947 年 5 月 8 日出生于烟台福山，1970 年参加工作，1971 年 12 月加入中国共产党，系第十届、第十一届全国人大代表，先后荣获全国劳动模范、全国五一劳动奖章等荣誉。他从福山造纸厂保管员岗位起步，历经多个岗位磨砺，曾任福山磷肥厂党委副书记、福山县委副书记、烟台味精厂党委书记兼厂长等职。\n\n1989 年，百年张裕经营陷入困境，6 条生产线停了 4 条，成品积压 7000 多吨，年底亏损 400 多万元。孙利强临危受命，坚持以市场为导向推进内部机制改革，组建专业化销售队伍，重构市场营销体系，一举扭转亏损局面。他积极争取自营进出口权，1997 年主导推动 B 股上市，2000 年完成 A 股发行，使张裕成为国内葡萄酒行业首家同时拥有 A、B 股的上市公司。\n\n担任董事长二十余年间，他一手抓技术改造，一手布局产业版图，领导建成北京、新疆、宁夏、陕西、辽宁、烟台等国内八大酒庄，收购海外六大酒庄，推动张裕跻身全球第四大葡萄酒企业，把百年民族品牌推向世界舞台。张裕评价其为「带领百年张裕走出低谷、走向世界的卓越领路人」。\n\n来源：张裕葡萄酒公众号讣告；澎湃新闻 2026 年 11 月 30 日报道。"
+ },
+ "20261127-mu-zhong-jian": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-27\n- **享年**：87\n- **发布单位**：中央民族大学哲学与宗教学学院讣告 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n牟钟鉴（1939 年—2026 年 11 月 27 日），山东烟台芝罘区人，中国当代著名哲学史家、宗教学家，中央民族大学哲学与宗教学学院荣誉资深教授、博士生导师。1957—1965 年在北京大学哲学系读本科与中国哲学史专业研究生，师从冯友兰、张岱年、任继愈、朱伯崑诸教授。1966 年起在中国社会科学院世界宗教研究所工作，1987 年调入中央民族大学哲学系。兼任国际儒学联合会荣誉顾问、中国宗教学会顾问、中国孔子研究院学术委员会主任、山东尼山圣源书院荣誉院长。与张践合著《中国宗教通史》获教育部人文社会科学研究优秀成果一等奖，另著《儒道佛三教关系简明通史》《新仁学构想》《涵泳儒学》等，主编《中华文明史·宗教卷》《民族宗教学导论》，发表论文 650 余篇。2012 年获第四届「孔子文化奖」，曾获全国优秀教师、全国民族团结进步模范个人称号。2026 年 11 月 27 日因病医治无效在北京逝世，享年 87 岁。",
+  "source": "中央民族大学哲学与宗教学学院讣告 / 澎湃新闻",
+  "textCN": "- **逝世**：2026-11-27\n- **享年**：87\n- **发布单位**：中央民族大学哲学与宗教学学院讣告 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n牟钟鉴（1939 年—2026 年 11 月 27 日），山东烟台芝罘区人，中国当代著名哲学史家、宗教学家，中央民族大学哲学与宗教学学院荣誉资深教授、博士生导师。1957—1965 年在北京大学哲学系读本科与中国哲学史专业研究生，师从冯友兰、张岱年、任继愈、朱伯崑诸教授。1966 年起在中国社会科学院世界宗教研究所工作，1987 年调入中央民族大学哲学系。兼任国际儒学联合会荣誉顾问、中国宗教学会顾问、中国孔子研究院学术委员会主任、山东尼山圣源书院荣誉院长。与张践合著《中国宗教通史》获教育部人文社会科学研究优秀成果一等奖，另著《儒道佛三教关系简明通史》《新仁学构想》《涵泳儒学》等，主编《中华文明史·宗教卷》《民族宗教学导论》，发表论文 650 余篇。2012 年获第四届「孔子文化奖」，曾获全国优秀教师、全国民族团结进步模范个人称号。2026 年 11 月 27 日因病医治无效在北京逝世，享年 87 岁。",
+  "textEn": "Mu Zhongjian, born in 1939 in Zhifu, Yantai, Shandong Province, was a leading historian of Chinese philosophy and scholar of religion, and honorary senior professor at Minzu University of China. He studied philosophy and the history of Chinese philosophy at Peking University from 1957 to 1965, learning from Feng Youlan, Zhang Dainian, Ren Jiyu and Zhu Bokun. He worked at the Institute of World Religions of the Chinese Academy of Social Sciences from 1966 and moved to Minzu University in 1987. He co-authored A General History of Chinese Religion, which won a Ministry of Education award for outstanding research in the humanities and social sciences, and wrote extensively on Confucian, Taoist and Buddhist relations and on his concept of 'New Renology.' He received the fourth Confucius Culture Award in 2012. He died in Beijing on November 27, 2026, aged 87."
+ },
+ "20261126-zhang-lan": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-26\n- **享年**：76\n- **发布单位**：山东省戏剧家协会讣告 / 山东商报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n章兰，著名豫剧、山东梆子表演艺术家，一级演员，享受国务院政府特殊津贴专家，全国文化系统先进工作者、文化部优秀专家，中国戏剧梅花奖「二度梅」获得者、中国文化艺术政府奖文华表演奖获得者，山东省戏剧家协会原副主席，聊城市豫剧院（聊城市山东梆子剧院）原院长。1959 年 8 月参加工作，1988 年 1 月加入中国共产党，登台演出一万四千余场，被农村观众誉为「庄户院里的兰香草」「够得着的大明星」。戏路宽广，文武兼备，工青衣、闺门旦，兼演帅旦，可反串小生，代表作有《陈三两爬堂》《三拂袖》《大明贤后》《萧城太后》《海源阁》等。2026 年 11 月 26 日 17 时 05 分因病医治无效在聊城逝世，享年 76 岁。",
+  "source": "山东省戏剧家协会讣告 / 山东商报",
+  "textCN": "- **逝世**：2026-11-26\n- **享年**：76\n- **发布单位**：山东省戏剧家协会讣告 / 山东商报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n章兰，著名豫剧、山东梆子表演艺术家，一级演员，享受国务院政府特殊津贴专家，全国文化系统先进工作者、文化部优秀专家，中国戏剧梅花奖「二度梅」获得者、中国文化艺术政府奖文华表演奖获得者，山东省戏剧家协会原副主席，聊城市豫剧院（聊城市山东梆子剧院）原院长。1959 年 8 月参加工作，1988 年 1 月加入中国共产党，登台演出一万四千余场，被农村观众誉为「庄户院里的兰香草」「够得着的大明星」。戏路宽广，文武兼备，工青衣、闺门旦，兼演帅旦，可反串小生，代表作有《陈三两爬堂》《三拂袖》《大明贤后》《萧城太后》《海源阁》等。2026 年 11 月 26 日 17 时 05 分因病医治无效在聊城逝世，享年 76 岁。",
+  "textEn": "Zhang Lan, a first-class performer of Henan and Shandong bangzi opera, was a two-time winner of the Plum Blossom Award, China's highest theatrical honour, and a recipient of the Wenhua Performance Award. She formerly served as vice-chairman of the Shandong Dramatists Association and director of the Liaocheng Henan Opera Theatre. Beginning her career in 1959, she appeared on stage more than 14,000 times and was known to rural audiences as 'the orchid in the farmyard.' Her wide repertoire included Chen Sanliang Climbs the Court, The Virtuous Empress of the Great Ming, Empress Xiao Cheng and Haiyuan Pavilion. She died in Liaocheng at 17:05 on November 26, 2026, aged 76."
+ },
+ "20261125-lin-zheng-gen": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-25\n- **享年**：92\n- **发布单位**：华东师范大学历史学系讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n林正根（1935 年 2 月—2026 年 11 月 25 日），浙江龙游人，华东师范大学历史学系教授、硕士生导师。1960 年自华东师范大学历史系毕业后留校任教，长期从事中国古代史、文化史的教学与研究，深耕明史，兼及隋唐史与历史人物评价。代表性论文《论明太祖的心态与功臣群体的覆灭》（《江汉论坛》1992 年第 12 期）从朱元璋个人心态切入考察明初功臣群体覆灭的深层原因，其对功臣被杀时间与数量的统计为后来讨论「朱元璋是否滥杀功臣」的历史写作反复引用；另发表《李自成困降车厢峡质疑》《王安石变法散论》《论纳异心态与汉唐气魄》等论文，合编《中国通史自学指导》，部分成果为《新华文摘》转载。他数十年坚守教学一线，为本科生讲授「中国古代史」等核心课程并指导硕士研究生。2026 年 11 月 25 日 10 时 33 分因病医治无效在上海普陀区中心医院逝世，享年 92 岁。",
+  "source": "华东师范大学历史学系讣告",
+  "textCN": "- **逝世**：2026-11-25\n- **享年**：92\n- **发布单位**：华东师范大学历史学系讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n林正根（1935 年 2 月—2026 年 11 月 25 日），浙江龙游人，华东师范大学历史学系教授、硕士生导师。1960 年自华东师范大学历史系毕业后留校任教，长期从事中国古代史、文化史的教学与研究，深耕明史，兼及隋唐史与历史人物评价。代表性论文《论明太祖的心态与功臣群体的覆灭》（《江汉论坛》1992 年第 12 期）从朱元璋个人心态切入考察明初功臣群体覆灭的深层原因，其对功臣被杀时间与数量的统计为后来讨论「朱元璋是否滥杀功臣」的历史写作反复引用；另发表《李自成困降车厢峡质疑》《王安石变法散论》《论纳异心态与汉唐气魄》等论文，合编《中国通史自学指导》，部分成果为《新华文摘》转载。他数十年坚守教学一线，为本科生讲授「中国古代史」等核心课程并指导硕士研究生。2026 年 11 月 25 日 10 时 33 分因病医治无效在上海普陀区中心医院逝世，享年 92 岁。",
+  "textEn": "Lin Zhenggeng, born in February 1935 in Longyou, Zhejiang Province, was a professor and master's supervisor in the History Department of East China Normal University. After graduating in 1960 he stayed on to teach, specialising in ancient Chinese history and cultural history, with a particular focus on the Ming dynasty as well as the Sui and Tang periods and the evaluation of historical figures. His influential paper on Zhu Yuanzhang's mentality and the destruction of the founding meritocracy, published in 1992, remains widely cited in debates over whether the emperor killed his meritorious officials. He also co-edited a self-study guide to Chinese general history and taught undergraduate and graduate students for decades. He died in Shanghai at 10:33 on November 25, 2026, aged 92."
+ },
+ "20261124-song-danju": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-24\n- **享年**：84\n- **发布单位**：合新闻 / 央视网 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n宋丹菊是一级演员、国家级非物质文化遗产京剧项目代表性传承人、著名京剧表演艺术家，为京剧「四小名旦」之一宋德珠之女。她承传宋派艺术，长期活跃于京剧舞台与教学一线，为京剧武旦行当的传承与发展作出重要贡献。2026 年 11 月 24 日逝世，享年 84 岁。",
+  "source": "合新闻 / 央视网 / 澎湃新闻",
+  "textCN": "- **逝世**：2026-11-24\n- **享年**：84\n- **发布单位**：合新闻 / 央视网 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n宋丹菊是一级演员、国家级非物质文化遗产京剧项目代表性传承人、著名京剧表演艺术家，为京剧「四小名旦」之一宋德珠之女。她承传宋派艺术，长期活跃于京剧舞台与教学一线，为京剧武旦行当的传承与发展作出重要贡献。2026 年 11 月 24 日逝世，享年 84 岁。",
+  "textEn": "Song Danju was a first-class actress and a representative inheritor of Peking opera, China's intangible cultural heritage. She was the daughter of Song Dezhu, one of the celebrated 'Four Young Dan' actors, and carried forward the Song school's tradition of martial dan roles. She remained active on stage and in teaching for many years, contributing significantly to the preservation and development of the genre's female warrior roles. She died on November 24, 2026, aged 84."
+ },
+ "20261123-liao-jianwen": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-23\n- **享年**：59\n- **发布单位**：长江商学院美西校友会 / 港交所公告（百融智能）\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n廖建文曾任长江商学院副院长、战略与创新创业管理实践教授，哈佛商学院高级研究员，并在美国伊利诺伊理工斯图沃特商学院享有终身教职，后任教于香港科技大学、北京大学。2017 年加入京东集团任首席战略官（CSO），负责集团整体战略规划与实施，推动京东从战略 1.0 向战略 2.0 升级，系统性构建了京东战略管理和运营体系。2021 年 7 月因身体原因退休，后任集团荣誉顾问。他擅长将前沿管理理论与中国商业现实结合，助力众多中国企业家。美西时间 2026 年 11 月 22 日 12 时 40 分在洛杉矶逝世（北京时间 11 月 23 日 4 时 40 分）。",
+  "source": "长江商学院美西校友会 / 港交所公告（百融智能）",
+  "textCN": "- **逝世**：2026-11-23\n- **享年**：59\n- **发布单位**：长江商学院美西校友会 / 港交所公告（百融智能）\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n廖建文曾任长江商学院副院长、战略与创新创业管理实践教授，哈佛商学院高级研究员，并在美国伊利诺伊理工斯图沃特商学院享有终身教职，后任教于香港科技大学、北京大学。2017 年加入京东集团任首席战略官（CSO），负责集团整体战略规划与实施，推动京东从战略 1.0 向战略 2.0 升级，系统性构建了京东战略管理和运营体系。2021 年 7 月因身体原因退休，后任集团荣誉顾问。他擅长将前沿管理理论与中国商业现实结合，助力众多中国企业家。美西时间 2026 年 11 月 22 日 12 时 40 分在洛杉矶逝世（北京时间 11 月 23 日 4 时 40 分）。",
+  "textEn": "Liao Jianwen was a strategy scholar and former vice-president of the Cheung Kong Graduate School of Business, where he taught strategy, innovation and entrepreneurship. He had been a senior research fellow at Harvard Business School, held tenure at Illinois Institute of Technology's Stuart School of Business, and also taught at HKUST and Peking University. In 2017 he joined JD.com as chief strategy officer, leading the group's overall strategy and the shift from 'Strategy 1.0' to 'Strategy 2.0' and building its integrated supply-chain system. He retired in July 2021 for health reasons and later served as honorary adviser. He died in Los Angeles at 12:40 on November 22 (04:40 Beijing time on November 23), 2026, aged 59."
+ },
+ "20261123-long-hao": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-23\n- **享年**：58\n- **发布单位**：重庆大学建筑城规学院讣告 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n龙灏，博士，重庆大学建筑城规学院教授、博士生导师，2018 年 7 月至 2026 年 2 月任建筑系系主任，兼任重庆大学建筑学部学术委员会委员、建筑城规学院学术委员会委员、医疗与居住建筑研究所所长、建筑规划设计研究总院大健康建筑设计分院总建筑师。他完成包括 30 余项医疗建筑在内的 80 余个工程项目，获教育部优秀建筑设计奖等省部级以上奖励 9 项，设计作品入选第 13 届全国美展、第 17 届威尼斯国际建筑双年展中国国家馆，并获第三届三联人文城市奖提名，是唯一以医院建筑作品入选威双与三联人文城市奖的建筑师。主持国家自然科学基金面上项目 3 项等国家级科研 20 余项。2026 年 11 月 23 日凌晨 4 时因病逝世。",
+  "source": "重庆大学建筑城规学院讣告 / 澎湃新闻",
+  "textCN": "- **逝世**：2026-11-23\n- **享年**：58\n- **发布单位**：重庆大学建筑城规学院讣告 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n龙灏，博士，重庆大学建筑城规学院教授、博士生导师，2018 年 7 月至 2026 年 2 月任建筑系系主任，兼任重庆大学建筑学部学术委员会委员、建筑城规学院学术委员会委员、医疗与居住建筑研究所所长、建筑规划设计研究总院大健康建筑设计分院总建筑师。他完成包括 30 余项医疗建筑在内的 80 余个工程项目，获教育部优秀建筑设计奖等省部级以上奖励 9 项，设计作品入选第 13 届全国美展、第 17 届威尼斯国际建筑双年展中国国家馆，并获第三届三联人文城市奖提名，是唯一以医院建筑作品入选威双与三联人文城市奖的建筑师。主持国家自然科学基金面上项目 3 项等国家级科研 20 余项。2026 年 11 月 23 日凌晨 4 时因病逝世。",
+  "textEn": "Long Hao was a professor and doctoral supervisor at the School of Architecture and Urban Planning of Chongqing University, serving as head of the Architecture Department from July 2018 to February 2026. He completed more than 80 projects, including over 30 healthcare buildings, and won nine awards at provincial and ministerial level or above. His hospital designs were selected for the Chinese pavilion at the 17th Venice International Architecture Biennale and the 13th National Art Exhibition, making him the only architect to enter both the Biennale and the Sanlian Humanistic City Award with hospital work. He led more than 20 national research projects. He died at 04:00 on November 23, 2026, aged 58."
+ },
+ "20261123-zhang-liqiang": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-23\n- **享年**：44\n- **发布单位**：上海交通大学讣告 / 光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张立强，中国共产党党员，生前任上海交通大学终身教育学院副院长、校友总会办公室原副主任。2020 年 11 月起任上海交通大学校友总会办公室副主任；2026 年 9 月 21 日，经学校研究决定聘任为终身教育学院副院长，免去校友总会办公室副主任职务。2026 年 11 月 23 日 9 时 53 分，因突发疾病经全力抢救无效，在上海逝世，终年 44 岁。遗体告别仪式于 11 月 27 日在龙华殡仪馆举行。",
+  "source": "上海交通大学讣告 / 光明网",
+  "textCN": "- **逝世**：2026-11-23\n- **享年**：44\n- **发布单位**：上海交通大学讣告 / 光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张立强，中国共产党党员，生前任上海交通大学终身教育学院副院长、校友总会办公室原副主任。2020 年 11 月起任上海交通大学校友总会办公室副主任；2026 年 9 月 21 日，经学校研究决定聘任为终身教育学院副院长，免去校友总会办公室副主任职务。2026 年 11 月 23 日 9 时 53 分，因突发疾病经全力抢救无效，在上海逝世，终年 44 岁。遗体告别仪式于 11 月 27 日在龙华殡仪馆举行。",
+  "textEn": "Zhang Liqiang was a member of the Communist Party of China and vice-president of the School of Lifelong Education at Shanghai Jiao Tong University. He had served as deputy director of the university's Alumni Association Office from November 2020 and was appointed vice-president of lifelong education on September 21, 2026. He died in Shanghai at 09:53 on November 23, 2026, after emergency treatment for a sudden illness failed, aged 44. His farewell ceremony was held at Longhua Funeral Home on November 27."
+ },
+ "20261123-liu-hui": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-23\n- **享年**：73\n- **发布单位**：中国西部文学·东方之子悼念专辑 / 搜狐网《京韵留痕，文星永忆》\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n刘辉（1954 年 5 月 9 日—2026 年 11 月 23 日），笔名文军，生于北京，祖籍四川南充，中国作家协会会员、中国散文学会会员、中华诗词学会会员、北京作家协会会员、北京市民间艺术家协会会员、北京东城作家协会理事、北京残疾人写作学会名誉会长。曾任中国萧军研究会常务理事、《新国风》诗刊副主编、华语红色诗歌促进会副会长、《法制晚报》「京味儿」专栏作家。数十年深耕京味儿题材，代表作《老北京那些事儿》系列丛书由当代中国出版社出版，曾跻身西单图书大厦畅销书榜，中央人民广播电台、北京人民广播电台连续三年在黄金时段播诵，新浪网将《老北京那些事儿 2》列为 2011 年最佳销售书籍。他擅长以地道京韵铺陈老北京饮食玩物、百业行当、巷陌民生，并为柯岩、鲁煤、峭岩等数十位作家诗人作序评文，2015 年获萧军研究会等七家机构联合颁发的诗歌评论金奖。2026 年 11 月 23 日 23 时 23 分因病医治无效在北京逝世，享年 73 岁；11 月 28 日在北京东郊殡仪馆举行遗体告别仪式。",
+  "source": "中国西部文学·东方之子悼念专辑 / 搜狐网《京韵留痕，文星永忆》",
+  "textCN": "- **逝世**：2026-11-23\n- **享年**：73\n- **发布单位**：中国西部文学·东方之子悼念专辑 / 搜狐网《京韵留痕，文星永忆》\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n刘辉（1954 年 5 月 9 日—2026 年 11 月 23 日），笔名文军，生于北京，祖籍四川南充，中国作家协会会员、中国散文学会会员、中华诗词学会会员、北京作家协会会员、北京市民间艺术家协会会员、北京东城作家协会理事、北京残疾人写作学会名誉会长。曾任中国萧军研究会常务理事、《新国风》诗刊副主编、华语红色诗歌促进会副会长、《法制晚报》「京味儿」专栏作家。数十年深耕京味儿题材，代表作《老北京那些事儿》系列丛书由当代中国出版社出版，曾跻身西单图书大厦畅销书榜，中央人民广播电台、北京人民广播电台连续三年在黄金时段播诵，新浪网将《老北京那些事儿 2》列为 2011 年最佳销售书籍。他擅长以地道京韵铺陈老北京饮食玩物、百业行当、巷陌民生，并为柯岩、鲁煤、峭岩等数十位作家诗人作序评文，2015 年获萧军研究会等七家机构联合颁发的诗歌评论金奖。2026 年 11 月 23 日 23 时 23 分因病医治无效在北京逝世，享年 73 岁；11 月 28 日在北京东郊殡仪馆举行遗体告别仪式。",
+  "textEn": "Liu Hui, pen name Wen Jun, was born in Beijing in May 1954 with ancestral roots in Nanchong, Sichuan. A member of the China Writers Association, he served as deputy editor of New National Style poetry journal and wrote a Beijing-flavoured column for Legal Evening News. His bestselling series Those Things About Old Beijing chronicled the city's food, crafts, trades and alleyway life; it was broadcast in prime time on national and Beijing radio for three consecutive years. He also wrote prefaces and criticism for dozens of writers and poets and won a gold medal for poetry criticism in 2015. He died in Beijing at 23:23 on November 23, 2026, aged 73."
+ },
+ "20261122-sun-yongquan": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-22\n- **享年**：62\n- **发布单位**：北京朝阳医院神经外科讣告 / 医学界\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n孙永全生于 1964 年 2 月 8 日，1987 年起在北京朝阳医院工作，师从神经介入专家吴中学教授，从事神经介入 30 余年，是北京朝阳医院神经外科发展的主要推动者之一，曾任科室名誉主任、主任医师、硕士研究生导师。他完成神经介入诊疗 2000 余例次，诊治范围涵盖颅内动脉瘤、脑及脊髓血管畸形、颈动脉及椎基底动脉狭窄。他提出的「吊脚楼」技术用于复杂分支动脉瘤的栓塞并保留分支血流，参与发展微创颅内血肿穿刺引流技术，是颅内穿刺引流器专利发明人之一，相关技术曾获北京市科技进步二等奖。",
+  "source": "北京朝阳医院神经外科讣告 / 医学界",
+  "textCN": "- **逝世**：2026-11-22\n- **享年**：62\n- **发布单位**：北京朝阳医院神经外科讣告 / 医学界\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n孙永全生于 1964 年 2 月 8 日，1987 年起在北京朝阳医院工作，师从神经介入专家吴中学教授，从事神经介入 30 余年，是北京朝阳医院神经外科发展的主要推动者之一，曾任科室名誉主任、主任医师、硕士研究生导师。他完成神经介入诊疗 2000 余例次，诊治范围涵盖颅内动脉瘤、脑及脊髓血管畸形、颈动脉及椎基底动脉狭窄。他提出的「吊脚楼」技术用于复杂分支动脉瘤的栓塞并保留分支血流，参与发展微创颅内血肿穿刺引流技术，是颅内穿刺引流器专利发明人之一，相关技术曾获北京市科技进步二等奖。",
+  "textEn": "Sun Yongquan, born on February 8, 1964, joined Beijing Chaoyang Hospital in 1987 and trained under neurointervention pioneer Wu Zhongxue, spending more than 30 years in the field. He was a major driving force behind the development of neurosurgery at the hospital, serving as honorary director, chief physician and master's supervisor. He performed over 2,000 neurointerventional procedures for aneurysms, vascular malformations and arterial stenosis, and developed the 'stilt-house' technique for embolising complex branched aneurysms while preserving blood flow. He also helped develop minimally invasive drainage for intracranial haematomas and co-held a patent for the drainage device. He died at noon on November 22, 2026, aged 62."
+ },
+ "20261122-yang-ying": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-22\n- **享年**：93\n- **发布单位**：中国石油大学（北京）讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n杨英，男，汉族，1933 年 7 月生于广东梅县，1955 年 3 月加入中国共产党。1949 年 11 月参加工作，先后在中国人民解放军十三军三十七师、广东梅县黄留合作社、兰州石油学院工作；1956 年 10 月起先后在北京石油学院、华东石油学院、华东石油学院北京研究生部、石油大学（北京）工作，曾任石油大学（北京）校长办公室副主任，1994 年 3 月退休。他在本职岗位上勤勤恳恳、任劳任怨，为中国石油大学的建设和发展作出了贡献，辛勤工作四十五年。2026 年 11 月 22 日 3 时 44 分在北京逝世，享年 93 岁。",
+  "source": "中国石油大学（北京）讣告",
+  "textCN": "- **逝世**：2026-11-22\n- **享年**：93\n- **发布单位**：中国石油大学（北京）讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n杨英，男，汉族，1933 年 7 月生于广东梅县，1955 年 3 月加入中国共产党。1949 年 11 月参加工作，先后在中国人民解放军十三军三十七师、广东梅县黄留合作社、兰州石油学院工作；1956 年 10 月起先后在北京石油学院、华东石油学院、华东石油学院北京研究生部、石油大学（北京）工作，曾任石油大学（北京）校长办公室副主任，1994 年 3 月退休。他在本职岗位上勤勤恳恳、任劳任怨，为中国石油大学的建设和发展作出了贡献，辛勤工作四十五年。2026 年 11 月 22 日 3 时 44 分在北京逝世，享年 93 岁。",
+  "textEn": "Yang Ying was born in July 1933 in Meixian, Guangdong Province, and began work in November 1949. He served in the 37th Division of the 13th Army of the People's Liberation Army and at Lanzhou Petroleum Institute before joining Beijing Petroleum Institute in 1956. Over 45 years he worked across the China University of Petroleum system, including its East China campus and Beijing graduate school, and served as deputy director of the President's Office. He retired in March 1994 and died in Beijing at 03:44 on November 22, 2026, aged 93."
+ },
+ "20261121-liu-guoguang": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-21\n- **享年**：103\n- **发布单位**：中国社科院马克思主义研究院 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n刘国光 1923 年 11 月生于江苏南京，1941 年考入国立西南联合大学经济系，后转入天津南开大学，1948 年进入南京中央研究院社会研究所工作。1951 至 1955 年在苏联莫斯科经济学院学习，获副博士学位。回国后进入中国科学院经济研究所，历任研究室主任、《经济研究》主编、经济研究所所长、国家统计局副局长、中国社会科学院副院长。1979 年与赵人伟合作撰写《社会主义经济中计划与市场的关系》，突破把计划与市场简单对立的认识，引发广泛讨论。他提出并发展稳健的宏观调控论，学界以他为代表称「稳健派」。2005 年获首届中国经济学杰出贡献奖，2011 年获首届世界马克思经济学奖，2006 年当选中国社科院首批学部委员。",
+  "source": "中国社科院马克思主义研究院 / 澎湃新闻",
+  "textCN": "- **逝世**：2026-11-21\n- **享年**：103\n- **发布单位**：中国社科院马克思主义研究院 / 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n刘国光 1923 年 11 月生于江苏南京，1941 年考入国立西南联合大学经济系，后转入天津南开大学，1948 年进入南京中央研究院社会研究所工作。1951 至 1955 年在苏联莫斯科经济学院学习，获副博士学位。回国后进入中国科学院经济研究所，历任研究室主任、《经济研究》主编、经济研究所所长、国家统计局副局长、中国社会科学院副院长。1979 年与赵人伟合作撰写《社会主义经济中计划与市场的关系》，突破把计划与市场简单对立的认识，引发广泛讨论。他提出并发展稳健的宏观调控论，学界以他为代表称「稳健派」。2005 年获首届中国经济学杰出贡献奖，2011 年获首届世界马克思经济学奖，2006 年当选中国社科院首批学部委员。",
+  "textEn": "Liu Guoguang, born in Nanjing in November 1923, studied economics at Southwest Associated University and Nankai University before working at the Academia Sinica's Institute of Social Research. He studied at the Moscow Institute of Economics from 1951 to 1955 and earned a candidate degree. He later headed the Institute of Economics of the Chinese Academy of Sciences, edited Economic Research, served as deputy director of the National Bureau of Statistics and, from 1982 to 1993, as vice-president of the Chinese Academy of Social Sciences. His 1979 paper with Zhao Renwei on planning and markets broke with the simple opposition of the two and shaped a generation of reform economics. He won the first Outstanding Contribution Award in Chinese Economics in 2005 and was among the academy's first fellows. He died on the evening of November 21, 2026, aged 103."
+ },
+ "20261121-pi-zhimin": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-21\n- **享年**：88\n- **发布单位**：中南大学湘雅二医院讣告 / 凤凰网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n皮执民，1939 年 9 月生于湖南长沙，1960 年考入湖南医学院，1966 年本科毕业，1967 年 9 月参加工作。他主动投身基层医疗一线，先后在通道县、洪江县人民医院从事外科临床工作；1980 年 2 月调入湖南医学院第二附属医院（现中南大学湘雅二医院）普外科，深耕普通外科临床、教学、科研，逐步成长为科室骨干与学科中坚，曾任普外科主任、教授、主任医师。1985 年加入中国农工民主党，曾任农工民主党湖南省委常委等职。2026 年 11 月 21 日 2 时 24 分因病逝世，享年 88 岁。",
+  "source": "中南大学湘雅二医院讣告 / 凤凰网",
+  "textCN": "- **逝世**：2026-11-21\n- **享年**：88\n- **发布单位**：中南大学湘雅二医院讣告 / 凤凰网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n皮执民，1939 年 9 月生于湖南长沙，1960 年考入湖南医学院，1966 年本科毕业，1967 年 9 月参加工作。他主动投身基层医疗一线，先后在通道县、洪江县人民医院从事外科临床工作；1980 年 2 月调入湖南医学院第二附属医院（现中南大学湘雅二医院）普外科，深耕普通外科临床、教学、科研，逐步成长为科室骨干与学科中坚，曾任普外科主任、教授、主任医师。1985 年加入中国农工民主党，曾任农工民主党湖南省委常委等职。2026 年 11 月 21 日 2 时 24 分因病逝世，享年 88 岁。",
+  "textEn": "Pi Zhimin was born in Changsha, Hunan Province, in September 1939 and graduated from Hunan Medical College in 1966. He chose to work at the grassroots level in Tongdao and Hongjiang county hospitals before joining the Second Affiliated Hospital of Hunan Medical College, now the Second Xiangya Hospital of Central South University, in 1980. He became a backbone of general surgery, serving as department director, professor and chief physician, and practising medicine for nearly 60 years. He joined the Chinese Peasants' and Workers' Democratic Party in 1985 and served on its Hunan provincial committee. He died at 02:24 on November 21, 2026, aged 88."
+ },
+ "20261120-he-qin": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-20\n- **享年**：99\n- **发布单位**：中国人民大学讣告 / 北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n何沁，原名何明德，1927 年生于河南南阳。1955 年中国人民大学马列主义研究班毕业后留校任教，长期在中共党史教研室工作，曾任中共党史系主任、中国中共党史学会副会长、全国哲学社会科学规划组党史党建组副组长。他是中共党史学科的重要开拓者、中华人民共和国史学科的重要奠基人，20 世纪 80 年代末率先在全国高校开设《中华人民共和国史》课程，主编的《中华人民共和国史》发行逾百万册。2007 年出版《中国共产党武装斗争认识史》。先生晚年克服脑梗伤痛，用左手一根手指敲出 20 万字书稿。",
+  "source": "中国人民大学讣告 / 北京日报",
+  "textCN": "- **逝世**：2026-11-20\n- **享年**：99\n- **发布单位**：中国人民大学讣告 / 北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n何沁，原名何明德，1927 年生于河南南阳。1955 年中国人民大学马列主义研究班毕业后留校任教，长期在中共党史教研室工作，曾任中共党史系主任、中国中共党史学会副会长、全国哲学社会科学规划组党史党建组副组长。他是中共党史学科的重要开拓者、中华人民共和国史学科的重要奠基人，20 世纪 80 年代末率先在全国高校开设《中华人民共和国史》课程，主编的《中华人民共和国史》发行逾百万册。2007 年出版《中国共产党武装斗争认识史》。先生晚年克服脑梗伤痛，用左手一根手指敲出 20 万字书稿。",
+  "textEn": "He Qin, originally He Mingde, was born in Nanyang, Henan Province, in 1927. After graduating from Renmin University's Marxist-Leninist research programme in 1955 he stayed on to teach in its Party history department, serving as department head and as vice-chairman of the China Association for the Study of the Communist Party's History. He was among the first Chinese scholars to offer a university course on the history of the People's Republic, and his textbook on that subject sold more than a million copies. In his later years, despite a stroke, he typed a 200,000-word manuscript with one finger of his left hand. He died in Beijing at 11:55 on November 20, 2026, aged 99."
+ },
+ "20261119-zhou-minglu": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-19\n- **享年**：86\n- **发布单位**：沈阳日报讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n周明录 1940 年 6 月生于河北深泽，1961 年 2 月参加革命工作，1980 年 2 月加入中国共产党。历任沈阳市第二炼油厂人保干事、沈阳市物资局党委书记、沈阳市委常委、市纪委书记等职，1992 年 2 月任沈阳市人大常委会党组副书记、副主任，2003 年 5 月退休。2026 年 11 月 19 日 10 时 16 分在沈阳逝世，享年 86 岁。",
+  "source": "沈阳日报讣告",
+  "textCN": "- **逝世**：2026-11-19\n- **享年**：86\n- **发布单位**：沈阳日报讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n周明录 1940 年 6 月生于河北深泽，1961 年 2 月参加革命工作，1980 年 2 月加入中国共产党。历任沈阳市第二炼油厂人保干事、沈阳市物资局党委书记、沈阳市委常委、市纪委书记等职，1992 年 2 月任沈阳市人大常委会党组副书记、副主任，2003 年 5 月退休。2026 年 11 月 19 日 10 时 16 分在沈阳逝世，享年 86 岁。",
+  "textEn": "Zhou Minglu was born in Shenze, Hebei Province, in June 1940 and began work in February 1961, joining the Communist Party in February 1980. He served successively as a security officer at Shenyang's No. 2 Refinery, Party secretary of the Shenyang Materials Bureau, a member of the Shenyang municipal Party committee and secretary of its discipline inspection commission. In February 1992 he became deputy Party secretary and vice-chairman of the Shenyang Municipal People's Congress Standing Committee, retiring in May 2003. He died in Shenyang at 10:16 on November 19, 2026, aged 86."
+ },
+ "20261119-zhang-yu-singer": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-19\n- **享年**：48\n- **发布单位**：音乐界悼念 / 媒体报道\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张宇（1968 年生），辽宁鞍山人，液氧（原液氧罐头）乐队主唱，中国新金属代表音乐人之一。他把大鼓、Funk、Hip-Hop 融入金属乐，代表作有《观念》《痛苦杀死我》《灰、蓝色》等。2026 年 11 月 19 日在鞍山因病逝世，终年 48 岁，告别仪式 11 月 21 日举行。二手玫瑰主唱梁龙等音乐人发文悼念。",
+  "source": "音乐界悼念 / 媒体报道",
+  "textCN": "- **逝世**：2026-11-19\n- **享年**：48\n- **发布单位**：音乐界悼念 / 媒体报道\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张宇（1968 年生），辽宁鞍山人，液氧（原液氧罐头）乐队主唱，中国新金属代表音乐人之一。他把大鼓、Funk、Hip-Hop 融入金属乐，代表作有《观念》《痛苦杀死我》《灰、蓝色》等。2026 年 11 月 19 日在鞍山因病逝世，终年 48 岁，告别仪式 11 月 21 日举行。二手玫瑰主唱梁龙等音乐人发文悼念。",
+  "textEn": "Zhang Yu, born in 1968 in Anshan, Liaoning Province, was the lead singer of the band Liquid Oxygen, formerly Liquid Oxygen Can, and one of the representative figures of China's nu-metal scene. He blended big drums, funk and hip-hop into metal, with works including Concept, Pain Kills Me and Grey and Blue. He died of illness in Anshan on November 19, 2026, aged 48; a farewell ceremony was held on November 21. Musicians including Liang Long, lead singer of Second Hand Rose, posted messages of mourning."
+ },
+ "20261119-lin-bingcheng": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-19\n- **享年**：81\n- **发布单位**：中国科学院大连化学物理研究所讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n林炳承，1944 年 11 月生于上海，籍贯浙江宁波，我国著名分析化学家、国际微流控芯片领域知名学者。1978 年考入中国科学院大连化学物理研究所攻读研究生，师从张乐沣教授、卢佩章院士，获硕士、博士学位后留所工作；曾入选德国洪堡基金学者，赴德国、比利时从事色谱研究。1989 年归国后率先带领团队开展毛细管电泳研究，推动我国在该领域跻身国际前列。1999 年组建微流控芯片研究团队，历经二十余年搭建起以微流控芯片为技术平台、以细胞为核心对象，覆盖单细胞分析到全器官仿生的研究体系。他出版《微流控芯片实验室》等四部中文专著，发表论文 400 余篇，授权专利 105 项，获国家科技进步奖二等奖等，培养研究生及博士后 70 余名。2026 年 11 月 19 日 21 时许在上海逝世，享年 81 岁。",
+  "source": "中国科学院大连化学物理研究所讣告",
+  "textCN": "- **逝世**：2026-11-19\n- **享年**：81\n- **发布单位**：中国科学院大连化学物理研究所讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n林炳承，1944 年 11 月生于上海，籍贯浙江宁波，我国著名分析化学家、国际微流控芯片领域知名学者。1978 年考入中国科学院大连化学物理研究所攻读研究生，师从张乐沣教授、卢佩章院士，获硕士、博士学位后留所工作；曾入选德国洪堡基金学者，赴德国、比利时从事色谱研究。1989 年归国后率先带领团队开展毛细管电泳研究，推动我国在该领域跻身国际前列。1999 年组建微流控芯片研究团队，历经二十余年搭建起以微流控芯片为技术平台、以细胞为核心对象，覆盖单细胞分析到全器官仿生的研究体系。他出版《微流控芯片实验室》等四部中文专著，发表论文 400 余篇，授权专利 105 项，获国家科技进步奖二等奖等，培养研究生及博士后 70 余名。2026 年 11 月 19 日 21 时许在上海逝世，享年 81 岁。",
+  "textEn": "Lin Bingcheng was born in Shanghai in November 1944, with family roots in Ningbo, Zhejiang Province. He entered the Dalian Institute of Chemical Physics of the Chinese Academy of Sciences as a graduate student in 1978 and later became a Humboldt fellow, researching chromatography in Germany and Belgium. After returning in 1989 he pioneered capillary electrophoresis research in China, and in 1999 formed a microfluidics team that built a research system spanning single-cell analysis and whole-organ biomimetics. He published four monographs, including Microfluidic Chip Laboratory, more than 400 papers and held 105 patents, training over 70 graduate students and postdoctoral researchers. He died in Shanghai around 21:00 on November 19, 2026, aged 81."
+ },
+ "20261118-ye-lianping": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-18\n- **享年**：98\n- **发布单位**：安徽当地媒体 / 蚌埠医科大学\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n叶连平 1928 年生，安徽和县乌江镇卜陈学校退休教师，1991 年退休。2000 年腾出自家房屋办「卜陈未成年人之家」，免费为留守儿童补习英语，累计辅导 2000 多名学生。2012 年设立「叶连平奖学基金」，累计发放超 70 万元，奖励学生 605 名、教师 33 名。他生活极为简朴，茶缸用三十余年，废旧羽毛球拍改作教鞭。遗愿两条：财产全捐基金，遗体捐蚌埠医科大学。2026 年 11 月 18 日 14 时 01 分逝世，当晚遗体送达蚌埠医科大学，成为第 207 位「无语良师」。",
+  "source": "安徽当地媒体 / 蚌埠医科大学",
+  "textCN": "- **逝世**：2026-11-18\n- **享年**：98\n- **发布单位**：安徽当地媒体 / 蚌埠医科大学\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n叶连平 1928 年生，安徽和县乌江镇卜陈学校退休教师，1991 年退休。2000 年腾出自家房屋办「卜陈未成年人之家」，免费为留守儿童补习英语，累计辅导 2000 多名学生。2012 年设立「叶连平奖学基金」，累计发放超 70 万元，奖励学生 605 名、教师 33 名。他生活极为简朴，茶缸用三十余年，废旧羽毛球拍改作教鞭。遗愿两条：财产全捐基金，遗体捐蚌埠医科大学。2026 年 11 月 18 日 14 时 01 分逝世，当晚遗体送达蚌埠医科大学，成为第 207 位「无语良师」。",
+  "textEn": "Ye Lianping, born in 1928, was a retired teacher at Buchen School in He County, Anhui Province. After retiring in 1991, he turned his own home into the 'Buchen Home for Minors' in 2000, tutoring left-behind children in English free of charge for 26 years and helping more than 2,000 students. In 2012 he established the Ye Lianping Scholarship Fund, which has awarded more than 700,000 yuan to 605 students and 33 teachers. He lived frugally and left two wishes: all his property would go to the fund, and his body would be donated to Bengbu Medical University, where he became the 207th 'silent teacher.' He died at 14:01 on November 18, 2026, aged 98."
+ },
+ "20261118-zhou-shining": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-18\n- **享年**：92\n- **发布单位**：中国矿业大学讣告 / 科学网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n周世宁，男，汉族，江苏扬州人，1934 年 1 月生，1953 年参加工作，1999 年当选中国工程院院士。他是中国煤矿瓦斯学科的开拓者和主要奠基人之一，创建煤层瓦斯流动理论体系，建立以 Darcy 定律为基础的煤层瓦斯流动微分方程，创造性提出「煤和瓦斯突出的流变假说」，发明煤层瓦斯压力和透气系数测定计算方法，建立涵盖瓦斯地质、流动理论、预测抽放与突出的学术体系。曾获国家技术发明奖、国家自然科学奖、全国五一劳动奖章等。2026 年 11 月 18 日在河北廊坊三河市逝世，享年 92 岁。",
+  "source": "中国矿业大学讣告 / 科学网",
+  "textCN": "- **逝世**：2026-11-18\n- **享年**：92\n- **发布单位**：中国矿业大学讣告 / 科学网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n周世宁，男，汉族，江苏扬州人，1934 年 1 月生，1953 年参加工作，1999 年当选中国工程院院士。他是中国煤矿瓦斯学科的开拓者和主要奠基人之一，创建煤层瓦斯流动理论体系，建立以 Darcy 定律为基础的煤层瓦斯流动微分方程，创造性提出「煤和瓦斯突出的流变假说」，发明煤层瓦斯压力和透气系数测定计算方法，建立涵盖瓦斯地质、流动理论、预测抽放与突出的学术体系。曾获国家技术发明奖、国家自然科学奖、全国五一劳动奖章等。2026 年 11 月 18 日在河北廊坊三河市逝世，享年 92 岁。",
+  "textEn": "Zhou Shining, born in Yangzhou, Jiangsu Province, in January 1934, was one of the pioneers and principal founders of China's study of coal-mine gas. He established the theoretical system of gas flow in coal seams, based on Darcy's law, and proposed the rheological hypothesis of coal and gas outbursts, creating an academic system covering gas geology, flow theory, prediction, drainage and outbursts. He was elected an academician of the Chinese Academy of Engineering in 1999 and received the State Technological Invention Award, the State Natural Science Award and the National May 1 Labour Medal. He died in Sanhe, Langfang, Hebei Province, on November 18, 2026, aged 92."
+ },
+ "20261114-gu-meiyi": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-14\n- **享年**：92\n- **发布单位**：中华护理学会讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n顾美仪，1933 年 12 月生于上海，1953 年毕业于上海同济护士学校，1966 年毕业于北京第二医学院业余医学院，就职于北京友谊医院，历任护士长、科护士长、首任护理部主任、护士学校校长。1983 至 1987 年任北京护理学会会长，1991 至 1995 年任中华护理学会第二十一届理事会理事长，1996 至 2004 年任《中华护理杂志》主编。她参与抗美援朝伤病员救治，1974 年主动参加第四批延安医疗队；改革开放后开拓护理对外交流，1980 年赴美考察后系统引介先进护理理念，推动中日护理长期互访研修。1993 年主持设立我国护理领域首个科技奖项「护理科技进步奖」。1960 年获全国劳动模范。2026 年 11 月 14 日在北京逝世，享年 92 岁。",
+  "source": "中华护理学会讣告",
+  "textCN": "- **逝世**：2026-11-14\n- **享年**：92\n- **发布单位**：中华护理学会讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n顾美仪，1933 年 12 月生于上海，1953 年毕业于上海同济护士学校，1966 年毕业于北京第二医学院业余医学院，就职于北京友谊医院，历任护士长、科护士长、首任护理部主任、护士学校校长。1983 至 1987 年任北京护理学会会长，1991 至 1995 年任中华护理学会第二十一届理事会理事长，1996 至 2004 年任《中华护理杂志》主编。她参与抗美援朝伤病员救治，1974 年主动参加第四批延安医疗队；改革开放后开拓护理对外交流，1980 年赴美考察后系统引介先进护理理念，推动中日护理长期互访研修。1993 年主持设立我国护理领域首个科技奖项「护理科技进步奖」。1960 年获全国劳动模范。2026 年 11 月 14 日在北京逝世，享年 92 岁。",
+  "textEn": "Gu Meiyi was born in Shanghai in December 1933 and graduated from Shanghai Tongji Nursing School in 1953. She became the first director of nursing and head of the nurses' school at Beijing Friendship Hospital, and served as president of the Beijing Nursing Association and of the 21st council of the Chinese Nursing Association from 1991 to 1995. She treated wounded soldiers during the Korean War, joined a medical team to Yan'an in 1974, and after 1978 pioneered international nursing exchanges, introducing advanced concepts after a 1980 study visit to the United States. In 1993 she initiated China's first science and technology award in nursing. She was named a national model worker in 1960 and died in Beijing on November 14, 2026, aged 92."
+ },
+ "20261113-siqin-gaowa-writer": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-13\n- **享年**：93\n- **发布单位**：内蒙古作家协会讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n斯琴高娃（1933 年 9 月生），蒙古族作家、翻译家，哲里木盟科左中旗人，内蒙古作家协会原秘书长。14 岁参军当骑兵文艺战士，曾于鲁艺学习，后就读内蒙古大学中文系汉语专业。1956 年开始发表作品，1985 年加入中国作家协会。与丈夫敖德斯尔合著《骑兵之歌》《血和泪的爱》，独译《新春曲》《老车夫》《风，在草原上吹过》《欢乐的除夕》等，将蒙古文作品译为国家通用语言文字。2019 年获中国作协「从事文学创作七十年」证书。2026 年 11 月 13 日逝世，享年 93 岁。",
+  "source": "内蒙古作家协会讣告",
+  "textCN": "- **逝世**：2026-11-13\n- **享年**：93\n- **发布单位**：内蒙古作家协会讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n斯琴高娃（1933 年 9 月生），蒙古族作家、翻译家，哲里木盟科左中旗人，内蒙古作家协会原秘书长。14 岁参军当骑兵文艺战士，曾于鲁艺学习，后就读内蒙古大学中文系汉语专业。1956 年开始发表作品，1985 年加入中国作家协会。与丈夫敖德斯尔合著《骑兵之歌》《血和泪的爱》，独译《新春曲》《老车夫》《风，在草原上吹过》《欢乐的除夕》等，将蒙古文作品译为国家通用语言文字。2019 年获中国作协「从事文学创作七十年」证书。2026 年 11 月 13 日逝世，享年 93 岁。",
+  "textEn": "Siqin Gaowa, born in September 1933 in Horqin Left Middle Banner, Inner Mongolia, was a Mongolian writer and translator and a former secretary-general of the Inner Mongolia Writers Association. She joined the army at fourteen as a cavalry cultural worker, studied at the Lu Yi Academy of Arts and later in the Chinese department of Inner Mongolia University. She began publishing in 1956 and joined the China Writers Association in 1985. She co-authored works such as Song of the Cavalry and Blood and Tears of Love with her husband Aodeser, and translated Mongolian works into the national common language. In 2019 she received a certificate marking seventy years of literary creation. She died on November 13, 2026, aged 93. She is not the film actress of the same name."
+ },
+ "20261113-chen-qingzhou": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-13\n- **享年**：56\n- **发布单位**：福建长安网 / 公安部唁电\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n陈清洲，厦门市公安局集美分局灌口派出所二级高级警长，全国优秀共产党员、「时代楷模」、「最美奋斗者」、全国公安系统一级英雄模范、全国特级优秀人民警察，荣立个人一等功 1 次、二等功 2 次、三等功 2 次。1995 年考入公安队伍，2006 年到集美交警大队灌口中队工作时，辖区国道夜间事故频发。他用一个月手绘上百张草图，提出以「亮灯工程」为主线的交通安全管理方案，持续推动三年，使 18 条斑马线、15 组红绿灯等设施陆续投用，工程实施首年辖区重大交通事故下降 30%，此后五年在外来人口与车流大增的情况下事故率反降九成。他从警 30 余年扎根基层，还开微博帮群众寻找走失亲人，300 多人由此与家人团聚；2016 年查出肝癌晚期，治疗后重返岗位。2026 年 11 月 13 日因病逝世，终年 56 岁，公安部、福建省公安厅发来唁电。",
+  "source": "福建长安网 / 公安部唁电",
+  "textCN": "- **逝世**：2026-11-13\n- **享年**：56\n- **发布单位**：福建长安网 / 公安部唁电\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n陈清洲，厦门市公安局集美分局灌口派出所二级高级警长，全国优秀共产党员、「时代楷模」、「最美奋斗者」、全国公安系统一级英雄模范、全国特级优秀人民警察，荣立个人一等功 1 次、二等功 2 次、三等功 2 次。1995 年考入公安队伍，2006 年到集美交警大队灌口中队工作时，辖区国道夜间事故频发。他用一个月手绘上百张草图，提出以「亮灯工程」为主线的交通安全管理方案，持续推动三年，使 18 条斑马线、15 组红绿灯等设施陆续投用，工程实施首年辖区重大交通事故下降 30%，此后五年在外来人口与车流大增的情况下事故率反降九成。他从警 30 余年扎根基层，还开微博帮群众寻找走失亲人，300 多人由此与家人团聚；2016 年查出肝癌晚期，治疗后重返岗位。2026 年 11 月 13 日因病逝世，终年 56 岁，公安部、福建省公安厅发来唁电。",
+  "textEn": "Chen Qingzhou was a senior police officer at the Guankou police station of the Jimei branch of the Xiamen Public Security Bureau and a national model worker, 'Role Model of the Times' and first-class hero of China's police system. He joined the force in 1995 and, after being posted to Guankou in 2006, hand-drew more than a hundred sketches to propose a 'lighting project' that installed eighteen zebra crossings and fifteen sets of traffic lights; major accidents fell by 30 percent in its first year. He used microblogging to help more than 300 missing people reunite with their families. Diagnosed with advanced liver cancer in 2016, he returned to work after treatment. He died on November 13, 2026, aged 56, and the Ministry of Public Security sent a message of condolence."
+ },
+ "20261111-li-shuangyuan": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-11\n- **享年**：99\n- **发布单位**：维基百科 2026 年 11 月逝世人物列表\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n李双元是中国国际私法学的代表性学者，长期从事国际私法、比较民商法的教学与研究，其教材与理论体系影响了几代中国法科学生，也参与了中国涉外民事关系法律适用立法的学术准备。他享年 99 岁，几乎跨越了中国法学重建的整个周期。",
+  "source": "维基百科 2026 年 11 月逝世人物列表",
+  "textCN": "- **逝世**：2026-11-11\n- **享年**：99\n- **发布单位**：维基百科 2026 年 11 月逝世人物列表\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n李双元是中国国际私法学的代表性学者，长期从事国际私法、比较民商法的教学与研究，其教材与理论体系影响了几代中国法科学生，也参与了中国涉外民事关系法律适用立法的学术准备。他享年 99 岁，几乎跨越了中国法学重建的整个周期。",
+  "textEn": "Li Shuangyuan was a representative scholar of private international law in China, long engaged in teaching and research in private international law and comparative civil and commercial law. His textbooks and theoretical framework influenced generations of Chinese law students and contributed to the academic preparation for China's legislation on the application of law to foreign-related civil relations. He died in 2026 at the age of 99, having lived through almost the entire rebuilding of legal scholarship in China."
+ },
+ "20261111-ni-runfeng": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-11-11\n- **享年**：82\n- **发布单位**：长虹控股集团官网 / 四川日报 / 新华社 / 上海证券报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n倪润峰 1944 年 2 月生于山东荣成，1984 年起历任国营长虹机器厂副厂长、厂长，后任长虹公司总经理、董事长、党委书记。他把军工技术、工艺与质量控制手段移植到民品研发上，完成了从单一军品生产到军民品结合的战略转移，让长虹成为「中国彩电大王」。1990 年代他主导了中国家电业第一次价格战，1994 年长虹在上交所上市，成为沪市第一蓝筹股。到他离任时，长虹净资产从 1.2 亿元增至 117.32 亿元，增长 97 倍。",
+  "source": "长虹控股集团官网 / 四川日报 / 新华社 / 上海证券报",
+  "textCN": "- **逝世**：2026-11-11\n- **享年**：82\n- **发布单位**：长虹控股集团官网 / 四川日报 / 新华社 / 上海证券报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n倪润峰 1944 年 2 月生于山东荣成，1984 年起历任国营长虹机器厂副厂长、厂长，后任长虹公司总经理、董事长、党委书记。他把军工技术、工艺与质量控制手段移植到民品研发上，完成了从单一军品生产到军民品结合的战略转移，让长虹成为「中国彩电大王」。1990 年代他主导了中国家电业第一次价格战，1994 年长虹在上交所上市，成为沪市第一蓝筹股。到他离任时，长虹净资产从 1.2 亿元增至 117.32 亿元，增长 97 倍。",
+  "textEn": "Ni Runfeng was born in Rongcheng, Shandong Province, in February 1944. He became deputy director and then director of the state-owned Changhong Machinery Factory in 1984, and later general manager, chairman and Party secretary of Changhong. He transferred military technology and quality control to civilian production, making Changhong synonymous with colour televisions in China and leading the domestic appliance industry's first price war in the 1990s. Changhong was listed in Shanghai in 1994 as the city's first blue-chip stock. By the time he left, its net assets had grown from 120 million to 11.732 billion yuan. He was named a 'Pioneer of Reform' in 2018 and died at Mianyang Central Hospital at 15:55 on November 11, 2026, aged 82."
+ },
+ "2026-10-31-张中载": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-31\n- **享年**：93\n- **发布单位**：北京外国语大学英语学院讣告 · 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张中载 1933 年 1 月生于浙江奉化。1950 年考入北京外国语学院英语系，1957 年留校任教，此后一生都在那里。\n\n早年他投身国家外事翻译，多次在重大国际会议和对外交往中任翻译，曾在国家领导人身边工作；1970 年参与组织新中国第一部汉英大辞典的编撰，1980 年任联合国开发署与教科文组织代表团团长赴日考察，还担任过联合国首次援华项目主任。\n\n他的《托马斯·哈代——思想与创作》是新中国第一部系统评介哈代的学术著作，《当代英国文学》是我国首部系统评介当代英国文学的专著。2026 年 10 月 31 日凌晨在北京去世，享年 93 岁。",
+  "source": "北京外国语大学英语学院讣告 · 澎湃新闻",
+  "textCN": "- **逝世**：2026-10-31\n- **享年**：93\n- **发布单位**：北京外国语大学英语学院讣告 · 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张中载 1933 年 1 月生于浙江奉化。1950 年考入北京外国语学院英语系，1957 年留校任教，此后一生都在那里。\n\n早年他投身国家外事翻译，多次在重大国际会议和对外交往中任翻译，曾在国家领导人身边工作；1970 年参与组织新中国第一部汉英大辞典的编撰，1980 年任联合国开发署与教科文组织代表团团长赴日考察，还担任过联合国首次援华项目主任。\n\n他的《托马斯·哈代——思想与创作》是新中国第一部系统评介哈代的学术著作，《当代英国文学》是我国首部系统评介当代英国文学的专著。2026 年 10 月 31 日凌晨在北京去世，享年 93 岁。",
+  "textEn": "Zhang Zhongzai was born in Fenghua, Zhejiang Province, in January 1933. He entered the English department of the Beijing Foreign Languages Institute in 1950 and stayed on to teach after graduating in 1957, spending his entire career there. He worked as an interpreter at major international conferences and served as head of a UN delegation and director of the first UN aid project to China. He organised the compilation of New China's first Chinese-English dictionary in 1970. His Thomas Hardy: Thought and Creation was the first systematic study of Hardy in New China, and Selected Readings in Western Classical Literary Theory became a standard graduate text. He died in Beijing in the early hours of October 31, 2026, aged 93."
+ },
+ "2026-10-13-王镕": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-13\n- **享年**：103\n- **发布单位**：安徽大学法学院讣告 · 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n王镕 1923 年 1 月生于江苏常州金坛，1949 年毕业于北平朝阳大学法律系，那所学校与东吴大学并称「南东吴、北朝阳」。此后他进中国人民大学法律系任教十年。\n\n1960 年至 1979 年，他在内蒙古包头钢铁学院任教，法学教育最萧索的岁月就在那里度过。1979 年他调入安徽大学法学院，那年安大率先恢复重建法律系，他是重建队伍里少数受过完整法科训练的人。\n\n他与陈盛清、周枏、朱学山、陈安明并称安大「法学五老」，参编全国高校教材《经济法学》，主编《新编经济法概论》，多年为地方立法建言。2026 年 10 月 13 日在合肥去世，享年 103 岁。",
+  "source": "安徽大学法学院讣告 · 澎湃新闻",
+  "textCN": "- **逝世**：2026-10-13\n- **享年**：103\n- **发布单位**：安徽大学法学院讣告 · 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n王镕 1923 年 1 月生于江苏常州金坛，1949 年毕业于北平朝阳大学法律系，那所学校与东吴大学并称「南东吴、北朝阳」。此后他进中国人民大学法律系任教十年。\n\n1960 年至 1979 年，他在内蒙古包头钢铁学院任教，法学教育最萧索的岁月就在那里度过。1979 年他调入安徽大学法学院，那年安大率先恢复重建法律系，他是重建队伍里少数受过完整法科训练的人。\n\n他与陈盛清、周枏、朱学山、陈安明并称安大「法学五老」，参编全国高校教材《经济法学》，主编《新编经济法概论》，多年为地方立法建言。2026 年 10 月 13 日在合肥去世，享年 103 岁。",
+  "textEn": "Wang Rong was born in Jintan, Changzhou, Jiangsu Province, in January 1923 and graduated in law from Beiping Chaoyang University in 1949. He taught at the law department of Renmin University for a decade and then, from 1960 to 1979, at the Baotou Steel Institute in Inner Mongolia. In 1979 he joined Anhui University at the moment its law department was being rebuilt, becoming one of the few fully trained lawyers on the team. He was known as one of the university's 'five elders of law' and helped write the national textbook on economic law while advising local legislators. He died in Hefei on October 13, 2026, aged 103."
+ },
+ "2026-10-11-董祖诒": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-11\n- **享年**：92\n- **发布单位**：中央美术学院讣告 · 扬子晚报、极目新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n董祖诒 1934 年生于北京。1951 年入伍参加抗美援朝文艺宣传队，同年进鲁迅艺术学院音乐系，次年转入鲁迅美术学院雕塑系。1957 年赴苏联列宾美术学院攻读雕塑，1963 年获「艺术家」称号后回国，任教于中央美术学院。\n\n他是苏派雕塑教学在中国落地的关键人物之一，任雕塑系第三工作室主任，学生中隋建国、孙伟、王中后来都成了中国雕塑界的中坚。作品有《放哨》《刘胡兰》《高君宇与石评梅》《唐山地震纪念碑》等。\n\n1981 年金鸡奖创办，恰逢农历鸡年，奖杯取「金鸡啼晓」之意，由他设计，此后沿用三十余年。2026 年 10 月 11 日在北京病逝，享年 92 岁。",
+  "source": "中央美术学院讣告 · 扬子晚报、极目新闻",
+  "textCN": "- **逝世**：2026-10-11\n- **享年**：92\n- **发布单位**：中央美术学院讣告 · 扬子晚报、极目新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n董祖诒 1934 年生于北京。1951 年入伍参加抗美援朝文艺宣传队，同年进鲁迅艺术学院音乐系，次年转入鲁迅美术学院雕塑系。1957 年赴苏联列宾美术学院攻读雕塑，1963 年获「艺术家」称号后回国，任教于中央美术学院。\n\n他是苏派雕塑教学在中国落地的关键人物之一，任雕塑系第三工作室主任，学生中隋建国、孙伟、王中后来都成了中国雕塑界的中坚。作品有《放哨》《刘胡兰》《高君宇与石评梅》《唐山地震纪念碑》等。\n\n1981 年金鸡奖创办，恰逢农历鸡年，奖杯取「金鸡啼晓」之意，由他设计，此后沿用三十余年。2026 年 10 月 11 日在北京病逝，享年 92 岁。",
+  "textEn": "Dong Zuyi was born in Beijing in 1934. He joined the army in 1951 and studied at the Lu Xun Academy of Arts before transferring to sculpture, then trained at the Repin Institute in Leningrad from 1957, earning the title of artist in 1963. He became a key figure in bringing the Soviet school of sculpture teaching to China and headed the third studio of the Central Academy of Fine Arts; his students included Sui Jianguo, Sun Wei and Wang Zhong. He designed the first Golden Rooster trophy in 1981, the year the awards were founded, and the design remained in use until 2018. He died in Beijing on October 11, 2026, aged 92."
+ },
+ "2026-10-11-车洪才": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-11\n- **享年**：90\n- **发布单位**：中国传媒大学讣告 · 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n车洪才 1936 年生于黑龙江海伦。1957 年入北京外国语学院学英语，大三时被外交部选派到阿富汗喀布尔大学学普什图语，成为新中国第一代普什图语留学生。回国后他参与筹建中央人民广播电台普什图语组，后到北京广播学院任教。\n\n1978 年，商务印书馆把《普什图语汉语词典》交给他。他用三年手工做出十万张卡片，随后因工作调动屡屡中断，助手宋强民 2000 年去世，2008 年退休后他才全力重启，2012 年交出初稿。\n\n2015 年词典出版，二百三十余万字、五万余词条，是中国第一部大型普什图语汉语词典。2026 年 10 月 11 日在北京去世，享年 90 岁。",
+  "source": "中国传媒大学讣告 · 澎湃新闻",
+  "textCN": "- **逝世**：2026-10-11\n- **享年**：90\n- **发布单位**：中国传媒大学讣告 · 澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n车洪才 1936 年生于黑龙江海伦。1957 年入北京外国语学院学英语，大三时被外交部选派到阿富汗喀布尔大学学普什图语，成为新中国第一代普什图语留学生。回国后他参与筹建中央人民广播电台普什图语组，后到北京广播学院任教。\n\n1978 年，商务印书馆把《普什图语汉语词典》交给他。他用三年手工做出十万张卡片，随后因工作调动屡屡中断，助手宋强民 2000 年去世，2008 年退休后他才全力重启，2012 年交出初稿。\n\n2015 年词典出版，二百三十余万字、五万余词条，是中国第一部大型普什图语汉语词典。2026 年 10 月 11 日在北京去世，享年 90 岁。",
+  "textEn": "Che Hongcai was born in Heilongjiang in 1936. He studied English at Beijing Foreign Languages Institute and was selected in his third year to learn Pashto at Kabul University, becoming one of New China's first Pashto students. He helped set up the Pashto section of China National Radio and later taught at Beijing Broadcasting Institute. In 1978 the Commercial Press entrusted him with a Pashto-Chinese dictionary; he made 100,000 cards by hand, survived years of interruption after a job transfer and the death of his assistant, and completed the draft in 2012. Published in 2015, it was China's first large Pashto-Chinese dictionary, with over 50,000 entries. He received an Afghan presidential medal that year and died in Beijing on October 11, 2026, aged 90."
+ },
+ "2026-10-07-彭玉": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-07\n- **享年**：93\n- **发布单位**：中国视协演员工作委员会 · 新京报、极目新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n彭玉 1934 年生于哈尔滨的铁路工人家庭，瞒着父亲考进业余话剧团，17 岁因《钢铁是怎样炼成的》里的红军妹妹被哈尔滨话剧院看中。1964 年出演《千万不要忘记》，29 岁就贴上皱纹演老太太，也因此被下放农场十年。\n\n1988 年丈夫赵文欣脑溢血瘫痪，她推掉全部戏约提前退休，照料八年。1995 年丈夫去世后，64 岁的她进京成了老年北漂，第一个角色是看电话亭的大妈，台词只有两个字：给钱。\n\n2001 年，她凭《月圆今宵》获金爵奖影后与金鸡奖最佳女配角；同年在《东北一家人》里演牛大妈陈久香，成了几代观众最亲的奶奶。2026 年 10 月 7 日在珠海离世。",
+  "source": "中国视协演员工作委员会 · 新京报、极目新闻",
+  "textCN": "- **逝世**：2026-10-07\n- **享年**：93\n- **发布单位**：中国视协演员工作委员会 · 新京报、极目新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n彭玉 1934 年生于哈尔滨的铁路工人家庭，瞒着父亲考进业余话剧团，17 岁因《钢铁是怎样炼成的》里的红军妹妹被哈尔滨话剧院看中。1964 年出演《千万不要忘记》，29 岁就贴上皱纹演老太太，也因此被下放农场十年。\n\n1988 年丈夫赵文欣脑溢血瘫痪，她推掉全部戏约提前退休，照料八年。1995 年丈夫去世后，64 岁的她进京成了老年北漂，第一个角色是看电话亭的大妈，台词只有两个字：给钱。\n\n2001 年，她凭《月圆今宵》获金爵奖影后与金鸡奖最佳女配角；同年在《东北一家人》里演牛大妈陈久香，成了几代观众最亲的奶奶。2026 年 10 月 7 日在珠海离世。",
+  "textEn": "Peng Yu was born in Harbin in 1934 into a railway worker's family. She joined an amateur theatre troupe secretly and was spotted by the Harbin Drama Theatre at seventeen. In 1964 she played an old woman at twenty-nine and was sent to a farm for a decade. When her husband became paralysed in 1988 she gave up all roles to care for him for eight years. After his death in 1995, at sixty-four she moved to Beijing, taking a first role as a phone-booth attendant whose only line was 'gimme the money.' She won the Golden Goblet best actress award and a Golden Rooster supporting actress award for A Perfect Full Moon in 2001, and became the nation's grandmother as Aunt Niu in A Family in Northeast China. She died in Zhuhai on October 7, 2026, aged 93."
+ },
+ "2026-10-05-郑学勤": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-05\n- **享年**：97\n- **发布单位**：海南大学讣告 · 海南日报、北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n郑学勤 1929 年 7 月生于安徽歙县。1948 年入北京大学植物学系。1952 年毕业，23 岁的他填了第一志愿：奔赴海南岛。儋县没有宿舍也没有实验室，众人割茅草搭屋，在胶林里架铁锅烧水消毒试管，徒手爬上十几米高的橡胶树授粉。\n\n1981 年他随探险队深入亚马孙雨林，带回 5000 株野生胶树苗，杂交后海南橡胶树产量提升五倍。他参与主持的橡胶优良无性系选育与推广获国家科技进步一等奖。\n\n年近古稀他又转向无核荔枝，把嫁接成活率从不足 1% 提到 85%，2006 年获何梁何利基金区域创新奖。2026 年 10 月 5 日凌晨在海口去世，享年 97 岁。",
+  "source": "海南大学讣告 · 海南日报、北京日报",
+  "textCN": "- **逝世**：2026-10-05\n- **享年**：97\n- **发布单位**：海南大学讣告 · 海南日报、北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n郑学勤 1929 年 7 月生于安徽歙县。1948 年入北京大学植物学系。1952 年毕业，23 岁的他填了第一志愿：奔赴海南岛。儋县没有宿舍也没有实验室，众人割茅草搭屋，在胶林里架铁锅烧水消毒试管，徒手爬上十几米高的橡胶树授粉。\n\n1981 年他随探险队深入亚马孙雨林，带回 5000 株野生胶树苗，杂交后海南橡胶树产量提升五倍。他参与主持的橡胶优良无性系选育与推广获国家科技进步一等奖。\n\n年近古稀他又转向无核荔枝，把嫁接成活率从不足 1% 提到 85%，2006 年获何梁何利基金区域创新奖。2026 年 10 月 5 日凌晨在海口去世，享年 97 岁。",
+  "textEn": "Zheng Xueqin was born in She County, Anhui Province, in July 1929 and entered Peking University's botany department in 1948. After graduating in 1952, at twenty-three, he volunteered for Hainan Island, where he and colleagues built shelters from thatch and sterilised test tubes over open fires. In 1981 he joined an expedition into the Amazon rainforest and brought back 5,000 wild rubber seedlings; cross-breeding raised Hainan's rubber yields fivefold. His work on selecting and promoting superior rubber clones won first prize for scientific progress. Later he turned to seedless lychees, raising graft survival from under one percent to 85 percent. He died in Haikou in the early hours of October 5, 2026, aged 97."
+ },
+ "2026-10-03-胡宁娜": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-10-03\n- **享年**：68\n- **发布单位**：江苏省国画院讣告 · 扬子晚报、腾讯新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n胡宁娜 1958 年 5 月生于南京。15 岁被选进鼓楼区文化馆创作组，1978 年考入江苏省国画院学员班，次年由亚明安排赴敦煌莫高窟临摹壁画近两个月，1982 年留院人物画研究所。\n\n她以工笔人物画见长，笔下莲花慈容与佛像庄严，达摩却常睁一只眼闭一只眼；仕女童子元气淋漓，红绿互补色用得大胆。她还以中国画笔墨画过埃及壁画与希腊换岗仪式。《清风赏花图》获第八届全国美展优秀奖。\n\n晚年她完成巨幅《八十七神仙卷》，2023 年捐给江苏大剧院。2026 年 10 月 3 日深夜因胆囊癌去世，享年 68 岁，遵其遗愿不设灵堂、不设告别仪式、不留墓碑。",
+  "source": "江苏省国画院讣告 · 扬子晚报、腾讯新闻",
+  "textCN": "- **逝世**：2026-10-03\n- **享年**：68\n- **发布单位**：江苏省国画院讣告 · 扬子晚报、腾讯新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n胡宁娜 1958 年 5 月生于南京。15 岁被选进鼓楼区文化馆创作组，1978 年考入江苏省国画院学员班，次年由亚明安排赴敦煌莫高窟临摹壁画近两个月，1982 年留院人物画研究所。\n\n她以工笔人物画见长，笔下莲花慈容与佛像庄严，达摩却常睁一只眼闭一只眼；仕女童子元气淋漓，红绿互补色用得大胆。她还以中国画笔墨画过埃及壁画与希腊换岗仪式。《清风赏花图》获第八届全国美展优秀奖。\n\n晚年她完成巨幅《八十七神仙卷》，2023 年捐给江苏大剧院。2026 年 10 月 3 日深夜因胆囊癌去世，享年 68 岁，遵其遗愿不设灵堂、不设告别仪式、不留墓碑。",
+  "textEn": "Hu Ningna was born in Nanjing in May 1958. She joined a district cultural centre's creative group at fifteen, entered the Jiangsu Traditional Chinese Painting Institute in 1978 and spent nearly two months copying Dunhuang murals the following year. Known for meticulous figure painting, she depicted lotus faces, Buddhist figures and lively women and children, and applied Chinese brushwork to Egyptian murals and Greek ceremonial scenes. Her Appreciating Flowers in a Clear Breeze won an award at the Eighth National Art Exhibition. In 2023 she donated her large-scale painting Eighty-Seven Celestials to the Jiangsu Grand Theatre. She died of gallbladder cancer late on October 3, 2026, aged 68; in keeping with her wishes there was no funeral hall, no farewell ceremony and no gravestone."
+ },
+ "20260917-shao-qihui": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-09-17\n- **享年**：92\n- **发布单位**：新华社 / 新华社客户端\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n邵奇惠，1934年6月生，江苏宜兴人。1952年9月参加工作，1953年10月加入中国共产党。1955年起先后任青年团杭州市委办公室副主任、共青团浙江省杭州市委学校工作部副部长。1962年至1985年任哈尔滨林业机械厂副厂长、总工程师、厂长、党委副书记。1985年起任哈尔滨市委副书记、齐齐哈尔市委书记，1988年起任黑龙江省副省长，省委副书记、省长。1994年至1999年任机械工业部副部长、党组副书记，国家机械工业局局长、党组书记。是中共十四届中央委员，第七、八届全国人大代表。2026年9月17日因病在北京逝世，享年92岁。",
+  "source": "新华社 / 新华社客户端",
+  "textCN": "- **逝世**：2026-09-17\n- **享年**：92\n- **发布单位**：新华社 / 新华社客户端\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n邵奇惠，1934年6月生，江苏宜兴人。1952年9月参加工作，1953年10月加入中国共产党。1955年起先后任青年团杭州市委办公室副主任、共青团浙江省杭州市委学校工作部副部长。1962年至1985年任哈尔滨林业机械厂副厂长、总工程师、厂长、党委副书记。1985年起任哈尔滨市委副书记、齐齐哈尔市委书记，1988年起任黑龙江省副省长，省委副书记、省长。1994年至1999年任机械工业部副部长、党组副书记，国家机械工业局局长、党组书记。是中共十四届中央委员，第七、八届全国人大代表。2026年9月17日因病在北京逝世，享年92岁。",
+  "textEn": "Shao Qihui was born in Yixing, Jiangsu Province, in June 1934 and began work in September 1952, joining the Communist Party in 1953. He spent twenty-three years at the Harbin Forestry Machinery Factory, rising from deputy director to director. He then served as deputy Party secretary of Harbin and Party secretary of Qiqihar before becoming vice-governor, deputy Party secretary and governor of Heilongjiang. From 1994 to 1999 he was vice-minister of machine industry and director and Party secretary of the State Machine Industry Bureau. He was a member of the 14th Central Committee and a deputy to the Seventh and Eighth National People's Congresses. He died in Beijing on September 17, 2026, aged 92."
+ },
+ "20260825-zheng-fengrong": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-08-25\n- **享年**：89\n- **发布单位**：中国妇女报 / 光明网（官方公众号）\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n郑凤荣，1937年生于山东济南，1953年入选国家田径集训队，曾任中国田径协会副主席，是第三届全国人大代表，第五、六、九届全国政协委员。1957年11月17日，她在北京田径运动会上以1.77米的成绩打破女子跳高世界纪录，成为中国第一个打破世界纪录的女运动员；1963年又跳过1.78米。1987年获国际田联75周年金质纪念章，1995年获国际奥委会奥林匹克银质勋章。2026年8月25日因病逝世，享年89岁。",
+  "source": "中国妇女报 / 光明网（官方公众号）",
+  "textCN": "- **逝世**：2026-08-25\n- **享年**：89\n- **发布单位**：中国妇女报 / 光明网（官方公众号）\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n郑凤荣，1937年生于山东济南，1953年入选国家田径集训队，曾任中国田径协会副主席，是第三届全国人大代表，第五、六、九届全国政协委员。1957年11月17日，她在北京田径运动会上以1.77米的成绩打破女子跳高世界纪录，成为中国第一个打破世界纪录的女运动员；1963年又跳过1.78米。1987年获国际田联75周年金质纪念章，1995年获国际奥委会奥林匹克银质勋章。2026年8月25日因病逝世，享年89岁。",
+  "textEn": "Zheng Fengrong was born in Jinan, Shandong Province, in 1937 and joined the national athletics team in 1953. On November 17, 1957, she set a women's high jump world record of 1.77 metres at the Beijing athletics meet, becoming the first Chinese woman to break a world record and earning the nickname 'swallow that heralds spring.' She cleared 1.78 metres in 1963, received the IAAF's 75th anniversary gold medal in 1987 and the Olympic Silver Order from the IOC in 1995. She served as vice-chairman of the Chinese Athletics Association and in national legislative and advisory bodies. She died on August 25, 2026, aged 89."
+ },
+ "20260810-zhu-senlin": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-08-10\n- **享年**：96\n- **发布单位**：广东省人民政府门户网站 / 南方日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n朱森林，1930年10月出生，上海川沙人。1948年考入清华大学并参加进步学生团体，1948年11月参加革命工作，1952年7月加入中国共产党。新中国成立后南下广东，历任广州市委组织部干事、科长，花县、从化县革委会副主任，广州市委宣传部办公室主任。1975年起任广州市越秀区委书记、市委副秘书长、市委常委、市委副书记兼广州经济技术开发区管委会主任。1985年至1988年任广州市委副书记、市长，1988年至1991年任广东省委常委、广州市委书记，1991年至1996年任广东省委副书记、代省长、省长，1996年任广东省人大常委会主任。是中共十四届中央委员，七、八、九届全国人大代表。2026年8月10日11时36分因病医治无效在广州逝世，享年96岁。",
+  "source": "广东省人民政府门户网站 / 南方日报",
+  "textCN": "- **逝世**：2026-08-10\n- **享年**：96\n- **发布单位**：广东省人民政府门户网站 / 南方日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n朱森林，1930年10月出生，上海川沙人。1948年考入清华大学并参加进步学生团体，1948年11月参加革命工作，1952年7月加入中国共产党。新中国成立后南下广东，历任广州市委组织部干事、科长，花县、从化县革委会副主任，广州市委宣传部办公室主任。1975年起任广州市越秀区委书记、市委副秘书长、市委常委、市委副书记兼广州经济技术开发区管委会主任。1985年至1988年任广州市委副书记、市长，1988年至1991年任广东省委常委、广州市委书记，1991年至1996年任广东省委副书记、代省长、省长，1996年任广东省人大常委会主任。是中共十四届中央委员，七、八、九届全国人大代表。2026年8月10日11时36分因病医治无效在广州逝世，享年96岁。",
+  "textEn": "Zhu Senlin was born in Chuansha, Shanghai, in October 1930 and joined revolutionary work in 1948. After going south to Guangdong, he held a series of posts in Guangzhou, becoming Party secretary of the Yuexiu district and director of the Guangzhou Economic and Technological Development Zone. He served as mayor of Guangzhou from 1985 to 1988, Party secretary from 1988 to 1991, and then as deputy Party secretary, acting governor and governor of Guangdong until 1996, when he became chairman of the provincial People's Congress Standing Committee. He initiated the Guangzhou development zone and was a key driver of Guangdong's reform and opening. He died in Guangzhou at 11:36 on August 10, 2026, aged 96."
+ },
+ "2026-07-25-梁材远": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-25\n- **享年**：75\n- **发布单位**：香港01、星岛头条、TVB 新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1950 年 12 月生于香港，香港浸会学院历史系硕士。1975 年入无线电视，在《欢乐今宵》做见习编剧与资料搜集，1978 年重返无线任编导，参与《抉择》《网中人》《火玫瑰》等剧。\n\n1985 年升任监制，1988 年与编审韦家辉合作的《誓不低头》直面司法冤案，收视轰动全港。1990 年代中期他升任戏剧组制作部经理，策划《情浓大地》《茶是故乡浓》《酒是故乡醇》。2004 年重回一线，《汇通天下》《紫禁惊雷》《造王者》接连出街。2020 年 1 月退休，《大酱园》为收官之作。\n\n2026 年 7 月 25 日在沙田威尔斯亲王医院病逝，享年 75 岁。",
+  "source": "香港01、星岛头条、TVB 新闻",
+  "textCN": "- **逝世**：2026-07-25\n- **享年**：75\n- **发布单位**：香港01、星岛头条、TVB 新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1950 年 12 月生于香港，香港浸会学院历史系硕士。1975 年入无线电视，在《欢乐今宵》做见习编剧与资料搜集，1978 年重返无线任编导，参与《抉择》《网中人》《火玫瑰》等剧。\n\n1985 年升任监制，1988 年与编审韦家辉合作的《誓不低头》直面司法冤案，收视轰动全港。1990 年代中期他升任戏剧组制作部经理，策划《情浓大地》《茶是故乡浓》《酒是故乡醇》。2004 年重回一线，《汇通天下》《紫禁惊雷》《造王者》接连出街。2020 年 1 月退休，《大酱园》为收官之作。\n\n2026 年 7 月 25 日在沙田威尔斯亲王医院病逝，享年 75 岁。",
+  "textEn": "Leung Choi-yuen was born in Hong Kong in December 1950 and earned a master's degree in history from Hong Kong Baptist College. He joined TVB in 1975 as a trainee scriptwriter on Enjoy Yourself Tonight and returned in 1978 as a director, working on The Choice, The Good, the Bad and the Ugly and Rose. Promoted to producer in 1985, he made The Imposter with script editor Wei Jiahui in 1988; it tackled judicial wrongs and topped ratings. In the mid-1990s he planned The Greenery of Love, Tea Is Like the Homeland and Wine Is Like the Homeland, pioneering rural dramas. He retired in January 2020, with The Great Brewery as his final production. He died at Prince of Wales Hospital in Sha Tin on July 25, 2026, aged 75."
+ },
+ "20260725-shi-bao-yuan": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-25\n- **享年**：90\n- **发布单位**：新华社 / 中国军网 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n石宝源，河北通县（今北京市通州区）人，1954年入伍，1955年加入中国共产党。革命生涯中历任学员、班长、参谋、副处长、团长、师参谋长、副师长、师长、副军长等职，后任沈阳军区副司令员，为部队革命化、现代化、正规化建设作出了贡献。是中共十三大代表，第八、九届全国人大代表。1988年被授予少将军衔，1993年晋升中将军衔。2026年7月25日因病医治无效在北京逝世，享年90岁。",
+  "source": "新华社 / 中国军网 / 人民网",
+  "textCN": "- **逝世**：2026-07-25\n- **享年**：90\n- **发布单位**：新华社 / 中国军网 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n石宝源，河北通县（今北京市通州区）人，1954年入伍，1955年加入中国共产党。革命生涯中历任学员、班长、参谋、副处长、团长、师参谋长、副师长、师长、副军长等职，后任沈阳军区副司令员，为部队革命化、现代化、正规化建设作出了贡献。是中共十三大代表，第八、九届全国人大代表。1988年被授予少将军衔，1993年晋升中将军衔。2026年7月25日因病医治无效在北京逝世，享年90岁。",
+  "textEn": "Shi Baoyuan, from Tong County, Hebei, now Tongzhou in Beijing, enlisted in 1954 and joined the Communist Party in 1955. Over a long military career he served as squad leader, staff officer, deputy section chief, regimental commander, division chief of staff, deputy division commander, division commander and deputy army commander, before becoming deputy commander of the Shenyang Military Region. He contributed to the revolutionisation, modernisation and standardisation of the armed forces and was a delegate to the 13th Party Congress and a deputy to the Eighth and Ninth National People's Congresses. He was awarded the rank of major general in 1988 and lieutenant general in 1993. He died in Beijing on July 25, 2026, aged 90."
+ },
+ "2026-07-24-吐依贡·阿合买德": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-24\n- **享年**：80\n- **发布单位**：北京日报、中国网、极目新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1946 年生于新疆。1964 年毕业于中央戏剧学院，同年分配至新疆歌舞团。1974 年进入天山电影制片厂。\n\n1980 年，他在电影《阿凡提》中饰演那位骑毛驴、斗财主、替百姓伸张正义的民间智者，影片获首届全国少数民族题材电影腾龙奖故事片三等奖，他本人获优秀男演员奖。1982 年进北京电影学院导演系进修，首部执导作品《光棍之家》获第 9 届中国电影金鸡奖导演处女作奖提名。2003 年出演《库尔班大叔上北京》，获华表奖最佳男演员提名与金凤凰奖。\n\n曾任新疆电影家协会主席。2026 年 7 月 24 日在乌鲁木齐逝世，享年 80 岁。",
+  "source": "北京日报、中国网、极目新闻",
+  "textCN": "- **逝世**：2026-07-24\n- **享年**：80\n- **发布单位**：北京日报、中国网、极目新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1946 年生于新疆。1964 年毕业于中央戏剧学院，同年分配至新疆歌舞团。1974 年进入天山电影制片厂。\n\n1980 年，他在电影《阿凡提》中饰演那位骑毛驴、斗财主、替百姓伸张正义的民间智者，影片获首届全国少数民族题材电影腾龙奖故事片三等奖，他本人获优秀男演员奖。1982 年进北京电影学院导演系进修，首部执导作品《光棍之家》获第 9 届中国电影金鸡奖导演处女作奖提名。2003 年出演《库尔班大叔上北京》，获华表奖最佳男演员提名与金凤凰奖。\n\n曾任新疆电影家协会主席。2026 年 7 月 24 日在乌鲁木齐逝世，享年 80 岁。",
+  "textEn": "Tuygun Ahmet was born in Xinjiang in 1946 and graduated from the Central Academy of Drama in 1964, joining the Xinjiang Song and Dance Troupe that year and the Tianshan Film Studio in 1974. In 1980 he played Afanti, the donkey-riding folk wise man who defended ordinary people against the rich, in the film Afanti; the picture won a national award for minority-themed films and he won best actor. His directorial debut, The Bachelor's Home, was nominated for a Golden Rooster first-film award. He was nominated for a Huabiao best actor award for Uncle Kurban Goes to Beijing in 2003 and served as chairman of the Xinjiang Filmmakers Association. He died in Urumqi on July 24, 2026, aged 80."
+ },
+ "2026-07-24-张玉台": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-24\n- **享年**：80\n- **发布单位**：新华社、北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1945 年 8 月生于山东郯城。1970 年起任中国科学院半导体研究所研究实习员，后调国家科委办公厅，历任正处级秘书、副主任。\n\n1988 年任中国科学院副秘书长，兼任学部联合办公室主任、中国科学报社社长兼总编辑。1995 年任中国科协书记处书记、党组书记，1996 年至 2004 年任中国科协副主席、书记处第一书记，任内推动全民科学素质工作。2004 年 10 月转入国务院发展研究中心，历任党组书记、副主任、主任，2011 年 3 月卸任。\n\n他是中共第十六届、十七届中央委员会委员。2026 年 7 月 24 日在北京逝世，享年 80 岁。",
+  "source": "新华社、北京日报",
+  "textCN": "- **逝世**：2026-07-24\n- **享年**：80\n- **发布单位**：新华社、北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1945 年 8 月生于山东郯城。1970 年起任中国科学院半导体研究所研究实习员，后调国家科委办公厅，历任正处级秘书、副主任。\n\n1988 年任中国科学院副秘书长，兼任学部联合办公室主任、中国科学报社社长兼总编辑。1995 年任中国科协书记处书记、党组书记，1996 年至 2004 年任中国科协副主席、书记处第一书记，任内推动全民科学素质工作。2004 年 10 月转入国务院发展研究中心，历任党组书记、副主任、主任，2011 年 3 月卸任。\n\n他是中共第十六届、十七届中央委员会委员。2026 年 7 月 24 日在北京逝世，享年 80 岁。",
+  "textEn": "Zhang Yutai was born in August 1945 in Tancheng, Shandong. He began work as a research intern at the Institute of Semiconductors of the Chinese Academy of Sciences in 1970, then moved to the general office of the State Science and Technology Commission, serving as secretary and deputy director. In 1988 he became deputy secretary-general of the Chinese Academy of Sciences, while also heading the joint office of its academic divisions and serving as president and editor-in-chief of China Science Daily. In 1995 he joined the China Association for Science and Technology as a secretary of its secretariat and party group secretary; from 1996 to 2004 he was vice president, first secretary of the secretariat and party group secretary, promoting national scientific literacy. In October 2004 he moved to the Development Research Center of the State Council, serving as party group secretary, deputy director and director until March 2011. He was a member of the 16th and 17th Central Committees of the Communist Party of China. He died in Beijing on July 24, 2026, aged 80."
+ },
+ "20260722-huang-zhiquan-politician-born-1942": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-22\n- **享年**：85\n- **发布单位**：新华社 / 新华网 / 江西日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n黄智权，1942年2月生，浙江桐乡人。1963年9月参加工作，1979年5月加入中国共产党。1963年起任江西机械工业学校教师、江西省机械厅计划处干部。1972年至1991年任江西省计划委员会干部、综合处处长、副主任、主任、党组书记。1991年任江西省政府省长助理，1993年至2001年任江西省副省长、省委常委、省委副书记。2001年4月至2006年10月任江西省委副书记、代省长、省长。2006年至2013年任第十、十一届全国人大环境与资源保护委员会副主任委员。是中共十六届中央委员。2026年7月22日因病在南昌逝世，享年85岁。",
+  "source": "新华社 / 新华网 / 江西日报",
+  "textCN": "- **逝世**：2026-07-22\n- **享年**：85\n- **发布单位**：新华社 / 新华网 / 江西日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n黄智权，1942年2月生，浙江桐乡人。1963年9月参加工作，1979年5月加入中国共产党。1963年起任江西机械工业学校教师、江西省机械厅计划处干部。1972年至1991年任江西省计划委员会干部、综合处处长、副主任、主任、党组书记。1991年任江西省政府省长助理，1993年至2001年任江西省副省长、省委常委、省委副书记。2001年4月至2006年10月任江西省委副书记、代省长、省长。2006年至2013年任第十、十一届全国人大环境与资源保护委员会副主任委员。是中共十六届中央委员。2026年7月22日因病在南昌逝世，享年85岁。",
+  "textEn": "Huang Zhiquan was born in February 1942 in Tongxiang, Zhejiang. He began work in September 1963 and joined the Communist Party of China in May 1979. He taught at the Jiangxi Mechanical Industry School and worked in the planning department of the provincial machinery bureau before spending nearly two decades at the Jiangxi Provincial Planning Commission from 1972 to 1991, where he rose from official to section chief, deputy director, director and party group secretary. He became assistant governor of Jiangxi in 1991, vice governor in 1993, and later a member of the provincial standing committee and deputy provincial party secretary. From April 2001 to October 2006 he served as deputy secretary of the Jiangxi Provincial Party Committee and as acting governor and governor. He then sat on the National People's Congress Environment and Resources Protection Committee from 2006 to 2013. He was a member of the 16th Central Committee of the CPC. He died of illness in Nanchang on July 22, 2026, aged 85."
+ },
+ "2026-07-19-张岂之": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-19\n- **享年**：100\n- **发布单位**：西北大学讣告、光明日报、中国教育报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1926 年 10 月生于江苏南通。1946 年考入北京大学哲学系，1950 年考入清华大学文科研究所读研究生，1952 年被时任西北大学校长的侯外庐聘至西北大学任教。\n\n他协助侯外庐整理《中国思想通史》，与侯外庐、邱汉生共同主编《宋明理学史》，独著、主编《中国思想史》《中国历史》《中华人文精神》等二十余部，是侯外庐学派的主要传承者与创新者。历任西北大学历史系主任、副校长、校长、名誉校长，1994 年起受聘清华大学双聘教授，培养研究生五百余名。\n\n2026 年 7 月 19 日 17 时 24 分在西安逝世，享年 100 岁。",
+  "source": "西北大学讣告、光明日报、中国教育报",
+  "textCN": "- **逝世**：2026-07-19\n- **享年**：100\n- **发布单位**：西北大学讣告、光明日报、中国教育报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1926 年 10 月生于江苏南通。1946 年考入北京大学哲学系，1950 年考入清华大学文科研究所读研究生，1952 年被时任西北大学校长的侯外庐聘至西北大学任教。\n\n他协助侯外庐整理《中国思想通史》，与侯外庐、邱汉生共同主编《宋明理学史》，独著、主编《中国思想史》《中国历史》《中华人文精神》等二十余部，是侯外庐学派的主要传承者与创新者。历任西北大学历史系主任、副校长、校长、名誉校长，1994 年起受聘清华大学双聘教授，培养研究生五百余名。\n\n2026 年 7 月 19 日 17 时 24 分在西安逝世，享年 100 岁。",
+  "textEn": "Zhang Qizhi was born in October 1926 in Nantong, Jiangsu. He entered the philosophy department of Peking University in 1946 and went on to graduate study at the humanities institute of Tsinghua University in 1950. In 1952 he was invited by Hou Wailu, then president of Northwest University, to teach there, beginning a career at the university that spanned more than seven decades. He helped Hou Wailu compile A General History of Chinese Thought and co-edited A History of Song-Ming Neo-Confucianism with Hou and Qiu Hansheng, a work that won the Guo Moruo Honor Prize in history. He authored or edited more than twenty books, including A History of Chinese Thought, A History of China and Chinese Humanistic Spirit, becoming a principal heir and innovator of the Hou Wailu school. He served as head of the history department, vice president, president and honorary president of Northwest University, and from 1994 also held a joint professorship at Tsinghua University, supervising more than five hundred graduate students. He died in Xi'an at 17:24 on July 19, 2026, aged 100."
+ },
+ "2026-07-05-李崇善": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-05\n- **享年**：86\n- **发布单位**：北京京剧院讣告、中新社、川观新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1952 年考入北京私立艺培戏曲学校，1962 年正式拜入谭富英门下，专工谭派老生，同时得余派老生王少楼、李盛藻等传授，此后长期在北京京剧院任一级演员。\n\n他的传统戏底子极厚，《龙凤呈祥》《失空斩》《乌盆记》《四郎探母》《赵氏孤儿》都是看家戏。让他在全国走红的却是现代戏：在谢晋等人执导的京剧戏曲电影《磐石湾》中饰演民兵连长陆长海，一身军装、一段唱腔，成了一代人的戏曲记忆。\n\n他是北京市第七、八、九届人大代表，北京市劳动模范。2026 年 7 月 5 日因病在北京逝世，享年 86 岁。",
+  "source": "北京京剧院讣告、中新社、川观新闻",
+  "textCN": "- **逝世**：2026-07-05\n- **享年**：86\n- **发布单位**：北京京剧院讣告、中新社、川观新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1952 年考入北京私立艺培戏曲学校，1962 年正式拜入谭富英门下，专工谭派老生，同时得余派老生王少楼、李盛藻等传授，此后长期在北京京剧院任一级演员。\n\n他的传统戏底子极厚，《龙凤呈祥》《失空斩》《乌盆记》《四郎探母》《赵氏孤儿》都是看家戏。让他在全国走红的却是现代戏：在谢晋等人执导的京剧戏曲电影《磐石湾》中饰演民兵连长陆长海，一身军装、一段唱腔，成了一代人的戏曲记忆。\n\n他是北京市第七、八、九届人大代表，北京市劳动模范。2026 年 7 月 5 日因病在北京逝世，享年 86 岁。",
+  "textEn": "Li Chongshan was born in 1940 and entered the Beijing Yipei Opera School in 1952. In 1962 he formally became a disciple of Tan Fuying, specialising in the laosheng roles of the Tan school, while also learning from Yu-school actors Wang Shaolou and Li Shengzao. He spent most of his career as a first-class actor at the Beijing Peking Opera Theatre. His classical repertoire included Dragon and Phoenix Bring Good Fortune, Losing Jieting, Wupenji, Silang Visits His Mother and The Orphan of Zhao. He became nationally known through modern opera: in the Peking opera film Panshi Bay, directed by Xie Jin and others, he played militia company commander Lu Changhai, and his uniform and arias became a memory for a generation. He was a deputy to the 7th, 8th and 9th Beijing Municipal People's Congresses and a Beijing municipal model worker. He died of illness in Beijing on July 5, 2026, aged 86."
+ },
+ "2026-07-01-梁珊": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-07-01\n- **享年**：81\n- **发布单位**：中国新闻网、澎湃新闻、香港商报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1945 年生于广州，1961 年进入香港演艺界，其后辗转丽的电视、无线电视、亚洲电视。1979 年加入无线，主演长篇剧《天虹》，此后在 1979 年郑少秋版《楚留香》中饰石观音、1982 年版《天龙八部》中饰刀白凤，也在《我和春天有个约会》中演姚小蝶的继母梅兰仙。\n\n真正让她出圈的是电影里的反派：《精装追女仔》中张敏的母亲刁太，《富贵逼人》系列里那位电视台高层吕魔头，泼辣刁蛮演得入木三分，「御用恶女」由此叫开。1999 年她淡出幕前移居加拿大。\n\n2026 年 7 月 1 日离世，享年 81 岁，其子宇澄对外证实。",
+  "source": "中国新闻网、澎湃新闻、香港商报",
+  "textCN": "- **逝世**：2026-07-01\n- **享年**：81\n- **发布单位**：中国新闻网、澎湃新闻、香港商报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1945 年生于广州，1961 年进入香港演艺界，其后辗转丽的电视、无线电视、亚洲电视。1979 年加入无线，主演长篇剧《天虹》，此后在 1979 年郑少秋版《楚留香》中饰石观音、1982 年版《天龙八部》中饰刀白凤，也在《我和春天有个约会》中演姚小蝶的继母梅兰仙。\n\n真正让她出圈的是电影里的反派：《精装追女仔》中张敏的母亲刁太，《富贵逼人》系列里那位电视台高层吕魔头，泼辣刁蛮演得入木三分，「御用恶女」由此叫开。1999 年她淡出幕前移居加拿大。\n\n2026 年 7 月 1 日离世，享年 81 岁，其子宇澄对外证实。",
+  "textEn": "Leung Shan was born in Guangzhou in 1945 and entered Hong Kong's entertainment industry in 1961, working in turn for Rediffusion Television, TVB and ATV. She joined TVB in 1979 and starred in the long-running series The Rainbow, then played Shi Guanyin in the 1979 Chu Liuxiang series starring Adam Cheng, Dao Baifeng in the 1982 Demi-Gods and Semi-Devils, and the stepmother of the heroine in I Have a Date with Spring. She was best known for film villains: the overbearing mother in a hit romantic comedy and the ruthless television executive in a beloved family comedy series, parts she played with such sharpness that audiences loved to hate her and the nickname 'house villainess' stuck. She stepped back from acting in 1999 and moved to Canada, later returning to Hong Kong for stage work. Her son Yu Shing confirmed her death on July 1, 2026, aged 81."
+ },
+ "2026-06-30-应宝麟": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-06-30\n- **享年**：82\n- **发布单位**：《陈翔六点半》官方发布／南方都市报、光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n应宝麟（亦作应宝林）生于云南昆明，1944 年生，早年在云南省滇剧院唱滇剧近五十年，工文武老生，曾获全国戏曲观摩主演一等奖，后为云南省话剧院一级演员。\n\n2003 年他在张纪中版《天龙八部》中饰枯荣大师，被影视观众记住，此后参演《福星高照猪八戒》的太上老君、《花腰新娘》的村长、《湄公河大案》等。2015 年他加入网络短剧《陈翔六点半》，成为常驻角色「妹爷」，一句口头禅「你妹的」让他成了年轻观众眼里的网红老戏骨，也出演了多部系列网络电影。与他长期搭档演夫妻的「吴妈」吴艳杰，已于今年 5 月病逝。\n\n2026 年 6 月 30 日，他去世，享年 82 岁，《陈翔六点半》官方发布消息悼念。",
+  "source": "《陈翔六点半》官方发布／南方都市报、光明网",
+  "textCN": "- **逝世**：2026-06-30\n- **享年**：82\n- **发布单位**：《陈翔六点半》官方发布／南方都市报、光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n应宝麟（亦作应宝林）生于云南昆明，1944 年生，早年在云南省滇剧院唱滇剧近五十年，工文武老生，曾获全国戏曲观摩主演一等奖，后为云南省话剧院一级演员。\n\n2003 年他在张纪中版《天龙八部》中饰枯荣大师，被影视观众记住，此后参演《福星高照猪八戒》的太上老君、《花腰新娘》的村长、《湄公河大案》等。2015 年他加入网络短剧《陈翔六点半》，成为常驻角色「妹爷」，一句口头禅「你妹的」让他成了年轻观众眼里的网红老戏骨，也出演了多部系列网络电影。与他长期搭档演夫妻的「吴妈」吴艳杰，已于今年 5 月病逝。\n\n2026 年 6 月 30 日，他去世，享年 82 岁，《陈翔六点半》官方发布消息悼念。",
+  "textEn": "Ying Baolin was born in Kunming, Yunnan, in 1944. He spent nearly fifty years performing Dian opera at the Yunnan Provincial Dian Opera Theatre, specialising in both civil and martial laosheng roles, and won a first prize for lead performance at a national opera festival. He later became a first-class actor at the Yunnan Provincial Drama Theatre. Film audiences remembered him as the venerable monk Kurong in the 2003 Zhang Jizhong production of Demi-Gods and Semi-Devils; he also appeared as a Taoist elder in a television take on Journey to the West, a village head in a Yunnan-themed film and in major crime dramas. In 2015 he joined the online sketch series Chen Xiang Liu Dian Ban, becoming a regular known as 'Grandpa Mei'; a catchphrase meaning 'your sister' made him a veteran actor beloved by younger viewers, and he appeared in several of the series' online films. His long-time screen wife, actor Wu Yanjie, had died in May of the same year. He died on June 30, 2026, aged 82, and the programme's official account announced his death."
+ },
+ "2026-06-25-万绍芬": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-06-25\n- **享年**：96\n- **发布单位**：新华社讣告／人民日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n万绍芬 1930 年 8 月生于江西南昌，1948 年入国立中正大学经济系，参加地下党外围组织与学生运动，1949 年 5 月参加革命工作，1952 年 7 月加入中国共产党。1970 年后历任江西省劳动局副局长、省妇联主任、省委常委兼组织部部长。\n\n1985 年 6 月任江西省委书记，成为新中国第一位女性省委书记。1988 年调任中华全国总工会副主席、党组副书记，同年 12 月起任中央统战部副部长，均为正部长级。1995 年卸任，后连任两届全国人大常委会委员。她是中共第十二、十三届中央委员，第十四届中央纪委委员。\n\n2026 年 6 月 25 日，她因病在北京逝世，享年 96 岁，新华社 7 月 16 日发布讣告。",
+  "source": "新华社讣告／人民日报",
+  "textCN": "- **逝世**：2026-06-25\n- **享年**：96\n- **发布单位**：新华社讣告／人民日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n万绍芬 1930 年 8 月生于江西南昌，1948 年入国立中正大学经济系，参加地下党外围组织与学生运动，1949 年 5 月参加革命工作，1952 年 7 月加入中国共产党。1970 年后历任江西省劳动局副局长、省妇联主任、省委常委兼组织部部长。\n\n1985 年 6 月任江西省委书记，成为新中国第一位女性省委书记。1988 年调任中华全国总工会副主席、党组副书记，同年 12 月起任中央统战部副部长，均为正部长级。1995 年卸任，后连任两届全国人大常委会委员。她是中共第十二、十三届中央委员，第十四届中央纪委委员。\n\n2026 年 6 月 25 日，她因病在北京逝世，享年 96 岁，新华社 7 月 16 日发布讣告。",
+  "textEn": "Wan Shaofen was born in August 1930 in Nanchang, Jiangxi. She studied economics at National Zhongzheng University from 1948, joined underground party activities and student movements, began revolutionary work in May 1949 and joined the CPC in July 1952. From the 1970s she served as deputy head of the Jiangxi labour bureau, chair of the provincial women's federation, and a member of the provincial party standing committee and head of its organisation department. In June 1985 she became secretary of the Jiangxi Provincial Party Committee, the first woman to hold a provincial party secretary post in New China. In 1988 she moved to Beijing as vice president and deputy party group secretary of the All-China Federation of Trade Unions, and from December that year as vice minister of the United Front Work Department, both at ministerial level. She retired in 1995 and served two terms as an NPC deputy. She was a member of the 12th and 13th Central Committees and of the 14th Central Commission for Discipline Inspection. She died of illness in Beijing on June 25, 2026, aged 96; Xinhua published the obituary on July 16."
+ },
+ "2026-06-25-李凤英": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-06-25\n- **享年**：77\n- **发布单位**：家属及同剧组演员祭文／环球网、南方都市报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n李凤英毕业于北京戏校，后进入北京市京剧团，主攻青衣，演过《红灯记》的李铁梅，也演过《二进宫》《玉堂春》。\n\n1987 年，选角导演李志新在北京京剧院一眼看中她，带她见王扶林导演，试戏后定下《红楼梦》里的薛姨妈——这是她第一次拍电视剧。她把这位温和慈厚的长辈演成国民好姨妈，剧中反复出现的「我的儿」成了几代观众的记忆点。此后演过 1988 年《庄妃轶事》的孝端文皇后，在《隋唐演义》里客串，《三国演义》中演只出场一次的卞夫人，另参演《宰相刘罗锅》。\n\n2026 年 6 月 25 日，她因病在北京辞世，享年 77 岁；消息由剧中薛蟠的扮演者陈洪海于 6 月 30 日发祭文公布。",
+  "source": "家属及同剧组演员祭文／环球网、南方都市报",
+  "textCN": "- **逝世**：2026-06-25\n- **享年**：77\n- **发布单位**：家属及同剧组演员祭文／环球网、南方都市报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n李凤英毕业于北京戏校，后进入北京市京剧团，主攻青衣，演过《红灯记》的李铁梅，也演过《二进宫》《玉堂春》。\n\n1987 年，选角导演李志新在北京京剧院一眼看中她，带她见王扶林导演，试戏后定下《红楼梦》里的薛姨妈——这是她第一次拍电视剧。她把这位温和慈厚的长辈演成国民好姨妈，剧中反复出现的「我的儿」成了几代观众的记忆点。此后演过 1988 年《庄妃轶事》的孝端文皇后，在《隋唐演义》里客串，《三国演义》中演只出场一次的卞夫人，另参演《宰相刘罗锅》。\n\n2026 年 6 月 25 日，她因病在北京辞世，享年 77 岁；消息由剧中薛蟠的扮演者陈洪海于 6 月 30 日发祭文公布。",
+  "textEn": "Li Fengying graduated from the Beijing Opera School and joined the Beijing Peking Opera Troupe, specialising in qingyi roles. She performed Li Tiemei in The Red Lantern as well as classics such as Entering the Palace Twice and Yu Tang Chun. In 1987 casting director Li Zhixin spotted her at the Beijing Peking Opera Theatre and brought her to director Wang Fulin; after an audition she was cast as Aunt Xue in the television series Dream of the Red Chamber, her first screen role. Her warm, generous portrayal made Aunt Xue a beloved figure, and her repeated line 'my child' became a memory for generations. She later played Empress Xiaoduanwen in a 1988 series, appeared in historical dramas and in The Prime Minister Liu Luoguo, and played Lady Bian, Cao Pi's mother, in the 1994 Romance of the Three Kingdoms. She died of illness in Beijing on June 25, 2026, aged 77. Chen Honghai, who played Xue Pan in the series, announced her death on June 30 with a memorial article."
+ },
+ "2026-06-08-周爱卿": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-06-08\n- **享年**：89\n- **发布单位**：上海交通大学医学院附属新华医院讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n周爱卿 1961 年从上海第二医学院儿科系毕业，此后近六十年都在新华医院小儿心血管领域工作，是新华医院小儿心血管专业开创者之一，曾任上海儿童医学中心心内科主任。\n\n上世纪八十年代初，他率先在国内开展婴儿紫绀型先心病的临床研究，1981 年首次系统报道新生儿完全性大动脉转位球囊房隔造口术，此后陆续开展十余项国内首创的介入诊疗技术。1986 年至 1989 年，他领衔研制国产球囊扩张导管，填补国内空白。他主编了我国首部先心病介入诊疗专著《心导管术——先天性心脏病诊断与治疗》。\n\n他常说「儿童不是缩小版的成人」。2026 年 6 月 8 日 19 时 54 分，他在上海逝世，享年 89 岁。",
+  "source": "上海交通大学医学院附属新华医院讣告",
+  "textCN": "- **逝世**：2026-06-08\n- **享年**：89\n- **发布单位**：上海交通大学医学院附属新华医院讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n周爱卿 1961 年从上海第二医学院儿科系毕业，此后近六十年都在新华医院小儿心血管领域工作，是新华医院小儿心血管专业开创者之一，曾任上海儿童医学中心心内科主任。\n\n上世纪八十年代初，他率先在国内开展婴儿紫绀型先心病的临床研究，1981 年首次系统报道新生儿完全性大动脉转位球囊房隔造口术，此后陆续开展十余项国内首创的介入诊疗技术。1986 年至 1989 年，他领衔研制国产球囊扩张导管，填补国内空白。他主编了我国首部先心病介入诊疗专著《心导管术——先天性心脏病诊断与治疗》。\n\n他常说「儿童不是缩小版的成人」。2026 年 6 月 8 日 19 时 54 分，他在上海逝世，享年 89 岁。",
+  "textEn": "Zhou Aiqing graduated from the paediatrics department of Shanghai Second Medical College in 1961 and spent nearly six decades in paediatric cardiology at Xinhua Hospital, where he was one of the founders of the speciality and later served as director of cardiology at Shanghai Children's Medical Center. In the early 1980s he pioneered clinical research on cyanotic congenital heart disease in infants and in 1981 published China's first systematic report on balloon atrial septostomy for transposition of the great arteries. Over the following years he introduced more than ten interventional techniques for the first time in China. From 1986 to 1989 he led the development of a domestic balloon dilation catheter, filling a technological gap. He edited China's first monograph on interventional diagnosis and treatment of congenital heart disease. He often said, 'Children are not small adults.' He died in Shanghai at 19:54 on June 8, 2026, aged 89."
+ },
+ "2026-06-06-张治中": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-06-06\n- **享年**：70\n- **发布单位**：山西省话剧院讣告／澎湃新闻、光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张治中 1957 年 2 月生于山西万荣，1979 年考入山西省戏剧学校话剧班，1983 年进入山西省话剧院，在舞台上站了四十余年，主演二十余部话剧、五十余部电视剧及小品。\n\n观众最熟悉他两个电视剧角色：94 版《三国演义》的马谡与 98 版《水浒传》的晁盖。前者在「挥泪斩马谡」一场里把悔恨、不甘演到骨子里，后者是从智取生辰纲到曾头市中箭落幕的托塔天王。话剧方面，他在《立秋》中饰许凌翔、《元朝帝师八思巴》中饰八思巴，2000 年获中国戏剧梅花奖，次年获中国话剧金狮奖。他还是中共十七大代表，享受国务院政府特殊津贴。\n\n2026 年 6 月 6 日下午，他因病在太原逝世，享年 70 岁。",
+  "source": "山西省话剧院讣告／澎湃新闻、光明网",
+  "textCN": "- **逝世**：2026-06-06\n- **享年**：70\n- **发布单位**：山西省话剧院讣告／澎湃新闻、光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n张治中 1957 年 2 月生于山西万荣，1979 年考入山西省戏剧学校话剧班，1983 年进入山西省话剧院，在舞台上站了四十余年，主演二十余部话剧、五十余部电视剧及小品。\n\n观众最熟悉他两个电视剧角色：94 版《三国演义》的马谡与 98 版《水浒传》的晁盖。前者在「挥泪斩马谡」一场里把悔恨、不甘演到骨子里，后者是从智取生辰纲到曾头市中箭落幕的托塔天王。话剧方面，他在《立秋》中饰许凌翔、《元朝帝师八思巴》中饰八思巴，2000 年获中国戏剧梅花奖，次年获中国话剧金狮奖。他还是中共十七大代表，享受国务院政府特殊津贴。\n\n2026 年 6 月 6 日下午，他因病在太原逝世，享年 70 岁。",
+  "textEn": "Zhang Zhizhong was born in February 1957 in Wanrong, Shanxi. He enrolled in the spoken-drama class of the Shanxi Drama School in 1979, joined the Shanxi Provincial Drama Theatre in 1983 and spent more than forty years on stage, starring in over twenty plays and more than fifty television dramas and sketches. Audiences knew him best as Ma Su in the 1994 Romance of the Three Kingdoms and as Chao Gai in the 1998 Water Margin. In the famous 'tearfully executing Ma Su' scene he conveyed regret and defiance to the bone; Chao Gai was the noble 'Pagoda Heavenly King' whose story ended with an arrow at Zengtou Market. On stage he played Xu Lingxiang in Liqiu and Phagpa in The Imperial Preceptor of the Yuan Dynasty, winning the Plum Blossom Award in 2000 and the Golden Lion Award for Chinese drama the following year. He was a delegate to the 17th National Congress of the CPC and received a government allowance. He died of illness in Taiyuan on the afternoon of June 6, 2026, aged 70."
+ },
+ "2026-06-01-魏宗万": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-06-01\n- **享年**：89\n- **发布单位**：上海话剧艺术中心讣告／人民日报、澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n魏宗万 1938 年 11 月生于上海，早年在上海汽轮机厂当钳工，三次备考才考进上海戏剧学院，1963 年毕业进入上海人民艺术剧院，在话剧舞台上扎根二十余年，44 岁才正式转向影视。\n\n1983 年他凭《一个和八个》首登大银幕，1993 年以《三毛从军记》里的老鬼获金鸡奖最佳男配角。1994 年在《三国演义》中演司马懿，1998 年在《水浒传》中演高俅，两个反派一正一邪，都成了难以替换的荧幕形象。他一生不接商业代言、不参加综艺，认定演员的价值只在角色里。\n\n2026 年 6 月 1 日，他因病在上海华东医院逝世，享年 89 岁，告别仪式于 6 月 5 日在龙华殡仪馆举行。",
+  "source": "上海话剧艺术中心讣告／人民日报、澎湃新闻",
+  "textCN": "- **逝世**：2026-06-01\n- **享年**：89\n- **发布单位**：上海话剧艺术中心讣告／人民日报、澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n魏宗万 1938 年 11 月生于上海，早年在上海汽轮机厂当钳工，三次备考才考进上海戏剧学院，1963 年毕业进入上海人民艺术剧院，在话剧舞台上扎根二十余年，44 岁才正式转向影视。\n\n1983 年他凭《一个和八个》首登大银幕，1993 年以《三毛从军记》里的老鬼获金鸡奖最佳男配角。1994 年在《三国演义》中演司马懿，1998 年在《水浒传》中演高俅，两个反派一正一邪，都成了难以替换的荧幕形象。他一生不接商业代言、不参加综艺，认定演员的价值只在角色里。\n\n2026 年 6 月 1 日，他因病在上海华东医院逝世，享年 89 岁，告别仪式于 6 月 5 日在龙华殡仪馆举行。",
+  "textEn": "Wei Zongwan was born in November 1938 in Shanghai. He worked as a fitter at a turbine plant before sitting the Shanghai Theatre Academy exams three times; after graduating in 1963 he joined the Shanghai People's Art Theatre and spent more than twenty years on the stage, moving into film and television only at forty-four. He made his film debut in One and Eight in 1983 and won the Golden Rooster Award for best supporting actor in 1993 for Old Ghost in Sanmao Joins the Army. In 1994 he played Sima Yi in Romance of the Three Kingdoms and in 1998 Gao Qiu in Water Margin; both villains became irreplaceable screen figures. He never took commercial endorsements or appeared on variety shows, believing an actor's value lay only in roles. Hou Baolin once wrote of him: 'Just enough, with room left; better too little than too much.' He died of illness at Huadong Hospital in Shanghai on June 1, 2026, aged 89; the farewell was held at Longhua Funeral Home on June 5."
+ },
+ "2026-05-29-刘红梅": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-05-29\n- **享年**：61\n- **发布单位**：中央戏剧学院官网资料、北青娱见、澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1965 年 12 月生。从小习武，拿过少儿武术冠军，后来改学舞蹈，因这身功底被李连杰挑中，在《方世玉》里演骆冰、《太极张三丰》里演刘瑾的妹妹。央视版《水浒传》里她是蒋门神之妻，镜头不多，却让人记住了那张脸。\n\n1991 年她从中戏表演系毕业留校，一教三十余年。她是中戏音乐剧专业的拓荒者之一，曾任音乐剧系主任、表演系党支部书记，把《西区故事》《为你疯狂》搬进课堂，也用音乐剧讲巴金的《家》。孙红雷、靳东、张新成都是她的学生。2025 年她获北京市三八红旗奖章。\n\n2026 年 5 月 29 日清晨，她因病在北京去世，61 岁。",
+  "source": "中央戏剧学院官网资料、北青娱见、澎湃新闻",
+  "textCN": "- **逝世**：2026-05-29\n- **享年**：61\n- **发布单位**：中央戏剧学院官网资料、北青娱见、澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1965 年 12 月生。从小习武，拿过少儿武术冠军，后来改学舞蹈，因这身功底被李连杰挑中，在《方世玉》里演骆冰、《太极张三丰》里演刘瑾的妹妹。央视版《水浒传》里她是蒋门神之妻，镜头不多，却让人记住了那张脸。\n\n1991 年她从中戏表演系毕业留校，一教三十余年。她是中戏音乐剧专业的拓荒者之一，曾任音乐剧系主任、表演系党支部书记，把《西区故事》《为你疯狂》搬进课堂，也用音乐剧讲巴金的《家》。孙红雷、靳东、张新成都是她的学生。2025 年她获北京市三八红旗奖章。\n\n2026 年 5 月 29 日清晨，她因病在北京去世，61 岁。",
+  "textEn": "Liu Hongmei was born in December 1965. She trained in martial arts as a child and won a juvenile championship, then switched to dance; that physical training led Jet Li to cast her as Luo Bing in Fong Sai-yuk and as the sister of Liu Jin in Tai Chi Master. In the CCTV version of Water Margin she played the wife of Jiang Menshen, a small role whose face audiences remembered. She graduated from the acting department of the Central Academy of Drama in 1991 and stayed on to teach for more than thirty years. She was one of the pioneers of musical theatre at the academy, serving as head of the musical theatre department and party branch secretary of the acting department, bringing West Side Story and Crazy for You into the classroom and adapting Ba Jin's Family as a musical. Sun Honglei, Jin Dong and Zhang Xincheng were among her students. She received the Beijing March 8 Red Banner Medal in 2025. She died of illness in Beijing early on May 29, 2026, aged 61."
+ },
+ "2026-05-10-李继熊": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-05-10\n- **享年**：95\n- **发布单位**：中央财经大学保险学院、中国精算研究院讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1931 年生于江苏苏州。1948 年进入保险业做实务，1955 年入中央财政干部学校保险专修班，次年起留校任教，此后七十年只做一件事：把保险当成一门学科来教。\n\n1980 年他主持创建全国首个「国际保险」专业，1986 年推动成立国内第一个保险系并任主任，1993 年引进英国精算课程体系、设立保险精算研究所。他主编《保险概论》《海上保险》，搭起中国保险学的教材骨架，2017 年获「中国金融学科终身成就奖」，还被国际保险学会评为全球十大保险教育研究杰出贡献专家。\n\n2026 年 5 月 10 日上午 8 时，他因病在北京去世，95 岁。",
+  "source": "中央财经大学保险学院、中国精算研究院讣告",
+  "textCN": "- **逝世**：2026-05-10\n- **享年**：95\n- **发布单位**：中央财经大学保险学院、中国精算研究院讣告\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1931 年生于江苏苏州。1948 年进入保险业做实务，1955 年入中央财政干部学校保险专修班，次年起留校任教，此后七十年只做一件事：把保险当成一门学科来教。\n\n1980 年他主持创建全国首个「国际保险」专业，1986 年推动成立国内第一个保险系并任主任，1993 年引进英国精算课程体系、设立保险精算研究所。他主编《保险概论》《海上保险》，搭起中国保险学的教材骨架，2017 年获「中国金融学科终身成就奖」，还被国际保险学会评为全球十大保险教育研究杰出贡献专家。\n\n2026 年 5 月 10 日上午 8 时，他因病在北京去世，95 岁。",
+  "textEn": "Li Jixiong was born in Suzhou, Jiangsu, in 1931. He entered the insurance business in 1948 and in 1955 enrolled in an insurance training class at the Central Finance Cadre School, joining the faculty the next year. For seven decades he did one thing: teach insurance as an academic discipline. In 1980 he established China's first 'international insurance' major, and in 1986 he pushed for the country's first insurance department, serving as its head. In 1993 he introduced the British actuarial curriculum and set up an insurance actuarial research institute. He edited Introduction to Insurance and Marine Insurance, laying the framework for Chinese insurance textbooks. In 2017 he received the Lifetime Achievement Award for Chinese Financial Disciplines and was named one of the world's ten outstanding experts in insurance education and research by the International Insurance Society. He died of illness in Beijing at 8 a.m. on May 10, 2026, aged 95."
+ },
+ "20260429-bai-jingfu": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-04-29\n- **享年**：81\n- **发布单位**：新华社 / 人民日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n白景富，1945年7月生，河北丰润人。1970年8月参加工作，1973年4月加入中国共产党。1973年至1985年任黑龙江省七台河市委办公室副主任、市检察院副检察长、市公安局局长、副市长、市委副书记。1985年至1988年任黑龙江省委常委、政法委书记、省公安厅厅长。1988年至1991年任黑龙江省公安厅厅长、党组书记、省委政法委秘书长。1991年至1993年任公安部副部长、党委委员，1993年至2005年任公安部副部长、党委副书记，2005年至2008年任公安部主持常务工作的副部长、党委副书记。是中共十六届中央候补委员、十七届中央委员。2026年4月29日因病在北京逝世，享年81岁。",
+  "source": "新华社 / 人民日报",
+  "textCN": "- **逝世**：2026-04-29\n- **享年**：81\n- **发布单位**：新华社 / 人民日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n白景富，1945年7月生，河北丰润人。1970年8月参加工作，1973年4月加入中国共产党。1973年至1985年任黑龙江省七台河市委办公室副主任、市检察院副检察长、市公安局局长、副市长、市委副书记。1985年至1988年任黑龙江省委常委、政法委书记、省公安厅厅长。1988年至1991年任黑龙江省公安厅厅长、党组书记、省委政法委秘书长。1991年至1993年任公安部副部长、党委委员，1993年至2005年任公安部副部长、党委副书记，2005年至2008年任公安部主持常务工作的副部长、党委副书记。是中共十六届中央候补委员、十七届中央委员。2026年4月29日因病在北京逝世，享年81岁。",
+  "textEn": "Bai Jingfu was born in July 1945 in Fengrun, Hebei. He began work in August 1970 and joined the CPC in April 1973. From 1973 to 1985 he held posts in Qitaihe, Heilongjiang, including deputy director of the municipal party office, deputy procurator-general, public security bureau head, deputy mayor and deputy party secretary. He became a member of the Heilongjiang provincial party standing committee, head of its political and legal committee and director of the provincial public security bureau in 1985, and served as bureau director and party group secretary until 1991. He joined the Ministry of Public Security as vice minister in 1991, became deputy party group secretary in 1993, and from 2005 to 2008 served as vice minister in charge of day-to-day work. He was an alternate member of the 16th Central Committee and a member of the 17th Central Committee. He died of illness in Beijing on April 29, 2026, aged 81."
+ },
+ "2026-04-22-黄毅诚": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-04-22\n- **享年**：99\n- **发布单位**：新华社（4 月 30 日发布）、人民日报、澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1926 年 10 月生于湖北枣阳。1939 年 3 月参加革命，在河南确山任新四军宣传员，后入延安自然科学院学习，1945 年 8 月入党。\n\n新中国成立后，历任沈阳第一机械总厂二分厂厂长、哈尔滨汽轮机厂副厂长兼总工程师、北京重型电机厂厂长兼总工程师，主持了我国第一台 2.5 万至 20 万千瓦汽轮机的设计制造。1979 年调入国家计委，1982 年任副主任，主抓能源、交通与基础建设，推动节能与压油，为华能、神华等企业腾出了启动资金。\n\n1988 年国务院撤销煤炭、石油、水利电力、核工业四部，组建新中国第一个也是唯一一个能源部，他出任首任部长至 1993 年，主持编制能源工业「八五」计划。2026 年 4 月 22 日在北京逝世，享年 99 岁。",
+  "source": "新华社（4 月 30 日发布）、人民日报、澎湃新闻",
+  "textCN": "- **逝世**：2026-04-22\n- **享年**：99\n- **发布单位**：新华社（4 月 30 日发布）、人民日报、澎湃新闻\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1926 年 10 月生于湖北枣阳。1939 年 3 月参加革命，在河南确山任新四军宣传员，后入延安自然科学院学习，1945 年 8 月入党。\n\n新中国成立后，历任沈阳第一机械总厂二分厂厂长、哈尔滨汽轮机厂副厂长兼总工程师、北京重型电机厂厂长兼总工程师，主持了我国第一台 2.5 万至 20 万千瓦汽轮机的设计制造。1979 年调入国家计委，1982 年任副主任，主抓能源、交通与基础建设，推动节能与压油，为华能、神华等企业腾出了启动资金。\n\n1988 年国务院撤销煤炭、石油、水利电力、核工业四部，组建新中国第一个也是唯一一个能源部，他出任首任部长至 1993 年，主持编制能源工业「八五」计划。2026 年 4 月 22 日在北京逝世，享年 99 岁。",
+  "textEn": "Huang Yicheng was born in October 1926 in Zaoyang, Hubei. He joined the revolution in March 1939 as a New Fourth Army propagandist in Queshan, Henan, studied at the Yan'an Academy of Natural Sciences and joined the CPC in August 1945. After the founding of New China he managed factories and served as deputy director and chief engineer of the Harbin Turbine Plant and director and chief engineer of the Beijing Heavy Electrical Machinery Plant, leading the design and manufacture of China's first 25,000 to 200,000 kilowatt steam turbines. In 1979 he moved to the State Planning Commission, becoming deputy director in 1982 with responsibility for energy, transport and infrastructure, where he promoted energy saving and oil substitution and freed start-up funds for companies such as Huaneng and Shenhua. In 1988 the State Council merged the coal, petroleum, water and electric power and nuclear industry ministries into the first and only Ministry of Energy, and he became its first minister, serving until 1993 and drafting the Eighth Five-Year Plan for the energy industry. He died in Beijing on April 22, 2026, aged 99."
+ },
+ "2026-04-11-郭道晖": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-04-11\n- **享年**：98\n- **发布单位**：中国法学会讣告、新华社、澎湃新闻、南方周末\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1928 年 8 月生于湖南长沙，祖籍湘阴，曾祖父郭仑焘与郭嵩焘、郭昆焘并称「湘阴郭氏三杰」。1947 年考入清华大学电机工程系，1948 年入党从事地下工作，也是朱镕基的入党介绍人。\n\n1979 年，51 岁的他转入全国人大常委会法制工作委员会，任国家法组组长、研究室副主任，参与「八二宪法」草案讨论的秘书工作。1987 年起任中国法学会研究部主任，1989 至 1998 年主编《中国法学》，推动「权利本位」与人权议题成为学界共识。\n\n他首倡权利推定理论，原创性地提出「社会权力」这一法学范畴，又以「刀制」与「水治」之喻辨析法制与法治，著有《法的时代精神》等二十余部、四百余万字。与江平、李步云并称「中国法治三老」。2026 年 4 月 11 日 5 时 33 分在北京逝世，享年 98 岁。",
+  "source": "中国法学会讣告、新华社、澎湃新闻、南方周末",
+  "textCN": "- **逝世**：2026-04-11\n- **享年**：98\n- **发布单位**：中国法学会讣告、新华社、澎湃新闻、南方周末\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1928 年 8 月生于湖南长沙，祖籍湘阴，曾祖父郭仑焘与郭嵩焘、郭昆焘并称「湘阴郭氏三杰」。1947 年考入清华大学电机工程系，1948 年入党从事地下工作，也是朱镕基的入党介绍人。\n\n1979 年，51 岁的他转入全国人大常委会法制工作委员会，任国家法组组长、研究室副主任，参与「八二宪法」草案讨论的秘书工作。1987 年起任中国法学会研究部主任，1989 至 1998 年主编《中国法学》，推动「权利本位」与人权议题成为学界共识。\n\n他首倡权利推定理论，原创性地提出「社会权力」这一法学范畴，又以「刀制」与「水治」之喻辨析法制与法治，著有《法的时代精神》等二十余部、四百余万字。与江平、李步云并称「中国法治三老」。2026 年 4 月 11 日 5 时 33 分在北京逝世，享年 98 岁。",
+  "textEn": "Guo Daohui was born in August 1928 in Changsha, Hunan, with ancestral roots in Xiangyin. His great-grandfather Guo Luntao was one of the three distinguished Guo brothers of Xiangyin. He entered the electrical engineering department of Tsinghua University in 1947, joined the CPC in 1948 and worked underground, and was Zhu Rongji's sponsor when the latter joined the party. In 1979, at fifty-one, he moved to the Legislative Affairs Commission of the National People's Congress Standing Committee, heading the state law group and serving as deputy director of the research office, taking part in the secretarial work for the draft 1982 Constitution. From 1987 he directed the research department of the China Law Society, and from 1989 to 1998 edited China Legal Science, helping establish rights-based jurisprudence and human rights as mainstream academic topics. He was the first to advance the theory of presumed rights and originated the legal category of social power, and used the metaphors of rule by the knife and rule by water to distinguish legal institutions from the rule of law. He wrote more than twenty books totalling over four million characters, including The Spirit of Law in Our Times. With Jiang Ping and Li Buyun he was known as one of the three elders of Chinese rule of law. He died in Beijing at 5:33 a.m. on April 11, 2026, aged 98."
+ },
+ "2026-04-05-陈丽华": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-04-05\n- **享年**：85\n- **发布单位**：富华国际集团、北京侨商会讣告，新华社、澎湃新闻、光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1941 年 4 月生于北京，叶赫那拉氏第八代后裔，正黄旗世家出身。高中辍学后开过家具修理厂，因自幼与祖传硬木家具为伴，练出一双辨别紫檀、黄花梨的眼力。1981 年移居香港，靠一批明清旧家具换来第一桶金，转而投向房地产。\n\n1988 年在香港创立富华国际集团，1990 年代回京投资，代表作是长安俱乐部与金宝街改造——730 米的旧街拆建为高端商业地标，也开创了「市政带危改」的开发模式。2001 年她以 55 亿元登上福布斯中国内地富豪榜第 6 位，此后多次位居各类女富豪榜首。\n\n1999 年建成中国紫檀博物馆，收藏、复原紫檀雕刻与十六座老北京城门，2011 年「紫檀雕刻技艺」列入国家级非遗名录。2026 年 4 月 5 日 20 时 50 分在北京逝世，享年 85 岁。",
+  "source": "富华国际集团、北京侨商会讣告，新华社、澎湃新闻、光明网",
+  "textCN": "- **逝世**：2026-04-05\n- **享年**：85\n- **发布单位**：富华国际集团、北京侨商会讣告，新华社、澎湃新闻、光明网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1941 年 4 月生于北京，叶赫那拉氏第八代后裔，正黄旗世家出身。高中辍学后开过家具修理厂，因自幼与祖传硬木家具为伴，练出一双辨别紫檀、黄花梨的眼力。1981 年移居香港，靠一批明清旧家具换来第一桶金，转而投向房地产。\n\n1988 年在香港创立富华国际集团，1990 年代回京投资，代表作是长安俱乐部与金宝街改造——730 米的旧街拆建为高端商业地标，也开创了「市政带危改」的开发模式。2001 年她以 55 亿元登上福布斯中国内地富豪榜第 6 位，此后多次位居各类女富豪榜首。\n\n1999 年建成中国紫檀博物馆，收藏、复原紫檀雕刻与十六座老北京城门，2011 年「紫檀雕刻技艺」列入国家级非遗名录。2026 年 4 月 5 日 20 时 50 分在北京逝世，享年 85 岁。",
+  "textEn": "Chen Lihua was born in Beijing in April 1941, a descendant of the Yehe Nala clan and of a family of the Plain Yellow Banner. After leaving high school she ran a furniture repair workshop, and growing up with inherited hardwood furniture gave her an eye for rosewood and huanghuali. She moved to Hong Kong in 1981, made her first fortune trading Ming and Qing furniture and turned to property. In 1988 she founded the Fuhua International Group in Hong Kong and returned to Beijing in the 1990s; her signature projects were the Capital Club and the redevelopment of Jinbao Street, where a 730-metre old street became a high-end commercial landmark under a model of infrastructure-led renewal. In 2001 she ranked sixth on the Forbes China mainland rich list with 5.5 billion yuan and later topped several lists of wealthy women. In 1999 she built the China Rosewood Museum, collecting and restoring rosewood carvings and sixteen old Beijing city gates; rosewood carving was inscribed on the national intangible cultural heritage list in 2011. She died in Beijing at 20:50 on April 5, 2026, aged 85."
+ },
+ "2026-04-04-郑小娟": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-04-04\n- **享年**：86\n- **发布单位**：湖南省美术家协会讣告、湖南日报、环球网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1940 年 12 月生于湖南长沙金井。1958 年考入湖南文艺学院美术系，1963 年毕业于湖南师范学院美术系，先后做过中学美术教师、文化馆美术干部与出版社美术编辑。\n\n她以工笔人物画立身，《山雀》《晒辣椒》《赶歌图》《大地之爱》等连续入选第 4 至 9 届全国美展，被中国美术馆、中国国家博物馆、中国国家画院收藏。1984 至 1990 年任湖南美术出版社社长兼总编辑，主编《中国当代女画家》《中国工笔画 1900—1997》《中国当代线描艺术》，为这一画种留下系统的文献底账。\n\n1991 年，她被导演丁荫楠选中，在电影《周恩来》中出演邓颖超。2026 年 4 月 4 日 7 时 42 分在长沙逝世，享年 86 岁。",
+  "source": "湖南省美术家协会讣告、湖南日报、环球网",
+  "textCN": "- **逝世**：2026-04-04\n- **享年**：86\n- **发布单位**：湖南省美术家协会讣告、湖南日报、环球网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1940 年 12 月生于湖南长沙金井。1958 年考入湖南文艺学院美术系，1963 年毕业于湖南师范学院美术系，先后做过中学美术教师、文化馆美术干部与出版社美术编辑。\n\n她以工笔人物画立身，《山雀》《晒辣椒》《赶歌图》《大地之爱》等连续入选第 4 至 9 届全国美展，被中国美术馆、中国国家博物馆、中国国家画院收藏。1984 至 1990 年任湖南美术出版社社长兼总编辑，主编《中国当代女画家》《中国工笔画 1900—1997》《中国当代线描艺术》，为这一画种留下系统的文献底账。\n\n1991 年，她被导演丁荫楠选中，在电影《周恩来》中出演邓颖超。2026 年 4 月 4 日 7 时 42 分在长沙逝世，享年 86 岁。",
+  "textEn": "Zheng Xiaojuan was born in December 1940 in Jinjing, Changsha, Hunan. She studied fine arts at the Hunan Literature and Art College from 1958 and graduated from the fine arts department of Hunan Normal College in 1963, going on to work as a middle-school art teacher, a cultural centre art officer and an art editor. She made her name with meticulous gongbi figure painting; works such as Mountain Tit, Drying Chillies, Folk Song Scene and Love of the Earth were selected for the fourth through ninth National Art Exhibitions and are held by the National Art Museum of China, the National Museum of China and the China National Academy of Painting. From 1984 to 1990 she was president and editor-in-chief of the Hunan Fine Arts Publishing House, editing Chinese Contemporary Women Painters, Chinese Gongbi Painting 1900-1997 and Chinese Contemporary Line Art. In 1991 director Ding Yinan cast her as Deng Yingchao in the film Zhou Enlai. She died in Changsha at 7:42 a.m. on April 4, 2026, aged 86."
+ },
+ "2026-04-03-李道瑜": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-04-03\n- **享年**：71\n- **发布单位**：光明网、澎湃新闻、星洲网、明报（经田启文核实）\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1955 年生于香港，原名李道渝。1977 年毕业于无线电视第六期艺员训练班，在电视剧里演了几年小角色后转投电影，因一身冷峻江湖气，常年出演警察与黑帮。\n\n1996 年在《古惑仔之人在江湖》中饰洪兴社「白纸扇」陈耀，此后在六部续集与外传里回归，戏份不多却次次左右剧情，成了这个系列最耐看的配角之一。港产片式微后他淡出幕前转做生意，最后一部电影是 2008 年的《我老婆是赌圣》，2023 年客串 TVB 剧集《一舞倾城》。\n\n2026 年 4 月 3 日因醉酒摔倒撞伤后脑、脑出血在香港逝世。家属 4 月 4 日公布消息，多家媒体初报为 58 岁，后经香港电影工作者总会发言人田启文核实其生于 1955 年，终年 71 岁。",
+  "source": "光明网、澎湃新闻、星洲网、明报（经田启文核实）",
+  "textCN": "- **逝世**：2026-04-03\n- **享年**：71\n- **发布单位**：光明网、澎湃新闻、星洲网、明报（经田启文核实）\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n1955 年生于香港，原名李道渝。1977 年毕业于无线电视第六期艺员训练班，在电视剧里演了几年小角色后转投电影，因一身冷峻江湖气，常年出演警察与黑帮。\n\n1996 年在《古惑仔之人在江湖》中饰洪兴社「白纸扇」陈耀，此后在六部续集与外传里回归，戏份不多却次次左右剧情，成了这个系列最耐看的配角之一。港产片式微后他淡出幕前转做生意，最后一部电影是 2008 年的《我老婆是赌圣》，2023 年客串 TVB 剧集《一舞倾城》。\n\n2026 年 4 月 3 日因醉酒摔倒撞伤后脑、脑出血在香港逝世。家属 4 月 4 日公布消息，多家媒体初报为 58 岁，后经香港电影工作者总会发言人田启文核实其生于 1955 年，终年 71 岁。",
+  "textEn": "Li Daoyu was born in Hong Kong in 1955. He graduated from the sixth acting class of TVB in 1977, spent a few years in small television parts and then moved into film, where his cool, underworld presence made him a regular as policemen and gangsters. In 1996 he played Chan Yiu, the White Paper Fan strategist of the Hung Hing society, in Young and Dangerous; he returned in six sequels and spin-offs, and though his screen time was limited he shaped the plot each time, becoming one of the series' most durable supporting actors. After Cantonese cinema declined he left acting for business; his last film was My Wife Is a Gambling Master in 2008, and he made a final TVB appearance in 2023. He died in Hong Kong on April 3, 2026, after a fall while drunk that caused a head injury and cerebral haemorrhage. The family announced his death on April 4; early reports gave his age as fifty-eight, but the Hong Kong Film Workers Association spokesman Tian Qiwen confirmed he was born in 1955 and died aged seventy-one."
+ },
+ "20260310-wang-jinshan": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-03-09\n- **享年**：81\n- **发布单位**：新华社 / 人民日报 / 安徽日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n王金山，1945年2月生，吉林公主岭人。1967年9月参加工作，1971年2月加入中国共产党。1964年至1967年在吉林省四平师范专科学校学习。1983年起任吉林省副省长，1988年起任白城地委副书记、行署专员、地委书记。1991年起任吉林省委组织部副部长、省委常委、组织部部长、省委副书记兼政法委书记。1996年任浙江省委副书记，1998年任中华全国供销合作总社党组副书记、理事会副主任、党组书记。2002年起任安徽省委副书记、副省长、代省长、省长，2007年至2010年任安徽省委书记、省人大常委会主任。2010年起任第十一、十二届全国人大农业与农村委员会副主任委员。是中共十六届、十七届中央委员。2026年3月9日17时9分因病医治无效在合肥逝世，享年81岁。",
+  "source": "新华社 / 人民日报 / 安徽日报",
+  "textCN": "- **逝世**：2026-03-09\n- **享年**：81\n- **发布单位**：新华社 / 人民日报 / 安徽日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n王金山，1945年2月生，吉林公主岭人。1967年9月参加工作，1971年2月加入中国共产党。1964年至1967年在吉林省四平师范专科学校学习。1983年起任吉林省副省长，1988年起任白城地委副书记、行署专员、地委书记。1991年起任吉林省委组织部副部长、省委常委、组织部部长、省委副书记兼政法委书记。1996年任浙江省委副书记，1998年任中华全国供销合作总社党组副书记、理事会副主任、党组书记。2002年起任安徽省委副书记、副省长、代省长、省长，2007年至2010年任安徽省委书记、省人大常委会主任。2010年起任第十一、十二届全国人大农业与农村委员会副主任委员。是中共十六届、十七届中央委员。2026年3月9日17时9分因病医治无效在合肥逝世，享年81岁。",
+  "textEn": "Wang Jinshan was born in February 1945 in Gongzhuling, Jilin. He began work in September 1967 and joined the CPC in February 1971, after studying at the Siping Normal Junior College from 1964 to 1967. He became vice governor of Jilin in 1983, then served as deputy party secretary, prefectural commissioner and party secretary of Baicheng from 1988. From 1991 he held posts including deputy head of the provincial organisation department, member of the standing committee, head of the organisation department and deputy party secretary and head of the political and legal committee. In 1996 he moved to Zhejiang as deputy party secretary, and in 1998 to the All-China Federation of Supply and Marketing Cooperatives as deputy party group secretary and vice chairman. He became deputy party secretary, vice governor, acting governor and governor of Anhui from 2002, and served as party secretary and chairman of the provincial people's congress standing committee from 2007 to 2010. From 2010 he was vice chairman of the NPC Agriculture and Rural Affairs Committee. He was a member of the 16th and 17th Central Committees. He died in Hefei at 17:09 on March 9, 2026, aged 81."
+ },
+ "20260304-song-ping": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-03-04\n- **享年**：109\n- **发布单位**：新华社 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n宋平是中国共产党的优秀党员，久经考验的忠诚的共产主义战士，杰出的无产阶级革命家、政治家，党和国家的卓越领导人，中国共产党第十三届中央政治局常委，原国务委员。因病医治无效，于2026年3月4日15时36分在北京逝世，享年109岁。",
+  "source": "新华社 / 人民网",
+  "textCN": "- **逝世**：2026-03-04\n- **享年**：109\n- **发布单位**：新华社 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n宋平是中国共产党的优秀党员，久经考验的忠诚的共产主义战士，杰出的无产阶级革命家、政治家，党和国家的卓越领导人，中国共产党第十三届中央政治局常委，原国务委员。因病医治无效，于2026年3月4日15时36分在北京逝世，享年109岁。",
+  "textEn": "Song Ping was an outstanding member of the Communist Party of China, a long-tested and loyal communist fighter, an eminent proletarian revolutionary and politician, and a distinguished leader of the party and state. He served as a member of the Standing Committee of the Political Bureau of the 13th Central Committee and as a former state councillor. He died of illness in Beijing at 15:36 on March 4, 2026, aged 109."
+ },
+ "20260208-chen-bangzhu": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-02-08\n- **享年**：91\n- **发布单位**：新华社 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n陈邦柱，1934年9月生，江西九江人。1951年2月参加工作，1975年10月加入中国共产党。1965年起先后任化学工业部第九化工建设公司工区副主任、工程处主任、总工程师，化学工业部第四化工建设公司经理、总工程师，湖南省岳阳市委副书记、市长。1984年起任湖南省副省长、省委常委，1989年起任湖南省委副书记、代省长、省长。1995年任国内贸易部部长、党组书记，1998年至1999年任国家经济贸易委员会副主任、党组副书记。曾任中国质量协会会长，是中共十三届中央候补委员，十四届、十五届中央委员。2026年2月8日因病在北京逝世，享年91岁。",
+  "source": "新华社 / 人民网",
+  "textCN": "- **逝世**：2026-02-08\n- **享年**：91\n- **发布单位**：新华社 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n陈邦柱，1934年9月生，江西九江人。1951年2月参加工作，1975年10月加入中国共产党。1965年起先后任化学工业部第九化工建设公司工区副主任、工程处主任、总工程师，化学工业部第四化工建设公司经理、总工程师，湖南省岳阳市委副书记、市长。1984年起任湖南省副省长、省委常委，1989年起任湖南省委副书记、代省长、省长。1995年任国内贸易部部长、党组书记，1998年至1999年任国家经济贸易委员会副主任、党组副书记。曾任中国质量协会会长，是中共十三届中央候补委员，十四届、十五届中央委员。2026年2月8日因病在北京逝世，享年91岁。",
+  "textEn": "Chen Bangzhu was born in September 1934 in Jiujiang, Jiangxi. He began work in February 1951 and joined the CPC in October 1975. From 1965 he served as district deputy director, engineering department head and chief engineer at the Ninth Chemical Construction Company of the Ministry of Chemical Industry, then as manager and chief engineer of its Fourth Chemical Construction Company, and later as deputy party secretary and mayor of Yueyang, Hunan. He became vice governor and a member of the provincial party standing committee in 1984, and from 1989 served as deputy party secretary, acting governor and governor of Hunan. In 1995 he became minister and party group secretary of domestic trade, and from 1998 to 1999 vice minister and deputy party group secretary of the State Economic and Trade Commission at ministerial level. He later chaired the China Quality Association. He was an alternate member of the 13th Central Committee and a member of the 14th and 15th Central Committees. He died of illness in Beijing on February 8, 2026, aged 91."
+ },
+ "20260125-liao-xilong": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-01-23\n- **享年**：85\n- **发布单位**：新华社 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n廖锡龙，1959年1月从贵州省思南县入伍，1963年2月加入中国共产党。历任陆军第11军军长，成都军区副司令员、司令员，2002年10月任中国人民解放军总后勤部部长，同年11月任中央军委委员，2000年6月被授予上将军衔。是中国共产党第十五届、十六届、十七届中央委员。2026年1月23日1时50分因病在北京逝世，享年85岁。",
+  "source": "新华社 / 人民网",
+  "textCN": "- **逝世**：2026-01-23\n- **享年**：85\n- **发布单位**：新华社 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n廖锡龙，1959年1月从贵州省思南县入伍，1963年2月加入中国共产党。历任陆军第11军军长，成都军区副司令员、司令员，2002年10月任中国人民解放军总后勤部部长，同年11月任中央军委委员，2000年6月被授予上将军衔。是中国共产党第十五届、十六届、十七届中央委员。2026年1月23日1时50分因病在北京逝世，享年85岁。",
+  "textEn": "Liao Xilong enlisted in January 1959 in Sinan, Guizhou, and joined the CPC in February 1963. He rose through the army from platoon leader to army commander, serving as commander of the 11th Army, then as deputy commander and commander of the Chengdu Military Region. In October 2002 he was appointed head of the General Logistics Department of the People's Liberation Army, and in November that year became a member of the Central Military Commission. He was promoted to major general in 1988, lieutenant general in 1994 and general in June 2000. He was a member of the 15th, 16th and 17th Central Committees. He died of illness in Beijing at 1:50 a.m. on January 23, 2026, aged 85."
+ },
+ "20260119-gao-dezhan": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-01-18\n- **享年**：94\n- **发布单位**：新华社 / 人民日报 / 北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n高德占，1932年8月出生于黑龙江哈尔滨，山东栖霞人。1950年4月加入中国共产党，1952年7月参加工作。1954年起在吉林省吉林化学工业学校任教，后任吉林省新中国制糖厂专家工作组组长、技术室主任。1958年起任吉林省地方工业技术研究所设计室主任、副总工程师，吉林省石油化工设计研究院副院长。1975年起任吉林省石油化工局副局长、省经济委员会主任，1983年任吉林省副省长，1985年任吉林省委副书记、省长。1987年至1993年任林业部部长、党组书记，1993年至1997年任天津市委书记，1998年至2003年任第九届全国人大农业与农村委员会主任委员。是中共十四届中央委员。2026年1月18日10时59分因病医治无效在天津逝世，享年94岁。",
+  "source": "新华社 / 人民日报 / 北京日报",
+  "textCN": "- **逝世**：2026-01-18\n- **享年**：94\n- **发布单位**：新华社 / 人民日报 / 北京日报\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n高德占，1932年8月出生于黑龙江哈尔滨，山东栖霞人。1950年4月加入中国共产党，1952年7月参加工作。1954年起在吉林省吉林化学工业学校任教，后任吉林省新中国制糖厂专家工作组组长、技术室主任。1958年起任吉林省地方工业技术研究所设计室主任、副总工程师，吉林省石油化工设计研究院副院长。1975年起任吉林省石油化工局副局长、省经济委员会主任，1983年任吉林省副省长，1985年任吉林省委副书记、省长。1987年至1993年任林业部部长、党组书记，1993年至1997年任天津市委书记，1998年至2003年任第九届全国人大农业与农村委员会主任委员。是中共十四届中央委员。2026年1月18日10时59分因病医治无效在天津逝世，享年94岁。",
+  "textEn": "Gao Dezhan was born in August 1932 in Harbin, Heilongjiang, with ancestral roots in Qixia, Shandong. He joined the CPC in April 1950 and began work in July 1952. He taught at the Jilin Chemical Industry School from 1954, then led expert teams and technical offices at a sugar factory. From 1958 he served as design office director and deputy chief engineer at a provincial industrial technology institute and as vice president of a petrochemical design and research institute. From 1975 he was deputy head of the Jilin petrochemical bureau and director of the provincial economic commission, became vice governor in 1983 and party deputy secretary and governor in 1985. He served as minister and party group secretary of forestry from 1987 to 1993, party secretary of Tianjin from 1993 to 1997, and chairman of the NPC Agriculture and Rural Affairs Committee from 1998 to 2003. He was a member of the 14th Central Committee. He died of illness in Tianjin at 10:59 a.m. on January 18, 2026, aged 94."
+ },
+ "20260117-wei-fulin": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-01-15\n- **享年**：88\n- **发布单位**：新华社 / 中国军网 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n隗福临，辽宁新宾人，1956年入伍，1961年加入中国共产党。革命生涯中历任排长、参谋、连长、营长、团长、师长、军参谋长，总参谋部作战部副部长、部长，总参谋长助理、成都军区司令员等职。是中共十五届中央委员，第九届全国人大代表，第十届全国人大常委会委员、民族委员会副主任委员。1988年被授予少将军衔，1994年晋升中将军衔，2000年晋升上将军衔。2026年1月15日因病医治无效在北京逝世，享年88岁。",
+  "source": "新华社 / 中国军网 / 人民网",
+  "textCN": "- **逝世**：2026-01-15\n- **享年**：88\n- **发布单位**：新华社 / 中国军网 / 人民网\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n隗福临，辽宁新宾人，1956年入伍，1961年加入中国共产党。革命生涯中历任排长、参谋、连长、营长、团长、师长、军参谋长，总参谋部作战部副部长、部长，总参谋长助理、成都军区司令员等职。是中共十五届中央委员，第九届全国人大代表，第十届全国人大常委会委员、民族委员会副主任委员。1988年被授予少将军衔，1994年晋升中将军衔，2000年晋升上将军衔。2026年1月15日因病医治无效在北京逝世，享年88岁。",
+  "textEn": "Wei Fulin, a native of Xinbin, Liaoning, enlisted in 1956 and joined the CPC in 1961. Over a revolutionary career he served as platoon leader, staff officer, company commander, battalion commander, regiment commander, division commander and army chief of staff, then as deputy director and director of the Operations Department of the General Staff, assistant to the chief of general staff and commander of the Chengdu Military Region, and finally as deputy chief of the PLA General Staff. He was a member of the 15th Central Committee, a deputy to the 9th National People's Congress and a member and vice chairman of the Ethnic Affairs Committee of the 10th NPC Standing Committee. He was promoted to major general in 1988, lieutenant general in 1994 and general in 2000. He died of illness in Beijing on January 15, 2026, aged 88."
+ },
+ "20260112-lu-kejian": {
+  "level": "官方发布·媒体节选",
+  "text": "- **逝世**：2026-01-12\n- **享年**：94\n- **发布单位**：甘肃日报 / 新甘肃客户端\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n卢克俭，1932年1月出生，甘肃卓尼人。1950年1月参加工作，1953年1月加入中国共产党。早年任会川县裕民区委宣传委员、甘肃日报社记者、甘南报社副总编辑、天祝县委副书记、县长等职。1979年任甘肃省委党校副校长，1983年任省委常委、统战部部长、省政协秘书长，1984年任省委副书记，1988年任省委副书记、宣传部部长。1993年起任甘肃省第八届、第九届人大常委会党组书记、主任，2003年12月退休。是第七至十届全国人大代表、第六届全国政协委员。2026年1月12日因病在兰州逝世，享年94岁。",
+  "source": "甘肃日报 / 新甘肃客户端",
+  "textCN": "- **逝世**：2026-01-12\n- **享年**：94\n- **发布单位**：甘肃日报 / 新甘肃客户端\n- **分级**：官方发布·媒体节选\n- **讣告**（官方生平节选）：\n\n卢克俭，1932年1月出生，甘肃卓尼人。1950年1月参加工作，1953年1月加入中国共产党。早年任会川县裕民区委宣传委员、甘肃日报社记者、甘南报社副总编辑、天祝县委副书记、县长等职。1979年任甘肃省委党校副校长，1983年任省委常委、统战部部长、省政协秘书长，1984年任省委副书记，1988年任省委副书记、宣传部部长。1993年起任甘肃省第八届、第九届人大常委会党组书记、主任，2003年12月退休。是第七至十届全国人大代表、第六届全国政协委员。2026年1月12日因病在兰州逝世，享年94岁。",
+  "textEn": "Lu Kejian was born in January 1932 in Zhuoni, Gansu. He began work in January 1950 and joined the CPC in January 1953. His early posts included propaganda officer in a district of Huichuan county, reporter for Gansu Daily, deputy editor-in-chief of Gannan Daily, deputy party secretary and head of Tianzhu county. In 1979 he became vice president of the Gansu provincial party school, and in 1983 a member of the provincial party standing committee, head of the united front department and secretary-general of the provincial CPPCC. He became deputy party secretary in 1984 and also head of the propaganda department in 1988. From 1993 he served as party group secretary and chairman of the 8th and 9th Gansu Provincial People's Congress Standing Committees, retiring in December 2003. He was a deputy to the 7th through 10th National People's Congresses and a member of the 6th National CPPCC. He died of illness in Lanzhou on January 12, 2026, aged 94."
+ },
+ "20260103-wang-zheng-vice-admiral": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-03\n- **享年**：64\n- **身份**：中国海军中将、海军政治工作部主任\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-03\n- **享年**：64\n- **身份**：中国海军中将、海军政治工作部主任\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wang Zheng, a Chinese naval vice admiral and director of the Navy Political Work Department, died on January 3, 2026, aged 64. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260105-wang-zheng": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-05\n- **享年**：64\n- **身份**：中国海军中将\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-05\n- **享年**：64\n- **身份**：中国海军中将\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wang Zheng, a Chinese naval vice admiral, died on January 5, 2026, aged 64. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260105-xiao-zhuang": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-05\n- **享年**：93\n- **身份**：中国摄影师\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-05\n- **享年**：93\n- **身份**：中国摄影师\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Xiao Zhuang, a Chinese photographer, died on January 5, 2026, aged 93. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-ang-ziming": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：65\n- **身份**：中国教授\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：65\n- **身份**：中国教授\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Ang Ziming, a Chinese professor, died on January 10, 2026, aged 65. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-dong-xiaoping": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：75\n- **身份**：中国民俗学家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：75\n- **身份**：中国民俗学家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Dong Xiaoping, a Chinese folklorist, died on January 10, 2026, aged 75. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-huang-dongbi": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：86\n- **身份**：中国外交官\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：86\n- **身份**：中国外交官\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Huang Dongbi, a Chinese diplomat, died on January 10, 2026, aged 86. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-jian-shuisheng": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：96\n- **身份**：中国学者\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：96\n- **身份**：中国学者\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Jian Shuisheng, a Chinese scholar, died on January 10, 2026, aged 96. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-lin-chaoqiang": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：92\n- **身份**：中国空气动力学家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：92\n- **身份**：中国空气动力学家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Lin Chaoqiang, a Chinese aerodynamicist, died on January 10, 2026, aged 92. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-wu-lintao": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：105\n- **身份**：中国政治人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：105\n- **身份**：中国政治人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wu Lintao, a Chinese politician, died on January 10, 2026, aged 105. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-zhang-kerang": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：78\n- **身份**：中国京剧演员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：78\n- **身份**：中国京剧演员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Zhang Kerang, a Chinese Peking opera actor, died on January 10, 2026, aged 78. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-zhang-shaokang": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：90\n- **身份**：中国学者\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：90\n- **身份**：中国学者\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Zhang Shaokang, a Chinese scholar, died on January 10, 2026, aged 90. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260110-zhou-liwei": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-10\n- **享年**：94\n- **身份**：中国光电子学教授\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-10\n- **享年**：94\n- **身份**：中国光电子学教授\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Zhou Liwei, a Chinese optoelectronics professor, died on January 10, 2026, aged 94. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260125-li-wei-computer-scientist": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-01-25\n- **享年**：82\n- **身份**：中国计算机科学家、中国科学院院士\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-01-25\n- **享年**：82\n- **身份**：中国计算机科学家、中国科学院院士\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Li Wei, a Chinese computer scientist and academy fellow, died on January 25, 2026, aged 82. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260203-peng-qingyi": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-02-03\n- **享年**：94\n- **身份**：中国舞蹈家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-02-03\n- **享年**：94\n- **身份**：中国舞蹈家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Peng Qingyi, a Chinese dancer, died on February 3, 2026, aged 94. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260203-wei-wenbin": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-02-03\n- **享年**：76\n- **身份**：中国媒体人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-02-03\n- **享年**：76\n- **身份**：中国媒体人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wei Wenbin, a Chinese media figure, died on February 3, 2026, aged 76. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260211-wai-kee-shun": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-02-11\n- **享年**：92\n- **身份**：中国香港报业业主、商人、出版人、体育评论员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-02-11\n- **享年**：92\n- **身份**：中国香港报业业主、商人、出版人、体育评论员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wai Kee-shun, a Hong Kong newspaper proprietor, businessman, publisher and sports commentator, died on February 11, 2026, aged 92. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260217-ngari-rinpoche": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-02-17\n- **享年**：79\n- **身份**：中国藏族宗教人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-02-17\n- **享年**：79\n- **身份**：中国藏族宗教人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Ngari Rinpoche Tulku, a Tibetan religious figure in China, died on February 17, 2026, aged 79. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260301-gao-mingxuan": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-03-01\n- **享年**：97\n- **身份**：中国法学家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-03-01\n- **享年**：97\n- **身份**：中国法学家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Gao Mingxuan, a Chinese legal scholar, died on March 1, 2026, aged 97. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260406-yangling-dorje": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-04-06\n- **享年**：95\n- **身份**：中国政治人物、前西藏自治区政协主席\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-04-06\n- **享年**：95\n- **身份**：中国政治人物、前西藏自治区政协主席\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Yangling Dorje, a Chinese politician and former chairman of the Tibet Autonomous Region CPPCC, died on April 6, 2026, aged 95. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260408-koo-sze-yiu": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-04-08\n- **享年**：80\n- **身份**：中国香港社会活动家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-04-08\n- **享年**：80\n- **身份**：中国香港社会活动家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Koo Sze-yiu, a Hong Kong social activist, died on April 8, 2026, aged 80. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260420-li-daoyu": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-04-20\n- **享年**：93\n- **身份**：中国外交官、前驻美大使\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-04-20\n- **享年**：93\n- **身份**：中国外交官、前驻美大使\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Li Daoyu, a Chinese diplomat and former ambassador to the United States, died on April 20, 2026, aged 93. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260507-zhang-anjian": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-05-07\n- **享年**：55\n- **身份**：中国政治人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-05-07\n- **享年**：55\n- **身份**：中国政治人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Zhang Anjian, a Chinese politician, died on May 7, 2026, aged 55. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260519-jacqui-chan": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-05-19\n- **享年**：91\n- **身份**：特立尼达女演员、舞蹈家、歌手\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-05-19\n- **享年**：91\n- **身份**：特立尼达女演员、舞蹈家、歌手\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Jacqui Chan, a Trinidadian actress, dancer and singer, died on May 19, 2026, aged 91. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260524-liu-zaifu": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-05-24\n- **享年**：84\n- **身份**：作家、诗人\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-05-24\n- **享年**：84\n- **身份**：作家、诗人\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Liu Zaifu, a writer and poet, died on May 24, 2026, aged 84. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260524-samuel-tak-lee": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-05-24\n- **享年**：87\n- **身份**：社会名流\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-05-24\n- **享年**：87\n- **身份**：社会名流\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Samuel Tak Lee, a prominent public figure, died on May 24, 2026, aged 87. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260604-jin-ze": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-04\n- **享年**：33\n- **身份**：中国演员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-06-04\n- **享年**：33\n- **身份**：中国演员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Jin Ze, a Chinese actor, died on June 4, 2026, aged 33. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260604-jin-ze-p1655777": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-04\n- **享年**：33\n- **身份**：中国演员\n- **归档来源**：finance.sina.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "finance.sina.cn",
+  "textCN": "- **逝世**：2026-06-04\n- **享年**：33\n- **身份**：中国演员\n- **归档来源**：finance.sina.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Jin Ze, a Chinese actor, died on June 4, 2026, aged 33. The archive records only the name, date of death, age and role, with no published obituary text; source: finance.sina.cn."
+ },
+ "20260604-zhang-jiawei": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-04\n- **享年**：33\n- **身份**：中国演员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-06-04\n- **享年**：33\n- **身份**：中国演员\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Zhang Jiawei, a Chinese actor, died on June 4, 2026, aged 33. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260610-ren-yanshen": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-10\n- **享年**：80\n- **身份**：政治人物\n- **归档来源**：thepaper.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "thepaper.cn",
+  "textCN": "- **逝世**：2026-06-10\n- **享年**：80\n- **身份**：政治人物\n- **归档来源**：thepaper.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Ren Yanshen, a politician, died on June 10, 2026, aged 80. The archive records only the name, date of death, age and role, with no published obituary text; source: thepaper.cn."
+ },
+ "20260611-chope-paljor-tsering": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-11\n- **享年**：77\n- **身份**：中国藏族政治人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-06-11\n- **享年**：77\n- **身份**：中国藏族政治人物\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Chope Paljor Tsering, a Tibetan politician in China, died on June 11, 2026, aged 77. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260611-lhasang-tsering": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-11\n- **享年**：74\n- **身份**：中国藏族作家、社会活动家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "归档库官方生平",
+  "textCN": "- **逝世**：2026-06-11\n- **享年**：74\n- **身份**：中国藏族作家、社会活动家\n- **归档来源**：未记录\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Lhasang Tsering, a Tibetan writer and social activist in China, died on June 11, 2026, aged 74. The archive records only the name, date of death, age and role, with no published obituary text; source: not recorded."
+ },
+ "20260626-cui-kun": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-06-26\n- **享年**：100\n- **身份**：中国工程院院士、学者\n- **归档来源**：thepaper.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "thepaper.cn",
+  "textCN": "- **逝世**：2026-06-26\n- **享年**：100\n- **身份**：中国工程院院士、学者\n- **归档来源**：thepaper.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Cui Kun, a Chinese academy fellow and scholar, died on June 26, 2026, aged 100. The archive records only the name, date of death, age and role, with no published obituary text; source: thepaper.cn."
+ },
+ "20260710-chua-mia-tee": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-07-10\n- **享年**：94\n- **身份**：新加坡华裔画家\n- **归档来源**：straitstimes\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "straitstimes",
+  "textCN": "- **逝世**：2026-07-10\n- **享年**：94\n- **身份**：新加坡华裔画家\n- **归档来源**：straitstimes\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Chua Mia Tee, a Singaporean Chinese painter, died on July 10, 2026, aged 94. The archive records only the name, date of death, age and role, with no published obituary text; source: straitstimes."
+ },
+ "20260715-ackbar-abbas": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-07-15\n- **享年**：84\n- **身份**：中国香港文学学者\n- **归档来源**：p-articles\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "p-articles",
+  "textCN": "- **逝世**：2026-07-15\n- **享年**：84\n- **身份**：中国香港文学学者\n- **归档来源**：p-articles\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Ackbar Abbas, a Hong Kong literary scholar, died on July 15, 2026, aged 84. The archive records only the name, date of death, age and role, with no published obituary text; source: p-articles."
+ },
+ "20260718-chen-gang-composer": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-07-18\n- **享年**：91\n- **身份**：中国作曲家\n- **归档来源**：m.163\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "m.163",
+  "textCN": "- **逝世**：2026-07-18\n- **享年**：91\n- **身份**：中国作曲家\n- **归档来源**：m.163\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Chen Gang, a Chinese composer, died on July 18, 2026, aged 91. The archive records only the name, date of death, age and role, with no published obituary text; source: m.163."
+ },
+ "20260722-wang-quanying": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-07-22\n- **享年**：105\n- **身份**：中国军人、最后一位在世女红军\n- **归档来源**：news.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "news.cn",
+  "textCN": "- **逝世**：2026-07-22\n- **享年**：105\n- **身份**：中国军人、最后一位在世女红军\n- **归档来源**：news.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wang Quanying, a Chinese soldier and the last surviving woman of the Red Army, died on July 22, 2026, aged 105. The archive records only the name, date of death, age and role, with no published obituary text; source: news.cn."
+ },
+ "20260726-wang-kai-actor": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-07-26\n- **享年**：43\n- **身份**：演员\n- **归档来源**：focustaiwan.tw\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "focustaiwan.tw",
+  "textCN": "- **逝世**：2026-07-26\n- **享年**：43\n- **身份**：演员\n- **归档来源**：focustaiwan.tw\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Wang Kai, an actor, died on July 26, 2026, aged 43. The archive records only the name, date of death, age and role, with no published obituary text; source: focustaiwan.tw."
+ },
+ "20260803-grace-chang": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-08-03\n- **享年**：93\n- **身份**：中国香港女演员\n- **归档来源**：hk.on.cc\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "hk.on.cc",
+  "textCN": "- **逝世**：2026-08-03\n- **享年**：93\n- **身份**：中国香港女演员\n- **归档来源**：hk.on.cc\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Grace Chang, a Hong Kong actress, died on August 3, 2026, aged 93. The archive records only the name, date of death, age and role, with no published obituary text; source: hk.on.cc."
+ },
+ "20260817-liu-jiyuan-engineer": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-08-17\n- **享年**：93\n- **身份**：中国航天工程师\n- **归档来源**：thepaper.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "thepaper.cn",
+  "textCN": "- **逝世**：2026-08-17\n- **享年**：93\n- **身份**：中国航天工程师\n- **归档来源**：thepaper.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Liu Jiyuan, a Chinese aerospace engineer, died on August 17, 2026, aged 93. The archive records only the name, date of death, age and role, with no published obituary text; source: thepaper.cn."
+ },
+ "20260824-chen-wu-politician": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-08-24\n- **享年**：71\n- **身份**：中国政治人物、全国政协副主席、广西壮族自治区主席\n- **归档来源**：news.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "news.cn",
+  "textCN": "- **逝世**：2026-08-24\n- **享年**：71\n- **身份**：中国政治人物、全国政协副主席、广西壮族自治区主席\n- **归档来源**：news.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Chen Wu, a Chinese politician, vice chairman of the national CPPCC and chairman of Guangxi, died on August 24, 2026, aged 71. The archive records only the name, date of death, age and role, with no published obituary text; source: news.cn."
+ },
+ "20260901-he-yong-rock-musician": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-09-01\n- **享年**：57\n- **身份**：中国摇滚音乐人\n- **归档来源**：ent.sina.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "ent.sina.cn",
+  "textCN": "- **逝世**：2026-09-01\n- **享年**：57\n- **身份**：中国摇滚音乐人\n- **归档来源**：ent.sina.cn\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "He Yong, a Chinese rock musician, died on September 1, 2026, aged 57. The archive records only the name, date of death, age and role, with no published obituary text; source: ent.sina.cn."
+ },
+ "20260907-simon-lui": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-09-07\n- **享年**：62\n- **身份**：演员\n- **归档来源**：dimsumdaily.hk\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "dimsumdaily.hk",
+  "textCN": "- **逝世**：2026-09-07\n- **享年**：62\n- **身份**：演员\n- **归档来源**：dimsumdaily.hk\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Simon Lui, an actor, died on September 7, 2026, aged 62. The archive records only the name, date of death, age and role, with no published obituary text; source: dimsumdaily.hk."
+ },
+ "20260913-liang-shaoji": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-09-13\n- **享年**：81\n- **身份**：中国观念艺术家\n- **归档来源**：artnews\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "artnews",
+  "textCN": "- **逝世**：2026-09-13\n- **享年**：81\n- **身份**：中国观念艺术家\n- **归档来源**：artnews\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Liang Shaoji, a Chinese conceptual artist, died on September 13, 2026, aged 81. The archive records only the name, date of death, age and role, with no published obituary text; source: artnews."
+ },
+ "20260924-moses-tay": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-09-24\n- **享年**：88\n- **身份**：新加坡圣公会主教\n- **归档来源**：saltandlight.sg\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "saltandlight.sg",
+  "textCN": "- **逝世**：2026-09-24\n- **享年**：88\n- **身份**：新加坡圣公会主教\n- **归档来源**：saltandlight.sg\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Moses Tay, an Anglican bishop in Singapore, died on September 24, 2026, aged 88. The archive records only the name, date of death, age and role, with no published obituary text; source: saltandlight.sg."
+ },
+ "20260929-shi-wenbo": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-09-29\n- **享年**：75\n- **身份**：恒安国际\n- **归档来源**：yeeyi\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "yeeyi",
+  "textCN": "- **逝世**：2026-09-29\n- **享年**：75\n- **身份**：恒安国际\n- **归档来源**：yeeyi\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Shi Wenbo, a figure associated with Hengan International, died on September 29, 2026, aged 75. The archive records only the name, date of death, age and role, with no published obituary text; source: yeeyi."
+ },
+ "20261017-michael-cheng-politician": {
+  "level": "无公开讣告·归档库最小记录",
+  "text": "- **逝世**：2026-10-17\n- **享年**：88\n- **身份**：校长\n- **归档来源**：plkno1.edu.hk\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "source": "plkno1.edu.hk",
+  "textCN": "- **逝世**：2026-10-17\n- **享年**：88\n- **身份**：校长\n- **归档来源**：plkno1.edu.hk\n- **分级**：无公开讣告·归档库最小记录\n- **说明**：归档库仅收录姓名、逝世日期、年龄与身份，暂无公开讣告正文。",
+  "textEn": "Michael Cheng, a school principal, died on October 17, 2026, aged 88. The archive records only the name, date of death, age and role, with no published obituary text; source: plkno1.edu.hk."
  }
 };

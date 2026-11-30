@@ -32,7 +32,7 @@ window.SRI_MANIFEST = {
 "archive-data/i18n.js": "sha384-FHmWAHb7mFS47JF89yH5hqc8HnjZmfdkx+w40Ua+IvuM5gy4nJUlWVAKZsC0b/ZL",
 "data/deaths-preview.js": "sha384-GmdlE+ztJM5infH3uby8To08N+HKkqRGFLmvaC7AW8Z76h87iu9q3/2sAwZZvOg1",
 "data/deaths-rest.js": "sha384-toSpxuK0EbBDIDqijmIa1gvBq/DO4l3QUpSBlVhOvp67un+cyMHTGN2k/uU8TXWj",
-"data/obits.js": "sha384-8ZFidzZInswbNP7KMVlbCn5n0GUKGriA/Rh910GRb+iI3+0kSxl+65RT95/xTUtO",
+"data/obits.js": "sha384-R9aB6XoGndYrdD6WllUiG4iLwvJsLHEWDEv3g7BfBT+ckvZFeE2K1cw2wW2+GkPm",
 "data/source-links/s0.js": "sha384-rP7AXN/o4JhcrOxzZabqDBYONfgsaXzCKhHyIBv50A8NIlKchFlDvSANHxrlljcw",
 "data/source-links/s1.js": "sha384-cjZsR2A1MOhyO706sk7ssAZGK2LutzI64sHaNHZgJR/pgP7gKRp2mU/+ekw6i8T9",
 "data/source-links/s10.js": "sha384-L8gLgTcRnG/x29sKNKSU38cH4Xeqz4ElsK29M4/HXtXe3PtCyzFlaAsMRayNp7LI",

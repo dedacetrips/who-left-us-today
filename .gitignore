@@ -67,3 +67,6 @@ scripts/obits_work/
 # 近期补录前快照（本地备份）
 data/obits.js.before-recent-*
 archive-data/2026.before-recent-*
+
+# 2026 中国籍讣告补齐前快照（本地备份）
+data/obits.js.before-cn2026-*
