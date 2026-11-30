@@ -63,3 +63,7 @@ archive-data/20??.js.before-identitycn-*.js
 # 讣告双语：写回前快照与分批翻译底稿
 data/obits.js.before-bilingual-*
 scripts/obits_work/
+
+# 近期补录前快照（本地备份）
+data/obits.js.before-recent-*
+archive-data/2026.before-recent-*

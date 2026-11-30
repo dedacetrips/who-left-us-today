@@ -1,4 +1,109 @@
+// 2026 年逝世人物（已合并线上精选表完整字段，2026-11-30 增量更新；summary 英文化 + summaryCN 中文简介）
 window.ARCHIVE_2026 = [
+  {
+    "id": "20261129-joe-salvati",
+    "date": "2026-11-29",
+    "name": "Joe Salvati",
+    "nameOrig": "Joe Salvati",
+    "country": "美国",
+    "age": 94,
+    "fields": [
+      "其他"
+    ],
+    "identity": "Joe Salvati, American man wrongfully convicted of murder and later exonerated.",
+    "summary": "Sentenced to life in 1968 on false testimony, released in 1997 after a journalist uncovered exculpatory evidence, and awarded $102 million in 2007.",
+    "summaryCN": "1968 年因证人伪证被判无期徒刑，1997 年因记者发现关键证据获释，2007 年获国家赔偿 1.02 亿美元。",
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / joe-salvati",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "美国冤案受害者，被错判谋杀罪入狱近三十年",
+    "identityEn": "American man wrongfully convicted of murder and later exonerated"
+  },
+  {
+    "id": "20261129-betulio-gonzalez",
+    "date": "2026-11-29",
+    "name": "Betulio González",
+    "nameOrig": "Betulio González",
+    "country": "委内瑞拉",
+    "age": 77,
+    "fields": [
+      "体育"
+    ],
+    "identity": "Betulio González, Venezuelan boxer, WBC and WBA world flyweight champion.",
+    "summary": "Won world flyweight titles under the WBC and WBA in a 92-bout career; regarded as one of Venezuela's greatest world champions.",
+    "summaryCN": "职业生涯 92 场，先后夺得 WBC 与 WBA 世界蝇量级冠军，被视为委内瑞拉最伟大的世界冠军之一。",
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / betulio-gonzalez",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "委内瑞拉拳击手，WBC 与 WBA 世界蝇量级冠军",
+    "identityEn": "Venezuelan boxer, WBC and WBA world flyweight champion"
+  },
+  {
+    "id": "20261129-rayapati-sambasiva-rao",
+    "date": "2026-11-29",
+    "name": "Rayapati Sambasiva Rao",
+    "nameOrig": "Rayapati Sambasiva Rao",
+    "country": "印度",
+    "age": 83,
+    "fields": [
+      "军政"
+    ],
+    "identity": "Rayapati Sambasiva Rao, Indian politician, member of the Rajya Sabha and five-term member of the Lok Sabha.",
+    "summary": "Entered the Rajya Sabha at 39 and won five Lok Sabha terms representing Narasaraopet and Guntur in Andhra Pradesh.",
+    "summaryCN": "39 岁入选印度联邦院，此后代表安得拉邦纳拉萨拉佩特与贡图尔选区五度当选人民院议员。",
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / rayapati-sambasiva-rao",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "印度政治家，联邦院议员、五届人民院议员",
+    "identityEn": "Indian politician, member of the Rajya Sabha and five-term Lok Sabha member"
+  },
+  {
+    "id": "20261129-willie-carr",
+    "date": "2026-11-29",
+    "name": "Willie Carr",
+    "nameOrig": "Willie Carr",
+    "country": "英国",
+    "age": 76,
+    "fields": [
+      "体育"
+    ],
+    "identity": "Willie Carr, Scottish footballer who played for Coventry City, Wolverhampton Wanderers and represented Scotland.",
+    "summary": "Played six full internationals for Scotland while at Coventry City, and later appeared for several non-league clubs.",
+    "summaryCN": "在考文垂城效力期间六次代表苏格兰国家队出场，退役前后辗转多支英格兰非联赛球队。",
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / willie-carr",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "苏格兰足球运动员，效力考文垂城、狼队并代表苏格兰国家队",
+    "identityEn": "Scottish footballer for Coventry City, Wolverhampton Wanderers and Scotland"
+  },
   {
     "id": "20261128-eric-adriko",
     "date": "2026-11-28",
@@ -174,6 +279,90 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "美国游泳运动员、奥运冠军",
     "identityEn": "American swimmer, Olympic champion"
+  },
+  {
+    "id": "20261128-mike-love",
+    "date": "2026-11-28",
+    "name": "Mike Love",
+    "nameOrig": "Mike Love",
+    "country": "美国",
+    "age": 85,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "Mike Love, American Hall of Fame singer, co-founder and frontman of The Beach Boys.",
+    "summary": "Co-founded The Beach Boys with his cousins and co-wrote 15 U.S. Top 40 hits, helping define the sound and image of the California Dream.",
+    "summaryCN": "与表兄弟共同创立海滩男孩乐队，参与创作 15 首美国排行榜 40 强金曲，塑造了「加州梦」的音乐与形象。",
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / mike-love",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "美国歌手，摇滚名人堂成员，海滩男孩乐队联合创始人与主唱",
+    "identityEn": "American singer, Rock and Roll Hall of Fame inductee, co-founder and frontman of The Beach Boys"
+  },
+  {
+    "id": "20261128-miriam-glazer-taasa",
+    "date": "2026-11-28",
+    "name": "Miriam Glazer-Ta’asa",
+    "nameOrig": "Miriam Glazer-Ta’asa",
+    "country": "以色列",
+    "age": 97,
+    "fields": [
+      "军政"
+    ],
+    "identity": "Miriam Glazer-Ta’asa, Yemeni-born Israeli politician, Likud member of the Knesset and Deputy Minister of Education and Culture.",
+    "summary": "Emigrated from Yemen in 1934, led a high school for nearly three decades, then served in the Knesset from 1981 to 1988.",
+    "summaryCN": "1934 年自也门移居巴勒斯坦，长期担任中学校长，1981—1988 年任以色列议会议员、教育文化部副部长。",
+    "bio": null,
+    "facts": [],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com / miriam-glazer-taasa",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "也门出生的以色列政治家，利库德集团议员、教育文化部副部长",
+    "identityEn": "Yemeni-born Israeli politician, Likud Knesset member and Deputy Minister of Education and Culture"
+  },
+  {
+    "id": "20261128-lin-gang",
+    "date": "2026-11-28",
+    "name": "林岗",
+    "nameOrig": "Lin Gang",
+    "country": "中国",
+    "age": 102,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "中央美术学院教授，著名油画家、美术教育家，中国美术家协会会员，新中国成长起来的第一代油画家。",
+    "summary": "从新年画与革命历史题材走向抽象绘画，是新中国油画教育的先锋和标志性人物。",
+    "summaryCN": "新中国成长起来的第一代油画家、油画教育的标志性人物，晚年率先转向抽象绘画探索。",
+    "bio": "林岗，1924 年生于山东宁津。1947 年入华北联合大学文艺学院美术系学习，1949 年随华北大学与北平艺专合并成立中央美术学院，任研究部干事。1954 至 1960 年赴苏联列宁格勒列宾美术学院油画系约干松画室学习，毕业获艺术家称号。1964 年任中央美术学院油画系第二工作室主任，1985 年参与创建第四工作室并出任主任。早年创作《群英会上的赵桂兰》《新儿女英雄传》等新年画、连环画，1960—70 年代创作《东渡》《万里征途诗不尽》《峥嵘岁月》《路》等革命历史题材作品，90 年代起全面探索抽象绘画。1999 年获俄罗斯文化部普希金勋章，2014 年获第十一届造型表演艺术成就奖，2018 年获首批「中央美术学院杰出教授」称号。2026 年 11 月 28 日 12 时 27 分在北京安详辞世，享年 102 岁。",
+    "facts": [
+      "1924 年生于山东宁津，1947 年入华北联合大学文艺学院美术系",
+      "1954—1960 年就读于苏联列宾美术学院约干松画室",
+      "历任中央美院油画系第二、第四工作室主任，1999 年获普希金勋章",
+      "《群英会上的赵桂兰》获全国年画一等奖，90 年代起探索抽象绘画",
+      "2026 年 11 月 28 日在北京辞世，享年 102 岁"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "中央美术学院讣告（2026-11-29）/ 腾讯新闻、澎湃新闻",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "中国油画家、美术教育家，中央美术学院教授，新中国第一代油画家",
+    "identityEn": "Chinese oil painter and art educator, professor at the Central Academy of Fine Arts, among the first generation of oil painters of New China"
   },
   {
     "id": "20261127-george-heyman",
@@ -1645,6 +1834,70 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "美国生物学家",
     "identityEn": "American biologist"
+  },
+  {
+    "id": "20261125-li-chongguang",
+    "date": "2026-11-25",
+    "name": "李重光",
+    "nameOrig": "Li Chongguang",
+    "country": "中国",
+    "age": 97,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "中国著名音乐理论家、音乐教育家，中国视唱练耳、乐理学会副会长，中国乐理学科重要奠基人之一，中国音乐学院作曲系教授。",
+    "summary": "《音乐理论基础》作者，新中国首部系统基础乐理教材，被誉为音乐人的「新华字典」。",
+    "summaryCN": "《音乐理论基础》作者，新中国首部系统讲授基础音乐理论的教材，重印发行量最大，被誉为音乐人的「新华字典」。",
+    "bio": "李重光，汉族，1929 年生，山东栖霞人。1949 年考入国立北平艺术专科学校音乐系，师从江定仙研习作曲，同年随该系并入在天津组建的中央音乐学院。1955 年留校任教，面向本科及附中学生开展基本乐理、视唱练耳课程的教学与研究。1984 年调任中国音乐学院附中校长，1987 年转入作曲系任教，1994 年退休。1962 年出版的《音乐理论基础》是新中国首部系统讲授基础音乐理论的重要教材；《基本乐理简明教程》重印 40 余次、印数 40 余万册，2021 年获首届全国教材建设奖一等奖。创作歌曲、器乐曲 140 余首，出版教材、著作 20 余部，曾获第九届中国音乐金钟奖终身成就奖。2026 年 11 月 25 日 15 时 30 分因病医治无效在北京逝世，享年 97 岁。",
+    "facts": [
+      "1929 年生于山东栖霞，1949 年考入国立北平艺术专科学校音乐系，师从江定仙",
+      "1962 年出版《音乐理论基础》，为新中国首部系统基础乐理教材",
+      "《基本乐理简明教程》重印 40 余次、印数 40 余万册，2021 年获全国优秀教材一等奖",
+      "创作歌曲、器乐曲 140 余首，出版教材著作 20 余部；2013 年获中国音乐金钟奖终身成就奖",
+      "2026 年 11 月 25 日因病在北京逝世，享年 97 岁"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "中国音乐学院讣告（2026-11-29）/ 腾讯新闻、澎湃新闻",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": "因病医治无效",
+    "causeCategory": "疾病",
+    "wikipedia": null,
+    "identityCN": "中国音乐理论家、音乐教育家，中国乐理学科重要奠基人之一，中国音乐学院教授",
+    "identityEn": "Chinese music theorist and educator, a founding figure of modern Chinese music theory, professor at the China Conservatory of Music"
+  },
+  {
+    "id": "20261125-sun-liqiang",
+    "date": "2026-11-25",
+    "name": "孙利强",
+    "nameOrig": "Sun Liqiang",
+    "country": "中国",
+    "age": 79,
+    "fields": [
+      "商业"
+    ],
+    "identity": "中国共产党党员，烟台张裕集团有限公司原党委书记、董事长，全国劳动模范，第十届、第十一届全国人大代表。",
+    "summary": "1989 年临危受命执掌百年张裕，主导 A、B 股上市，把民族葡萄酒品牌推向世界。",
+    "summaryCN": "1989 年临危受命执掌陷入低谷的百年张裕，主导 A、B 股上市，带领企业跻身全球第四大葡萄酒企业。",
+    "bio": "孙利强，1947 年 5 月 8 日生于烟台福山，1970 年参加工作，1971 年 12 月加入中国共产党。从福山造纸厂保管员起步，历任福山磷肥厂党委副书记、福山县委副书记、烟台味精厂党委书记兼厂长等职。1989 年百年张裕陷入困境时临危受命，推进内部机制改革，组建专业化销售队伍，扭转亏损局面；1997 年主导推动 B 股上市，2000 年完成 A 股发行，使张裕成为国内葡萄酒行业首家同时拥有 A、B 股的上市公司。任内建设北京、新疆、宁夏等国内八大酒庄，收购海外六大酒庄，推动张裕跻身全球第四大葡萄酒企业。系第十届、第十一届全国人大代表，获全国劳动模范、全国五一劳动奖章等荣誉。2026 年 11 月 25 日因病医治无效在烟台逝世，享年 79 岁。",
+    "facts": [
+      "1947 年 5 月生于烟台福山，1970 年参加工作，1971 年加入中国共产党",
+      "1989 年临危受命任张裕董事长，用市场化改革扭转企业亏损",
+      "1997 年主导 B 股上市、2000 年完成 A 股发行，张裕成为行业首家 A+B 股上市公司",
+      "建成国内八大酒庄、收购海外六大酒庄，推动张裕进入全球第四大葡萄酒企业",
+      "2026 年 11 月 25 日因病在烟台逝世，享年 79 岁"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "张裕葡萄酒公众号讣告 / 澎湃新闻（2026-11-30）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": "因病医治无效",
+    "causeCategory": "疾病",
+    "wikipedia": null,
+    "identityCN": "烟台张裕集团原党委书记、董事长，全国劳动模范",
+    "identityEn": "Former chairman of Yantai Changyu Group and a national model worker"
   },
   {
     "id": "20261124-michael-carttiss",
@@ -250581,4 +250834,5 @@ window.ARCHIVE_2026 = [
     "identityCN": "澳大利亚出生演员",
     "identityEn": "English-born Australian actor (Chances"
   }
-];
+]
+ ;
