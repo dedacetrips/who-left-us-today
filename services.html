@@ -51,13 +51,23 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);lin
 /* ── 筛选 ── */
 .filterbar{max-width:1060px;margin:0 auto;padding:14px 20px;position:sticky;top:61px;z-index:30;
   background:rgba(0,0,0,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.chip{font-size:13px;color:var(--ink-2);background:var(--paper-2);border:1px solid var(--line-2);
-  padding:7px 15px;cursor:pointer;transition:all .18s ease;font-family:var(--sans)}
-.chip small{color:var(--ink-4);font-size:11px;margin-left:5px}
-.chip:hover{border-color:var(--ink-3);color:var(--ink)}
-.chip.on{background:var(--ink);color:#000;border-color:var(--ink)}
-.chip.on small{color:#000;opacity:.55}
+/* 与归档页年份选择一致：单行横滑轨道 */
+.type-rail{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding-bottom:9px;
+  border-bottom:1px solid var(--line);scroll-snap-type:x proximity;overscroll-behavior-x:contain;
+  scrollbar-width:none;-ms-overflow-style:none;cursor:grab;user-select:none}
+.type-rail::-webkit-scrollbar{display:none}
+.type-rail.dragging{cursor:grabbing;scroll-snap-type:none}
+.type-item{flex:0 0 auto;display:flex;align-items:center;gap:6px;white-space:nowrap;scroll-snap-align:center;
+  border:1px solid var(--line-2);background:var(--paper-2);color:var(--ink-3);
+  font-family:var(--sans);font-size:13px;padding:7px 12px;cursor:pointer;transition:color .18s,border-color .18s}
+.type-item .dot{width:7px;height:7px;flex:0 0 7px;border:1px solid var(--line-2);border-radius:50%;background:var(--paper);transition:.18s}
+.type-item .n{font-family:var(--mono);font-size:10px;color:var(--ink-4)}
+.type-item:hover{color:var(--ink);border-color:var(--ink-3)}
+.type-item:hover .dot{border-color:var(--ink)}
+.type-item.on{color:var(--ink);border-color:var(--ink)}
+.type-item.on .dot{background:var(--ink);border-color:var(--ink)}
+.type-item.on .n{color:var(--ink-3)}
+.type-item:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
 .search{margin-top:12px}
 .search input{width:100%;background:var(--paper-2);border:1px solid var(--line-2);color:var(--ink);
   font-family:var(--sans);font-size:14px;padding:10px 14px;outline:none}
@@ -122,7 +132,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 </section>
 
 <div class="filterbar">
-  <div class="chips" id="chips"></div>
+  <div class="type-rail" id="typeRail" role="tablist" aria-label="服务类型选择"></div>
   <div class="search"><input id="kw" type="search" placeholder="搜索服务名称、对象或形式……（如：预嘱、桌游、居家、纪念）" autocomplete="off"></div>
   <div class="count" id="count"></div>
 </div>
@@ -258,16 +268,72 @@ function match(x,q){
   if(!q) return true;
   return (x.n+" "+x.d+" "+x.o+" "+x.f+" "+x.id).toLowerCase().includes(q);
 }
-function renderChips(){
+/* ── 服务类型横滑轨道（交互同归档页年份选择） ── */
+const rail=$("#typeRail");
+let railDrag=null, suppressClick=false;
+function renderTypes(){
   const counts={}; ITEMS.forEach(x=>counts[x.g]=(counts[x.g]||0)+1);
   const items=[{k:"全部",n:ITEMS.length}].concat(GROUPS.map(g=>({k:g.k,n:counts[g.k]||0})));
-  $("#chips").innerHTML=items.map(it=>
-    `<button class="chip ${it.k===activeG?"on":""}" data-g="${esc(it.k)}">${esc(it.k)}<small>${it.n}</small></button>`).join("");
-  document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{activeG=b.dataset.g;renderAll();}));
+  rail.innerHTML=items.map(it=>
+    `<button class="type-item ${it.k===activeG?"on":""}" role="tab" aria-selected="${it.k===activeG}" data-g="${esc(it.k)}"
+      tabindex="${it.k===activeG?"0":"-1"}"><span class="dot"></span>${esc(it.k)}<span class="n">${it.n}</span></button>`).join("");
 }
+function scrollTypeIntoView(btn){
+  const target=btn.offsetLeft-(rail.clientWidth-btn.offsetWidth)/2;
+  rail.scrollTo({left:Math.max(0,target),behavior:"smooth"});
+}
+function syncTypes(){
+  rail.querySelectorAll(".type-item").forEach(b=>{
+    const on=b.dataset.g===activeG;
+    b.classList.toggle("on",on);
+    b.setAttribute("aria-selected",on);
+    b.tabIndex=on?0:-1;
+  });
+  const on=rail.querySelector(".type-item.on");
+  if(on) scrollTypeIntoView(on);
+}
+rail.addEventListener("click",e=>{
+  if(suppressClick) return;
+  const b=e.target.closest(".type-item");
+  if(!b||b.dataset.g===activeG) return;
+  activeG=b.dataset.g;
+  renderAll();
+  b.focus({preventScroll:true});
+});
+rail.addEventListener("keydown",e=>{
+  if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
+  const btns=[...rail.querySelectorAll(".type-item")];
+  const i=btns.findIndex(b=>b.dataset.g===activeG);
+  const next=btns[Math.max(0,Math.min(btns.length-1,i+(e.key==="ArrowRight"?1:-1)))];
+  if(!next||next.dataset.g===activeG) return;
+  e.preventDefault();
+  activeG=next.dataset.g;
+  renderAll();
+  next.focus({preventScroll:true});
+});
+/* 鼠标拖拽横滑（触摸设备走原生滑动） */
+rail.addEventListener("pointerdown",e=>{
+  if(e.pointerType==="touch"||e.button!==0) return;
+  railDrag={x:e.clientX,left:rail.scrollLeft,moved:false};
+});
+document.addEventListener("pointermove",e=>{
+  if(!railDrag) return;
+  const dx=e.clientX-railDrag.x;
+  if(Math.abs(dx)>4){railDrag.moved=true;rail.classList.add("dragging");rail.scrollLeft=railDrag.left-dx;}
+});
+document.addEventListener("pointerup",()=>{
+  if(!railDrag) return;
+  const moved=railDrag.moved; railDrag=null; rail.classList.remove("dragging");
+  if(moved){suppressClick=true;setTimeout(()=>{suppressClick=false;},0);}
+});
+/* Shift+滚轮横向滚动，不劫持页面纵向滚动 */
+rail.addEventListener("wheel",e=>{
+  if(!e.shiftKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)) return;
+  e.preventDefault(); rail.scrollLeft+=e.deltaY;
+},{passive:false});
 function renderAll(){
-  renderChips();
   kw=$("#kw").value.trim().toLowerCase();
+  syncTypes();
   const q=kw, html=[];
   GROUPS.forEach(g=>{
     if(activeG!=="全部"&&activeG!==g.k) return;
@@ -293,6 +359,7 @@ function renderAll(){
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 $("#kw").addEventListener("input",renderAll);
 renderStages();
+renderTypes();
 renderAll();
 </script>
 </body>
