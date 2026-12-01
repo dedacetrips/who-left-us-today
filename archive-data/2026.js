@@ -1,5 +1,353 @@
-// 2026 年逝世人物（已合并线上精选表完整字段，2026-11-30 增量更新；summary 英文化 + summaryCN 中文简介）
+// 2026 年逝世人物（已合并线上精选表完整字段，2026-12-01 增量更新；summary 英文化 + summaryCN 中文简介）
 window.ARCHIVE_2026 = [
+  {
+    "id": "20261201-liu-shi-de",
+    "date": "2026-12-01",
+    "name": "刘世德",
+    "nameOrig": "Liu Shide",
+    "country": "中国",
+    "age": 94,
+    "fields": [
+      "社科",
+      "文艺"
+    ],
+    "identity": "中国社会科学院荣誉学部委员、文学研究所研究员、博士生导师。",
+    "summary": "一生致力于中国古代小说与戏曲研究，中国三国演义学会原会长、中国红楼梦学会原副会长。",
+    "summaryCN": "从清华到北大、扎根社科院文学所半个世纪，中国古代小说版本学与明清文学研究的代表性学者。",
+    "bio": "刘世德，男，1932 年 12 月生，汉族，原籍山西临汾，生于北京，长于上海，九三学社社员。1951 年 9 月考入清华大学中文系，1952 年院系调整并入北京大学中文系，1955 年毕业；同年分配至中国科学院文学研究所工作，后任中国社会科学院文学研究所研究员、中国社会科学院研究生院教授、博士生导师。他还兼职担任中国艺术研究院红楼梦研究所研究员，华侨大学、湖北大学教授，丽水学院首席教授；社会职务包括中国古代文学学会副会长、中国三国演义学会会长、中国红楼梦学会副会长、中国水浒学会副会长、中国戏曲学会常务理事，《文学遗产》《红楼梦学刊》编委。刘世德从事文学研究，主攻中国古代文学，学术专长是古代小说、戏曲研究，在学术界提出创立中国古代小说版本学的构想，著有《红楼梦版本探微》《曹雪芹祖籍辨证》等。2006 年当选为中国社会科学院荣誉学部委员。2026 年 12 月 1 日因病医治无效在北京医院逝世，享年 94 岁。",
+    "facts": [
+      "1932 年 12 月生，原籍山西临汾，生于北京，长于上海，九三学社社员",
+      "1951 年考入清华大学中文系，1952 年并入北京大学中文系，1955 年毕业",
+      "1955 年起任职中国科学院文学研究所（今中国社科院文学所），任研究员、博导",
+      "中国三国演义学会原会长、中国红楼梦学会原副会长，2006 年当选社科院荣誉学部委员",
+      "主攻古代小说与戏曲研究，提出创立中国古代小说版本学构想，著有《红楼梦版本探微》",
+      "2026 年 12 月 1 日在北京医院逝世，享年 94 岁"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "澎湃新闻 / 腾讯新闻（2026-12-01）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": "https://baike.baidu.com/item/刘世德/65522",
+    "identityCN": "中国古典文学研究专家、中国社会科学院荣誉学部委员",
+    "identityEn": "Chinese classical literature scholar, honorary academician of the Chinese Academy of Social Sciences"
+  },
+  {
+    "id": "20261201-vladimir-sangi",
+    "date": "2026-12-01",
+    "name": "Vladimir Sangi",
+    "nameOrig": "Vladimir Sangi",
+    "country": "俄罗斯",
+    "age": 91,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "尼夫赫族作家、政论家，用尼夫赫语与俄语写作。",
+    "summary": "苏联作家协会成员、俄罗斯作家协会主席，长期为萨哈林岛原住民权益与文化发声。",
+    "bio": "Vladimir Sangi, a Nivkh writer and publicist who wrote in Nivkh and Russian, died December 1, 2026, aged 91. He was born in 1935 in the nomadic settlement of Nabil, now a village in Sakhalin Oblast. Sangi graduated from Herzen University in 1959 and joined the Union of Soviet Writers in 1962. He completed advanced literary courses in 1965 and joined the Communist Party of the Soviet Union in 1967. After settling in Moscow in the mid-1960s, he became chairman of the Union of Russian Writers in 1975. Following perestroika, he returned to Sakhalin, where in 1993 he was elected chief of the tribes of eastern Sakhalin and the Tym River basin. He was also a member of the International League for Human Rights under the United Nations Economic and Social Council. His honors included the Order of the Badge of Honour, the Order of Friendship and the Order For Merit in Culture and Art, as well as the Jubilee Medal for the 100th anniversary of Lenin's birth.",
+    "facts": [
+      "1935 年生于萨哈林州纳比尔（原游牧聚落），尼夫赫族",
+      "1959 年毕业于赫尔岑大学，1962 年加入苏联作家协会",
+      "1975 年任俄罗斯作家协会主席，1993 年当选萨哈林东部与特米河流域部落首领",
+      "联合国经社理事会国际人权联盟成员",
+      "获荣誉勋章、友谊勋章、文化艺术功勋勋章等"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-12-01）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "俄罗斯尼夫赫族作家、政论家",
+    "identityEn": "Nivkh writer and publicist in Russia"
+  },
+  {
+    "id": "20261201-abhijit-gangopadhyay",
+    "date": "2026-12-01",
+    "name": "Abhijit Gangopadhyay",
+    "nameOrig": "Abhijit Gangopadhyay",
+    "country": "印度",
+    "age": 64,
+    "fields": [
+      "军政"
+    ],
+    "identity": "印度政治家、法学家，2024 年起任国会议员，曾任加尔各答高等法院法官。",
+    "summary": "早年投身孟加拉戏剧，后半生横跨司法与议会政治，2024 年当选国会议员。",
+    "bio": "Abhijit Gangopadhyay, an Indian politician and jurist who served as a member of Parliament from 2024, died on December 1, 2026, aged 64. He also served as a judge of the Calcutta High Court. Born in Kolkata on August 20, 1962, he attended Mitra Institution (Main), completing his schooling there in 1979, and later studied law at Hazra Law College. His career spanned the judiciary and parliamentary politics. He was born to Gobindo Ganguly and Shovana Ganguly, and was also known as Abhijit Ganguly. His biography records an involvement in Bengali theatre during his college years: he acted with the theatre group Amitra Chanda and last appeared in a play in 1986.",
+    "facts": [
+      "1962 年 8 月 20 日生于加尔各答，1979 年完成中学学业",
+      "在 Hazra Law College 学习法律",
+      "曾任加尔各答高等法院法官",
+      "2024 年起任印度国会议员",
+      "大学时期参与孟加拉戏剧，1986 年最后一次登台演出"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-12-01）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "印度政治家、法学家、前加尔各答高等法院法官",
+    "identityEn": "Indian politician and jurist, former judge of the Calcutta High Court"
+  },
+  {
+    "id": "20261130-n-prabhakaran",
+    "date": "2026-11-30",
+    "name": "N. Prabhakaran",
+    "nameOrig": "N. Prabhakaran",
+    "country": "印度",
+    "age": 73,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "印度马拉雅拉姆语作家，兼编辑、专栏作者与教育工作者。",
+    "summary": "创作涵盖小说、诗歌、戏剧与文学批评，2022 年获喀拉拉邦文学学院院士称号。",
+    "bio": "N. Prabhakaran, an Indian writer known for his work in Malayalam, died November 30, 2026, aged 73. His writing ranged across short stories, novels, novellas, poetry, plays, essays, travelogues, screenplays and literary criticism; he also worked as an editor, columnist and educator. Born in Parassinikkadavu, in Kerala's Kannur district, on December 30, 1952, he was the eldest of five children of N. Kunhambu and A. Kalliani. He spent his childhood in Madayi, attending Madayi L.P. School and Government High School, before studying at Payyannur College and Government Brennen College in Thalassery. He later served as a lecturer in the Malayalam department of Lekshmipuram College of Arts and Science. Prabhakaran began writing in 1966 and established himself with the short story \"Ottayante Pappan,\" published in 1971, which won first prize in a college-student short-story competition organized by the Malayalam weekly Mathrubhumi Azhchappathippu for its Vishu special issue. His contributions were recognized with the 2022 Kerala Sahitya Akademi Fellowship.",
+    "facts": [
+      "1952 年 12 月 30 日生于喀拉拉邦坎努尔县，五兄妹中的长子",
+      "就读于 Payyannur College 与塔拉塞里 Government Brennen College",
+      "曾任 Lekshmipuram 文理学院马拉雅拉姆语系讲师",
+      "1966 年开始写作，1971 年以短篇《Ottayante Pappan》成名",
+      "2022 年获喀拉拉邦文学学院院士（Fellowship）"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "印度马拉雅拉姆语作家、教育家",
+    "identityEn": "Indian Malayalam-language writer and educator"
+  },
+  {
+    "id": "20261130-jamar-cain",
+    "date": "2026-11-30",
+    "name": "Jamar Cain",
+    "nameOrig": "Jamar Cain",
+    "country": "美国",
+    "age": 46,
+    "fields": [
+      "体育"
+    ],
+    "identity": "美式橄榄球运动员、教练，曾任丹佛野马队防守线教练。",
+    "summary": "从职业球员转型防守线教练，2023 年起执教 NFL 丹佛野马队直至去世。",
+    "bio": "Jamar Cain, an American football player and coach who served as a defensive line coach and Denver Broncos assistant, died November 30, 2026, aged 46. Born in Sacramento on October 1, 1980, he attended Sacramento City College and New Mexico State University. Cain played professional football and later coached defensive lines for various college football programs. In 2023, he joined the Broncos as an assistant coach, serving with the NFL team until his death. Cain was the uncle of Omarr Norman-Lott, a defensive tackle for the Kansas City Chiefs. He was married to DeCarla, and they had two children.",
+    "facts": [
+      "1980 年 10 月 1 日生于萨克拉门托",
+      "就读于萨克拉门托城市学院与新墨西哥州立大学",
+      "球员生涯后转任多所大学防守线教练",
+      "2023 年起任 NFL 丹佛野马队助理教练直至去世",
+      "妻子 DeCarla，育有两个孩子"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "美国美式橄榄球运动员、教练",
+    "identityEn": "American football player and coach"
+  },
+  {
+    "id": "20261130-paul-mcguinness",
+    "date": "2026-11-30",
+    "name": "Paul McGuinness",
+    "nameOrig": "Paul McGuinness",
+    "country": "爱尔兰",
+    "age": 75,
+    "fields": [
+      "商业",
+      "文艺"
+    ],
+    "identity": "爱尔兰艺人经纪人，1978 至 2013 年担任 U2 乐队经纪人。",
+    "summary": "创办 Principle Management，与 U2 合作长达 35 年，兼音乐出版人、唱片与电影制作人。",
+    "bio": "Paul McGuinness, the Irish talent manager who managed U2 from 1978 to 2013, died on November 30, 2026, aged 75. He was born in Rinteln, West Germany, at a British military hospital where his father was serving with the Royal Air Force. His father, Philip McGuinness, was from Liverpool, and his mother, Sheila, was a schoolteacher from County Kerry; he had two siblings. He attended Clongowes Wood College, a Jesuit boarding school in Ireland, then enrolled at Trinity College Dublin, where he directed plays, edited the magazine T.C.D. Miscellany and promoted gigs, before leaving without a degree. McGuinness began his management career in 1978, founding Principle Management Limited, a Dublin-based company for managing popular music acts. His work with U2 became the defining long-term association of his career, spanning 35 years. Alongside management, his professional roles included music publisher, record producer and film producer. He received the Ambassador of Conscience Award.",
+    "facts": [
+      "生于西德林特尔恩的英军医院，父亲为英国皇家空军军官",
+      "就读爱尔兰 Clongowes Wood College 与都柏林圣三一学院",
+      "1978 年创办 Principle Management Limited",
+      "1978—2013 年担任 U2 乐队经纪人，合作长达 35 年",
+      "兼任音乐出版人、唱片与电影制作人，获良心大使奖"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "爱尔兰艺人经纪人，U2 乐队前经纪人",
+    "identityEn": "Irish talent manager, former manager of U2"
+  },
+  {
+    "id": "20261130-ondrej-weissmann",
+    "date": "2026-11-30",
+    "name": "Ondřej Weissmann",
+    "nameOrig": "Ondřej Weissmann",
+    "country": "捷克",
+    "age": 76,
+    "fields": [
+      "体育"
+    ],
+    "identity": "捷克冰球运动员、教练，长期效力于 TJ Litvínov。",
+    "summary": "在捷克超级联赛征战 14 个赛季，后任捷克国家男子冰球队助理教练。",
+    "bio": "Ondřej Weissmann, a Czech ice hockey player and coach associated with TJ Litvínov, died on November 30, 2026, aged 76. Born in Duchcov on October 28, 1959, he was a Czechoslovak ice hockey player whose professional playing career included 14 seasons in the Czech Extraliga. That extended run formed the playing chapter of a career that later also took him into coaching. Weissmann served as an assistant coach with the Czech Republic men's national ice hockey team. His life and career began in Czechoslovakia and continued in Czech hockey, across professional play and coaching.",
+    "facts": [
+      "1959 年 10 月 28 日生于杜赫佐夫（原捷克斯洛伐克）",
+      "在捷克超级联赛效力 14 个赛季",
+      "长期效力于 TJ Litvínov",
+      "曾任捷克国家男子冰球队助理教练"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "捷克冰球运动员、教练",
+    "identityEn": "Czech ice hockey player and coach"
+  },
+  {
+    "id": "20261130-kim-byong-joon",
+    "date": "2026-11-30",
+    "name": "Kim Byong-Joon",
+    "nameOrig": "Kim Byong-Joon",
+    "country": "韩国",
+    "age": 72,
+    "fields": [
+      "军政"
+    ],
+    "identity": "韩国政治家、前副总理兼教育部长官。",
+    "summary": "曾任韩国副总理兼教育人力资源开发部长官，2016 年一度被提名为国务总理后撤回。",
+    "bio": "Kim Byong-Joon, a South Korean politician and former minister of education, died on November 30, 2026, aged 72. Born on March 26, 1954, in Goryeong, North Gyeongsang Province, he pursued his education in South Korea and the United States. He earned a bachelor's degree from Yeungnam University in 1976 and a master's degree from Hankuk University of Foreign Studies in 1979, then received a doctorate from the University of Delaware in 1984. His affiliations included Kookmin University. In public service, Kim served as Deputy Prime Minister and Minister of Education and Human Resources Development, and held senior posts at the Presidential Office of National Policies. In November 2016, President Park Geun-hye designated him as South Korea's prime minister on November 2, but withdrew the designation on November 8. He died in Gangnam, Seoul, on November 30, 2026.",
+    "facts": [
+      "1954 年 3 月 26 日生于庆尚北道高灵",
+      "1976 年延南大学学士，1979 年韩国外国语大学硕士，1984 年美国特拉华大学博士",
+      "曾任副总理兼教育人力资源开发部长官",
+      "曾任总统府国家政策企划首席秘书官",
+      "2016 年 11 月被提名为国务总理，六天后撤回",
+      "2026 年 11 月 30 日在首尔江南逝世"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "韩国政治家、前副总理兼教育部长官",
+    "identityEn": "South Korean politician, former deputy prime minister and education minister"
+  },
+  {
+    "id": "20261130-vijaya-rajadhyaksha",
+    "date": "2026-11-30",
+    "name": "Vijaya Rajadhyaksha",
+    "nameOrig": "Vijaya Rajadhyaksha",
+    "country": "印度",
+    "age": 93,
+    "fields": [
+      "文艺",
+      "社科"
+    ],
+    "identity": "印度马拉地语作家、学者，孟买大学博士。",
+    "summary": "毕生研究与教授马拉地文学，曾任 SNDT 女子大学马拉地语系主任，获印度文学学院奖。",
+    "bio": "Vijaya Rajadhyaksha, an Indian writer, died November 30, 2026, aged 93. Born in 1933, she was a Marathi writer from Maharashtra, and her education and professional life were closely tied to the study and teaching of Marathi literature. She studied at Rajaram College in Kolhapur, then earned a doctorate from Mumbai University. Her academic career included a teaching post at Elphinstone College, affiliated with Mumbai University, where she taught Marathi literature. She later served as head of the Marathi department at SNDT Women's University in Mumbai. Rajadhyaksha received the Sahitya Akademi Award. Her books included Anvayartha (2000), The Song of Life and Other Stories (2020), and Om Shanti (2022).",
+    "facts": [
+      "1933 年生于马哈拉施特拉邦，马拉地语作家",
+      "就读于科尔哈普尔 Rajaram College，获孟买大学博士学位",
+      "曾任孟买大学附属埃尔芬斯通学院马拉地文学教师",
+      "曾任孟买 SNDT 女子大学马拉地语系主任",
+      "获印度文学学院奖（Sahitya Akademi Award）",
+      "著有《Anvayartha》《The Song of Life and Other Stories》《Om Shanti》"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "印度马拉地语作家、学者",
+    "identityEn": "Indian Marathi-language writer and scholar"
+  },
+  {
+    "id": "20261130-chris-haiveta",
+    "date": "2026-11-30",
+    "name": "Chris Haiveta",
+    "nameOrig": "Chris Haiveta",
+    "country": "巴布亚新几内亚",
+    "age": 67,
+    "fields": [
+      "军政"
+    ],
+    "identity": "巴布亚新几内亚政治家，潘古党党首、国会议员。",
+    "summary": "历任副总理、反对党领袖、财政部长与海湾省省长，1997 年桑德莱恩事件中辞职。",
+    "bio": "Chris Haiveta, a Papua New Guinean politician, died November 30, 2026, aged 67. Also known as Christopher Seseve Haiveta, he was head of the Pangu Party of Papua New Guinea and a member of the National Parliament. His public career included senior roles in the national government as well as repeated service as governor of Gulf Province. In 1993, he was named deputy prime minister. From August 1993 through September 1994, he served as leader of the opposition. He later served as minister of finance in the government of Julius Chan from 1994 to 1997. Haiveta and Chan resigned in 1997 during the Sandline Affair. Soon afterward, Haiveta briefly held the foreign affairs portfolio. That year, he became governor of Gulf Province for the first time; he lost the governorship in 1998, returned to it in 2002, and left the provincial office after the July 2007 election.",
+    "facts": [
+      "巴布亚新几内亚潘古党党首、国会议员",
+      "1993 年任副总理，1993—1994 年任反对党领袖",
+      "1994—1997 年任财政部长",
+      "1997 年桑德莱恩事件中随朱利叶斯·陈辞职，后短暂任外交部长",
+      "三度出任海湾省省长，2007 年 7 月落选离任"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "巴布亚新几内亚政治家、潘古党党首",
+    "identityEn": "Papua New Guinean politician, leader of the Pangu Party"
+  },
+  {
+    "id": "20261130-haloti-ngata",
+    "date": "2026-11-30",
+    "name": "Haloti Ngata",
+    "nameOrig": "Haloti Ngata",
+    "country": "美国",
+    "age": 42,
+    "fields": [
+      "体育"
+    ],
+    "identity": "美式橄榄球运动员，NFL 防守截锋，2025 年入选大学橄榄球名人堂。",
+    "summary": "2006 年首轮被巴尔的摩乌鸦队选中，13 个赛季五进职业碗，汤加裔。",
+    "bio": "Haloti Ngata, the American football player who played defensive tackle in the NFL, died November 30, 2026, aged 42. Born Etuini Haloti Ngata in Inglewood, California, he attended Highland High School in Salt Lake City, where he was a three-year starter on the defensive line. As a senior, he recorded more than 200 tackles and helped lead the team to the state quarterfinals. Ngata went on to play college football for Oregon, earning consensus All-American honors. The Baltimore Ravens selected him in the first round of the 2006 NFL draft, launching a 13-season career. He spent nine seasons with Baltimore and was voted to five Pro Bowls. Before the 2015 season, the Ravens traded him to the Detroit Lions. Ngata later played one season with the Philadelphia Eagles in 2018 before retiring. His career was recognized in 2025, when he was inducted into the College Football Hall of Fame. Ngata was of Tongan ancestry.",
+    "facts": [
+      "生于加州英格尔伍德，汤加裔",
+      "盐湖城 Highland 高中防守线三年首发，高年级逾 200 次擒抱",
+      "俄勒冈大学效力，获一致公认全美最佳阵容",
+      "2006 年 NFL 选秀首轮被巴尔的摩乌鸦队选中",
+      "乌鸦队九季、五进职业碗，后效力雄狮队与老鹰队，共 13 季",
+      "2025 年入选大学橄榄球名人堂"
+    ],
+    "obit": null,
+    "portrait": null,
+    "source": "dead-people.com（2026-11-30）",
+    "region": null,
+    "verified": "auto",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "美国美式橄榄球运动员、前 NFL 防守截锋",
+    "identityEn": "American football player, former NFL defensive tackle"
+  },
   {
     "id": "20261129-joe-salvati",
     "date": "2026-11-29",
