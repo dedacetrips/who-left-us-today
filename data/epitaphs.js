@@ -549,7 +549,383 @@ window.EPITAPHS = [
     en: "From Newton to Einstein.",
     src: "父亲钱玄同 1933 年双十节为题，后刻于钱三强墓碑，北京福田公墓；见腾讯新闻《京华物语》。",
     srcUrl: "https://news.qq.com/rain/a/20230404A01UUL00"
-  }
+  },
+  {
+    id: "churchill", name: "温斯顿·丘吉尔", nameOrig: "Winston Churchill", region: "world",
+    cn: "我已经准备好去见上帝，至于上帝是否准备好了忍受见到我的折磨，那就是另外一回事了。",
+    orig: "I am ready to meet my Maker. Whether my Maker is prepared for the great ordeal of meeting me is another matter.",
+    en: "I am ready to meet my Maker. Whether my Maker is prepared for the great ordeal of meeting me is another matter.",
+    src: "丘吉尔为其身后事所拟墓志铭；见凤凰读书《他们把一生的故事浓缩在墓志铭里》、VOGUE。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "hitchcock", name: "阿尔弗雷德·希区柯克", nameOrig: "Alfred Hitchcock", region: "world",
+    cn: "我卷入了一个阴谋。",
+    orig: "I was part of a conspiracy.",
+    en: "I was part of a conspiracy.",
+    src: "希区柯克应杂志「写作自己墓志铭」邀请所拟；见凤凰读书《他们把一生的故事浓缩在墓志铭里》。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "milligan", name: "斯派克·米利根", nameOrig: "Spike Milligan", region: "world",
+    cn: "我不是告诉过你我病了吗？",
+    orig: "Dúirt mé leat go raibh mé breoite",
+    en: "I told you I was ill.",
+    src: "英国东萨塞克斯郡墓碑，以爱尔兰语镌刻；见凤凰读书《他们把一生的故事浓缩在墓志铭里》、VOGUE。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "hirschfeld", name: "哈里·赫什菲尔德", nameOrig: "Harry Hirschfeld", region: "world",
+    cn: "这里躺着哈里·赫什菲尔德，如果发现不对，请立刻通知承办人。",
+    orig: "Here lies Harry Hirschfeld. If anything is wrong, please notify the undertaker at once.",
+    en: "Here lies Harry Hirschfeld. If anything is wrong, please notify the undertaker at once.",
+    src: "美国漫画家哈里·赫什菲尔德自撰墓志铭；见凤凰读书《他们把一生的故事浓缩在墓志铭里》。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "laurel", name: "斯坦·劳莱", nameOrig: "Stan Laurel", region: "world",
+    cn: "谁要是在我的葬礼上苦着一张脸，我就再也不理他了。",
+    orig: "If anyone at my funeral has a long face, I'll never speak to him again.",
+    en: "If anyone at my funeral has a long face, I'll never speak to him again.",
+    src: "劳莱临终前打趣之语，据凤凰读书所述并未实际刻上墓碑；见凤凰读书、VOGUE。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "clarke", name: "阿瑟·克拉克", nameOrig: "Arthur C. Clarke", region: "world",
+    cn: "我从来没有长大，但我从来没有停止过成长。",
+    orig: "I never grew up, but I never stopped growing.",
+    en: "I never grew up, but I never stopped growing.",
+    src: "英国科幻作家阿瑟·克拉克墓志铭；见凤凰读书《他们把一生的故事浓缩在墓志铭里》。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "poe", name: "爱伦·坡", nameOrig: "Edgar Allan Poe", region: "world",
+    cn: "乌鸦说，此人不再来。",
+    orig: "Quoth the Raven, \"Nevermore.\"",
+    en: "Quoth the Raven, \"Nevermore.\"",
+    src: "引自爱伦·坡名诗《乌鸦》的叠句，常被引为其墓志铭；见凤凰读书、网易整理。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "twain", name: "马克·吐温", nameOrig: "Mark Twain", region: "world",
+    cn: "他观察着世态的变化，但讲述的却是人间的真理。",
+    orig: "He observed the changes of the times, but told the truths of the human condition.",
+    en: "He observed the changes of the times, but told the truths of the human condition.",
+    src: "美国作家马克·吐温墓志铭；见文汇报《36位名人简洁而不简单的墓志铭》、凤凰读书、VOGUE。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "jenner", name: "爱德华·琴纳", nameOrig: "Edward Jenner", region: "world",
+    cn: "这里是人类最伟大的医生的长眠之地，琴纳以他的智慧把健康和生命带给全世界半数以上的人。",
+    orig: "Here lies the greatest physician of the human race, who by his wisdom brought health and life to more than half the world.",
+    en: "Here lies the greatest physician of the human race, who by his wisdom brought health and life to more than half the world.",
+    src: "牛痘接种发明人琴纳的墓碑铭文，友人所撰；见凤凰读书《他们把一生的故事浓缩在墓志铭里》。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "kepler2", name: "约翰内斯·开普勒", nameOrig: "Johannes Kepler", region: "world",
+    cn: "我曾测量天空，如今测量幽冥，精神归于天国，身体长眠大地。",
+    orig: "I measured the skies; now I measure the shadows of Earth. My spirit is in heaven, my body rests in the ground.",
+    en: "I measured the skies; now I measure the shadows of Earth. My spirit is in heaven, my body rests in the ground.",
+    src: "天文学家开普勒墓志铭，原文为拉丁文，中文据黄兰岚译文；见凤凰读书、华图教育。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "dickinson", name: "艾米莉·狄金森", nameOrig: "Emily Dickinson", region: "world",
+    cn: "我从未看过荒原，我从未看过海洋，可我知道石楠的容貌和狂涛巨浪。我从未与上帝交谈，也不曾拜访过天堂，可我好像已经通过检查，一定会到那个地方。",
+    orig: "I never saw a moor, I never saw the sea; yet I know how the heather looks and what a wave must be. I never spoke with God, nor visited in heaven; yet certain am I of the spot as if the chart were given.",
+    en: "I never saw a moor, I never saw the sea; yet I know how the heather looks and what a wave must be. I never spoke with God, nor visited in heaven; yet certain am I of the spot as if the chart were given.",
+    src: "引自狄金森诗作，常被用作其墓志铭；见凤凰读书《他们把一生的故事浓缩在墓志铭里》。",
+    srcUrl: "https://culture.china.com/expo/thought/culturethought/13004511/20220402/41842862_all.html"
+  },
+  {
+    id: "patton", name: "乔治·巴顿", nameOrig: "George S. Patton", region: "world",
+    cn: "乔治·史密斯·巴顿　第三集团军上将　加利福尼亚　1945年12月21日",
+    orig: "George S. Patton, General, Third Army, California, December 21, 1945.",
+    en: "George S. Patton, General, Third Army, California, December 21, 1945.",
+    src: "巴顿将军墓碑仅刻姓名、军衔与卒地卒日，与士兵墓碑规格相同；见中国新闻网《人生的休止符》、齐鲁晚报。",
+    srcUrl: "https://www.xuemo.cn/showm.asp?id=948"
+  },
+  {
+    id: "washington", name: "乔治·华盛顿", nameOrig: "George Washington", region: "world",
+    cn: "从那永生的门向里看，我们便可以知道，是神的话语鼓舞人们彼此相爱。于是一切种族偏见便烟消云散。",
+    orig: "Through the gate of everlasting life we learn that God's word inspires us to love one another, and all racial prejudice shall vanish.",
+    en: "Through the gate of everlasting life we learn that God's word inspires us to love one another, and all racial prejudice shall vanish.",
+    src: "华盛顿墓碑铭文，墓园位于弗农山庄；墓门另刻「此处安息着华盛顿将军」。见中国新闻网《人生的休止符》。",
+    srcUrl: "https://www.xuemo.cn/showm.asp?id=948"
+  },
+  {
+    id: "schubert", name: "弗朗茨·舒伯特", nameOrig: "Franz Schubert", region: "world",
+    cn: "死亡把丰富的宝藏和美丽的希望埋葬在这里了。当人们来到这座墓前，请你脱帽致敬。",
+    orig: "Death has buried here a rich treasure and fairer hopes. When you come to this grave, take off your hat in reverence.",
+    en: "Death has buried here a rich treasure and fairer hopes. When you come to this grave, take off your hat in reverence.",
+    src: "其友、诗人格里尔帕采尔为舒伯特所撰墓志铭，葬于维也纳威灵格墓地贝多芬墓旁；见中国新闻网《人生的休止符》。",
+    srcUrl: "https://www.xuemo.cn/showm.asp?id=948"
+  },
+  {
+    id: "feynman", name: "理查德·费曼", nameOrig: "Richard Feynman", region: "world",
+    cn: "别闹了，费曼先生！",
+    orig: "Surely You're Joking, Mr. Feynman!",
+    en: "Surely You're Joking, Mr. Feynman!",
+    src: "费曼墓碑铭文；同事施温格另撰铭文「他是一位诚实的人……」。见中国新闻网《人生的休止符》、VOGUE。",
+    srcUrl: "https://www.xuemo.cn/showm.asp?id=948"
+  },
+  {
+    id: "monroe", name: "玛丽莲·梦露", nameOrig: "Marilyn Monroe", region: "world",
+    cn: "37，22，35，R.I.P",
+    orig: "37, 22, 35, R.I.P.",
+    en: "37, 22, 35, R.I.P.",
+    src: "梦露墓志铭，三个数字为胸围、腰围、臀围英寸数，R.I.P. 意为「在此长眠」；见文汇报、网易、VOGUE。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "archimedes", name: "阿基米德", nameOrig: "Archimedes", region: "world",
+    cn: "球内切于圆柱的图形（墓碑刻此，纪念其发现球的体积与表面积均为外切圆柱的三分之二）",
+    orig: "A sphere inscribed in a cylinder — commemorating his discovery that the volume and surface area of a sphere are two-thirds those of its circumscribing cylinder.",
+    en: "A sphere inscribed in a cylinder — commemorating his discovery that the volume and surface area of a sphere are two-thirds those of its circumscribing cylinder.",
+    src: "古希腊数学家阿基米德墓碑刻图示铭；见文汇报《36位名人简洁而不简单的墓志铭》、咸宁日报。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "gauss", name: "卡尔·弗里德里希·高斯", nameOrig: "Carl Friedrich Gauss", region: "world",
+    cn: "正十七边形（墓碑刻此，纪念其发现正十七边形的尺规作法）",
+    orig: "A regular heptadecagon — commemorating his discovery of the compass-and-straightedge construction of the regular 17-gon.",
+    en: "A regular heptadecagon — commemorating his discovery of the compass-and-straightedge construction of the regular 17-gon.",
+    src: "德国数学家高斯墓碑刻正十七边形；见咸宁日报《世界名人墓志铭》。",
+    srcUrl: "http://szb.xnnews.com.cn/zwtx/html/2014-04/05/content_54897.htm"
+  },
+  {
+    id: "pasteur", name: "路易斯·巴斯德", nameOrig: "Louis Pasteur", region: "world",
+    cn: "小鸡、小羊和小狗（墓碑刻此群像，纪念其在疫苗与传染病防治上的贡献）",
+    orig: "Chickens, lambs and dogs — figures carved on his tomb in memory of his vaccine research.",
+    en: "Chickens, lambs and dogs — figures carved on his tomb in memory of his vaccine research.",
+    src: "法国生物学家巴斯德墓碑刻动物群像；见文汇报、咸宁日报《世界名人墓志铭》。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "musset", name: "阿尔弗雷德·缪塞", nameOrig: "Alfred de Musset", region: "world",
+    cn: "等我死去，亲爱的朋友，请在我的墓前栽一株杨柳。我爱它那一簇簇涕泣的绿叶，它那淡淡的颜色使我感到温暖亲切，在我将要永眠的土地上，杨柳的绿荫啊，将显得那样轻盈、凉爽。",
+    orig: "When I am dead, dear friend, plant a willow at my grave. I love its clusters of weeping green leaves; its pale color warms and comforts me. On the soil where I shall sleep, the willow's shade will be so light and cool.",
+    en: "When I am dead, dear friend, plant a willow at my grave. I love its clusters of weeping green leaves; its pale color warms and comforts me. On the soil where I shall sleep, the willow's shade will be so light and cool.",
+    src: "法国浪漫主义诗人缪塞自撰六行诗墓志铭；见文汇报、咸宁日报、VOGUE。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "hugo", name: "维克多·雨果", nameOrig: "Victor Hugo", region: "world",
+    cn: "在这里，你要回忆过去，思考永恒。",
+    orig: "Here, you are to remember the past and think on eternity.",
+    en: "Here, you are to remember the past and think on eternity.",
+    src: "法国作家雨果墓志铭；文汇报另载一版「希望我的坟墓和她一样……」。见网易、文汇报。",
+    srcUrl: "https://www.163.com/dy/article/DEKF34D205149HUS.html"
+  },
+  {
+    id: "beethoven", name: "路德维希·贝多芬", nameOrig: "Ludwig van Beethoven", region: "world",
+    cn: "他总是以他自己的一颗人类的善心对待所有的人。",
+    orig: "He always treated everyone with his own human kindness.",
+    en: "He always treated everyone with his own human kindness.",
+    src: "德国作曲家贝多芬墓志铭；见文汇报、网易、VOGUE。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "melvin", name: "麦洛维奇", nameOrig: "Melvin", region: "world",
+    cn: "当我在军队时，他们因我杀害两个人给我一枚勋章，却因我爱一个人解除我的职务。",
+    orig: "When I was in the army, they gave me a medal for killing two men and discharged me for loving one.",
+    en: "When I was in the army, they gave me a medal for killing two men and discharged me for loving one.",
+    src: "美国越战老兵麦洛维奇墓志铭，因其同性恋身份被解职；见文汇报《36位名人简洁而不简单的墓志铭》。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "jonson", name: "本·琼逊", nameOrig: "Ben Jonson", region: "world",
+    cn: "罕见的本·琼逊。",
+    orig: "Rare Ben Jonson.",
+    en: "Rare Ben Jonson.",
+    src: "英国文艺复兴戏剧家、诗人本·琼逊墓碑铭文；见文汇报《36位名人简洁而不简单的墓志铭》。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "euripides", name: "欧里庇得斯", nameOrig: "Euripides", region: "world",
+    cn: "全希腊是欧里庇得斯的纪念碑，诗人的骸骨在客死之地马其顿永埋，诗人的故乡是雅典——希腊的希腊，这里万人对他赞颂，欣赏他的诗才。",
+    orig: "All Greece is the monument of Euripides; his bones lie buried in Macedonia, where he died. His homeland is Athens, the Greeks' Greece, where thousands praise him and admire his poetry.",
+    en: "All Greece is the monument of Euripides; his bones lie buried in Macedonia, where he died. His homeland is Athens, the Greeks' Greece, where thousands praise him and admire his poetry.",
+    src: "雅典人为悲剧诗人欧里庇得斯所撰讣词，刻于其墓碑；见文汇报《36位名人简洁而不简单的墓志铭》。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "shikhovich", name: "鲍·尼·施可维奇", nameOrig: "B. N. Shikhovich", region: "world",
+    cn: "一只可爱的蝴蝶翅膀（墓碑刻此图）",
+    orig: "A lovely butterfly wing, carved on the tombstone.",
+    en: "A lovely butterfly wing, carved on the tombstone.",
+    src: "前苏联昆虫学家施可维奇墓碑刻蝴蝶翅膀；见文汇报《36位名人简洁而不简单的墓志铭》。",
+    srcUrl: "https://www.whb.cn/zhuzhan/tj/20200610/353781.html"
+  },
+  {
+    id: "maclaurin", name: "科林·马克劳林", nameOrig: "Colin Maclaurin", region: "world",
+    cn: "承蒙牛顿推荐。",
+    orig: "By Newton's recommendation.",
+    en: "By Newton's recommendation.",
+    src: "苏格兰数学家马克劳林墓志铭；见网易《清明祭祖，3分钟看完史上30款奇葩墓志铭！》。",
+    srcUrl: "https://www.163.com/dy/article/DEKF34D205149HUS.html"
+  },
+  {
+    id: "descartes", name: "勒内·笛卡尔", nameOrig: "René Descartes", region: "world",
+    cn: "我只希望宁静和休息，宁静和休息就是幸福。",
+    orig: "I only desire peace and rest; peace and rest are happiness.",
+    en: "I only desire peace and rest; peace and rest are happiness.",
+    src: "法国哲学家、数学家笛卡尔墓志铭；见 VOGUE《时尚、文艺、科学，那些大师们的墓志铭》。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "galileo", name: "伽利略·伽利雷", nameOrig: "Galileo Galilei", region: "world",
+    cn: "他失明了，因为自然界已经没有剩下什么他没有见过的东西了。",
+    orig: "He went blind because there was nothing left in nature that he had not seen.",
+    en: "He went blind because there was nothing left in nature that he had not seen.",
+    src: "意大利科学家伽利略墓志铭；见华图教育《国考常识里的科学家与墓志铭》。",
+    srcUrl: "https://m.jl.huatu.com/2021/1028/1919803.html"
+  },
+  {
+    id: "einstein", name: "阿尔伯特·爱因斯坦", nameOrig: "Albert Einstein", region: "world",
+    cn: "美的前沿揭示了一个崭新的世界。",
+    orig: "The frontier of beauty reveals a wholly new world.",
+    en: "The frontier of beauty reveals a wholly new world.",
+    src: "爱因斯坦墓志铭，中文见华图教育《国考常识里的科学家与墓志铭》整理。",
+    srcUrl: "https://m.jl.huatu.com/2021/1028/1919803.html"
+  },
+  {
+    id: "leigh", name: "费雯·丽", nameOrig: "Vivien Leigh", region: "world",
+    cn: "死神，你可以夸耀了，一位绝色佳人已被你所占有。",
+    orig: "O Death, now cease, a heavenly beauty is laid low.",
+    en: "O Death, now cease, a heavenly beauty is laid low.",
+    src: "英国演员费雯·丽墓碑引莎士比亚献给埃及艳后的诗句；见 VOGUE。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "kelly", name: "格蕾丝·凯利", nameOrig: "Grace Kelly", region: "world",
+    cn: "一位懂得正直与关爱的人。",
+    orig: "A person who knew integrity and care.",
+    en: "A person who knew integrity and care.",
+    src: "摩洛哥王妃、演员格蕾丝·凯利生前在 ABC 采访中所说，愿作墓志铭；见 VOGUE。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "bergman", name: "英格丽·褒曼", nameOrig: "Ingrid Bergman", region: "world",
+    cn: "这里躺着一位伟大的演员，直到她生活的最后一刻，她还在演戏。",
+    orig: "Here lies a great actress; until the last moment of her life, she was still acting.",
+    en: "Here lies a great actress; until the last moment of her life, she was still acting.",
+    src: "瑞典演员英格丽·褒曼墓志铭；见 VOGUE《时尚、文艺、科学，那些大师们的墓志铭》。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "taylor", name: "伊丽莎白·泰勒", nameOrig: "Elizabeth Taylor", region: "world",
+    cn: "Elizabeth Rosemond \"Liz\" Taylor 爵士，在此安息。",
+    orig: "Dame Elizabeth Rosemond \"Liz\" Taylor, here lies.",
+    en: "Dame Elizabeth Rosemond \"Liz\" Taylor, here lies.",
+    src: "英国演员伊丽莎白·泰勒墓碑铭文，仅刻全名与生卒年；见 VOGUE。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "davis", name: "贝蒂·戴维斯", nameOrig: "Bette Davis", region: "world",
+    cn: "She did it the hard way（她勤勤恳恳、步履维艰地走了一条属于她自己的道路）",
+    orig: "She did it the hard way.",
+    en: "She did it the hard way.",
+    src: "美国演员贝蒂·戴维斯墓碑英文刻字，为其一生总结；见 VOGUE。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "garbo", name: "葛丽泰·嘉宝", nameOrig: "Greta Garbo", region: "world",
+    cn: "葛丽泰·嘉宝，一位既美丽又优雅的女士，她的智慧与才华令全世界倾倒。",
+    orig: "Greta Garbo, a lady both beautiful and graceful, whose wisdom and talent captivated the world.",
+    en: "Greta Garbo, a lady both beautiful and graceful, whose wisdom and talent captivated the world.",
+    src: "瑞典演员葛丽泰·嘉宝墓志铭；见 VOGUE《时尚、文艺、科学，那些大师们的墓志铭》。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "hepburn", name: "奥黛丽·赫本", nameOrig: "Audrey Hepburn", region: "world",
+    cn: "奥黛丽·赫本　1929—1993",
+    orig: "Audrey Hepburn, 1929–1993.",
+    en: "Audrey Hepburn, 1929–1993.",
+    src: "奥黛丽·赫本墓碑为大理石十字架，仅刻姓名与生卒年；见 VOGUE。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "rickjames", name: "里克·詹姆斯", nameOrig: "Rick James", region: "world",
+    cn: "拥有过、付出过、见证过，这全部关乎神的爱。",
+    orig: "Had it, gave it, witnessed it — it was all about God's love.",
+    en: "Had it, gave it, witnessed it — it was all about God's love.",
+    src: "美国放克音乐人里克·詹姆斯墓志铭；见 VOGUE。",
+    srcUrl: "https://www.vogue.com.cn/culture/talk_of_town/pic_113g0a53bce086e0.html"
+  },
+  {
+    id: "voltaire_heart", name: "伏尔泰（心脏墓）", nameOrig: "Voltaire (heart tomb)", region: "world",
+    cn: "他的心存放在此，他的思想遍布世界。",
+    orig: "His heart is buried here, his mind is spread throughout the world.",
+    en: "His heart is buried here, his mind is spread throughout the world.",
+    src: "伏尔泰心脏由德·维莱特伯爵保存，另立大理石墓并刻此铭；见中国新闻网《人生的休止符》、齐鲁晚报。",
+    srcUrl: "https://www.xuemo.cn/showm.asp?id=948"
+  },
+  {
+    id: "baijuyi", name: "白居易", nameOrig: "Bai Juyi", region: "cn",
+    cn: "乐天乐天，生天地中，七十有五年。其生也浮云然，其死也委蜕然。来何因，去何缘。吾性不动，吾行屡迁。已焉已焉，吾安往而不可，又何足厌恋乎其间？",
+    orig: "乐天乐天，生天地中，七十有五年。其生也浮云然，其死也委蜕然。来何因，去何缘。吾性不动，吾行屡迁。已焉已焉，吾安往而不可，又何足厌恋乎其间？",
+    en: "Letian, Letian, born between heaven and earth, you lived seventy-five years. Your life was like a floating cloud, your death like shedding a husk. Wherefrom the cause, whereunto the fate? My nature does not move, my conduct often changes. Enough, enough! Where could I not go? Why cling to this place?",
+    src: "白居易《醉吟先生墓志铭》自铭，见《全唐文》卷六七九、维基文库。",
+    srcUrl: "https://zh.wikisource.org/zh-hans/%E9%86%89%E5%90%9F%E5%85%88%E7%94%9F%E5%A2%93%E8%AA%8C%E9%8A%98%EF%BC%88%E4%B8%A6%E5%BA%8F%EF%BC%89"
+  },
+  {
+    id: "tangyin", name: "唐寅", nameOrig: "Tang Yin", region: "cn",
+    cn: "穆天门兮夕开，纷吾乘兮归来。睇桃夭兮故土，回风冲兮兰玉摧。",
+    orig: "穆天门兮夕开，纷吾乘兮归来。睇桃夭兮故土，回风冲兮兰玉摧。",
+    en: "The heavenly gate opens at dusk; in throngs I ride and return. I gaze on the peach blossoms of my native soil; the whirlwind breaks the orchid and jade.",
+    src: "祝允明《唐子畏墓志并铭》铭文节选，为其友唐寅（唐伯虎）而作，见《怀星堂集》卷十七、百度百科。",
+    srcUrl: "https://baike.baidu.com/item/%E5%94%90%E5%AD%90%E7%95%A5%E5%A2%93%E5%BF%97%E5%B9%B6%E9%93%AD"
+  },
+  {
+    id: "shizhong", name: "史中", nameOrig: "Shi Zhong", region: "cn",
+    cn: "机也括之，玉也削之。我童而蒙，孰先觉之？积学而穷，积善陨宗。长生不生，五十嗟凶。忌其仙，竟忘其贤，使隐恨于黄泉。嘻，其何以为天！",
+    orig: "机也括之，玉也削之。我童而蒙，孰先觉之？积学而穷，积善陨宗。长生不生，五十嗟凶。忌其仙，竟忘其贤，使隐恨于黄泉。嘻，其何以为天！",
+    en: "The mechanism was wound tight, the jade was carved fine. I was a child, still deluded — who first awakened me? He amassed learning yet ended poor, accumulated virtue yet his line was cut off. Seeking long life, he did not live; at fifty, an evil fate. They envied his immortality, yet forgot his worth, leaving a hidden grudge in the yellow spring. Alas, what sort of heaven is this!",
+    src: "袁枚《史先生墓志铭》铭文，为其蒙师史中（字玉瓒）而作，见《小仓山房文集》、维基文库。",
+    srcUrl: "https://zh.wikisource.org/w/index.php?title=%E5%8F%B2%E5%85%88%E7%94%9F%E5%A2%93%E8%AA%8C%E9%8A%98&variant=zh-hans"
+  },
+  {
+    id: "dongting", name: "董侹", nameOrig: "Dong Ting", region: "cn",
+    cn: "学待问而文藻身，艺不试兮名孰闻。大道甚夷兮非我辰，何生不茂兮非我春。修门之达兮连冈膴膴。蔓草如茵兮新坟若斧。吁嗟董生兮于焉终古。",
+    orig: "学待问而文藻身，艺不试兮名孰闻。大道甚夷兮非我辰，何生不茂兮非我春。修门之达兮连冈膴膴。蔓草如茵兮新坟若斧。吁嗟董生兮于焉终古。",
+    en: "His learning awaited questions, his writings adorned his person; his skills untried, how could his name be known? The Great Way is broad, but not his hour; why does nothing flourish — is it not his spring? The road to the capital opens onto rolling ridges; creeping grass like a mat, the new grave like a coffin. Alas, Master Dong, here you rest forever.",
+    src: "刘禹锡《故荆南节度推官董府君墓志铭》铭文节选，见《全唐文》卷六一〇、维基文库。",
+    srcUrl: "https://zh.wikisource.org/w/index.php?title=%E6%95%85%E8%8D%8A%E5%8D%97%E7%AF%80%E5%BA%A6%E6%8E%A8%E5%AE%98%E8%91%A3%E5%BA%9C%E5%90%9B%E5%A2%93%E8%AA%8C%E9%8A%98&variant=zh-hans"
+  },
+  {
+    id: "wanga", name: "王哀", nameOrig: "Wang Ai", region: "cn",
+    cn: "呜呼！先生之道，谅易平直。内笃于孝友，外孚于忠实；不戚戚于穷，不欣欣于得。剪彻崖幅，于物无抵；于于施施，率意任真，而亦不干于礼。艺学积行，将施于邦；六举于乡，竟弗一获以死，呜呼伤哉！",
+    orig: "呜呼！先生之道，谅易平直。内笃于孝友，外孚于忠实；不戚戚于穷，不欣欣于得。剪彻崖幅，于物无抵；于于施施，率意任真，而亦不干于礼。艺学积行，将施于邦；六举于乡，竟弗一获以死，呜呼伤哉！",
+    en: "Alas! The Master's way was indeed simple and upright. At home he was earnest in filial piety and brotherly love; abroad he won trust by loyalty and sincerity. He did not fret over poverty, nor rejoice over gain. He cut through rigid corners and never clashed with things; easy and unhurried, he followed his nature and truth, yet never offended against ritual. His learning and conduct were such as might benefit the state; six times he was recommended at the provincial level, yet never once succeeded before his death — alas, how saddening!",
+    src: "王阳明《易直先生墓志》节选，为其叔父王哀（字德章）而作，见《王阳明集》卷二十五、维基文库。",
+    srcUrl: "https://zh.wikisource.org/zh-hans/%E7%8E%8B%E9%99%BD%E6%98%8E%E9%9B%86/%E5%8D%B725"
+  },
+  {
+    id: "dingtaigong", name: "丁太恭人", nameOrig: "Lady Ding", region: "cn",
+    cn: "困然后激，失然后得，老子之识。匪逸不淫，匪劳不钦，敬姜之心。休祯伟兆，芬芳沤郁，天所相兮。不侳其廉，郗车而载，地所贶兮。呜呼子孙，欲钦母仪，视此圹兮！",
+    orig: "困然后激，失然后得，老子之识。匪逸不淫，匪劳不钦，敬姜之心。休祯伟兆，芬芳沤郁，天所相兮。不侳其廉，郗车而载，地所贶兮。呜呼子孙，欲钦母仪，视此圹兮！",
+    en: "Adversity stirs, loss brings gain — such was Laozi's insight. Not idle, not dissolute; not toiling, yet revered — such was Jing Jiang's heart. Auspicious omens, fragrance welling up: heaven favored her. Unstained in integrity, carried in the chariot of Xi: earth bestowed on her. O descendants, if you would honor a mother's example, look to this grave!",
+    src: "袁枚《高母丁太恭人墓志铭》铭文，见《小仓山房文集》、维基文库。",
+    srcUrl: "https://zh.wikisource.org/w/index.php?title=%E9%AB%98%E6%AF%8D%E4%B8%81%E5%A4%AA%E6%81%AD%E4%BA%BA%E5%A2%93%E8%AA%8C%E9%8A%98&variant=zh-hant"
+  },
+  {
+    id: "qianzhongshu", name: "钱锺书", nameOrig: "Qian Zhongshu", region: "cn",
+    cn: "遗体只要两三个亲友送送，不设灵堂，不举行遗体告别仪式，不留骨灰。",
+    orig: "遗体只要两三个亲友送送，不设灵堂，不举行遗体告别仪式，不留骨灰。",
+    en: "Let only two or three relatives and friends see me off. No mourning hall, no farewell ceremony, no keeping of the ashes.",
+    src: "钱锺书身后遗言，见宣讲家网《清明节怀念故人 听听这些文化名人最后的「声音」》。",
+    srcUrl: "http://app.71.cn/print.php?contentid=1039032"
+  },
+  {
+    id: "yangjiang", name: "杨绛", nameOrig: "Yang Jiang", region: "cn",
+    cn: "我去世后，不设灵堂，不举行遗体告别仪式，不留骨灰。",
+    orig: "我去世后，不设灵堂，不举行遗体告别仪式，不留骨灰。",
+    en: "After I am gone, no mourning hall, no farewell ceremony, no keeping of the ashes.",
+    src: "杨绛身后遗言，与其夫钱锺书同样「不设灵堂、不留骨灰」；见宣讲家网《清明节怀念故人》。",
+    srcUrl: "http://app.71.cn/print.php?contentid=1039032"
+  },
 ];
 ;
 ;
