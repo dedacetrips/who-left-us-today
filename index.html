@@ -638,7 +638,7 @@ function countUp(el, target, suffix){
   requestAnimationFrame(step);
 }
 function paintStats(){
-  const total = DATA.length;
+  const total = TOTAL;  /* 首屏用 META 全量总数，不随 50 条预览数据变化 */
   countUp($("#sTotal"), total);
   countUp($("#sAvg"), avgAge, "岁");
   $("#heroSub").textContent = `${fmtCn(minD)} — ${fmtCn(maxD)}　·　共 ${total} 位`;
@@ -654,7 +654,7 @@ let keyword = "";
 
 const chipsEl = $("#chips");
 function renderChips(){
-  const items = [{k:"全部", n:DATA.length}].concat(
+  const items = [{k:"全部", n:TOTAL}].concat(
     allFields.map(f => ({ k:f, n: META ? (META.fieldCounts[f]||0) : DATA.filter(x=>x.f.includes(f)).length }))
   );
   chipsEl.innerHTML = items.map(({k,n}) => `
