@@ -81,3 +81,8 @@ archive-data/2026.before-daily-*
 # 巴菲特补录前快照（本地备份）
 data/obits.js.before-buffett-*
 archive-data/2026.before-buffett-*
+
+# 首页数据源统一改造前快照（本地备份）
+data/deaths.before-from-archive-*
+data/deaths.before-obitflag-*
+archive-data/2026.before-obitflag-*
