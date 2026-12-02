@@ -77,3 +77,7 @@ data/obits.js.before-china-recent-*
 # 每日补录前快照（本地备份）
 data/obits.js.before-daily-*
 archive-data/2026.before-daily-*
+
+# 巴菲特补录前快照（本地备份）
+data/obits.js.before-buffett-*
+archive-data/2026.before-buffett-*
