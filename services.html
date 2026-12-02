@@ -130,7 +130,9 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 .sign{font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);margin-top:18px}
 
 @media(max-width:640px){
-  .filterbar{top:69px}
+  .topbar{flex-wrap:wrap;row-gap:8px}
+  .lang-switch{order:-1;flex:0 0 100%;display:flex;justify-content:flex-end}
+  .filterbar{top:100px}
   .grid{grid-template-columns:1fr}
   .hero{padding-top:52px}
   .card .meta dt{flex:0 0 50px}

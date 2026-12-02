@@ -461,6 +461,11 @@ body::before{
 }
 .to-top.show{opacity:1;pointer-events:auto}
 
+@media(max-width:640px){
+  .topbar{flex-wrap:wrap;row-gap:8px}
+  .lang-switch{order:-1;flex:0 0 100%;display:flex;justify-content:flex-end}
+  .toolbar{top:100px}
+}
 @media(max-width:400px){
   .stats{grid-template-columns:repeat(2,1fr)}
   .stat:nth-child(2){border-right:0}
