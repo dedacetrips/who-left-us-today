@@ -536,10 +536,6 @@ a.back:hover{border-color:var(--ink)}
   font-family:var(--serif);font-size:14px;line-height:1.9;
   color:var(--ink-2);margin:0 0 8px;max-width:62ch;letter-spacing:.01em;
 }
-.hero-sign{
-  font-family:var(--serif);font-size:12px;color:var(--ink-3);
-  text-align:right;letter-spacing:.06em;margin:0 0 2px;max-width:62ch;
-}
 /* ── 语言切换 ── */
 .lang-switch{
   display:inline-flex;align-items:center;border:1px solid var(--line-2);
@@ -552,6 +548,9 @@ a.back:hover{border-color:var(--ink)}
 .lang-switch button + button{border-left:1px solid var(--line-2)}
 .lang-switch button.on{background:var(--ink);color:var(--paper);font-weight:600}
 .lang-switch button:not(.on):hover{color:var(--ink)}
+@media(min-width:641px){
+  .hero-statement{text-align:justify;text-justify:inter-ideograph}
+}
 @media(max-width:640px){
   .topbar{flex-wrap:wrap;row-gap:8px}
   .brand{order:1;flex:1 1 auto}
@@ -599,8 +598,7 @@ a.back:hover{border-color:var(--ink)}
 <main class="wrap">
   <section class="hero">
     <p class="hero-kicker">WHO LEFT US . TODAY</p>
-    <p class="hero-statement">伊壁鸠鲁说："死亡对我们而言，什么也不是——我们存在时，它尚未到来；它到来时，我们已不在。"可我们依然记下每一个名字。因为死亡或许与逝者无关，却与留下来的人有关：记住他们，是我们对待生命的方式。</p>
-    <p class="hero-sign">——冥冥之中团队</p>
+    <p class="hero-statement">伊壁鸠鲁说："死亡对我们而言，什么也不是——我们存在时，它尚未到来；它到来时，我们已不在。"可我们依然记下每一个名字。因为死亡或许与逝者无关，却与留下来的人有关：记住他们，是我们对待生命的方式。<br>——冥冥之中团队</p>
     <p class="hero-sub" id="heroSub"></p>
   </section>
 
@@ -1240,8 +1238,7 @@ function applyStaticI18n(){
   $("#navToday") && ($("#navToday").textContent = LANG==="en" ? "Today" : "今日");
   $("#navHistory") && ($("#navHistory").textContent = LANG==="en" ? "History" : "历史");
   $("#navKnowledge") && ($("#navKnowledge").textContent = LANG==="en" ? "Knowledge" : "知识");
-  const heroS = $(".hero-statement"); if (heroS) heroS.textContent = LANG==="en" ? I18N.heroEN : I18N.heroCN;
-  const heroSign = $(".hero-sign"); if (heroSign) heroSign.textContent = LANG==="en" ? "— MingMingStudio" : "——冥冥之中团队";
+  const heroS = $(".hero-statement"); if (heroS) heroS.innerHTML = LANG==="en" ? I18N.heroEN : I18N.heroCN;
   const kicker = $(".hero-kicker"); if (kicker) kicker.textContent = "WHO LEFT US . TODAY";
   $("#searchInput").placeholder = LANG==="en" ? "Search name, country or identity in this year…" : "在当前年份搜索姓名、国家地区或身份…";
   $("#toTop").setAttribute("aria-label", LANG==="en" ? "Back to top" : "回到顶部");

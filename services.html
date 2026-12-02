@@ -60,7 +60,7 @@ a{color:inherit}
 .hero{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:72px 18px 40px}
 .kicker{font-family:var(--mono);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);line-height:1.25;margin:0 0 20px}
-.hero-sub{color:var(--ink-2);max-width:680px;font-size:15px;margin:0}
+.hero-sub{font-family:var(--serif);font-size:14px;line-height:1.9;color:var(--ink-2);margin:0;max-width:62ch;letter-spacing:.01em}
 .hero-sub b{color:var(--ink);font-weight:400;border-bottom:1px solid var(--line-2)}
 .hero-note{color:var(--ink-4);font-size:12.5px;margin-top:14px}
 .stages{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
@@ -129,6 +129,9 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:6
 footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 .sign{font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);margin-top:18px}
 
+@media(min-width:641px){
+  .hero-sub{text-align:justify;text-justify:inter-ideograph}
+}
 @media(max-width:640px){
   .topbar{flex-wrap:wrap;row-gap:8px}
   .brand{order:1;flex:1 1 auto}

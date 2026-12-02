@@ -224,5 +224,5 @@ UI = {
 }
 
 # 伊壁鸠鲁语录整段（中文/英文）
-HERO_CN = '伊壁鸠鲁说："死亡对我们而言，什么也不是——我们存在时，它尚未到来；它到来时，我们已不在。"可我们依然记下每一个名字。因为死亡或许与逝者无关，却与留下来的人有关：记住他们，是我们对待生命的方式。'
-HERO_EN = 'Epicurus said: "Death is nothing to us—when we exist, it has not yet come; when it comes, we no longer exist." Yet we still write down every name. Death may not concern the departed, but it concerns those left behind: remembering them is how we treat life.'
+HERO_CN = '伊壁鸠鲁说："死亡对我们而言，什么也不是——我们存在时，它尚未到来；它到来时，我们已不在。"可我们依然记下每一个名字。因为死亡或许与逝者无关，却与留下来的人有关：记住他们，是我们对待生命的方式。<br>——冥冥之中团队'
+HERO_EN = 'Epicurus said: "Death is nothing to us—when we exist, it has not yet come; when it comes, we no longer exist." Yet we still write down every name. Death may not concern the departed, but it concerns those left behind: remembering them is how we treat life.<br>— MingMingStudio'

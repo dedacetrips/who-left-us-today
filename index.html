@@ -107,8 +107,9 @@ body::before{
   letter-spacing:.05em;margin:12px 0 0;
 }
 .hero-lede{
-  font-size:14.5px;color:var(--ink-2);margin:20px 0 0;max-width:52ch;
-  line-height:1.85;
+  font-family:var(--serif);
+  font-size:14px;color:var(--ink-2);margin:20px 0 0;max-width:62ch;
+  line-height:1.9;letter-spacing:.01em;
 }
 .hero-lede b{font-weight:600;color:var(--ink)}
 
@@ -461,6 +462,9 @@ body::before{
 }
 .to-top.show{opacity:1;pointer-events:auto}
 
+@media(min-width:641px){
+  .hero-lede{text-align:justify;text-justify:inter-ideograph}
+}
 @media(max-width:640px){
   .topbar{flex-wrap:wrap;row-gap:8px}
   .brand{order:1;flex:1 1 auto}
