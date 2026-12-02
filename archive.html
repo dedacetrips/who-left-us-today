@@ -572,14 +572,15 @@ a.back:hover{border-color:var(--ink)}
 <div class="mourn-band"></div>
 
 <header class="topbar">
-  <div class="brand">
+<div class="brand">
     <div class="brand-mark"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M50 60 L30 92 Q50 98 70 92 Z" fill="#fff"/></svg></div>
     <div class="brand-name" id="brandName">今天谁离开了我们</div>
   </div>
   <div class="topbar-spacer"></div>
   <nav class="topnav" aria-label="站点导航">
-    <a href="index.html" id="navToday">今天</a>
-    <a href="services.html" id="navServices">生命服务图谱</a>
+    <a href="index.html" id="navToday">今日</a>
+    <a href="archive.html" id="navHistory" class="on">历史</a>
+    <a href="services.html" id="navKnowledge">知识</a>
   </nav>
   <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
     <button type="button" data-lang="zh" class="on">中文</button>
@@ -1228,8 +1229,9 @@ function applyStaticI18n(){
   document.documentElement.lang = LANG==="en" ? "en" : "zh-CN";
   $("#langSwitch").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.lang===LANG));
   $("#brandName") && ($("#brandName").textContent = LANG==="en" ? "Who Left Us Today" : "今天谁离开了我们");
-  $("#navToday") && ($("#navToday").textContent = LANG==="en" ? "Today" : "今天");
-  $("#navServices") && ($("#navServices").textContent = LANG==="en" ? "Life Services" : "生命服务图谱");
+  $("#navToday") && ($("#navToday").textContent = LANG==="en" ? "Today" : "今日");
+  $("#navHistory") && ($("#navHistory").textContent = LANG==="en" ? "History" : "历史");
+  $("#navKnowledge") && ($("#navKnowledge").textContent = LANG==="en" ? "Knowledge" : "知识");
   const heroS = $(".hero-statement"); if (heroS) heroS.textContent = LANG==="en" ? I18N.heroEN : I18N.heroCN;
   const heroSign = $(".hero-sign"); if (heroSign) heroSign.textContent = LANG==="en" ? "— MingMingStudio" : "——冥冥之中团队";
   const kicker = $(".hero-kicker"); if (kicker) kicker.textContent = "WHO LEFT US . TODAY";

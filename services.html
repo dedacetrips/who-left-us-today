@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <title>生命服务图谱 · 今天谁离开了我们</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23fff' font-family='serif'%3E生%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTUwLjAwLDU5LjUwIEw0OS4xOSw2MC4yNCBMNDguNzUsNjAuOTcgTDQ4LjM5LDYxLjcxIEw0OC4wOCw2Mi40NSBMNDcuODEsNjMuMTggTDQ3LjU2LDYzLjkyIEw0Ny4zMyw2NC42NSBMNDcuMTMsNjUuMzkgTDQ2Ljk0LDY2LjEyIEw0Ni43Nyw2Ni44NSBMNDYuNjEsNjcuNTggTDQ2LjQ2LDY4LjMxIEw0Ni4zMiw2OS4wNCBMNDYuMTksNjkuNzcgTDQ0Ljk5LDc3LjY3IEM0My4zMiw4My44MiAzOS4wMSw4OC44OSAzMy41NSw5Mi4wNiBDNDMuNDksOTUuNjggNTYuNTEsOTUuNjggNjYuNDUsOTIuMDYgQzYwLjk5LDg4Ljg5IDU2LjY4LDgzLjgyIDU1LjAxLDc3LjY3IEw1My44Miw3MC40OSBDNTMuNDQsNjguMjMgNTIuNDgsNjUuOTkgNTEuMDIsNjMuOTkgTDQ4LjI1LDYwLjI0IEM0OC44Myw1OS45NyA0OS41Nyw1OS43MyA1MC4wMCw1OS41MCBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <style>
 :root{
   --paper:#000000; --paper-2:#0d0d0d; --paper-3:#1a1a1a;
@@ -24,11 +24,30 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opa
 a{color:inherit}
 
 /* ── 顶栏 ── */
-.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:12px 18px;background:rgba(0,0,0,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:9px;text-decoration:none}
-.brand-mark{width:36px;height:36px;border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:17px}
-.brand-name{font-family:var(--serif);font-size:14px;letter-spacing:.06em}
+.topbar{
+  position:sticky;top:0;z-index:40;
+  display:flex;align-items:center;gap:12px;
+  padding:12px 18px;
+  background:var(--paper);
+  background:color-mix(in srgb,var(--paper) 86%,transparent);
+  backdrop-filter:blur(14px) saturate(1.1);
+  -webkit-backdrop-filter:blur(14px) saturate(1.1);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand-mark{
+  width:44px;height:44px;flex:0 0 44px;border:1px solid var(--ink);
+  display:grid;place-items:center;padding:5px;box-sizing:border-box;
+}
+.brand-mark svg{width:100%;height:100%;display:block}
+.brand-name{
+  font-family:var(--serif);font-size:15px;letter-spacing:.06em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.topbar-spacer{flex:1}
+.topnav{display:flex;align-items:center;gap:16px}
+.topnav a{color:var(--ink-2);font-size:12px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid transparent;transition:.2s;white-space:nowrap;padding:3px 0}
+.topnav a:hover,.topnav a.on{color:var(--ink);border-bottom-color:var(--ink)}
 .back-link{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;border:1px solid var(--line-2);padding:8px 14px}
 .back-link:hover{color:var(--ink);border-color:var(--ink)}
 
@@ -116,11 +135,16 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 <body>
 
 <header class="topbar">
-  <a class="brand" href="index.html">
-    <span class="brand-mark">生</span>
-    <span class="brand-name">生命服务图谱</span>
-  </a>
-  <a class="back-link" href="index.html">← Who Left Us .Today</a>
+<div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M50 60 L30 92 Q50 98 70 92 Z" fill="#fff"/></svg></div>
+    <div class="brand-name" id="brandName">今天谁离开了我们</div>
+  </div>
+  <div class="topbar-spacer"></div>
+  <nav class="topnav" aria-label="站点导航">
+    <a href="index.html" id="navToday">今日</a>
+    <a href="archive.html" id="navHistory">历史</a>
+    <a href="services.html" id="navKnowledge" class="on">知识</a>
+  </nav>
 </header>
 
 <section class="hero">

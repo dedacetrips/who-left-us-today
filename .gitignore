@@ -86,3 +86,6 @@ archive-data/2026.before-buffett-*
 data/deaths.before-from-archive-*
 data/deaths.before-obitflag-*
 archive-data/2026.before-obitflag-*
+
+# 顶栏统一改造前快照（本地备份）
+*.before-nav-*
