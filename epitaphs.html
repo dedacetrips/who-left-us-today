@@ -122,6 +122,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
     <a href="archive.html" id="navHistory">历史</a>
     <a href="services.html" id="navKnowledge">知识</a>
     <a href="epitaphs.html" id="navEpitaphs" class="on">墓志铭</a>
+    <a href="life-night.html" id="navLifeNight">生命之夜</a>
   </nav>
   <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
     <button type="button" data-lang="zh" class="on">中文</button>
@@ -247,6 +248,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
     document.documentElement.lang = LANG==="en"?"en":"zh-CN";
     document.title = LANG==="en"?"Epitaphs · Who Left Us Today":"墓志铭 · 今天谁离开了我们";
     $("#navEpitaphs").textContent = LANG==="en"?"Epitaphs":"墓志铭";
+    $("#navLifeNight").textContent = LANG==="en"?"Life Night":"生命之夜";
     $("#kicker").textContent=L.kicker; $("#title").textContent=L.title;
     $("#heroSub").textContent=L.heroSub;
     $("#kw").placeholder=L.placeholder;

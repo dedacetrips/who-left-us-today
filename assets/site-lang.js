@@ -8,6 +8,7 @@
       navHistory: "历史",
       navKnowledge: "知识",
       navEpitaphs: "墓志铭",
+      navLifeNight: "生命之夜",
       close: "关闭",
       share: "分享",
       backToTop: "回到顶部"
@@ -18,6 +19,7 @@
       navHistory: "History",
       navKnowledge: "Knowledge",
       navEpitaphs: "Epitaphs",
+      navLifeNight: "Life Night",
       close: "Close",
       share: "Share",
       backToTop: "Back to top"
@@ -45,6 +47,7 @@
     setText("#navHistory", t.navHistory);
     setText("#navKnowledge", t.navKnowledge);
     setText("#navEpitaphs", t.navEpitaphs);
+    setText("#navLifeNight", t.navLifeNight);
     /* 关闭/分享按钮用图标呈现，仅更新无障碍标签，不覆盖 ✕ 图标 */
     const sheetClose = document.querySelector("#sheetClose");
     if (sheetClose) sheetClose.setAttribute("aria-label", t.close);

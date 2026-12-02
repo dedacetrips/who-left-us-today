@@ -589,6 +589,7 @@ a.back:hover{border-color:var(--ink)}
     <a href="archive.html" id="navHistory" class="on">历史</a>
     <a href="services.html" id="navKnowledge">知识</a>
     <a href="epitaphs.html" id="navEpitaphs">墓志铭</a>
+    <a href="life-night.html" id="navLifeNight">生命之夜</a>
   </nav>
   <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
     <button type="button" data-lang="zh" class="on">中文</button>
@@ -1240,6 +1241,7 @@ function applyStaticI18n(){
   $("#navHistory") && ($("#navHistory").textContent = LANG==="en" ? "History" : "历史");
   $("#navKnowledge") && ($("#navKnowledge").textContent = LANG==="en" ? "Knowledge" : "知识");
   $("#navEpitaphs") && ($("#navEpitaphs").textContent = LANG==="en" ? "Epitaphs" : "墓志铭");
+  $("#navLifeNight") && ($("#navLifeNight").textContent = LANG==="en" ? "Life Night" : "生命之夜");
   const heroS = $(".hero-statement"); if (heroS) heroS.innerHTML = LANG==="en" ? I18N.heroEN : I18N.heroCN;
   const kicker = $(".hero-kicker"); if (kicker) kicker.textContent = "WHO LEFT US . TODAY";
   $("#searchInput").placeholder = LANG==="en" ? "Search name, country or identity in this year…" : "在当前年份搜索姓名、国家地区或身份…";

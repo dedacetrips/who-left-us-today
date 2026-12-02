@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="冥冥之中生命之夜：用 2026 年的最后一天，把一生走一遍。线上直播，32 位生命服务者，每人 15 分钟。">
+<title>生命之夜 · 今天谁离开了我们</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjE4IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTUwLjAwLDU5LjUwIEw0OS4xOSw2MC4yNCBMNDguNzUsNjAuOTcgTDQ4LjM5LDYxLjcxIEw0OC4wOCw2Mi40NSBMNDcuODEsNjMuMTggTDQ3LjU2LDYzLjkyIEw0Ny4zMyw2NC42NSBMNDcuMTMsNjUuMzkgTDQ2Ljk0LDY2LjEyIEw0Ni43Nyw2Ni44NSBMNDYuNjEsNjcuNTggTDQ2LNDYsNjguMzEgTDQ2LjMyLDY5LjA0IEw0Ni4xOSw2OS43NyBMNDQuOTksNzcuNjcgQzQzLjMyLDgzLjgyIDM5LjAxLDg4Ljg5IDMzLjU1LDkyLjA2IEM0My40OSw5NS42OCA1Ni41MSw5NS42OCA2Ni40NSw5Mi4wNiBDNjAuOTksODguODkgNTYuNjgsODMuODIgNTUuMDEsNzcuNjcgTDUzLjgyLDcwLjQ5IEM1My40NCw2OC4yMyA1Mi40OCw2NS45OSA1MS4wMiw2My45OSBMNDguMjUsNjAuMjQgQzQ4LjgzLDU5Ljk3IDQ5LjU3LDU5LjczIDUwLjAwLDU5LjUwIFoiIGZpbGw9IiMwMDAiLz48L3N2Zz4=">
+<style>
+:root{
+  --paper:#000000; --paper-2:#0d0d0d; --paper-3:#1a1a1a;
+  --ink:#ffffff; --ink-2:#d6d6d6; --ink-3:#8f8f8f; --ink-4:#5c5c5c;
+  --line:#262626; --line-2:#333333;
+  --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Helvetica Neue",Arial,sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.14;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E")}
+::selection{background:#fff;color:#000}
+a{color:inherit}
+
+/* ── 顶栏 ── */
+.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;padding:12px 18px;
+  background:var(--paper);background:color-mix(in srgb,var(--paper) 86%,transparent);
+  backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px) saturate(1.1);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand-mark{width:44px;height:44px;flex:0 0 44px;border:1px solid var(--ink);display:grid;place-items:center;padding:5px;box-sizing:border-box}
+.brand-mark svg{width:100%;height:100%;display:block}
+.brand-name{font-family:var(--serif);font-size:15px;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar-spacer{flex:1}
+.topnav{display:flex;align-items:center;gap:16px}
+.topnav a{color:var(--ink-2);font-size:12px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid transparent;transition:.2s;white-space:nowrap;padding:3px 0}
+.topnav a:hover,.topnav a.on{color:var(--ink);border-bottom-color:var(--ink)}
+.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line-2);border-radius:2px;overflow:hidden;font-size:11px;letter-spacing:.06em}
+.lang-switch button{appearance:none;border:0;background:transparent;color:var(--ink-3);font:inherit;padding:5px 11px;cursor:pointer;transition:.18s;line-height:1}
+.lang-switch button + button{border-left:1px solid var(--line-2)}
+.lang-switch button.on{background:var(--ink);color:var(--paper);font-weight:600}
+.lang-switch button:not(.on):hover{color:var(--ink)}
+
+/* ── 布局 ── */
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 18px}
+section{padding:66px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vw,52px);line-height:1.2;margin:0 0 18px;letter-spacing:.01em}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(25px,4.6vw,38px);line-height:1.35;margin:0 0 22px}
+h3{font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.5;margin:0 0 12px}
+p{margin:0 0 18px}
+
+/* ── 首屏 ── */
+.hero{padding-top:78px;padding-bottom:58px}
+.hero .lead{font-family:var(--serif);font-size:clamp(19px,3.2vw,25px);line-height:1.8;color:var(--ink-2);margin:0 0 20px;max-width:36ch}
+.hero .datetime{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--ink-3);margin:0 0 30px}
+.hero .format{font-size:13px;color:var(--ink-3);margin:0 0 36px;padding-top:18px;border-top:1px solid var(--line)}
+.recruit{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;padding-top:18px;border-top:1px solid var(--ink-2)}
+.recruit strong{font-family:var(--serif);font-size:19px;font-weight:400}
+.recruit span{font-size:12px;color:var(--ink-3)}
+.pdf-link{display:inline-flex;align-items:center;gap:7px;margin-top:28px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);text-decoration:none;border-bottom:1px solid var(--line-2);padding-bottom:3px;transition:.18s}
+.pdf-link:hover{color:var(--ink);border-bottom-color:var(--ink)}
+
+/* ── 叙述 ── */
+.story p{font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-2);letter-spacing:.01em}
+.story p:last-of-type{margin-bottom:0}
+.story-quote{margin:40px 0 22px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--serif);font-size:16px;line-height:2;color:var(--ink-3);white-space:pre-line}
+.story-name{font-family:var(--serif);font-size:clamp(23px,4vw,32px);line-height:1.5;color:var(--ink);margin:0 0 18px}
+.story-foot{font-size:11px;line-height:1.9;color:var(--ink-4);margin:0}
+
+/* ── 服务格 ── */
+.desc{font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-2);margin:0 0 24px}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 22px}
+.service{border:1px solid var(--line);background:var(--paper-2);min-height:88px;padding:10px;display:flex;flex-direction:column;gap:7px;transition:border-color .18s}
+.service:hover{border-color:var(--ink-3)}
+.sid{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--ink-4)}
+.sname{font-family:var(--serif);font-size:12px;line-height:1.55;color:var(--ink-2)}
+.service-note{font-size:12px;color:var(--ink-4);margin:0 0 34px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.two-col ul{list-style:none;margin:0;padding:0}
+.two-col li{position:relative;padding-left:16px;margin:0 0 12px;font-family:var(--serif);font-size:14px;line-height:1.9;color:var(--ink-2)}
+.two-col li::before{content:"•";position:absolute;left:0;color:var(--ink-4)}
+.rule-box{margin-top:34px;border:1px solid var(--line-2);padding:20px 22px;background:var(--paper-2)}
+.rule-box h3{font-size:17px;margin-bottom:10px}
+.rule-box p{margin:0;font-family:var(--serif);font-size:14px;line-height:1.9;color:var(--ink-2)}
+
+/* ── 同行者 ── */
+.subhead{margin-top:44px;margin-bottom:18px}
+.schedule-scroll{overflow-x:auto;scrollbar-width:thin}
+.schedule{width:100%;min-width:560px;border-top:1px solid var(--line-2)}
+.sched-row{display:grid;grid-template-columns:70px 1.1fr .85fr 1.25fr;gap:10px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}
+.sched-row.head{color:var(--ink-4);font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.sched-row .gid{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.sched-row .time,.sched-row .range{font-family:var(--mono);font-size:11px;color:var(--ink-2)}
+.sched-row .note{font-size:11px;color:var(--ink-4)}
+.tasks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tasks li{display:grid;grid-template-columns:46px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tasks .no{font-family:var(--mono);font-size:11px;color:var(--ink-4);padding-top:4px}
+.tasks .task-title{font-family:var(--serif);font-size:16px;color:var(--ink);margin:0 0 5px}
+.tasks .task-desc{font-family:var(--serif);font-size:13px;line-height:1.85;color:var(--ink-3);margin:0}
+.timeline{margin:28px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--ink-3);line-height:2}
+.join{display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:start;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.join p{font-family:var(--serif);font-size:14px;line-height:1.95;color:var(--ink-2)}
+.qr-card{border:1px solid var(--line);background:var(--paper-2);padding:12px}
+.qr-card img{width:100%;height:auto;display:block;border:1px solid var(--line-2)}
+.qr-caption{font-size:10px;line-height:1.7;color:var(--ink-4);margin:12px 0 0;white-space:pre-line}
+
+/* ── 页脚 ── */
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:20px;padding:34px 18px 44px;text-align:center}
+footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
+.sign{font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);margin-top:18px}
+
+@media(min-width:641px){
+  .hero .lead,.story p,.story-quote,.story-name,.desc,.rule-box p,.two-col li,.join p,.tasks .task-desc{text-align:justify;text-justify:inter-ideograph}
+}
+@media(max-width:640px){
+  .topbar{flex-wrap:wrap;row-gap:8px}
+  .brand{order:1;flex:1 1 auto}
+  .lang-switch{order:2;flex:0 0 auto;margin-left:auto}
+  .topbar-spacer{display:none}
+  .topnav{order:3;flex:0 0 100%;justify-content:flex-start;gap:14px}
+  section{padding:52px 0}
+  .hero{padding-top:52px}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .service{min-height:82px}
+  .two-col{grid-template-columns:1fr;gap:24px}
+  .join{grid-template-columns:1fr}
+  .qr-card{max-width:320px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M50 60 L30 92 Q50 98 70 92 Z" fill="#fff"/></svg></div>
+    <div class="brand-name" id="brandName">今天谁离开了我们</div>
+  </div>
+  <div class="topbar-spacer"></div>
+  <nav class="topnav" aria-label="站点导航">
+    <a href="index.html" id="navToday">今日</a>
+    <a href="archive.html" id="navHistory">历史</a>
+    <a href="services.html" id="navKnowledge">知识</a>
+    <a href="epitaphs.html" id="navEpitaphs">墓志铭</a>
+    <a href="life-night.html" id="navLifeNight" class="on">生命之夜</a>
+  </nav>
+  <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
+    <button type="button" data-lang="zh" class="on">中文</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker" id="kicker">冥冥之中 / LIFE NIGHT</p>
+    <h1 id="title">生命之夜</h1>
+    <p class="lead" id="lead">用 2026 年的最后一天，把一生走一遍。</p>
+    <p class="datetime" id="datetime">2026.12.31 15:30 — 2027.1.1 00:00</p>
+    <p class="format" id="format">线上直播 · 32 位生命服务者 · 每人 15 分钟</p>
+    <div class="recruit">
+      <strong id="recruit">招募讲者 32 位 · 招募组织者 8 位</strong>
+      <span id="recruitNote">如果你正在做这 32 件事中的一件，翻到第 3 页。</span>
+    </div>
+    <a class="pdf-link" href="assets/life-night.pdf" target="_blank" rel="noopener noreferrer" id="pdfLink">查看项目原版 PDF ↗</a>
+  </section>
+
+  <section class="story" id="story">
+    <p class="kicker" id="storyKicker">01 / 这是怎么来的</p>
+    <h2 id="storyTitle">今年，我送走了几位朋友。</h2>
+    <div id="storyParas"></div>
+    <p class="story-quote" id="storyQuote"></p>
+    <p class="story-name" id="storyName"></p>
+    <p class="story-foot" id="storyFoot"></p>
+  </section>
+
+  <section id="speakers">
+    <p class="kicker" id="speakerKicker">02 / 招募讲者</p>
+    <h2 id="speakerTitle">32 个位置，一个不能少。</h2>
+    <p class="desc" id="speakerDesc">如果你正在做这 32 件事中的一件，这个位置就是你的。</p>
+    <div class="service-grid" id="serviceGrid"></div>
+    <p class="service-note" id="serviceNote"></p>
+    <div class="two-col">
+      <div>
+        <h3 id="bringTitle">你要带来</h3>
+        <ul id="bringList"></ul>
+      </div>
+      <div>
+        <h3 id="getTitle">你会得到</h3>
+        <ul id="getList"></ul>
+      </div>
+    </div>
+    <div class="rule-box">
+      <h3 id="ruleTitle">一条硬规定</h3>
+      <p id="ruleText"></p>
+    </div>
+  </section>
+
+  <section id="companions">
+    <p class="kicker" id="companionKicker">03 / 同行者</p>
+    <h2 id="companionTitle">八位同行者，一人守四位讲者。</h2>
+    <p class="desc" id="companionDesc">不是志愿者，是让这 32 场真正落地的那根线。</p>
+
+    <h3 class="subhead" id="scheduleTitle">八组分工</h3>
+    <p class="desc" id="scheduleIntro">每组一人，每组四场，正好一小时。</p>
+    <div class="schedule-scroll">
+      <div class="schedule">
+        <div class="sched-row head">
+          <span id="thGroup">组</span><span id="thTime">时间</span><span id="thRange">场次</span><span id="thNote">说明</span>
+        </div>
+        <div id="scheduleBody"></div>
+      </div>
+    </div>
+
+    <h3 class="subhead" id="taskTitle">每人要做五件事</h3>
+    <ol class="tasks" id="taskList"></ol>
+    <p class="timeline" id="timeline"></p>
+
+    <h3 class="subhead" id="joinTitle">怎么加入</h3>
+    <div class="join">
+      <div>
+        <p id="joinText"></p>
+      </div>
+      <div class="qr-card">
+        <img id="qrImg" src="assets/life-night-qr.png" alt="生命之夜干事群二维码">
+        <p class="qr-caption" id="qrCaption"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p id="foot1"></p>
+  <p id="footOrg"></p>
+  <div class="sign" id="sign"></div>
+</footer>
+
+<script src="assets/site-lang.js"></script>
+<script src="data/services-i18n.js"></script>
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const LANG0 = window.SiteLang ? SiteLang.get() : "zh";
+  let LANG = LANG0 === "en" ? "en" : "zh";
+  const EN_ITEMS = (window.SERVICES_I18N && window.SERVICES_I18N.items) || {};
+
+  const SERVICES = [
+    ["S1","分龄生命教育课程"], ["S2","生命桌游"], ["S3","死亡咖啡馆"], ["S4","死亡即兴戏剧"],
+    ["S5","生死教育绘本营"], ["S6","真人图书馆"], ["S7","器官遗体捐献"], ["S8","师资培训与认证"],
+    ["S9","生前预嘱"], ["S10","生前契约"], ["S11","遗嘱登记与传承"], ["S12","终活规划"],
+    ["S13","安宁疗护评估收治"], ["S14","疼痛与症状控制"], ["S15","舒适照护与指导"], ["S16","心理精神社会支持"],
+    ["S17","居家安宁疗护"], ["S18","四道人生"], ["S19","临终导乐陪伴"], ["S20","人生回顾与纪念册"],
+    ["S21","传承项目"], ["S22","家属沟通与临终指导"], ["S23","遗体接运与一站式帮办"], ["S24","智慧殡葬线上办理"],
+    ["S25","惠民减免与明码标价"], ["S26","生态安葬"], ["S27","个性化告别与追思"], ["S28","生平短片与数字纪念"],
+    ["S29","悲伤抚慰热线"], ["S30","丧亲陪伴与哀伤辅导"], ["S31","纪念仪式与和解空间"], ["S32","志愿者转化与反哺"]
+  ];
+
+  const P = {
+    zh: [
+      "今年，我身边离开了好多位朋友，关系都很近。我从来没想过，会遇上这样一个年份。",
+      "创业这些年一直急着往前，从没认真想过生命这件事。下半年，我陷入一种反思里。",
+      "偶然在一个项目里，我整理了过去全球五十多万位逝者的信息——讣告、墓志铭、生平。整理到一半，我忽然想：能不能把这些人的一生，收在同一个地方。",
+      "那个平台叫「今天谁将离开了我们？」",
+      "内测时我把它发给几个朋友。他们问了我一个答不上来的问题：如果我们终将面对死亡，到底有哪些问题值得讨论？",
+      "我不是这个行业的。我让 AI 把这件事梳理了一遍，整理出 32 个领域。",
+      "于是有了这个念头：请这32个领域里的每一个人，各花15分钟，讲清楚他守的那一格，连成一场很长的直播，放在今年的最后一天。",
+      "让原本不了解的人，用一个晚上，把这件事看一遍。"
+    ],
+    en: [
+      "This year, several people close to me left. I never thought we would have a year like this.",
+      "I have been rushing forward all these years of starting up, never really thinking about life and death. In the second half of the year, I fell into a kind of reflection.",
+      "In a project, I happened to organise information on more than 500,000 people who had died around the world — obituaries, epitaphs and life stories. Halfway through, it suddenly occurred to me: could we gather all these lives in one place?",
+      "That platform is called “Who Left Us Today?”",
+      "When I shared it with a few friends during the beta, they asked a question I could not answer: if we are all going to face death, what questions are actually worth discussing?",
+      "I am not from this field. I asked AI to map it out, and it produced 32 areas.",
+      "And so the idea came: invite one person from each of these 32 areas, give each of them 15 minutes, let them explain the square they guard, and connect them into a very long live broadcast on the last day of this year.",
+      "So that people who had never looked closely could see the whole thing in one evening."
+    ]
+  };
+
+  const T = {
+    zh: {
+      kicker:"冥冥之中 / LIFE NIGHT", title:"生命之夜",
+      lead:"用 2026 年的最后一天，把一生走一遍。",
+      datetime:"2026.12.31 15:30 — 2027.1.1 00:00",
+      format:"线上直播 · 32 位生命服务者 · 每人 15 分钟",
+      recruit:"招募讲者 32 位 · 招募组织者 8 位",
+      recruitNote:"如果你正在做这 32 件事中的一件，翻到第 3 页。",
+      pdfLink:"查看项目原版 PDF ↗",
+      storyKicker:"01 / 这是怎么来的", storyTitle:"今年，我送走了几位朋友。",
+      storyQuote:"每年过年的最后一天，\n本来就是该想一想下一年怎么过的日子。",
+      storyName:"所以我给它取名——生命之夜。",
+      storyFoot:"六段：教育普及 · 生前规划 · 安宁疗护 · 临终陪伴 · 殡葬服务 · 哀伤支持 / 冥冥之中 发起人",
+      speakerKicker:"02 / 招募讲者", speakerTitle:"32 个位置，一个不能少。",
+      speakerDesc:"如果你正在做这 32 件事中的一件，这个位置就是你的。",
+      serviceNote:"S1—S32，等你来领其中一张。",
+      bringTitle:"你要带来", getTitle:"你会得到", ruleTitle:"一条硬规定",
+      bring:["一个具体的人，一件具体的事","15 分钟，讲完就停","一段 15 分钟的预录兜底视频"],
+      get:["一条 90 秒的个人切片","一份完整回放","一张永久挂在平台上的「人物卡」"],
+      rule:"14 分 30 秒会提示，15 分钟会被切走。每一位的时间都一样硬——这是我们彼此尊重的方式。",
+      companionKicker:"03 / 同行者", companionTitle:"八位同行者，一人守四位讲者。",
+      companionDesc:"不是志愿者，是让这 32 场真正落地的那根线。",
+      scheduleTitle:"八组分工", scheduleIntro:"每组一人，每组四场，正好一小时。",
+      thGroup:"组", thTime:"时间", thRange:"场次", thNote:"说明",
+      taskTitle:"每人要做五件事",
+      tasks:[
+        ["联络","前期对接4位讲者，一位一位把人物到位"],
+        ["定稿","陪讲者把15分钟磨定，物料交齐"],
+        ["传播","推你负责的4场，把海报送到对的人手里"],
+        ["社群","维护观众群，回答「今晚怎么看」"],
+        ["当天","守讲者的技术：建候场室、试麦、看表、报时"]
+      ],
+      timeline:"12.03 发起邀约 · 12.17 公布节目单 · 12.26 全流程彩排 · 12.31 15:30 开播 · 24:00 结束",
+      joinTitle:"怎么加入",
+      joinText:"扫二维码进群，说明你想守哪一组（G01—G08），以及你做过什么。我们会在48小时内回复。",
+      qrAlt:"生命之夜干事群二维码",
+      qrCaption:"群聊：冥冥之中·生命之夜干事群\n二维码 7 天内（12月7日前）有效，重新进入将更新",
+      foot1:"本页内容重新排版自《冥冥之中生命之夜共创项目》PDF，供活动说明使用；以原 PDF 为准。",
+      footOrg:"本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。",
+      sign:"WHO LEFT US .TODAY — 记住你终将离去"
+    },
+    en: {
+      kicker:"MINGMING STUDIO / LIFE NIGHT", title:"Life Night",
+      lead:"Spend the last day of 2026 walking through a whole life.",
+      datetime:"2026.12.31 15:30 — 2027.1.1 00:00",
+      format:"Online live · 32 life-service practitioners · 15 minutes each",
+      recruit:"32 speakers wanted · 8 coordinators wanted",
+      recruitNote:"If you are doing one of these 32 things, go to section 3.",
+      pdfLink:"View the original project PDF ↗",
+      storyKicker:"01 / HOW IT STARTED", storyTitle:"This year, I said goodbye to several friends.",
+      storyQuote:"The last day of the year is, after all, a day for thinking about how to live the next one.",
+      storyName:"So I gave it a name — Life Night.",
+      storyFoot:"Six sections: education & public awareness · advance planning · palliative care · end-of-life companionship · funeral services · grief support / Initiated by MingMingStudio",
+      speakerKicker:"02 / SPEAKERS", speakerTitle:"32 seats. Not one can be missing.",
+      speakerDesc:"If you are doing one of these 32 things, this seat is yours.",
+      serviceNote:"S1—S32. Come and claim one of them.",
+      bringTitle:"What you bring", getTitle:"What you get", ruleTitle:"One hard rule",
+      bring:["A real person and a concrete thing","15 minutes — stop when it ends","A 15-minute pre-recorded backup video"],
+      get:["A 90-second personal clip","A full replay","A permanent profile card on the platform"],
+      rule:"A prompt at 14:30; the mic is cut at 15:00. Everyone gets exactly the same time — that is how we respect each other.",
+      companionKicker:"03 / COMPANIONS", companionTitle:"Eight companions, each guarding four speakers.",
+      companionDesc:"Not volunteers. They are the threads that make these 32 sessions actually land.",
+      scheduleTitle:"Eight groups", scheduleIntro:"One person per group, four sessions per group, exactly one hour.",
+      thGroup:"Group", thTime:"Time", thRange:"Sessions", thNote:"Note",
+      taskTitle:"Five things each person does",
+      tasks:[
+        ["Liaison","Connect with four speakers in advance and bring each person on board"],
+        ["Finalise","Help each speaker shape the 15 minutes and prepare all materials"],
+        ["Outreach","Push your four sessions and send posters to the right people"],
+        ["Community","Host the audience group and answer “How do I watch tonight?”"],
+        ["On the day","Guard the speaker's tech: green room, mic test, clock watching and time cues"]
+      ],
+      timeline:"12.03 invitations out · 12.17 programme announced · 12.26 full rehearsal · 12.31 15:30 live · 24:00 close",
+      joinTitle:"How to join",
+      joinText:"Join the group by scanning the QR code. Tell us which group you want to guard (G01–G08), and what you have done. We will reply within 48 hours.",
+      qrAlt:"QR code for the Life Night coordinators group",
+      qrCaption:"Group chat: MingMingStudio · Life Night coordinators\nThe QR code is valid for 7 days (until 7 Dec); re-entry will refresh it.",
+      foot1:"This page is a redesigned presentation of the PDF project brief “MingMingStudio Life Night Co-creation Project”. The original PDF prevails.",
+      footOrg:"This site is run by MingMingStudio, a decentralized group of people interested in life and death education.",
+      sign:"WHO LEFT US .TODAY — Remember you will leave"
+    }
+  };
+
+  const SCHEDULE = [
+    ["G01","15:30-16:30","S1-S4"],["G02","16:30-17:30","S5-S8"],
+    ["G03","17:30-18:30","S9-S12"],["G04","18:30-19:30","S13-S16"],
+    ["G05","19:30-20:30","S17-S20"],["G06","20:30-21:30","S21-S24"],
+    ["G07","21:30-22:30","S25-S28"],["G08","22:30-23:30","S29-S32"]
+  ];
+
+  function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+  function t(){return T[LANG]||T.zh}
+  function list(el, arr){
+    el.innerHTML = arr.map(x=>`<li>${esc(x)}</li>`).join("");
+  }
+  function render(){
+    const L=t();
+    document.documentElement.lang = LANG==="en"?"en":"zh-CN";
+    document.title = LANG==="en" ? "Life Night · Who Left Us Today" : "生命之夜 · 今天谁离开了我们";
+
+    $("#kicker").textContent=L.kicker; $("#title").textContent=L.title;
+    $("#lead").textContent=L.lead; $("#datetime").textContent=L.datetime;
+    $("#format").textContent=L.format; $("#recruit").textContent=L.recruit;
+    $("#recruitNote").textContent=L.recruitNote; $("#pdfLink").textContent=L.pdfLink;
+
+    $("#storyKicker").textContent=L.storyKicker; $("#storyTitle").textContent=L.storyTitle;
+    $("#storyParas").innerHTML = P[LANG].map(x=>`<p>${esc(x)}</p>`).join("");
+    $("#storyQuote").textContent=L.storyQuote; $("#storyName").textContent=L.storyName;
+    $("#storyFoot").textContent=L.storyFoot;
+
+    $("#speakerKicker").textContent=L.speakerKicker; $("#speakerTitle").textContent=L.speakerTitle;
+    $("#speakerDesc").textContent=L.speakerDesc; $("#serviceNote").textContent=L.serviceNote;
+    $("#serviceGrid").innerHTML = SERVICES.map(([id,cn])=>{
+      const en = EN_ITEMS[id] && EN_ITEMS[id].n ? EN_ITEMS[id].n : cn;
+      const name = LANG==="en" ? en : cn;
+      return `<div class="service"><span class="sid">${esc(id)}</span><span class="sname">${esc(name)}</span></div>`;
+    }).join("");
+    $("#bringTitle").textContent=L.bringTitle; $("#getTitle").textContent=L.getTitle;
+    $("#ruleTitle").textContent=L.ruleTitle; $("#ruleText").textContent=L.rule;
+    list($("#bringList"), L.bring); list($("#getList"), L.get);
+
+    $("#companionKicker").textContent=L.companionKicker; $("#companionTitle").textContent=L.companionTitle;
+    $("#companionDesc").textContent=L.companionDesc;
+    $("#scheduleTitle").textContent=L.scheduleTitle; $("#scheduleIntro").textContent=L.scheduleIntro;
+    $("#thGroup").textContent=L.thGroup; $("#thTime").textContent=L.thTime;
+    $("#thRange").textContent=L.thRange; $("#thNote").textContent=L.thNote;
+    const note = LANG==="en" ? "1 companion · 4 sessions · 60 min" : "1 位同行者 · 4 场 · 60 分钟";
+    $("#scheduleBody").innerHTML = SCHEDULE.map(([g,time,range])=>
+      `<div class="sched-row"><span class="gid">${esc(g)}</span><span class="time">${esc(time)}</span><span class="range">${esc(range)}</span><span class="note">${esc(note)}</span></div>`
+    ).join("");
+    $("#taskTitle").textContent=L.taskTitle;
+    $("#taskList").innerHTML = L.tasks.map(([title,desc],i)=>
+      `<li><span class="no">${String(i+1).padStart(2,"0")}</span><div><p class="task-title">${esc(title)}</p><p class="task-desc">${esc(desc)}</p></div></li>`
+    ).join("");
+    $("#timeline").textContent=L.timeline;
+    $("#joinTitle").textContent=L.joinTitle; $("#joinText").textContent=L.joinText;
+    $("#qrImg").setAttribute("alt", L.qrAlt); $("#qrCaption").textContent=L.qrCaption;
+
+    $("#foot1").textContent=L.foot1; $("#footOrg").textContent=L.footOrg; $("#sign").textContent=L.sign;
+
+    const navLife = $("#navLifeNight");
+    if (navLife) navLife.textContent = LANG==="en" ? "Life Night" : "生命之夜";
+  }
+
+  window.addEventListener("site:langchange", e => { LANG = e.detail.lang === "en" ? "en" : "zh"; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
