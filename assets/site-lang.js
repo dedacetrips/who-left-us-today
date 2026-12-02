@@ -1,4 +1,4 @@
-/* 站点通用语言控制器：首页 / 知识页共用（历史页保留自身实现， localStorage 键一致）。 */
+/* 站点通用语言控制器：首页 / 知识页 / 墓志铭页共用（历史页保留自身实现，localStorage 键一致）。 */
 (function () {
   const KEY = "wlu_lang";
   const COMMON = {
@@ -7,6 +7,7 @@
       navToday: "今日",
       navHistory: "历史",
       navKnowledge: "知识",
+      navEpitaphs: "墓志铭",
       close: "关闭",
       backToTop: "回到顶部"
     },
@@ -15,6 +16,7 @@
       navToday: "Today",
       navHistory: "History",
       navKnowledge: "Knowledge",
+      navEpitaphs: "Epitaphs",
       close: "Close",
       backToTop: "Back to top"
     }
@@ -40,6 +42,7 @@
     setText("#navToday", t.navToday);
     setText("#navHistory", t.navHistory);
     setText("#navKnowledge", t.navKnowledge);
+    setText("#navEpitaphs", t.navEpitaphs);
     setText("#sheetClose", t.close);
     const top = document.querySelector("#toTop");
     if (top) top.setAttribute("aria-label", t.backToTop);

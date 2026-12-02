@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>墓志铭 · 今天谁离开了我们</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjE4IiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTUwLjAwLDU5LjUwIEw0OS4xOSw2MC4yNCBMNDguNzUsNjAuOTcgTDQ4LjM5LDYxLjcxIEw0OC4wOCw2Mi40NSBMNDcuODEsNjMuMTggTDQ3LjU2LDYzLjkyIEw0Ny4zMyw2NC42NSBMNDcuMTMsNjUuMzkgTDQ2Ljk0LDY2LjEyIEw0Ni43Nyw2Ni44NSBMNDYuNjEsNjcuNTggTDQ2LNDYsNjguMzEgTDQ2LjMyLDY5LjA0IEw0Ni4xOSw2OS43NyBMNDQuOTksNzcuNjcgQzQzLjMyLDgzLjgyIDM5LjAxLDg4Ljg5IDMzLjU1LDkyLjA2IEM0My40OSw5NS42OCA1Ni41MSw5NS42OCA2Ni40NSw5Mi4wNiBDNjAuOTksODguODkgNTYuNjgsODMuODIgNTUuMDEsNzcuNjcgTDUzLjgyLDcwLjQ5IEM1My40NCw2OC4yMyA1Mi40OCw2NS45OSA1MS4wMiw2My45OSBMNDguMjUsNjAuMjQgQzQ4LjgzLDU5Ljk3IDQ5LjU3LDU5LjczIDUwLjAwLDU5LjUwIFoiIGZpbGw9IiMwMDAiLz48L3N2Zz4=">
+<style>
+:root{
+  --paper:#000000; --paper-2:#0d0d0d; --paper-3:#1a1a1a;
+  --ink:#ffffff; --ink-2:#d6d6d6; --ink-3:#8f8f8f; --ink-4:#5c5c5c;
+  --line:#262626; --line-2:#333333;
+  --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Helvetica Neue",Arial,sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.14;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E")}
+::selection{background:#fff;color:#000}
+a{color:inherit}
+
+/* ── 顶栏 ── */
+.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;padding:12px 18px;
+  background:var(--paper);background:color-mix(in srgb,var(--paper) 86%,transparent);
+  backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px) saturate(1.1);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.brand-mark{width:44px;height:44px;flex:0 0 44px;border:1px solid var(--ink);display:grid;place-items:center;padding:5px;box-sizing:border-box}
+.brand-mark svg{width:100%;height:100%;display:block}
+.brand-name{font-family:var(--serif);font-size:15px;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar-spacer{flex:1}
+.topnav{display:flex;align-items:center;gap:16px}
+.topnav a{color:var(--ink-2);font-size:12px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid transparent;transition:.2s;white-space:nowrap;padding:3px 0}
+.topnav a:hover,.topnav a.on{color:var(--ink);border-bottom-color:var(--ink)}
+.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line-2);border-radius:2px;overflow:hidden;font-size:11px;letter-spacing:.06em}
+.lang-switch button{appearance:none;border:0;background:transparent;color:var(--ink-3);font:inherit;padding:5px 11px;cursor:pointer;transition:.18s;line-height:1}
+.lang-switch button + button{border-left:1px solid var(--line-2)}
+.lang-switch button.on{background:var(--ink);color:var(--paper);font-weight:600}
+.lang-switch button:not(.on):hover{color:var(--ink)}
+
+/* ── 头部 ── */
+.hero{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:72px 18px 40px}
+.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);line-height:1.25;margin:0 0 20px}
+.hero-sub{font-family:var(--serif);font-size:14px;line-height:1.9;color:var(--ink-2);margin:0;max-width:62ch;letter-spacing:.01em}
+.hero-note{color:var(--ink-4);font-size:12px;margin-top:14px}
+
+/* ── 筛选 ── */
+.filterbar{max-width:760px;margin:0 auto;padding:14px 18px;position:sticky;top:69px;z-index:30;
+  background:rgba(0,0,0,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.type-rail{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding-bottom:9px;border-bottom:1px solid var(--line);
+  scrollbar-width:none;-ms-overflow-style:none;cursor:grab;user-select:none}
+.type-rail::-webkit-scrollbar{display:none}
+.type-item{flex:0 0 auto;display:flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--line-2);background:var(--paper-2);color:var(--ink-3);
+  font-family:var(--sans);font-size:13px;padding:7px 12px;cursor:pointer;transition:color .18s,border-color .18s}
+.type-item .dot{width:7px;height:7px;flex:0 0 7px;border:1px solid var(--line-2);border-radius:50%;background:var(--paper);transition:.18s}
+.type-item .n{font-family:var(--mono);font-size:10px;color:var(--ink-4)}
+.type-item:hover{color:var(--ink);border-color:var(--ink-3)}
+.type-item.on{color:var(--ink);border-color:var(--ink)}
+.type-item.on .dot{background:var(--ink);border-color:var(--ink)}
+.type-item.on .n{color:var(--ink-3)}
+.type-item:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
+.search{margin-top:12px}
+.search input{width:100%;background:var(--paper-2);border:1px solid var(--line-2);color:var(--ink);font-family:var(--sans);font-size:14px;padding:10px 14px;outline:none}
+.search input:focus{border-color:var(--ink-3)}
+.search input::placeholder{color:var(--ink-4)}
+.count{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-4);margin-top:10px}
+
+/* ── 卡片列表 ── */
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:8px 18px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{border:1px solid var(--line);background:var(--paper-2);padding:20px 20px 16px;display:flex;flex-direction:column;gap:13px;transition:border-color .18s}
+.card:hover{border-color:var(--line-2)}
+.ep-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px}
+.ep-id{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:var(--ink-4);border:1px solid var(--line-2);padding:2px 6px}
+.ep-name{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0}
+.ep-name-orig{font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--ink-4)}
+.ep-text{font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-2);margin:0;white-space:pre-line}
+.ep-orig{font-family:var(--serif);font-size:13px;line-height:1.85;color:var(--ink-3);margin:0;padding-left:13px;border-left:1px solid var(--line-2);white-space:pre-line}
+.ep-label{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-4);margin-bottom:5px}
+.ep-src{margin:auto 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:11px;line-height:1.7;color:var(--ink-4)}
+.ep-src a{color:var(--ink-3);text-decoration:underline;text-underline-offset:3px}
+.ep-src a:hover{color:var(--ink)}
+.no-result{display:none;text-align:center;padding:70px 0;color:var(--ink-3)}
+.no-result .big{font-family:var(--serif);font-size:44px;color:var(--ink-4);margin-bottom:10px}
+
+/* ── 页脚 ── */
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:60px;padding:34px 18px 44px;text-align:center}
+footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
+.sign{font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);margin-top:18px}
+
+@media(min-width:641px){
+  .hero-sub{text-align:justify;text-justify:inter-ideograph}
+  .ep-text{text-align:justify;text-justify:inter-ideograph}
+}
+@media(max-width:640px){
+  .topbar{flex-wrap:wrap;row-gap:8px}
+  .brand{order:1;flex:1 1 auto}
+  .lang-switch{order:2;flex:0 0 auto;margin-left:auto}
+  .topbar-spacer{display:none}
+  .topnav{order:3;flex:0 0 100%;justify-content:flex-start;gap:14px}
+  .filterbar{top:105px}
+  .grid{grid-template-columns:1fr}
+  .hero{padding-top:52px}
+  .card{padding:18px 16px 14px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M50 60 L30 92 Q50 98 70 92 Z" fill="#fff"/></svg></div>
+    <div class="brand-name" id="brandName">今天谁离开了我们</div>
+  </div>
+  <div class="topbar-spacer"></div>
+  <nav class="topnav" aria-label="站点导航">
+    <a href="index.html" id="navToday">今日</a>
+    <a href="archive.html" id="navHistory">历史</a>
+    <a href="services.html" id="navKnowledge">知识</a>
+    <a href="epitaphs.html" id="navEpitaphs" class="on">墓志铭</a>
+  </nav>
+  <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
+    <button type="button" data-lang="zh" class="on">中文</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+
+<section class="hero">
+  <p class="kicker" id="kicker">EPITAPHS</p>
+  <h1 id="title">墓志铭</h1>
+  <p class="hero-sub" id="heroSub">墓志铭是离去的生命留在现实土地上的一个长久投影。有人用它总结一生，有人把它写成玩笑，也有人只留下一句话，让后来者在石前停留片刻。</p>
+</section>
+
+<div class="filterbar">
+  <div class="type-rail" id="typeRail" role="tablist" aria-label="地区选择"></div>
+  <div class="search"><input id="kw" type="search" placeholder="搜索人名、墓志铭或原文……" autocomplete="off"></div>
+  <div class="count" id="count"></div>
+</div>
+
+<main>
+  <div class="grid" id="list"></div>
+  <div class="no-result" id="empty">
+    <div class="big">†</div>
+    <p id="emptyText">没有找到相关墓志铭。</p>
+  </div>
+</main>
+
+<footer>
+  <p id="foot1">本页为公开信息的编辑整理，不作商业用途；墓志铭原文以碑刻或权威文献为准。</p>
+  <p class="foot-org" id="footOrg">本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。</p>
+  <div class="sign" id="sign">WHO LEFT US .TODAY — 记住你终将离去</div>
+</footer>
+
+<script src="assets/site-lang.js"></script>
+<script src="data/epitaphs.js"></script>
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const D = window.EPITAPHS || [];
+  let LANG = window.SiteLang ? SiteLang.get() : "zh";
+  let active = "all", kw = "";
+
+  const T = {
+    zh: {
+      kicker:"EPITAPHS / 墓志铭", title:"墓志铭",
+      heroSub:"墓志铭是离去的生命留在现实土地上的一个长久投影。有人用它总结一生，有人把它写成玩笑，也有人只留下一句话，让后来者在石前停留片刻。",
+      all:"全部", cn:"中国", world:"世界",
+      placeholder:"搜索人名、墓志铭或原文……",
+      orig:"原文", src:"参考来源", empty:"没有找到相关墓志铭。",
+      count:n=>`${n} 则墓志铭`,
+      foot1:"本页为公开信息的编辑整理，不作商业用途；墓志铭原文以碑刻或权威文献为准。",
+      footOrg:"本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。",
+      sign:"WHO LEFT US .TODAY — 记住你终将离去"
+    },
+    en: {
+      kicker:"EPITAPHS", title:"Epitaphs",
+      heroSub:"An epitaph is a long shadow cast by a departed life on the ground we still walk. Some use it to sum up a lifetime, some turn it into a joke, and some leave only a single line for strangers to pause before.",
+      all:"All", cn:"China", world:"World",
+      placeholder:"Search names, epitaphs or originals…",
+      orig:"Original", src:"Source", empty:"No epitaphs found.",
+      count:n=>`${n} epitaphs`,
+      foot1:"Compiled from public sources; no commercial use. Original inscriptions and authoritative texts take precedence.",
+      footOrg:"This site is run by MingMingStudio, a decentralized group of people interested in life and death education.",
+      sign:"WHO LEFT US .TODAY — Remember you will leave"
+    }
+  };
+
+  // 来源的英文简述（中文源为权威链接时保留中文机构名）
+  const SRC_EN = {
+    qigong:"Qi Gong, Self-composed Epitaph, 1978. CCTV.com / People's Daily Online.",
+    shencongwen:"Shen Congwen's tombstone, Phoenix Ancient Town. Via Phoenix Reading.",
+    laoshe:"Lao She, Oath of Enlistment, 1938. Via Phoenix Reading.",
+    zhangdai:"Zhang Dai, Self-written Epitaph (excerpt). Via Phoenix Reading.",
+    taoyuanming:"Tao Yuanming, Self-composed Funeral Oration, 427 CE, from Collected Works of Tao Yuanming (excerpt).",
+    lixingzhi:"History of the Northern Dynasties, vol. 88. Via Phoenix Reading.",
+    luoyihe:"Luo Yihe, 'Born a Weakling', inscribed on his tombstone. Via Phoenix Reading.",
+    stendhal:"Stendhal's self-written epitaph, Montmartre Cemetery, Paris. The Paper / Guangming Daily.",
+    franklin:"Benjamin Franklin, epitaph composed in 1728. USHistory.org / University of Hong Kong.",
+    gay:"John Gay's self-written epitaph, Westminster Abbey. Via Phoenix Reading.",
+    keats:"John Keats, self-written epitaph, 1821. Via Phoenix Reading.",
+    eliot:"T. S. Eliot, from Four Quartets, inscribed as requested. Via Phoenix Reading.",
+    bukowski:"Charles Bukowski's tombstone, from a letter to a friend. Via Phoenix Reading.",
+    marx:"Karl Marx, Theses on Feuerbach, thesis XI, Highgate Cemetery. Via Phoenix Reading."
+  };
+
+  function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+  function t(){return T[LANG]||T.zh}
+  function view(x){
+    if(LANG==="en") return {name:x.nameOrig||x.name, text:x.en||x.orig, orig:x.orig, src:SRC_EN[x.id]||x.src, region:x.region==="cn"?t().cn:t().world};
+    return {name:x.name, text:x.cn, orig:x.orig, src:x.src, region:x.region==="cn"?t().cn:t().world};
+  }
+  function match(x,q){
+    if(!q) return true;
+    return [x.name,x.nameOrig,x.cn,x.orig,x.en,x.src].join(" ").toLowerCase().includes(q);
+  }
+  function renderRail(){
+    const counts={cn:0,world:0}; D.forEach(x=>counts[x.region]=(counts[x.region]||0)+1);
+    const items=[{k:"all",label:t().all,n:D.length},{k:"cn",label:t().cn,n:counts.cn||0},{k:"world",label:t().world,n:counts.world||0}];
+    $("#typeRail").innerHTML=items.map(it=>
+      `<button class="type-item ${it.k===active?"on":""}" role="tab" aria-selected="${it.k===active}" data-g="${it.k}"><span class="dot"></span>${esc(it.label)}<span class="n">${it.n}</span></button>`
+    ).join("");
+  }
+  function render(){
+    const q=kw.trim().toLowerCase(), L=t(), html=[];
+    const list=D.filter(x=>(active==="all"||x.region===active)&&match(x,q));
+    list.forEach(x=>{
+      const v=view(x);
+      const showOrig = v.orig && v.orig !== v.text;
+      html.push(`<article class="card">
+        <div class="ep-head"><span class="ep-id">${esc(x.id.slice(0,3).toUpperCase())}</span><h2 class="ep-name">${esc(v.name)}</h2><span class="ep-name-orig">${esc(x.nameOrig)}</span></div>
+        <p class="ep-text">${esc(v.text)}</p>
+        ${showOrig?`<p class="ep-orig"><span class="ep-label">${esc(L.orig)}</span>${esc(v.orig)}</p>`:""}
+        <p class="ep-src"><span class="ep-label">${esc(L.src)}</span>${esc(v.src)}${x.srcUrl?` <a href="${esc(x.srcUrl)}" target="_blank" rel="noopener noreferrer">↗</a>`:""}</p>
+      </article>`);
+    });
+    $("#list").innerHTML=html.join("");
+    $("#empty").style.display=list.length?"none":"block";
+    $("#emptyText").textContent=L.empty;
+    $("#count").textContent=L.count(list.length);
+  }
+  function apply(){
+    const L=t();
+    document.documentElement.lang = LANG==="en"?"en":"zh-CN";
+    document.title = LANG==="en"?"Epitaphs · Who Left Us Today":"墓志铭 · 今天谁离开了我们";
+    $("#navEpitaphs").textContent = LANG==="en"?"Epitaphs":"墓志铭";
+    $("#kicker").textContent=L.kicker; $("#title").textContent=L.title;
+    $("#heroSub").textContent=L.heroSub;
+    $("#kw").placeholder=L.placeholder;
+    $("#foot1").textContent=L.foot1; $("#footOrg").textContent=L.footOrg; $("#sign").textContent=L.sign;
+    renderRail(); render();
+  }
+  $("#typeRail").addEventListener("click",e=>{
+    const b=e.target.closest(".type-item"); if(!b||b.dataset.g===active) return;
+    active=b.dataset.g; renderRail(); render();
+  });
+  $("#kw").addEventListener("input",e=>{kw=e.target.value;render()});
+  window.addEventListener("site:langchange",e=>{LANG=e.detail.lang;apply()});
+  apply();
+})();
+</script>
+</body>
+</html>
