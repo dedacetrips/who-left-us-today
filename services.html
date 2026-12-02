@@ -131,8 +131,11 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 
 @media(max-width:640px){
   .topbar{flex-wrap:wrap;row-gap:8px}
-  .lang-switch{order:-1;flex:0 0 100%;display:flex;justify-content:flex-end}
-  .filterbar{top:100px}
+  .brand{order:1;flex:1 1 auto}
+  .lang-switch{order:2;flex:0 0 auto;margin-left:auto}
+  .topbar-spacer{display:none}
+  .topnav{order:3;flex:0 0 100%;justify-content:flex-start}
+  .filterbar{top:105px}
   .grid{grid-template-columns:1fr}
   .hero{padding-top:52px}
   .card .meta dt{flex:0 0 50px}
