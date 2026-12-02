@@ -1,5 +1,38 @@
-// 2026 年逝世人物（已合并线上精选表完整字段，2026-12-01 增量更新；summary 英文化 + summaryCN 中文简介）
+// 2026 年逝世人物（已合并线上精选表完整字段，2026-12-02 增量更新；summary 英文化 + summaryCN 中文简介）
 window.ARCHIVE_2026 = [
+  {
+    "id": "20261202-indrajit-sharma",
+    "date": "2026-12-02",
+    "name": "英德拉吉特·夏尔马",
+    "nameOrig": "Indrajit Sharma",
+    "country": "印度",
+    "age": 63,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "印度电影配乐作曲家、音乐制作人，人称 Tubby，长期与 Shankar-Ehsaan-Loy 合作。",
+    "summary": "三十余年间为《My Name Is Khan》《Bhaag Milkha Bhaag》《Raazi》《Zindagi Na Milegi Dobara》等影片创作配乐。",
+    "summaryCN": "兼具作曲、键盘演奏、编曲与指挥身份，曾凭《Bhaag Milkha Bhaag》获全球印度音乐学院奖最佳配乐。",
+    "bio": "英德拉吉特·夏尔马（Indrajit Sharma），艺名 Tubby，印度电影配乐作曲家、制作人与键盘手，在印度影视音乐界耕耘三十余年。他曾与 Laxmikant-Pyarelal、Shankar-Ehsaan-Loy、Louis Banks 等名家合作，是 Shankar-Ehsaan-Loy 团队的重要成员，参与创作的背景配乐见于《My Name Is Khan》《Bhaag Milkha Bhaag》《Guzaarish》《2 States》《Raazi》《Zindagi Na Milegi Dobara》《Kabhi Alvida Naa Kehna》《Don 2》《Toofaan》等影片。他既能作曲、编曲、指挥，也是出色的键盘演奏者。2013 年，他凭《Bhaag Milkha Bhaag》的配乐获得全球印度音乐学院奖（GiMA）最佳背景配乐奖。除电影配乐外，他还与乐队 Pitara 合作，代表印度参加海外音乐节，将音乐事业延伸至国际舞台。2026 年 12 月 2 日，Tubby 去世，享年 63 岁。他的遗体于当日下午在孟买 Versova 印度教火化场火化。Shankar Mahadevan、Ehsaan Noorani、Shreya Ghoshal、Farhan Akhtar 等音乐与电影界同仁纷纷发文悼念。其官方社交账号发布的讣告写道：“有人留下回忆，也有人留下永不休止的旋律。音乐或许已经停下，但你的旋律将永远活在我们心中。”",
+    "facts": [
+      "艺名 Tubby，印度电影配乐作曲家、制作人与键盘手，从业三十余年",
+      "与 Shankar-Ehsaan-Loy、Laxmikant-Pyarelal、Louis Banks 等合作",
+      "参与《My Name Is Khan》《Bhaag Milkha Bhaag》《Raazi》《ZNMD》《Don 2》等影片配乐",
+      "2013 年凭《Bhaag Milkha Bhaag》获全球印度音乐学院奖最佳背景配乐",
+      "曾随乐队 Pitara 代表印度参加海外音乐节",
+      "2026 年 12 月 2 日在孟买去世，享年 63 岁，当日火化"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": "Times of India / Hindustan Times / IWMBuzz（2026-12-02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "印度电影配乐作曲家、音乐制作人",
+    "identityEn": "Indian film score composer and music producer"
+  },
   {
     "id": "20261201-liu-shi-de",
     "date": "2026-12-01",
@@ -130,6 +163,169 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "美国投资家、慈善家，伯克希尔-哈撒韦公司名誉董事长",
     "identityEn": "American investor and philanthropist, honorary chairman of Berkshire Hathaway"
+  },
+  {
+    "id": "20261201-michael-caine",
+    "date": "2026-12-01",
+    "name": "迈克尔·凯恩",
+    "nameOrig": "Michael Caine",
+    "country": "英国",
+    "age": 93,
+    "fields": [
+      "影视"
+    ],
+    "identity": "英国演员，两度获奥斯卡最佳男配角奖，诺兰《蝙蝠侠》三部曲中阿尔弗雷德管家的扮演者。",
+    "summary": "从《阿尔菲》《意大利任务》到《蝙蝠侠》《星际穿越》，八十余年出演逾百部影片，是英国影坛的标志性人物。",
+    "summaryCN": "伦敦工人家庭出身，以标志性伦敦口音与克制自然的表演塑造跨越半个多世纪的角色群像；2000 年获封爵士。",
+    "bio": "迈克尔·凯恩（Michael Caine），原名莫里斯·约瑟夫·米考怀特（Maurice Joseph Micklewhite Jr），1933 年 3 月 14 日生于伦敦一个工人家庭，父亲在鱼市场做工，母亲是清洁工。16 岁离开学校服兵役，先后在占领区柏林与朝鲜战场服役，后进入地方剧院与西区舞台，逐步转向电视与电影。1956 年在战争片《山上的一小队》中初登银幕，1964 年凭《祖鲁》崭露头角，随后以《伊普克雷斯档案》《阿尔菲》《意大利任务》成为 1960 年代英国电影的代表面孔。他曾六度获奥斯卡提名，并凭《汉娜姐妹》（1986）与《苹果酒屋法则》（2000）两度获得最佳男配角奖，另获英国电影学院终身成就奖。2000 年被授予大英帝国爵级司令勋章。新世纪以来，他与导演克里斯托弗·诺兰合作八部影片，包括《蝙蝠侠》三部曲、《致命魔术》《盗梦空间》《星际穿越》《敦刻尔克》与《信条》，其中饰演蝙蝠侠管家阿尔弗雷德的形象为全球影迷熟知。2023 年，90 岁的他主演《伟大的逃兵》后宣布息影。2026 年 12 月 1 日，他在伦敦家中安详离世，享年 93 岁，妻子夏奇拉及子女、孙辈陪伴在侧。",
+    "facts": [
+      "1933 年 3 月 14 日生于伦敦工人家庭，原名 Maurice Joseph Micklewhite Jr",
+      "1964 年《祖鲁》崭露头角，1960 年代凭《阿尔菲》《意大利任务》成为英国影坛代表面孔",
+      "六度获奥斯卡提名，凭《汉娜姐妹》《苹果酒屋法则》两获最佳男配角奖",
+      "与诺兰合作八部影片，包括《蝙蝠侠》三部曲、《盗梦空间》《星际穿越》，饰管家阿尔弗雷德",
+      "2000 年获封爵士，获英国电影学院终身成就奖；2023 年《伟大的逃兵》后息影",
+      "2026 年 12 月 1 日在伦敦家中离世，享年 93 岁"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": " Guardian / 中新网 / 光明网 / 腾讯新闻（2026-12-01～02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Caine",
+    "identityCN": "英国演员、两届奥斯卡最佳男配角得主",
+    "identityEn": "British actor, two-time Academy Award winner for best supporting actor"
+  },
+  {
+    "id": "20261201-wang-chao-wen",
+    "date": "2026-12-01",
+    "name": "王朝文",
+    "nameOrig": "Wang Chaowen",
+    "country": "中国",
+    "age": 97,
+    "fields": [
+      "军政"
+    ],
+    "identity": "贵州省委原副书记、省政府原省长、省人大常委会原主任，第八届、第九届全国人大民族委员会主任委员。",
+    "summary": "苗族，1930 年 10 月生，1983 年至 1993 年任贵州省省长，主政贵州十年。",
+    "summaryCN": "从黔东南黄平县走出的苗族干部，1949 年参加工作，历经省、全国两级领导岗位，2026 年 12 月 1 日在贵阳逝世。",
+    "bio": "王朝文，男，苗族，1930 年 10 月生，贵州省黔东南苗族侗族自治州黄平县人，中专学历，1951 年 7 月加入中国共产党，1949 年 12 月参加工作。新中国成立初期，他在镇远专区干校、黄平县四屏区委、青年团镇远地工委任职；1956 年后任黔东南州委书记处书记、团州委第一书记、施秉县委第一书记；1960 年代任共青团贵州省委副书记、省青联主席。“文革”中受到冲击，1969 年后在省革委会系统工作。1973 年起任共青团贵州省委书记、黔东南州委第二书记；1977 年任贵州省委常委、省革委副主任；1980 年任省委书记、省副省长；1983 年 4 月至 1993 年 1 月任贵州省省长；1985 年 3 月至 1993 年 11 月任省委副书记；1994 年至 1998 年任第八届贵州省人大常委会主任；1998 年 3 月当选第九届全国人民代表大会民族委员会主任委员，是中共中央纪律检查委员会委员。2026 年 12 月 1 日 11 时 32 分，王朝文同志因病在贵阳逝世，享年 97 岁。",
+    "facts": [
+      "苗族，1930 年 10 月生，贵州黄平人，1949 年 12 月参加工作，1951 年 7 月入党",
+      "1983 年 4 月至 1993 年 1 月任贵州省省长，后任省人大常委会主任",
+      "1998 年当选第九届全国人大民族委员会主任委员，曾任中央纪委委员",
+      "1960 年代任共青团贵州省委副书记，1973 年后任团省委书记、黔东南州委第二书记",
+      "2026 年 12 月 1 日 11 时 32 分因病在贵阳逝世，享年 97 岁"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": "贵州日报 / 贵州省人大常委会办公厅讣告 / 澎湃新闻（2026-12-01～02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": "https://baike.baidu.com/item/王朝文/43719",
+    "identityCN": "贵州省原省长、省人大常委会原主任",
+    "identityEn": "Former governor and people's congress chairman of Guizhou Province"
+  },
+  {
+    "id": "20261201-zhou-pei-shun",
+    "date": "2026-12-01",
+    "name": "周培顺",
+    "nameOrig": "Zhou Peishun",
+    "country": "中国",
+    "age": 64,
+    "fields": [
+      "体育"
+    ],
+    "identity": "江苏举重运动员，1984 年洛杉矶奥运会男子举重 52 公斤级银牌得主，泰州首位世界冠军。",
+    "summary": "1962 年生，1984 年奥运会以 0.1 公斤之差屈居亚军，同时获该届世锦赛抓举金牌；退役后在家乡体校执教三十余年。",
+    "summaryCN": "从泰州走出的举重名将，1985 年退役后回到泰州市体校任教练，培养出世界冠军袁爱军等运动员，2008 年担任北京奥运火炬手。",
+    "bio": "周培顺，1962 年 3 月 8 日生，江苏泰州举重运动员。受哥哥影响，他自幼对举重产生兴趣，1976 年第一次参加江苏省举重比赛即引起省队教练注意，进入省队集训。1981 年在全国举重冠军赛获得 52 公斤级抓举冠军，同年获第七届世界青年举重锦标赛抓举、挺举和总成绩三枚铜牌。1982 年正式入选国家队，备战 1984 年洛杉矶奥运会。赛前因手腕受伤与心理紧张，他以 0.1 公斤之差与冠军擦肩而过，获得 52 公斤级亚军；由于该届奥运会举重比赛同时计为当年的世界锦标赛，他仍收获抓举金牌，成为泰州第一个世界冠军，也是泰州首位奥运银牌得主。1985 年退役后，周培顺回到泰州市体校担任教练，一干就是三十多年，先后培养出世界冠军袁爱军等一批优秀运动员。2008 年，他作为奥运火炬手参加北京奥运会火炬在泰州的传递。2026 年 12 月 1 日，记者从泰州当地相关部门获悉周培顺先生已去世，终年 64 岁。",
+    "facts": [
+      "1962 年 3 月 8 日生，江苏泰州举重运动员",
+      "1984 年洛杉矶奥运会男子 52 公斤级银牌，以 0.1 公斤之差屈居亚军",
+      "该届赛事同时计为世锦赛，获抓举金牌，成为泰州首位世界冠军",
+      "1985 年退役后任泰州市体校教练三十余年，培养世界冠军袁爱军",
+      "2008 年担任北京奥运会泰州站火炬手；2026 年 12 月 1 日经当地部门确认去世，终年 64 岁"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": "泰报融媒 / 极目新闻 / 绍兴网 / 江苏省体育局（2026-12-01～02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "中国举重运动员、1984 年奥运会 52 公斤级银牌得主",
+    "identityEn": "Chinese weightlifter, 1984 Olympic silver medalist in the 52 kg category"
+  },
+  {
+    "id": "20261201-ye-xiao-xin",
+    "date": "2026-12-01",
+    "name": "叶孝信",
+    "nameOrig": "Ye Xiaoxin",
+    "country": "中国",
+    "age": 99,
+    "fields": [
+      "社科"
+    ],
+    "identity": "九三学社社员、著名法学家、复旦大学法律史学科奠基人、复旦大学法学院退休教师。",
+    "summary": "1927 年生，福建建瓯人，1951 年毕业于北京大学法律系，从事法理学及法律史教学科研四十余年。",
+    "summaryCN": "主编《中国民法史》《中国法制史》等著作，为复旦大学法制史学科、特别是中国法制史研究奠定基础。",
+    "bio": "叶孝信，男，1927 年 10 月 10 日生，福建建瓯人，九三学社社员，著名法学家，复旦大学法律史学科奠基人、法学院退休教授。1951 年毕业于北京大学法律系，1953 年中国人民大学法理学专业研究生毕业后，先后任教于华东政法学院、上海社会科学院。1972 年调入复旦大学国际政治系，后转法律系，历任法律系教授、系学术委员会主任、法律史教研室主任，并任校学术委员会及学位委员会委员。他还兼任国家教委高等教育自学考试指导委员会法律专业委员会委员、中国法律史学会理事、中国行为法学会理事、上海法学会理事、南开大学法学研究所特邀研究员等职。1980 年起指导硕士研究生，1983 年获复旦大学研究生优秀教学一等奖，1992 年起享受政府特殊津贴，1988 年赴美国哥伦比亚大学法学院访问研究。1994 年退休后被返聘继续指导研究生。他主张“敬、诚、勤”的学术研究原则，主要论著有《试论唐律疏议》，主编《中国民法史》《中国法制史》《中国学术名著提要·政治法律卷》等，其中《中国民法史》获国家教委人文社会科学研究优秀成果法学类一等奖。2026 年 12 月 1 日 17 时 55 分，叶孝信因病医治无效在上海市第一人民医院逝世，享年 99 岁。遵从生前遗愿，丧事从简，不举行追悼会及告别仪式。",
+    "facts": [
+      "1927 年 10 月 10 日生，福建建瓯人，九三学社社员",
+      "1951 年毕业于北京大学法律系，1953 年中国人民大学研究生毕业",
+      "先后任教于华东政法学院、上海社科院、复旦大学，历任法律史教研室主任",
+      "主编《中国民法史》《中国法制史》，提出“敬、诚、勤”学术研究原则",
+      "1994 年退休后返聘指导研究生，2016 年复旦大学法学院为其举办九十华诞庆典",
+      "2026 年 12 月 1 日 17 时 55 分在上海逝世，享年 99 岁"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": "复旦大学法学院讣告 / 澎湃新闻 / 腾讯新闻（2026-12-01～02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": null,
+    "identityCN": "中国法学家、复旦大学法律史学科奠基人",
+    "identityEn": "Chinese jurist, founder of legal history studies at Fudan University"
+  },
+  {
+    "id": "20261201-jose-chameleone",
+    "date": "2026-12-01",
+    "name": "何塞·查梅莱奥内",
+    "nameOrig": "Jose Chameleone",
+    "country": "乌干达",
+    "age": 47,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "乌干达音乐人，本名约瑟夫·马扬贾（Joseph Mayanja），东非最具影响力的歌手之一。",
+    "summary": "以斯瓦希里语、英语和卢干达语演唱，代表作《Jamila》《Kipepeo》《Mama Mia》，融合伦巴、雷鬼与非洲节拍。",
+    "summaryCN": "1979 年生于坎帕拉，1996 年从 DJ 起步，25 年音乐生涯中发行十余张专辑，原定 12 月 4 日举办告别演唱会。",
+    "bio": "何塞·查梅莱奥内（Jose Chameleone），本名约瑟夫·马扬贾（Joseph Mayanja），1979 年 4 月 30 日生于乌干达首都坎帕拉。1996 年，他在坎帕拉的 Missouri 夜总会以 DJ 身份进入娱乐圈，后赴肯尼亚签约 Ogopa DJs，1997 年与 Redsan 合作发行首支单曲《Bageya》，2000 年推出首张专辑《Mama Mia》。此后二十余年，他发行了《Kipepeo》《Shida za Dunia》《Valu Valu》《Bayuda》《Badilisha》等十余张专辑，《Jamila》《Tubonge》《Mama Rhoda》等歌曲成为东非一代人的共同记忆。他用卢干达语、英语和斯瓦希里语演唱，音乐融合乌干达民间传统、刚果伦巴、祖克、雷鬼与非洲节拍，形成鲜明的东非风格。2004 年，他凭《Jamila》获珍珠非洲音乐奖年度艺人与年度歌曲奖，2015 年获全非音乐奖年度词曲作者奖；2010 年，他在南非世界杯闭幕式上演出。他还通过 Leone Island 唱片公司提携东非年轻音乐人，包括其兄弟 Weasel、Pallaso 与已故的 Mowzey Radio 等。近年来他饱受胰腺与肝脏疾病困扰，2026 年年初曾因急性胰腺炎接受治疗。2026 年 12 月 1 日晚，他在接受 NTV Uganda 节目采访、宣传 12 月 4 日 25 周年告别演唱会后不久在坎帕拉昏倒，被送往 St Francis Hospital Nsambya，于当晚去世，享年 47 岁。",
+    "facts": [
+      "1979 年 4 月 30 日生于坎帕拉，本名 Joseph Mayanja",
+      "1996 年从 DJ 起步，2000 年发行首张专辑《Mama Mia》，25 年间推出十余张专辑",
+      "代表作《Jamila》《Kipepeo》《Valu Valu》《Badilisha》《Tubonge》",
+      "2004 年获珍珠非洲音乐奖年度艺人，2015 年获全非音乐奖年度词曲作者",
+      "通过 Leone Island 唱片公司提携东非年轻音乐人，2010 年登上南非世界杯闭幕式舞台",
+      "2026 年 12 月 1 日晚在坎帕拉 St Francis Hospital Nsambya 去世，享年 47 岁"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": "ABC News / The Standard / Hindustan Times / The Guardian Tanzania（2026-12-02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Jose_Chameleone",
+    "identityCN": "乌干达歌手、东非音乐标志性人物",
+    "identityEn": "Ugandan singer and iconic East African musician"
   },
   {
     "id": "20261130-n-prabhakaran",
