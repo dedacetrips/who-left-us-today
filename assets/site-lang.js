@@ -9,6 +9,7 @@
       navKnowledge: "知识",
       navEpitaphs: "墓志铭",
       close: "关闭",
+      share: "分享",
       backToTop: "回到顶部"
     },
     en: {
@@ -18,6 +19,7 @@
       navKnowledge: "Knowledge",
       navEpitaphs: "Epitaphs",
       close: "Close",
+      share: "Share",
       backToTop: "Back to top"
     }
   };
@@ -43,7 +45,11 @@
     setText("#navHistory", t.navHistory);
     setText("#navKnowledge", t.navKnowledge);
     setText("#navEpitaphs", t.navEpitaphs);
-    setText("#sheetClose", t.close);
+    /* 关闭/分享按钮用图标呈现，仅更新无障碍标签，不覆盖 ✕ 图标 */
+    const sheetClose = document.querySelector("#sheetClose");
+    if (sheetClose) sheetClose.setAttribute("aria-label", t.close);
+    const sheetShare = document.querySelector("#sheetShare");
+    if (sheetShare) sheetShare.setAttribute("aria-label", t.share);
     const top = document.querySelector("#toTop");
     if (top) top.setAttribute("aria-label", t.backToTop);
     document.querySelectorAll("#langSwitch button[data-lang]").forEach(b => {
