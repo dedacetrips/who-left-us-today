@@ -48,11 +48,16 @@ a{color:inherit}
 .topnav{display:flex;align-items:center;gap:16px}
 .topnav a{color:var(--ink-2);font-size:12px;letter-spacing:.04em;text-decoration:none;border-bottom:1px solid transparent;transition:.2s;white-space:nowrap;padding:3px 0}
 .topnav a:hover,.topnav a.on{color:var(--ink);border-bottom-color:var(--ink)}
+.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line-2);border-radius:2px;overflow:hidden;font-size:11px;letter-spacing:.06em}
+.lang-switch button{appearance:none;border:0;background:transparent;color:var(--ink-3);font:inherit;padding:5px 11px;cursor:pointer;transition:.18s;line-height:1}
+.lang-switch button + button{border-left:1px solid var(--line-2)}
+.lang-switch button.on{background:var(--ink);color:var(--paper);font-weight:600}
+.lang-switch button:not(.on):hover{color:var(--ink)}
 .back-link{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;border:1px solid var(--line-2);padding:8px 14px}
 .back-link:hover{color:var(--ink);border-color:var(--ink)}
 
 /* ── 头部 ── */
-.hero{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:72px 20px 40px}
+.hero{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:72px 18px 40px}
 .kicker{font-family:var(--mono);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);line-height:1.25;margin:0 0 20px}
 .hero-sub{color:var(--ink-2);max-width:680px;font-size:15px;margin:0}
@@ -68,7 +73,7 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);lin
 .stage b{font-family:var(--serif);font-weight:400;font-size:14px;color:var(--ink-2);display:block;line-height:1.4}
 
 /* ── 筛选 ── */
-.filterbar{max-width:1060px;margin:0 auto;padding:14px 20px;position:sticky;top:61px;z-index:30;
+.filterbar{max-width:760px;margin:0 auto;padding:14px 18px;position:sticky;top:69px;z-index:30;
   background:rgba(0,0,0,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 /* 与归档页年份选择一致：单行横滑轨道 */
 .type-rail{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding-bottom:9px;
@@ -95,7 +100,7 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);lin
 .count{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-4);margin-top:10px}
 
 /* ── 列表 ── */
-main{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:8px 20px 40px}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:8px 18px 40px}
 .group-title{font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);
   margin:48px 0 6px;display:flex;align-items:center;gap:14px}
 .group-title::after{content:"";flex:1;height:1px;background:var(--line)}
@@ -120,12 +125,12 @@ main{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:8px 20px
 .no-result .big{font-family:var(--serif);font-size:44px;color:var(--ink-4);margin-bottom:10px}
 
 /* ── 页脚 ── */
-footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:60px;padding:34px 20px 44px;text-align:center}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:60px;padding:34px 18px 44px;text-align:center}
 footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 .sign{font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-3);margin-top:18px}
 
 @media(max-width:640px){
-  .filterbar{top:57px}
+  .filterbar{top:69px}
   .grid{grid-template-columns:1fr}
   .hero{padding-top:52px}
   .card .meta dt{flex:0 0 50px}
@@ -145,11 +150,15 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
     <a href="archive.html" id="navHistory">历史</a>
     <a href="services.html" id="navKnowledge" class="on">知识</a>
   </nav>
+  <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
+    <button type="button" data-lang="zh" class="on">中文</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
 </header>
 
 <section class="hero">
   <p class="kicker">Life &amp; Death Service Atlas</p>
-  <h1>从生命教育到哀伤支持<br>三十二项核心服务</h1>
+  <h1>关于死亡，我们或许需要知道的三十二件事。</h1>
   <p class="hero-sub">把人生终局拆成 <b>六个阶段</b>，再把每个阶段拆成可独立实施的服务单元——每一项说明它是什么、为谁而做、以什么形式展开。服务在前端，告别才不至于仓促。</p>
   <p class="hero-note">依据项目《核心服务项目实施手册》整理 · 六大阶段 32 项服务 · 本页只讲服务，不列机构名录</p>
   <div class="stages" id="stages"></div>
@@ -175,7 +184,26 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   <div class="sign">WHO LEFT US .TODAY — 记住你终将离去</div>
 </footer>
 
+<script src="assets/site-lang.js"></script>
+<script src="data/services-i18n.js"></script>
 <script>
+/* ═══ 语言 ═══
+   中文为源文案；英文由 services-i18n.js 提供，逐项对应 S1–S32。 */
+let LANG = window.SiteLang ? SiteLang.get() : "zh";
+const SI = window.SERVICES_I18N || {ui:{}, stages:{}, items:{}};
+
+function stageView(g){
+  if (LANG !== "en") return {name:g.k, stage:g.stage, sub:g.sub, d:g.d};
+  const e = SI.stages[g.k] || {};
+  return {name:e.name || g.k, stage:e.stage || g.stage, sub:e.sub || g.sub, d:e.d || g.d};
+}
+function itemView(x){
+  if (LANG !== "en") return {n:x.n, d:x.d, o:x.o, f:x.f};
+  const e = SI.items[x.id] || {};
+  return {n:e.n || x.n, d:e.d || x.d, o:e.o || x.o, f:e.f || x.f};
+}
+function ui(k, fallback){ return (LANG === "en" && SI.ui[k]) ? SI.ui[k] : fallback; }
+
 /* ═══ 数据 ═══
    六大阶段 · 32 项服务。id: S1..S32 | g: 阶段 | n: 名称 | d: 服务介绍 | o: 服务对象 | f: 服务形式 */
 const GROUPS = [
@@ -285,22 +313,27 @@ const $=s=>document.querySelector(s);
 let activeG="全部", kw="";
 
 function renderStages(){
-  $("#stages").innerHTML=GROUPS.map(g=>
-    `<div class="stage"><span class="stage-ic">${icon(STAGE_ICON[g.k])}</span><i>${g.stage} · ${g.sub}</i><b>${g.k}</b></div>`).join("");
+  $("#stages").innerHTML=GROUPS.map(g=>{
+    const v=stageView(g);
+    return `<div class="stage"><span class="stage-ic">${icon(STAGE_ICON[g.k])}</span><i>${esc(v.stage)} · ${esc(v.sub)}</i><b>${esc(v.name)}</b></div>`;
+  }).join("");
 }
 function match(x,q){
   if(!q) return true;
-  return (x.n+" "+x.d+" "+x.o+" "+x.f+" "+x.id).toLowerCase().includes(q);
+  const v=itemView(x);
+  return [v.n,v.d,v.o,v.f,x.n,x.d,x.o,x.f,x.id].join(" ").toLowerCase().includes(q);
 }
 /* ── 服务类型横滑轨道（交互同归档页年份选择） ── */
 const rail=$("#typeRail");
 let railDrag=null, suppressClick=false;
 function renderTypes(){
   const counts={}; ITEMS.forEach(x=>counts[x.g]=(counts[x.g]||0)+1);
-  const items=[{k:"全部",n:ITEMS.length}].concat(GROUPS.map(g=>({k:g.k,n:counts[g.k]||0})));
+  const items=[{k:"全部",label:ui("all","全部"),n:ITEMS.length}].concat(
+    GROUPS.map(g=>({k:g.k,label:stageView(g).name,n:counts[g.k]||0}))
+  );
   rail.innerHTML=items.map(it=>
     `<button class="type-item ${it.k===activeG?"on":""}" role="tab" aria-selected="${it.k===activeG}" data-g="${esc(it.k)}"
-      tabindex="${it.k===activeG?"0":"-1"}"><span class="dot"></span>${esc(it.k)}<span class="n">${it.n}</span></button>`).join("");
+      tabindex="${it.k===activeG?"0":"-1"}"><span class="dot"></span>${esc(it.label)}<span class="n">${it.n}</span></button>`).join("");
 }
 function scrollTypeIntoView(btn){
   const target=btn.offsetLeft-(rail.clientWidth-btn.offsetWidth)/2;
@@ -359,32 +392,64 @@ function renderAll(){
   kw=$("#kw").value.trim().toLowerCase();
   syncTypes();
   const q=kw, html=[];
+  const audience = ui("audience","服务对象");
+  const format = ui("format","服务形式");
   GROUPS.forEach(g=>{
     if(activeG!=="全部"&&activeG!==g.k) return;
     const its=ITEMS.filter(x=>x.g===g.k && match(x,q));
     if(!its.length) return;
-    html.push(`<h2 class="group-title">${esc(g.stage)} · ${esc(g.k)}<span>${esc(g.sub)}</span></h2>`);
-    html.push(`<p class="group-desc">${esc(g.d)}</p>`);
-    html.push(`<div class="grid">`+its.map(x=>
-      `<article class="card">
-        <div class="card-top"><span class="card-id">${esc(x.id)}</span><h3>${esc(x.n)}<span class="card-ic">${icon(x.id)}</span></h3></div>
-        <p>${esc(x.d)}</p>
+    const gv=stageView(g);
+    html.push(`<h2 class="group-title">${esc(gv.stage)} · ${esc(gv.name)}<span>${esc(gv.sub)}</span></h2>`);
+    html.push(`<p class="group-desc">${esc(gv.d)}</p>`);
+    html.push(`<div class="grid">`+its.map(x=>{
+      const v=itemView(x);
+      return `<article class="card">
+        <div class="card-top"><span class="card-id">${esc(x.id)}</span><h3>${esc(v.n)}<span class="card-ic">${icon(x.id)}</span></h3></div>
+        <p>${esc(v.d)}</p>
         <dl class="meta">
-          <div><dt>服务对象</dt><dd>${esc(x.o)}</dd></div>
-          <div><dt>服务形式</dt><dd>${esc(x.f)}</dd></div>
+          <div><dt>${esc(audience)}</dt><dd>${esc(v.o)}</dd></div>
+          <div><dt>${esc(format)}</dt><dd>${esc(v.f)}</dd></div>
         </dl>
-      </article>`).join("")+`</div>`);
+      </article>`;
+    }).join("")+`</div>`);
   });
   $("#list").innerHTML=html.join("");
-  $("#empty").style.display=html.length?"none":"block";
+  const empty=$("#empty");
+  empty.innerHTML=LANG==="en"
+    ? `<div class="big">†</div><p>${ui("empty","No services matched.")}</p>`
+    : `<div class="big">†</div><p>没有找到符合条件的服务。<br>试试其他关键词，或点回「全部」。</p>`;
+  empty.style.display=html.length?"none":"block";
   const total=ITEMS.filter(x=>(activeG==="全部"||x.g===activeG)&&match(x,q)).length;
-  $("#count").textContent=`${total} services shown · 六大阶段 32 项`;
+  $("#count").textContent=`${total} ${ui("count","services shown · 六大阶段 32 项")}`;
 }
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+function applyI18n(){
+  document.documentElement.lang = LANG==="en" ? "en" : "zh-CN";
+  document.title = LANG==="en"
+    ? "Life & Death Service Atlas · Who Left Us Today"
+    : "生命服务图谱 · 今天谁离开了我们";
+  $(".kicker").textContent = ui("heroKicker","Life & Death Service Atlas");
+  $("h1").textContent = ui("heroTitle","关于死亡，我们或许需要知道的三十二件事。");
+  $(".hero-sub").textContent = ui("heroSub","把人生终局拆成 六个阶段，再把每个阶段拆成可独立实施的服务单元——每一项说明它是什么、为谁而做、以什么形式展开。服务在前端，告别才不至于仓促。");
+  $(".hero-note").textContent = ui("heroNote","依据项目《核心服务项目实施手册》整理 · 六大阶段 32 项服务 · 本页只讲服务，不列机构名录");
+  $("#kw").placeholder = ui("searchPlaceholder","搜索服务名称、对象或形式……（如：预嘱、桌游、居家、纪念）");
+  const ps=document.querySelectorAll("footer p");
+  if (ps[0]) ps[0].textContent = ui("footer1","本页为公开信息的编辑整理，不作商业用途，不构成任何服务推荐。");
+  const org=document.querySelector(".foot-org");
+  if (org) org.textContent = ui("footerOrg","本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。");
+  const sign=document.querySelector(".sign");
+  if (sign) sign.textContent = ui("sign","WHO LEFT US .TODAY — 记住你终将离去");
+  renderStages();
+  renderTypes();
+  renderAll();
+}
+window.addEventListener("site:langchange", e => {
+  LANG = e.detail.lang;
+  applyI18n();
+});
 $("#kw").addEventListener("input",renderAll);
-renderStages();
-renderTypes();
-renderAll();
+applyI18n();
 </script>
 </body>
 </html>

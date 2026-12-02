@@ -75,6 +75,11 @@ body::before{
 }
 .icon-btn:hover{border-color:var(--ink);background:var(--paper-3)}
 .icon-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.4}
+.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--line-2);border-radius:2px;overflow:hidden;font-size:11px;letter-spacing:.06em}
+.lang-switch button{appearance:none;border:0;background:transparent;color:var(--ink-3);font:inherit;padding:5px 11px;cursor:pointer;transition:.18s;line-height:1}
+.lang-switch button + button{border-left:1px solid var(--line-2)}
+.lang-switch button.on{background:var(--ink);color:var(--paper);font-weight:600}
+.lang-switch button:not(.on):hover{color:var(--ink)}
 
 /* ── 容器 ── */
 .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 18px}
@@ -373,6 +378,8 @@ body::before{
 .fact-v{display:block;font-family:var(--serif);font-size:15px;margin-top:6px;line-height:1.3}
 .fact-cat{display:inline-block;margin-left:6px;padding:1px 6px;border:1px solid var(--line-2);border-radius:20px;font-family:var(--sans);font-size:10px;color:var(--ink-3);vertical-align:1px}
 .fact-none{color:var(--ink-4)}
+.sheet-note{font-size:11px;color:var(--ink-4);letter-spacing:.03em;margin:14px 0 4px}
+.sheet-summary{font-family:var(--serif);font-size:14px;line-height:1.75;color:var(--ink-2);margin:2px 0 16px;padding-left:12px;border-left:2px solid var(--line-2)}
 .sheet-bio{font-size:14px;line-height:1.95;color:var(--ink-2);margin:0 0 20px}
 .sheet-bio::first-letter{
   font-family:var(--serif);float:left;font-size:40px;line-height:.92;
@@ -478,6 +485,10 @@ body::before{
     <a href="archive.html" id="navHistory">历史</a>
     <a href="services.html" id="navKnowledge">知识</a>
   </nav>
+  <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 语言">
+    <button type="button" data-lang="zh" class="on">中文</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
 </header>
 
 <main class="wrap">
@@ -535,6 +546,8 @@ body::before{
 
 <script src="data/sri-manifest.js"></script>
 <script src="data/deaths-preview.js"></script>
+<script src="archive-data/i18n.js"></script>
+<script src="assets/site-lang.js"></script>
 <script>
 /* ═══════════ SRI 完整性校验 ═══════════
    data/sri-manifest.js 提供各数据文件的 SHA-384。
@@ -573,6 +586,32 @@ function sriLoad(src, opts){
    两片都由 scripts/split_deaths.py 从 deaths.js 自动生成，不要手工编辑。
    增删人物只改 deaths.js，再跑一次切分脚本。
 */
+/* ═══════════ 语言：zh / en ═══════════ */
+let LANG = window.SiteLang ? SiteLang.get() : "zh";
+const I18N = window.ARCHIVE_I18N || {ui:{}, country:{}, field:{}, category:{}, cause:{}};
+const isEn = () => LANG === "en";
+const T = k => isEn() ? (I18N.ui[k] || k) : k;
+function trCountry(c){
+  if (!c) return c;
+  return c.split(";").map(x => {
+    const p = x.trim();
+    return (isEn() && I18N.country[p]) ? I18N.country[p] : p;
+  }).join(isEn() ? ", " : ";");
+}
+function trField(f){ return (isEn() && I18N.field[f]) ? I18N.field[f] : f; }
+function trCause(c){ return (isEn() && I18N.cause[c]) ? I18N.cause[c] : c; }
+function trCat(c){ return (isEn() && I18N.category[c]) ? I18N.category[c] : c; }
+function trIdentity(x){
+  if (!isEn()) return x.r || "";
+  const raw = x.identityEn || "";
+  if (raw && !/[\u4e00-\u9fff]/.test(raw)) return raw;
+  const nation = trCountry(x.c).split(",")[0].trim();
+  const fields = (x.f||[]).map(trField).join(", ");
+  return [nation, fields].filter(Boolean).join(" — ") || "—";
+}
+function trSummary(x){ return isEn() ? (x.summaryEn || "") : (x.s || ""); }
+function trName(x){ return isEn() ? (x.o || x.n) : x.n; }
+
 /* 列式压缩（cols 键名 + rows 行数组）还原成对象数组，兼容旧的对象数组格式。 */
 const _dd = window.DEATHS_DATA;
 const COLS = (_dd && _dd.cols) || [];
@@ -585,7 +624,8 @@ function toData(x){
     f: x.fields || [], r: x.identity || "", s: x.summary || "",
     bio: x.bio || "", facts: x.facts || [], src: x.source || "",
     portrait: x.portrait || null, obit: x.obit || null, id: x.id,
-    cause: x.causeOfDeath || null, causeCat: x.causeCategory || null, wiki: x.wikipedia || null
+    cause: x.causeOfDeath || null, causeCat: x.causeCategory || null, wiki: x.wikipedia || null,
+    identityEn: x.identityEn || "", summaryEn: x.summaryEn || ""
   };
 }
 let RAW = Array.isArray(_dd) ? _dd : (_dd && Array.isArray(_dd.rows) ? _dd.rows.map(toRaw) : []);
@@ -610,6 +650,9 @@ document.addEventListener("error", (e) => {
 /* ═══════════ 工具 ═══════════ */
 const WEEK = ["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
 const WEEK_S = ["周日","周一","周二","周三","周四","周五","周六"];
+const WEEK_EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const WEEK_S_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const MONTH_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const TODAY = new Date(2026, 10, 17);   /* 「今天」，上线后可改为 new Date() */
 const $ = s => document.querySelector(s);
 const pad = n => String(n).padStart(2,"0");
@@ -617,6 +660,7 @@ const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y
 const sameDay = (a,b) => a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate();
 const fmtDot = s => { const dt = parse(s); return `${pad(dt.getMonth()+1)}.${pad(dt.getDate())}`; };
 const fmtCn  = s => { const dt = parse(s); return `${dt.getFullYear()} 年 ${dt.getMonth()+1} 月 ${dt.getDate()} 日`; };
+const fmtEn  = s => { const dt = parse(s); return `${MONTH_EN[dt.getMonth()]} ${dt.getDate()}, ${dt.getFullYear()}`; };
 
 /* ═══════════ 统计 ═══════════
    首屏只有 50 条，统计值一律以 META（全量预生成）为准，
@@ -640,9 +684,12 @@ function countUp(el, target, suffix){
 function paintStats(){
   const total = TOTAL;  /* 首屏用 META 全量总数，不随 50 条预览数据变化 */
   countUp($("#sTotal"), total);
-  countUp($("#sAvg"), avgAge, "岁");
-  $("#heroSub").textContent = `${fmtCn(minD)} — ${fmtCn(maxD)}　·　共 ${total} 位`;
-  $("#footTotal").textContent = total.toLocaleString("zh-CN");
+  countUp($("#sAvg"), avgAge, isEn() ? "" : "岁");
+  $("#heroSub").textContent = isEn()
+    ? `${fmtEn(minD)} — ${fmtEn(maxD)}　·　${total.toLocaleString("en-US")} people`
+    : `${fmtCn(minD)} — ${fmtCn(maxD)}　·　共 ${total} 位`;
+  const foot = $("#footTotal");
+  if (foot) foot.textContent = total.toLocaleString(isEn() ? "en-US" : "zh-CN");
 }
 paintStats();
 
@@ -657,9 +704,10 @@ function renderChips(){
   const items = [{k:"全部", n:TOTAL}].concat(
     allFields.map(f => ({ k:f, n: META ? (META.fieldCounts[f]||0) : DATA.filter(x=>x.f.includes(f)).length }))
   );
-  chipsEl.innerHTML = items.map(({k,n}) => `
-    <button class="chip ${k===activeField?"on":""}" data-k="${k}">${k}<span class="num">${n}</span></button>
-  `).join("");
+  chipsEl.innerHTML = items.map(({k,n}) => {
+    const label = k === "全部" ? T("全部") : trField(k);
+    return `<button class="chip ${k===activeField?"on":""}" data-k="${k}">${label}<span class="num">${n}</span></button>`;
+  }).join("");
 }
 chipsEl.addEventListener("click", e => {
   const btn = e.target.closest(".chip");
@@ -679,8 +727,11 @@ $("#searchInput").addEventListener("input", e => {
 function match(x){
   if (activeField !== "全部" && !x.f.includes(activeField)) return false;
   if (!keyword) return true;
-  const hay = [x.n, x.o, x.c, x.r, x.s, x.bio, x.f.join(" "), (x.facts||[]).join(" ")]
-    .join(" ").toLowerCase();
+  const hay = [
+    x.n, x.o, x.c, x.r, x.s, x.bio, x.f.join(" "), (x.facts||[]).join(" "),
+    trCountry(x.c), x.f.map(trField).join(" "), x.identityEn, x.summaryEn,
+    trCause(x.cause), trCat(x.causeCat)
+  ].join(" ").toLowerCase();
   return hay.includes(keyword);
 }
 
@@ -692,7 +743,12 @@ let fullLoaded = false;   /* 后台完整数据是否已并入 DATA */
 function resultText(){
   /* 首屏尚未拿到全量时，明确说明是"加载中"而不是"只匹配到 50 条" */
   if (!fullLoaded && activeField === "全部" && !keyword)
-    return `已显示 ${renderedCount} 位 · 正在加载完整数据（共 ${TOTAL} 位）`;
+    return isEn()
+      ? `Showing ${renderedCount} · loading full data (${TOTAL} total)`
+      : `已显示 ${renderedCount} 位 · 正在加载完整数据（共 ${TOTAL} 位）`;
+  if (isEn()) return currentList.length === TOTAL
+    ? `${TOTAL} records · ${renderedCount} shown`
+    : `${currentList.length} / ${TOTAL} records · ${renderedCount} shown`;
   return currentList.length === TOTAL
     ? `${TOTAL} 条记录 · 已显示 ${renderedCount}`
     : `${currentList.length} / ${TOTAL} 条 · 已显示 ${renderedCount}`;
@@ -724,11 +780,13 @@ function render(){
   if (!currentList.length){
     /* 首屏只有 50 条时搜不到，不代表全量没有：给"加载中"而不是"没找到" */
     timelineEl.innerHTML = !fullLoaded
-      ? `<div class="no-result"><div class="big">†</div><p>正在加载完整数据，请稍候…</p></div>`
-      : `<div class="no-result">
-          <div class="big">†</div>
-          <p>没有找到符合条件的人。<br>试试换个关键词，或点回「全部」。</p>
-        </div>`;
+      ? `<div class="no-result"><div class="big">†</div><p>${isEn()?"Loading full data, please wait…":"正在加载完整数据，请稍候…"}</p></div>`
+      : isEn()
+        ? `<div class="no-result"><div class="big">†</div><p>${T("没有找到符合条件的人。")}<br>${T("试试换个关键词，或点回「全部」。")}</p></div>`
+        : `<div class="no-result">
+            <div class="big">†</div>
+            <p>没有找到符合条件的人。<br>试试换个关键词，或点回「全部」。</p>
+          </div>`;
     updateLoadMore();
     return;
   }
@@ -760,15 +818,16 @@ function appendBatch(){
       cards.insertAdjacentHTML("beforeend", items.map(cardHTML).join(""));
       bindCards(cards, cards.querySelectorAll(".card").length - items.length);
       const cntEl = lastDayEl.querySelector(".day-count");
-      cntEl.textContent = cards.querySelectorAll(".card").length + " 位";
+      const n = cards.querySelectorAll(".card").length;
+      cntEl.textContent = isEn() ? `${n} ${n===1?"person":"people"}` : `${n} 位`;
     } else {                                    // 新的一天
       const m = d.slice(0,7);
       if (m !== lastMonth){                     // 新的一个月
         const mm = +m.split("-")[1];
         timelineEl.insertAdjacentHTML("beforeend", `
           <div class="month-head">
-            <span class="month-num">${mm} 月</span>
-            <span class="month-cnt" data-month="${m}">0 位</span>
+            <span class="month-num">${isEn() ? MONTH_EN[mm-1] : `${mm} 月`}</span>
+            <span class="month-cnt" data-month="${m}">${isEn()?"0 people":"0 位"}</span>
           </div>`);
         lastMonth = m; monthCounts[m] = 0;
       }
@@ -777,8 +836,8 @@ function appendBatch(){
         <section class="day ${isToday?"day-today":""}">
           <header class="day-head">
             <div class="day-num">${fmtDot(d)}</div>
-            <div class="day-week">${WEEK[dt.getDay()]}</div>
-            <div class="day-count">${items.length} 位</div>
+            <div class="day-week">${isEn()?WEEK_EN[dt.getDay()]:WEEK[dt.getDay()]}</div>
+            <div class="day-count">${isEn()?`${items.length} ${items.length===1?"person":"people"}`:`${items.length} 位`}</div>
           </header>
           <div class="cards">${items.map(x => cardHTML(x)).join("")}</div>
         </section>`);
@@ -788,7 +847,10 @@ function appendBatch(){
     }
     monthCounts[lastMonth] = (monthCounts[lastMonth] || 0) + items.length;
     const mh = timelineEl.querySelector(`.month-cnt[data-month="${lastMonth}"]`);
-    if (mh) mh.textContent = monthCounts[lastMonth] + " 位";
+    if (mh){
+      const n = monthCounts[lastMonth];
+      mh.textContent = isEn() ? `${n} ${n===1?"person":"people"}` : `${n} 位`;
+    }
   });
 
   renderedCount += batch.length;
@@ -814,14 +876,20 @@ function updateLoadMore(){
   const el = $("#loadMore");
   if (!el) return;
   if (renderedCount >= currentList.length && !fullLoaded){
-    el.innerHTML = `<span class="load-spin"></span>正在后台加载完整数据… <span class="load-num">（已显示 ${renderedCount} / ${TOTAL}）</span>`;
+    el.innerHTML = isEn()
+      ? `<span class="load-spin"></span>Loading full data… <span class="load-num">(${renderedCount} / ${TOTAL} shown)</span>`
+      : `<span class="load-spin"></span>正在后台加载完整数据… <span class="load-num">（已显示 ${renderedCount} / ${TOTAL}）</span>`;
     el.classList.remove("done");
   } else if (renderedCount >= currentList.length){
-    el.innerHTML = `<span class="load-done">已显示全部 ${renderedCount} 位</span>`;
+    el.innerHTML = isEn()
+      ? `<span class="load-done">All ${renderedCount} shown</span>`
+      : `<span class="load-done">已显示全部 ${renderedCount} 位</span>`;
     el.classList.add("done");
   } else {
     /* 完整数据已到位但还有更多：纯文字按钮，不再常驻转圈 */
-    el.innerHTML = `加载更多 <span class="load-num">（已显示 ${renderedCount} / ${currentList.length}）</span>`;
+    el.innerHTML = isEn()
+      ? `Load more <span class="load-num">(${renderedCount} / ${currentList.length} shown)</span>`
+      : `加载更多 <span class="load-num">（已显示 ${renderedCount} / ${currentList.length}）</span>`;
     el.classList.remove("done");
   }
 }
@@ -844,12 +912,12 @@ function gapDay(dt, isToday){
     <section class="day is-empty ${isToday?"day-today":""}">
       <header class="day-head">
         <div class="day-num">${pad(dt.getMonth()+1)}.${pad(dt.getDate())}</div>
-        <div class="day-week">${WEEK[dt.getDay()]}</div>
-        <div class="day-count">0 位</div>
+        <div class="day-week">${isEn()?WEEK_EN[dt.getDay()]:WEEK[dt.getDay()]}</div>
+        <div class="day-count">${isEn()?"0 people":"0 位"}</div>
       </header>
       <div class="day-empty"><p>${isToday
-        ? "今天，还没有符合收录条件的人物离开。这一页留给尚未发生的事。"
-        : "这一天，暂无符合收录条件的人物离开。"}</p></div>
+        ? (isEn()?"No one meeting our criteria has been recorded as leaving today. This page is left for what has not yet happened.":"今天，还没有符合收录条件的人物离开。这一页留给尚未发生的事。")
+        : (isEn()?"No one meeting our criteria is recorded as leaving on this day.":"这一天，暂无符合收录条件的人物离开。")}</p></div>
     </section>`;
 }
 
@@ -860,33 +928,38 @@ function gapRange(from, to){
     <section class="day is-empty day-today">
       <header class="day-head">
         <div class="day-range">${f} — ${t}</div>
-        <div class="day-week">${WEEK_S[from.getDay()]} — ${WEEK_S[to.getDay()]}</div>
-        <div class="day-count">0 位</div>
+        <div class="day-week">${isEn()?`${WEEK_S_EN[from.getDay()]} — ${WEEK_S_EN[to.getDay()]}`:`${WEEK_S[from.getDay()]} — ${WEEK_S[to.getDay()]}`}</div>
+        <div class="day-count">${isEn()?"0 people":"0 位"}</div>
       </header>
-      <div class="day-empty"><p>这几天，还没有符合收录条件的人物离开。今天这一页，留给尚未发生的事。</p></div>
+      <div class="day-empty"><p>${isEn()
+        ? "No one meeting our criteria has been recorded as leaving on these days. Today's page is left for what has not yet happened."
+        : "这几天，还没有符合收录条件的人物离开。今天这一页，留给尚未发生的事。"}</p></div>
     </section>`;
 }
 
 function cardHTML(x){
-  const monogram = x.n.replace(/·/g,"").slice(0,1);
+  const name = trName(x);
+  const monogram = name.replace(/·/g,"").slice(0,1) || "?";
   const idx = DATA.indexOf(x);
+  const orig = isEn() ? (x.n && x.n !== name ? x.n : "") : (x.o || "");
+  const summary = trSummary(x);
   return `
     <article class="card" data-idx="${idx}" tabindex="0" role="button"
-             aria-label="查看 ${x.n} 的讣告">
+             aria-label="${isEn()?`View obituary for ${name}`:`查看 ${x.n} 的讣告`}">
       ${PORTRAITS[x.n]
-        ? `<div class="mono has-face"><img src="${PORTRAITS[x.n]}" alt="${x.n}" loading="lazy" decoding="async"></div>`
-        : `<div class="mono">${monogram}</div>`}
+        ? `<div class="mono has-face"><img src="${PORTRAITS[x.n]}" alt="${escHtml(name)}" loading="lazy" decoding="async"></div>`
+        : `<div class="mono">${escHtml(monogram)}</div>`}
       <div class="card-main">
         <div class="card-name-row">
-          <h3 class="card-name">${x.n}</h3>
-          <span class="card-age">${x.age ? x.age + " 岁" : ""}</span>
+          <h3 class="card-name">${escHtml(name)}</h3>
+          <span class="card-age">${x.age ? x.age + (isEn() ? "" : " 岁") : ""}</span>
         </div>
-        <div class="card-orig">${x.o}</div>
-        <div class="card-role">${x.r}</div>
-        <p class="card-sum">${x.s}</p>
+        ${orig ? `<div class="card-orig">${escHtml(orig)}</div>` : ""}
+        <div class="card-role">${escHtml(trIdentity(x))}</div>
+        ${summary ? `<p class="card-sum">${escHtml(summary)}</p>` : ""}
         <div class="card-tags">
-          ${x.f.map(f => `<span class="tag primary">${f}</span>`).join("")}
-          <span class="tag">${x.c}</span>
+          ${x.f.map(f => `<span class="tag primary">${escHtml(trField(f))}</span>`).join("")}
+          ${x.c ? `<span class="tag">${escHtml(trCountry(x.c))}</span>` : ""}
         </div>
       </div>
       <div class="card-arrow">→</div>
@@ -914,7 +987,7 @@ function loadObits(cb){
     onerror: () => {
       obitsLoading = false; const q = obitsQueue; obitsQueue = [];
       const btn = $("#obitBtn .obit-btn-t");
-      if (btn) btn.textContent = "讣告加载失败，点击重试";
+      if (btn) btn.textContent = isEn() ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
     }
   });
 }
@@ -955,11 +1028,11 @@ function loadSourceLinks(id, cb){
 /* 把来源文本渲染为可点击链接（有 URL 用链接，其余保留纯文本） */
 function srcHTML(x){
   const links=(window.SOURCE_LINKS&&window.SOURCE_LINKS[x.id])||[];
-  if (!links.length) return escHtml(x.src||"未标注");
+  if (!links.length) return escHtml(x.src||(isEn()?"Not marked":"未标注"));
   // 一律用 sourceUrl 自带的 publisher 作显示名，确保与 URL 严格对应
   // （source 文本可能含精选原有的中文来源，与 URL 数量/顺序不一致，按位置套用会错配）
   const parts=links.map(b=>{
-    const label=escHtml(b.n||"来源");
+    const label=escHtml(b.n||(isEn()?"Source":"来源"));
     const url=String(b.u||"");
     const safe=/^https?:\/\//i.test(url)?url:"";
     return safe?`<a class="src-link" href="${escHtml(safe)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`:label;
@@ -974,11 +1047,17 @@ function mdInline(s){
   return escHtml(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
 }
 function obitHTML(o){
+  const en = isEn();
+  const body = en ? (o.textEn || o.text || "") : (o.textCN || o.text || "");
   if (o.level === "无公开讣告"){
-    const m = o.text.match(/\*\*说明\*\*：([^\n]+)/);
-    return `<p class="obit-none">未检索到公开讣告。${m ? mdInline(m[1].trim()) : ""}</p>`;
+    const m = body.match(en ? /\*\*Note\*\*:\s*([^\n]+)/ : /\*\*说明\*\*：([^\n]+)/);
+    const lead = en ? "No public obituary found. " : "未检索到公开讣告。";
+    return `<p class="obit-none">${lead}${m ? mdInline(m[1].trim()) : ""}</p>`;
   }
-  const lines = o.text.split(/\n+/).map(s => s.trim()).filter(Boolean);
+  if (en && !o.textEn){
+    return `<div class="obit-body"><p>English translation not yet available.</p></div>`;
+  }
+  const lines = body.split(/\n+/).map(s => s.trim()).filter(Boolean);
   let out = "", list = [];
   const flush = () => {
     if (list.length){
@@ -992,36 +1071,41 @@ function obitHTML(o){
     else { flush(); out += `<p>${mdInline(s)}</p>`; }
   });
   flush();
-  return `<div class="obit-body">${out}</div>${o.source ? `<div class="obit-src">来源：${escHtml(o.source)}</div>` : ""}`;
+  let src = o.source || "";
+  if (en && src.trim() === "（无）") src = "(none)";
+  return `<div class="obit-body">${out}</div>${src ? `<div class="obit-src">${en?"Source":"来源"}：${escHtml(src)}</div>` : ""}`;
 }
 
 function bindObit(x){
   const btn = $("#obitBtn"), wrap = $("#obitWrap"), inner = $("#obitInner");
   if (!btn || !wrap || !inner) return;
   const label = btn.querySelector(".obit-btn-t"), lv = btn.querySelector(".obit-btn-lv");
+  const L = isEn()
+    ? {status:"Obituary", read:"Read obituary", collapse:"Collapse", collapseObit:"Collapse obituary", loading:"Loading…", unavailable:"Obituary unavailable"}
+    : {status:"讣告情况", read:"阅读讣告原文", collapse:"收起", collapseObit:"收起讣告", loading:"加载中…", unavailable:"讣告暂不可用"};
   btn.addEventListener("click", () => {
     if (wrap.classList.contains("open")){
       wrap.classList.remove("open");
       btn.dataset.state = "closed";
-      label.textContent = inner.dataset.lv === "C" ? "讣告情况" : "阅读讣告原文";
+      label.textContent = inner.dataset.lv === "C" ? L.status : L.read;
       return;
     }
     if (inner.dataset.ready === "1"){
       wrap.classList.add("open"); btn.dataset.state = "open";
-      label.textContent = inner.dataset.lv === "C" ? "收起" : "收起讣告";
+      label.textContent = inner.dataset.lv === "C" ? L.collapse : L.collapseObit;
       return;
     }
-    label.textContent = "加载中…";
+    label.textContent = L.loading;
     loadObits(() => {
       const o = window.OBITS && window.OBITS[x.id];
-      if (!o){ label.textContent = "讣告暂不可用"; return; }
+      if (!o){ label.textContent = L.unavailable; return; }
       inner.innerHTML = obitHTML(o);
       inner.dataset.ready = "1";
       inner.dataset.lv = o.level === "无公开讣告" ? "C" : "AB";
       lv.textContent = o.level;
       wrap.classList.add("open");
       btn.dataset.state = "open";
-      label.textContent = inner.dataset.lv === "C" ? "收起" : "收起讣告";
+      label.textContent = inner.dataset.lv === "C" ? L.collapse : L.collapseObit;
     });
   });
 }
@@ -1032,38 +1116,50 @@ function openSheet(idx){
   if (curIdx === -1) lastFocused = document.activeElement;
   curIdx = idx;
   const dt = parse(x.d);
+  const en = isEn();
+  const name = trName(x);
+  const unknown = en ? "Unknown" : "未详";
+  const origLine = en
+    ? (x.n && x.n !== name ? `<div class="sheet-orig">${escHtml(x.n)}</div>` : "")
+    : `<div class="sheet-orig">${escHtml(x.o)}</div>`;
+  const summary = trSummary(x);
+  const summaryHtml = summary ? `<p class="sheet-summary">${escHtml(summary)}</p>` : "";
+  const bioNote = en ? `<div class="sheet-note">Biography and key facts available in Chinese only</div>` : "";
+  const bioHtml = x.bio ? `${bioNote}<p class="sheet-bio">${escHtml(x.bio)}</p>` : "";
+  const causeHtml = x.cause
+    ? `${escHtml(trCause(x.cause))}${x.causeCat ? `<span class="fact-cat">${escHtml(trCat(x.causeCat))}</span>` : ""}`
+    : `<span class="fact-none">${unknown}</span>`;
+  const dateText = en ? `${fmtEn(x.d)}（${WEEK_EN[dt.getDay()]}）` : `${fmtCn(x.d)}（${WEEK[dt.getDay()]}）`;
   sheetInner.innerHTML = `
     <div class="sheet-head">
       ${PORTRAITS[x.n]
-        ? `<div class="sheet-mono has-face"><img src="${PORTRAITS[x.n]}" alt="${x.n}"></div>`
-        : `<div class="sheet-mono">${x.n.replace(/·/g,"").slice(0,1)}</div>`}
+        ? `<div class="sheet-mono has-face"><img src="${PORTRAITS[x.n]}" alt="${escHtml(name)}"></div>`
+        : `<div class="sheet-mono">${escHtml(name.replace(/·/g,"").slice(0,1) || "?")}</div>`}
       <div style="min-width:0">
-        <h2 class="sheet-h1" id="sheetName">${x.n}</h2>
-        <div class="sheet-orig">${x.o}</div>
-        <div class="sheet-role">${x.r}</div>
+        <h2 class="sheet-h1" id="sheetName">${escHtml(name)}</h2>
+        ${origLine}
+        <div class="sheet-role">${escHtml(trIdentity(x))}</div>
       </div>
     </div>
+    ${summaryHtml}
     <div class="sheet-facts">
-      <div class="fact"><span class="fact-k">卒日</span><span class="fact-v">${dt.getMonth()+1}.${dt.getDate()}</span></div>
-      <div class="fact"><span class="fact-k">享年</span><span class="fact-v">${x.age ? x.age + " 岁" : "未详"}</span></div>
-      <div class="fact"><span class="fact-k">国家地区</span><span class="fact-v">${x.c}</span></div>
-      <div class="fact"><span class="fact-k">死因</span><span class="fact-v">${x.cause ? `${x.cause}${x.causeCat ? `<span class="fact-cat">${x.causeCat}</span>` : ""}` : `<span class="fact-none">未详</span>`}</span></div>
+      <div class="fact"><span class="fact-k">${en?"Date of death":"卒日"}</span><span class="fact-v">${dt.getMonth()+1}.${dt.getDate()}</span></div>
+      <div class="fact"><span class="fact-k">${en?"Age":"享年"}</span><span class="fact-v">${x.age ? x.age + (en ? "" : " 岁") : unknown}</span></div>
+      <div class="fact"><span class="fact-k">${en?"Country / Region":"国家地区"}</span><span class="fact-v">${x.c ? escHtml(trCountry(x.c)) : unknown}</span></div>
+      <div class="fact"><span class="fact-k">${en?"Cause of death":"死因"}</span><span class="fact-v">${causeHtml}</span></div>
     </div>
-    <p class="sheet-bio">${x.bio}</p>
-    <div class="sheet-sec-title">生平要点</div>
-    <ul class="fact-list">
-      ${x.facts.map(f => `<li>${f}</li>`).join("")}
-    </ul>
+    ${bioHtml}
+    ${(x.facts && x.facts.length) ? `<div class="sheet-sec-title">${en?"Key facts":"生平要点"}</div><ul class="fact-list">${x.facts.map(f => `<li>${escHtml(f)}</li>`).join("")}</ul>` : ""}
     ${x.obit ? `
     <button class="obit-btn" id="obitBtn" data-state="closed">
-      <span class="obit-btn-t">阅读讣告原文</span>
+      <span class="obit-btn-t">${en?"Read obituary":"阅读讣告原文"}</span>
       <span class="obit-btn-r"><span class="obit-btn-lv"></span><span class="obit-btn-arrow">▾</span></span>
     </button>
     <div class="obit-wrap" id="obitWrap"><div class="obit-inner" id="obitInner"></div></div>` : ""}
-    <div class="sheet-src">资料来源：<span id="srcText">${escHtml(x.src||"未标注")}</span><br>逝世日期：${fmtCn(x.d)}（${WEEK[dt.getDay()]}）${x.wiki ? `<br>维基百科：<a class="wiki-link" href="${x.wiki}" target="_blank" rel="noopener noreferrer">查看条目 ↗</a>` : ""}</div>
+    <div class="sheet-src">${en?"Source":"资料来源"}：<span id="srcText">${escHtml(x.src||(en?"Not marked":"未标注"))}</span><br>${en?"Date of death":"逝世日期"}：${dateText}${x.wiki ? `<br>${en?"Wikipedia":"维基百科"}：<a class="wiki-link" href="${x.wiki}" target="_blank" rel="noopener noreferrer">${en?"View entry":"查看条目"} ↗</a>` : ""}</div>
     <div class="sheet-nav">
-      <button class="nav-btn" id="prevBtn" ${curIdx<=0?"disabled":""}>← 前一位</button>
-      <button class="nav-btn" id="nextBtn" ${curIdx>=DATA.length-1?"disabled":""}>后一位 →</button>
+      <button class="nav-btn" id="prevBtn" ${curIdx<=0?"disabled":""}>${en?"← Previous":"← 前一位"}</button>
+      <button class="nav-btn" id="nextBtn" ${curIdx>=DATA.length-1?"disabled":""}>${en?"Next →":"后一位 →"}</button>
     </div>
   `;
   sheet.classList.add("show");
@@ -1144,7 +1240,7 @@ function loadFullData(){
       fullLoading = false;
       const el = $("#loadMore");
       if (el){
-        el.innerHTML = `<span id="retryFull" style="cursor:pointer;text-decoration:underline">完整数据加载失败，点击重试</span>`;
+        el.innerHTML = `<span id="retryFull" style="cursor:pointer;text-decoration:underline">${isEn()?"Full data failed to load, tap to retry":"完整数据加载失败，点击重试"}</span>`;
         el.classList.remove("done");
         const btn = $("#retryFull");
         if (btn) btn.addEventListener("click", loadFullData);
@@ -1193,9 +1289,68 @@ function mergeFull(){
   }
 }
 
+/* ═══════════ 页面文案：zh / en ═══════════ */
+function applyHomeI18n(){
+  document.documentElement.lang = isEn() ? "en" : "zh-CN";
+  document.title = isEn()
+    ? "Who Left Us Today · WHO LEFT US .TODAY"
+    : "今天谁离开了我们 · WHO LEFT US .TODAY";
+  const kicker = $(".hero-kicker");
+  if (kicker) kicker.textContent = isEn() ? "WHO LEFT US .TODAY · OBITUARY ARCHIVE" : "WHO LEFT US .TODAY · 讣告档案";
+  const h1 = $(".hero h1");
+  if (h1) h1.innerHTML = isEn() ? "Who <em>left</em> us today" : "今天谁<em>离开了</em>我们";
+  const lede = $(".hero-lede");
+  if (lede) lede.textContent = isEn()
+    ? "Every day we record the names of people who once changed our world. Their work, judgement, voice or footsteps entered the lives of countless strangers. A name will not be remembered forever, but on this page, someone has at least left a date behind."
+    : "每天记录那些曾改变过我们世界的名字。他们的作品、判断、声音或脚步，曾进入过无数陌生人的生活。这个名字不会永远被记得，但至少在这一页上，有人替他们留下了日期。";
+  const labels = document.querySelectorAll(".stat-l");
+  if (labels[0]) labels[0].textContent = isEn() ? "Deaths" : "位逝者";
+  if (labels[1]) labels[1].textContent = isEn() ? "Average age" : "平均享年";
+  $("#searchInput").placeholder = isEn()
+    ? "Search name, country, work or identity…"
+    : "搜索姓名、国家地区、作品或身份…";
+  const more = $("#loadMore");
+  if (more) more.setAttribute("aria-label", isEn() ? "Load more" : "加载更多");
+
+  const footTitle = $(".foot-title");
+  if (footTitle) footTitle.textContent = isEn() ? "About this record" : "关于这份记录";
+  const ps = document.querySelectorAll("footer p");
+  if (ps[0]) ps[0].innerHTML = isEn()
+    ? "This page records publicly reported deaths from January 1 to December 1, 2026: <span id=\"footTotal\">—</span> people, drawn from the same source as the 2026 archive. Sources are primarily Wikipedia's deaths lists and official announcements, news agencies and major media—including AP, Reuters, BBC, The New York Times, The Washington Post, CNA and The Paper. Each record links to its sources in the detail view."
+    : "本页收录 2026 年 1 月 1 日至 12 月 1 日期间公开报道的逝世人物 <span id=\"footTotal\">—</span> 位，数据与档案库 2026 年卷同源同步。资料来源以维基百科逝世人物列表及各国官方机构、通讯社与主流媒体的公开报道为主，包括美联社、路透社、BBC、纽约时报、华盛顿邮报、中央社、澎湃新闻等，每条记录的来源标注于详情页。";
+  if (ps[1]) ps[1].textContent = isEn()
+    ? "Dates follow announcements by home-country media, family or institutions; causes of death are recorded only when publicly disclosed. If a day has no qualifying person, it is left blank rather than filled in."
+    : "逝世日期以逝者本国媒体或家属、供职机构公布的信息为准；若某日无符合收录条件的人物，该日留空，不作补写。死因仅在公开披露时记录。";
+  if (ps[2]) ps[2].textContent = isEn()
+    ? "All text is editorially compiled, for non-commercial use."
+    : "所有文字为编辑整理，不作商业用途。";
+  const copy = $(".foot-copy");
+  if (copy) copy.textContent = isEn()
+    ? "© 2026 MingMingStudio. All rights reserved. All text, data compilation and page layout are protected by copyright; biographical material comes from public reports and remains the property of the respective rights holders. For commemorative, educational and research use only. No full-site mirroring, bulk resale or removal of attribution. Please cite sources when quoting. Corrections and licensing requests may be filed through the repository Issues."
+    : "© 2026 冥冥之中（MingMingStudio）· 版权所有。本站文字、数据整理与页面编排受著作权保护；人物资料来自公开报道，版权归原权利人。仅供纪念、教育与研究，禁止整站镜像、批量转售及移除署名；引用请注明出处。纠错与授权事宜请通过仓库 Issues 联系。";
+  const org = $(".foot-org");
+  if (org) org.textContent = isEn()
+    ? "This site is run by MingMingStudio, a decentralized team of people interested in life and death education."
+    : "本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。";
+  const sign = $("footer .sign");
+  if (sign) sign.textContent = isEn()
+    ? "WHO LEFT US .TODAY — Remember, you too will depart"
+    : "WHO LEFT US .TODAY — 记住你终将离去";
+
+  paintStats();
+  renderChips();
+  render();
+}
+window.addEventListener("site:langchange", e => {
+  LANG = e.detail.lang;
+  const y = window.scrollY, open = curIdx;
+  applyHomeI18n();
+  if (open >= 0) openSheet(open);
+  window.scrollTo(0, y);
+});
+
 /* ═══════════ 启动 ═══════════ */
-renderChips();
-render();
+applyHomeI18n();
 /* 首屏绘制完成后再启动后台加载，不占用首次绘制 */
 if (window.DEATHS_REST) mergeFull();
 else if (window.requestIdleCallback) requestIdleCallback(() => loadFullData(), { timeout: 1200 });

@@ -9,6 +9,8 @@
 - identity（首页卡片/详情身份行）：优先 identityCN（中文），否则 identity
 - summary（首页卡片简介行）：取 summaryCN。旧首页把身份短语（=identityCN）塞在简介行，
   新规则已将其归位到身份行，避免身份/简介重复；真正的一句话简介（summaryCN）全部保留。
+- identityEn / summaryEn（英文模式）：从档案库同名英文/原文摘要字段透传，
+  供首页中英切换复用；缺失时前端按国别与领域回退。
 
 验证：旧首页 5416 条中文简介 = 5036 条身份短语（已归位身份行）+ 380 条 summaryCN（保留），
 内容零丢失。
@@ -30,6 +32,7 @@ COLS = [
     "id", "date", "name", "nameOrig", "country", "age", "fields",
     "identity", "summary", "bio", "facts", "obit", "portrait", "source",
     "region", "verified", "causeOfDeath", "causeCategory", "wikipedia",
+    "identityEn", "summaryEn",
 ]
 
 
@@ -59,6 +62,7 @@ def main():
             x.get("obit"), x.get("portrait"), x.get("source"),
             x.get("region"), x.get("verified"),
             x.get("causeOfDeath"), x.get("causeCategory"), x.get("wikipedia"),
+            x.get("identityEn"), x.get("summary"),
         ]
         assert len(row) == len(COLS)
         rows.append(row)
