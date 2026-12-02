@@ -75,7 +75,6 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:8px 18px 
 .card{border:1px solid var(--line);background:var(--paper-2);padding:20px 20px 16px;display:flex;flex-direction:column;gap:13px;transition:border-color .18s}
 .card:hover{border-color:var(--line-2)}
 .ep-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px}
-.ep-id{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:var(--ink-4);border:1px solid var(--line-2);padding:2px 6px}
 .ep-name{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0}
 .ep-name-orig{font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--ink-4)}
 .ep-text{font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-2);margin:0;white-space:pre-line}
@@ -232,7 +231,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
       const v=view(x);
       const showOrig = v.orig && v.orig !== v.text;
       html.push(`<article class="card">
-        <div class="ep-head"><span class="ep-id">${esc(x.id.slice(0,3).toUpperCase())}</span><h2 class="ep-name">${esc(v.name)}</h2><span class="ep-name-orig">${esc(x.nameOrig)}</span></div>
+        <div class="ep-head"><h2 class="ep-name">${esc(v.name)}</h2><span class="ep-name-orig">${esc(x.nameOrig)}</span></div>
         <p class="ep-text">${esc(v.text)}</p>
         ${showOrig?`<p class="ep-orig"><span class="ep-label">${esc(L.orig)}</span>${esc(v.orig)}</p>`:""}
         <p class="ep-src"><span class="ep-label">${esc(L.src)}</span>${esc(v.src)}${x.srcUrl?` <a href="${esc(x.srcUrl)}" target="_blank" rel="noopener noreferrer">↗</a>`:""}</p>
