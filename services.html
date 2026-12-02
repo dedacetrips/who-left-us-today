@@ -63,7 +63,7 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,46px);lin
 .hero-sub{color:var(--ink-2);max-width:680px;font-size:15px;margin:0}
 .hero-sub b{color:var(--ink);font-weight:400;border-bottom:1px solid var(--line-2)}
 .hero-note{color:var(--ink-4);font-size:12.5px;margin-top:14px}
-.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
   margin-top:26px;border:1px solid var(--line)}
 .stage{background:var(--paper-2);padding:12px 14px}
 .stage-ic{display:block;color:var(--ink-3);margin-bottom:7px;transition:color .18s}
@@ -136,6 +136,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   .topbar-spacer{display:none}
   .topnav{order:3;flex:0 0 100%;justify-content:flex-start}
   .filterbar{top:105px}
+  .stages{grid-template-columns:repeat(2,1fr)}
   .grid{grid-template-columns:1fr}
   .hero{padding-top:52px}
   .card .meta dt{flex:0 0 50px}
@@ -164,8 +165,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 <section class="hero">
   <p class="kicker">Life &amp; Death Service Atlas</p>
   <h1>关于死亡，我们或许需要知道的三十二件事。</h1>
-  <p class="hero-sub">把人生终局拆成 <b>六个阶段</b>，再把每个阶段拆成可独立实施的服务单元——每一项说明它是什么、为谁而做、以什么形式展开。服务在前端，告别才不至于仓促。</p>
-  <p class="hero-note">依据项目《核心服务项目实施手册》整理 · 六大阶段 32 项服务 · 本页只讲服务，不列机构名录</p>
+  <p class="hero-sub">死亡在哪里等候我们是不确定的，那就随时恭候它。事前考虑死亡也是事前考虑自由。谁学习了死亡，谁也学习了不被奴役。死亡的学问使我们超越任何束缚与强制。一个人明白了失去生命不是坏事，那么生命对他也就不存在坏事了。<br>——蒙田</p>
   <div class="stages" id="stages"></div>
 </section>
 
@@ -436,8 +436,7 @@ function applyI18n(){
     : "生命服务图谱 · 今天谁离开了我们";
   $(".kicker").textContent = ui("heroKicker","Life & Death Service Atlas");
   $("h1").textContent = ui("heroTitle","关于死亡，我们或许需要知道的三十二件事。");
-  $(".hero-sub").textContent = ui("heroSub","把人生终局拆成 六个阶段，再把每个阶段拆成可独立实施的服务单元——每一项说明它是什么、为谁而做、以什么形式展开。服务在前端，告别才不至于仓促。");
-  $(".hero-note").textContent = ui("heroNote","依据项目《核心服务项目实施手册》整理 · 六大阶段 32 项服务 · 本页只讲服务，不列机构名录");
+  $(".hero-sub").innerHTML = ui("heroSub","死亡在哪里等候我们是不确定的，那就随时恭候它。事前考虑死亡也是事前考虑自由。谁学习了死亡，谁也学习了不被奴役。死亡的学问使我们超越任何束缚与强制。一个人明白了失去生命不是坏事，那么生命对他也就不存在坏事了。<br>——蒙田");
   $("#kw").placeholder = ui("searchPlaceholder","搜索服务名称、对象或形式……（如：预嘱、桌游、居家、纪念）");
   const ps=document.querySelectorAll("footer p");
   if (ps[0]) ps[0].textContent = ui("footer1","本页为公开信息的编辑整理，不作商业用途，不构成任何服务推荐。");

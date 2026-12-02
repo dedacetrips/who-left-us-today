@@ -14,7 +14,7 @@
       brand: "Who Left Us Today",
       navToday: "Today",
       navHistory: "History",
-      navKnowledge: "More",
+      navKnowledge: "Knowledge",
       close: "Close",
       backToTop: "Back to top"
     }

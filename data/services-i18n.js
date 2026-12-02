@@ -3,8 +3,8 @@ window.SERVICES_I18N = {
   ui: {
     heroKicker: "Life & Death Service Atlas",
     heroTitle: "Thirty-two things we may need to know about death.",
-    heroSub: "We break the end of life into six stages, then into service units that can stand on their own—what each one is, who it serves and how it is delivered. When services come to the front, farewells need not be rushed.",
-    heroNote: "Compiled from the Core Service Implementation Handbook · Six stages, 32 services · This page lists services, not providers.",
+    // Montaigne, Essays, Book I, ch. 20 “That to philosophize is to learn to die”.
+    heroSub: "It is uncertain where death awaits us; let us await it everywhere. Premeditation of death is premeditation of freedom. He who has learned how to die has unlearned how to be a slave. Knowing how to die frees us from all subjection and constraint. There is nothing evil in life for the man who has thoroughly grasped that to be deprived of life is not an evil.<br>— Michel de Montaigne",
     searchPlaceholder: "Search services, audiences or formats… (e.g. advance directive, board game, home visit, memorial)",
     all: "All",
     count: "services shown · Six stages / 32 services",
