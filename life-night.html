@@ -101,9 +101,8 @@ p{margin:0 0 18px}
 .timeline{margin:28px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--ink-3);line-height:2}
 .join{display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:start;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
 .join p{font-family:var(--serif);font-size:14px;line-height:1.95;color:var(--ink-2)}
-.qr-card{border:1px solid var(--line);background:var(--paper-2);padding:12px}
-.qr-card img{width:100%;height:auto;display:block;border:1px solid var(--line-2)}
-.qr-caption{font-size:10px;line-height:1.7;color:var(--ink-4);margin:12px 0 0;white-space:pre-line}
+.qr-card{padding:0}
+.qr-card img{width:100%;height:auto;display:block}
 
 /* ── 页脚 ── */
 footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:20px;padding:34px 18px 44px;text-align:center}
@@ -210,7 +209,6 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
       </div>
       <div class="qr-card">
         <img id="qrImg" src="assets/life-night-qr.png" alt="生命之夜干事群二维码">
-        <p class="qr-caption" id="qrCaption"></p>
       </div>
     </div>
   </section>
@@ -342,7 +340,6 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
       joinTitle:"怎么加入",
       joinText:"扫二维码进群，说明你想守哪一组（G01—G08），以及你做过什么。我们会在48小时内回复。",
       qrAlt:"生命之夜干事群二维码",
-      qrCaption:"群聊：冥冥之中·生命之夜干事群\n二维码 7 天内（12月7日前）有效，重新进入将更新",
       foot1:"本页内容重新排版自《冥冥之中生命之夜共创项目》PDF，供活动说明使用；以原 PDF 为准。",
       footOrg:"本网站由对生命及死亡教育感兴趣的伙伴组成的去中心化团队冥冥之中（MingMingStudio）负责运营与管理。",
       sign:"WHO LEFT US .TODAY — 记住你终将离去"
@@ -379,7 +376,6 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
       joinTitle:"How to join",
       joinText:"Join the group by scanning the QR code. Tell us which group you want to guard (G01–G08), and what you have done. We will reply within 48 hours.",
       qrAlt:"QR code for the Life Night coordinators group",
-      qrCaption:"Group chat: MingMingStudio · Life Night coordinators\nThe QR code is valid for 7 days (until 7 Dec); re-entry will refresh it.",
       foot1:"This page is a redesigned presentation of the PDF project brief “MingMingStudio Life Night Co-creation Project”. The original PDF prevails.",
       footOrg:"This site is run by MingMingStudio, a decentralized group of people interested in life and death education.",
       sign:"WHO LEFT US .TODAY — Remember you will leave"
@@ -438,7 +434,7 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
     ).join("");
     $("#timeline").textContent=L.timeline;
     $("#joinTitle").textContent=L.joinTitle; $("#joinText").textContent=L.joinText;
-    $("#qrImg").setAttribute("alt", L.qrAlt); $("#qrCaption").textContent=L.qrCaption;
+    $("#qrImg").setAttribute("alt", L.qrAlt);
 
     $("#foot1").textContent=L.foot1; $("#footOrg").textContent=L.footOrg; $("#sign").textContent=L.sign;
 
