@@ -34,6 +34,39 @@ window.ARCHIVE_2026 = [
     "identityEn": "Indian film score composer and music producer"
   },
   {
+    "id": "20261202-dong-abay",
+    "date": "2026-12-02",
+    "name": "董·阿拜",
+    "nameOrig": "Dong Abay",
+    "country": "菲律宾",
+    "age": 55,
+    "fields": [
+      "文艺"
+    ],
+    "identity": "菲律宾创作歌手、另类摇滚乐队 Yano 创始主唱，1990 年代菲律宾摇滚复兴的代表人物。",
+    "summary": "以融合社会观察、幽默与批判的歌词著称，代表作《Banal Na Aso, Santong Kabayo》《Esem》《Tsinelas》。",
+    "summaryCN": "原名 Westdon Martin Abay，1971 年生于马尼拉；乐队之外投身环保与社会运动，2026 年 12 月 2 日家属确认去世。",
+    "bio": "董·阿拜（Dong Abay），原名 Westdon Martin Abay，1971 年 4 月 5 日生于菲律宾马尼拉，创作歌手、另类摇滚乐队 Yano 的创始主唱，也是 1990 年代菲律宾摇滚复兴运动的重要人物。他在菲律宾大学迪利曼校区求学期间加入演唱抗议歌曲的合唱团 Patatag，1994 年离校全职投入音乐，后于 2006 年返校完成菲律宾研究学位。1993 年，他与吉他手 Eric Gancio、贝斯手 Onie Badiang 组建 Yano；1994 年发行的同名首张专辑成为热门，作品以直白而尖锐的歌词讨论宗教虚伪、政府腐败与普通菲律宾人的日常困境，《Banal Na Aso, Santong Kabayo》《Trapo》《Kumusta Na?》《Esem》《Tsinelas》《Mc'Jo》等歌曲广为流传。在第三张专辑《Tara》录制期间离开 Yano 后，他于 2002 年与 Badiang 组建 Pan，专辑《Parnaso ng Payaso》中的《Hula》获 Awit 奖最佳民谣/流行录音；2005 年推出 EP《Sampol》，2006 年发行专辑《Flipino》，其后还有概念专辑《Rebulto》。2014 年他组建 Dong Abay Music Organization（D.A.M.O.），2017 年发行《Humanidad》。除音乐外，他还涉足诗歌、摄影、装置与行为艺术，创办 Abay School of Songwriting 指导年轻创作者，并出演 Lav Diaz 的《Phantosmia》（2024，威尼斯电影节首映）等独立电影。2012 年，他将自己绑在碧瑶市一棵松树上，抗议为商业开发砍伐松树，引发广泛关注。据奎松市警方报告，亲属于 2026 年 12 月 1 日 16 时 30 分在其奎松市家中发现他；家属随后于 12 月 2 日公开确认其去世，妻子 Ninj Reyes-Abay 向 GMA News 证实。死因未公开。",
+    "facts": [
+      "原名 Westdon Martin Abay，1971 年 4 月 5 日生于马尼拉，菲律宾创作歌手",
+      "1993 年组建 Yano，1994 年同名专辑成名，《Banal Na Aso, Santong Kabayo》《Esem》《Tsinelas》等代表作",
+      "后组建 Pan 与 D.A.M.O.，作品《Hula》获 Awit 奖，发行《Flipino》《Humanidad》等专辑",
+      "2012 年以绑树行为艺术抗议碧瑶市砍伐松树，长期投身环保与社会议题",
+      "出演 Lav Diaz《Phantosmia》（2024）等独立电影，创办歌曲创作学校",
+      "亲属 12/1 在其奎松市家中发现，家属 12/2 公开确认去世，享年 55 岁，死因未公开"
+    ],
+    "obit": true,
+    "portrait": null,
+    "source": "Manila Times / ABS-CBN / GMA News / Inquirer.net / Philstar（2026-12-02）",
+    "region": null,
+    "verified": "manual",
+    "causeOfDeath": null,
+    "causeCategory": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Dong_Abay",
+    "identityCN": "菲律宾创作歌手、Yano 乐队主唱",
+    "identityEn": "Filipino singer-songwriter, frontman of the band Yano"
+  },
+  {
     "id": "20261201-liu-shi-de",
     "date": "2026-12-01",
     "name": "刘世德",
