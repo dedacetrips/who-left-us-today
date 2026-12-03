@@ -26,7 +26,7 @@ window.SRI_MANIFEST = {
 "archive-data/2022.js": "sha384-zHM6MXEF9YdneXUGWSZPg8tr9VwNrvh8OrItKlzUDQkllUfUxWhCst3cW0j0dBa/",
 "archive-data/2023.js": "sha384-tNKlAm1pZ5C22Q4tbs+fEJXWixg/B9DlKqHgfSvAJQYk2p0RTXaU4hcrejKR6KJA",
 "archive-data/2024.js": "sha384-qJwFcJFPLAnQI+mtnkiQWF5F6EDYk5R8iESH6RHAUr8aEnertkmmTIQu6IDwqg54",
-"archive-data/2025.js": "sha384-Q3Tv+AJOGfChBQr3X2lWDDk7r5ZGJK8h0lWHpUtD5kOBiVX9jvNWBBcIGyWrp3qJ",
+"archive-data/2025.js": "sha384-LhOQ6sRtDVMFhrqJ7rniCy5dv7SSulrmrNeLWuI4TeilNC6uyjgma5ShHo5DC2E+",
 "archive-data/2026.js": "sha384-5W2i9IFaIiRIjGNsCFCzR4HsSUY7N//RXVDb8gpslunbfNLMtO48+kZW6GNdpMEn",
 "archive-data/archive-index.js": "sha384-h2fEaFxBC9YiDbE2GS+ve10+Z2/ntluZ6bx3+U/8d5Yfvdz/q00RtRxZi2BTZjKF",
 "archive-data/i18n.js": "sha384-ig1UwGcJ9X/QI5tTLTDr70cINJAQwQE4UoQRv2rflOTZXhw6dPpbEQ/HAtM1iMNz",
