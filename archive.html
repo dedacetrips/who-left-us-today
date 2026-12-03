@@ -718,7 +718,7 @@ function trCountry(c){
     return (LANG==="en" && I18N.country[p]) ? I18N.country[p] : p;
   }).join(LANG==="en" ? ", " : ";");
 }
-function trField(f){ return (LANG==="en" && I18N.field[f]) ? I18N.field[f] : f; }
+function trField(f){ if (f === "全部") return LANG==="en" ? "All" : "全部"; return (LANG==="en" && I18N.field[f]) ? I18N.field[f] : f; }
 function trCat(c){ return (LANG==="en" && I18N.category[c]) ? I18N.category[c] : c; }
 function trCause(c){ return (LANG==="en" && I18N.cause[c]) ? I18N.cause[c] : c; }
 /* 身份字段：中文模式优先 identityCN；英文模式优先 identityEn（已剥离人名）；
@@ -743,6 +743,15 @@ function trSummary(x){
 }
 /* 姓名：英文模式优先显示原文名 */
 function trName(x){ return (LANG==="en" && x.o) ? x.o : x.n; }
+/* 讣告等级徽标：英文模式显示英译 */
+const OBIT_LEVEL_EN = {
+  "官方完整讣告":"Full official obituary",
+  "官方发布·媒体节选":"Official release · Media excerpt",
+  "无公开讣告":"No public obituary",
+  "无公开讣告·归档库最小记录":"No public obituary · Minimal archive record",
+  "数据源·生平整理":"Data source · Biography compilation"
+};
+function trObitLevel(v){ return LANG==="en" ? (OBIT_LEVEL_EN[v] || v) : v; }
 
 let curYear = null;          // 当前年份字符串
 let RAW = [];                // 当前年份原始数据
@@ -852,7 +861,7 @@ function finishLoad(arr, meta){
     d: x.date, n: x.name, o: x.nameOrig || "", age: x.age || 0, c: x.country || "",
     f: x.fields || [], r: x.identity || "", idcn: x.identityCN || "", iden: x.identityEn || "", id: x.id,
     summaryEn: x.summary || "", summaryCn: x.summaryCN || "",
-    bio: x.bio || "", facts: x.facts || [],
+    bio: x.bio || "", facts: x.facts || [], bioEn: x.bioEn || "", factsEn: x.factsEn || [],
     obit: x.obit || null, portrait: x.portrait || null,
     src: x.source || "", wiki: x.wikipedia || null,
     cause: x.causeOfDeath || null, causeCat: x.causeCategory || null
@@ -979,7 +988,7 @@ function appendBatch(){
     }
     monthCounts[lastMonth] = (monthCounts[lastMonth] || 0) + items.length;
     const mh = timelineEl.querySelector(`.month-cnt[data-month="${lastMonth}"]`);
-    if (mh) mh.textContent = monthCounts[lastMonth] + " 位";
+    if (mh) mh.textContent = monthCounts[lastMonth] + PERSON_UNIT();
   });
   renderedCount += batch.length;
   $("#resultCount").textContent = resultText();
@@ -1104,7 +1113,7 @@ function bindObit(x){
       inner.innerHTML = obitHTML(o);
       inner.dataset.ready = LANG;
       inner.dataset.lv = o.level === "无公开讣告" ? "C" : "AB";
-      lv.textContent = o.level;
+      lv.textContent = trObitLevel(o.level);
       wrap.classList.add("open"); btn.dataset.state = "open";
       label.textContent = openLabel();
     });
@@ -1165,11 +1174,14 @@ function openSheet(idx){
     : `<div class="sheet-orig">${escHtml(x.o)}</div>`;
   const summary = trSummary(x);
   const summaryHtml = summary ? `<p class="sheet-summary">${escHtml(summary)}</p>` : "";
-  // 长文本（生平/要点/讣告）保留中文；英文模式标注说明
-  const bioNote = en ? `<div class="sheet-note">Biography available in Chinese only</div>` : "";
-  const bioHtml = x.bio ? `${bioNote}<p class="sheet-bio">${escHtml(x.bio)}</p>` : "";
-  const factsHtml = (x.facts && x.facts.length)
-    ? `<div class="sheet-sec-title">${en?"Key facts":"生平要点"}</div><ul class="fact-list">${x.facts.map(f => `<li>${escHtml(f)}</li>`).join("")}</ul>`
+  // 长文本：英文模式优先已译 bioEn / factsEn；原文本身为英文则直接沿用；否则标注仅中文
+  const bioText = en ? (x.bioEn || (x.bio && !/[\u4e00-\u9fff]/.test(x.bio) ? x.bio : "")) : x.bio;
+  const factsList = en ? (x.factsEn && x.factsEn.length ? x.factsEn : (x.facts && !x.facts.some(f=>/[\u4e00-\u9fff]/.test(f)) ? x.facts : [])) : x.facts;
+  const untranslated = en && x.bio && !bioText;
+  const bioNote = en ? `<div class="sheet-note">${untranslated ? "Biography available in Chinese only" : "Translated from the Chinese original"}</div>` : "";
+  const bioHtml = bioText ? `${bioNote}<p class="sheet-bio">${escHtml(bioText)}</p>` : "";
+  const factsHtml = (factsList && factsList.length)
+    ? `<div class="sheet-sec-title">${en?"Key facts":"生平要点"}</div><ul class="fact-list">${factsList.map(f => `<li>${escHtml(f)}</li>`).join("")}</ul>`
     : "";
   const obitHtml = x.obit ? `
     <button class="obit-btn" id="obitBtn" data-state="closed">

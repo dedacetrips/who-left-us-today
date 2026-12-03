@@ -32,7 +32,7 @@ COLS = [
     "id", "date", "name", "nameOrig", "country", "age", "fields",
     "identity", "summary", "bio", "facts", "obit", "portrait", "source",
     "region", "verified", "causeOfDeath", "causeCategory", "wikipedia",
-    "identityEn", "summaryEn",
+    "identityEn", "summaryEn", "bioEn", "factsEn",
 ]
 
 
@@ -63,6 +63,7 @@ def main():
             x.get("region"), x.get("verified"),
             x.get("causeOfDeath"), x.get("causeCategory"), x.get("wikipedia"),
             x.get("identityEn"), x.get("summary"),
+            x.get("bioEn"), x.get("factsEn"),
         ]
         assert len(row) == len(COLS)
         rows.append(row)

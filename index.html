@@ -715,6 +715,15 @@ function trIdentity(x){
 }
 function trSummary(x){ return isEn() ? (x.summaryEn || "") : (x.s || ""); }
 function trName(x){ return isEn() ? (x.o || x.n) : x.n; }
+/* 讣告等级徽标：英文模式显示英译 */
+const OBIT_LEVEL_EN = {
+  "官方完整讣告":"Full official obituary",
+  "官方发布·媒体节选":"Official release · Media excerpt",
+  "无公开讣告":"No public obituary",
+  "无公开讣告·归档库最小记录":"No public obituary · Minimal archive record",
+  "数据源·生平整理":"Data source · Biography compilation"
+};
+function trObitLevel(v){ return isEn() ? (OBIT_LEVEL_EN[v] || v) : v; }
 
 /* 列式压缩（cols 键名 + rows 行数组）还原成对象数组，兼容旧的对象数组格式。 */
 const _dd = window.DEATHS_DATA;
@@ -726,7 +735,7 @@ function toData(x){
   return {
     d: x.date, n: x.name, o: x.nameOrig || "", age: x.age || 0, c: x.country || "",
     f: x.fields || [], r: x.identity || "", s: x.summary || "",
-    bio: x.bio || "", facts: x.facts || [], src: x.source || "",
+    bio: x.bio || "", facts: x.facts || [], bioEn: x.bioEn || "", factsEn: x.factsEn || [], src: x.source || "",
     portrait: x.portrait || null, obit: x.obit || null, id: x.id,
     cause: x.causeOfDeath || null, causeCat: x.causeCategory || null, wiki: x.wikipedia || null,
     identityEn: x.identityEn || "", summaryEn: x.summaryEn || ""
@@ -1206,7 +1215,7 @@ function bindObit(x){
       inner.innerHTML = obitHTML(o);
       inner.dataset.ready = "1";
       inner.dataset.lv = o.level === "无公开讣告" ? "C" : "AB";
-      lv.textContent = o.level;
+      lv.textContent = trObitLevel(o.level);
       wrap.classList.add("open");
       btn.dataset.state = "open";
       label.textContent = inner.dataset.lv === "C" ? L.collapse : L.collapseObit;
@@ -1228,8 +1237,11 @@ function openSheet(idx){
     : `<div class="sheet-orig">${escHtml(x.o)}</div>`;
   const summary = trSummary(x);
   const summaryHtml = summary ? `<p class="sheet-summary">${escHtml(summary)}</p>` : "";
-  const bioNote = en ? `<div class="sheet-note">Biography and key facts available in Chinese only</div>` : "";
-  const bioHtml = x.bio ? `${bioNote}<p class="sheet-bio">${escHtml(x.bio)}</p>` : "";
+  const bioText = en ? (x.bioEn || (x.bio && !/[\u4e00-\u9fff]/.test(x.bio) ? x.bio : "")) : x.bio;
+  const factsList = en ? (x.factsEn && x.factsEn.length ? x.factsEn : (x.facts && !x.facts.some(f=>/[\u4e00-\u9fff]/.test(f)) ? x.facts : [])) : x.facts;
+  const untranslated = en && x.bio && !bioText;
+  const bioNote = en ? `<div class="sheet-note">${untranslated ? "Biography and key facts available in Chinese only" : "Translated from the Chinese original"}</div>` : "";
+  const bioHtml = (en ? bioText : x.bio) ? `${bioNote}<p class="sheet-bio">${escHtml(en ? bioText : x.bio)}</p>` : "";
   const causeHtml = x.cause
     ? `${escHtml(trCause(x.cause))}${x.causeCat ? `<span class="fact-cat">${escHtml(trCat(x.causeCat))}</span>` : ""}`
     : `<span class="fact-none">${unknown}</span>`;
@@ -1253,7 +1265,7 @@ function openSheet(idx){
       <div class="fact"><span class="fact-k">${en?"Cause of death":"死因"}</span><span class="fact-v">${causeHtml}</span></div>
     </div>
     ${bioHtml}
-    ${(x.facts && x.facts.length) ? `<div class="sheet-sec-title">${en?"Key facts":"生平要点"}</div><ul class="fact-list">${x.facts.map(f => `<li>${escHtml(f)}</li>`).join("")}</ul>` : ""}
+    ${(factsList && factsList.length) ? `<div class="sheet-sec-title">${en?"Key facts":"生平要点"}</div><ul class="fact-list">${factsList.map(f => `<li>${escHtml(f)}</li>`).join("")}</ul>` : ""}
     ${x.obit ? `
     <button class="obit-btn" id="obitBtn" data-state="closed">
       <span class="obit-btn-t">${en?"Read obituary":"阅读讣告原文"}</span>
