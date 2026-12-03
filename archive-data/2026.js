@@ -122793,7 +122793,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "石英危机里他押注机械表，替一个家族品牌守住了「没人真正拥有」的独立。"
+    "summaryCN": "石英危机里他押注机械表，替一个家族品牌守住了「没人真正拥有」的独立。",
+    "bioEn": "Philippe Stern was born in Geneva in 1938, the third generation of the Stern family. In 1932 his grandfather Charles and uncle Jean acquired Patek Philippe, while his father Henry built up the brand's international distribution network. He joined the company in 1966, became chief executive officer in 1977, and served as president from 1993 to 2009.\n\nHe took over at the depths of the quartz crisis, but refused to switch production to quartz watches to cut costs, holding fast to mechanical watchmaking and family independence. He advanced the vertical integration of production, moved the headquarters to Plan-les-Ouates in Geneva in 1996, and that same year launched the advertising line 'No one can own a Patek Philippe. You merely look after it for the next generation.' In 2009 he oversaw the creation of the Patek Philippe Seal and handed management over to his son Thierry.\n\nHe died peacefully on 14 June 2026, aged 87; the brand announced his death the following day.",
+    "factsEn": [
+      "Became chief executive officer of Patek Philippe in 1977 and served as president from 1993 to 2009",
+      "Led the creation of the Patek Philippe Seal quality standard in 2009",
+      "Throughout his tenure he upheld family independence and refused to sell the brand to a large luxury conglomerate"
+    ]
   },
   {
     "id": "20260614-andy-lewis-performer",
@@ -123555,7 +123561,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他唱了八年黑豹，最出名的角色却是《三国演义》里那个早早战死的张苞。"
+    "summaryCN": "他唱了八年黑豹，最出名的角色却是《三国演义》里那个早早战死的张苞。",
+    "bioEn": "Zhang Kepeng was born in Beijing in April 1972, also known as Zhang Dapeng or Dapeng. He graduated from the Performance Department of the National Academy of Chinese Theatre Arts in 1995, specializing in the tongchui hualian (copper-hammer painted-face) role in Peking opera. In 1991 he played Zhu Bajie in the film Xixing Pingyao, and in 1994 he played Zhang Bao, son of Zhang Fei, in CCTV's television series Romance of the Three Kingdoms.\n\nWhen Qin Yong left in 2005, he took over as lead singer of the Black Panther band and stayed for eight years; during that period the band released no new albums and mainly performed older songs. He left in 2013 over differences in musical outlook, and Zhang Qi succeeded him.\n\nAfter leaving, he served as music director for Yunnan Television's Chinese Love Song Collection and frequently appeared on stage with the Laopijiang band. His health had been poor in recent years, and in August 2025 he still performed from a wheelchair in Altay, singing Huaji (Flower Sacrifice). He died of illness in the early hours of 13 June 2026, aged 54.",
+    "factsEn": [
+      "Succeeded Qin Yong as lead singer of Black Panther in 2005 and left the band in 2013 over differences in musical outlook",
+      "Graduated from the Performance Department of the National Academy of Chinese Theatre Arts in 1995, specializing in the tongchui hualian painted-face role in Peking opera",
+      "Played Zhu Bajie in Xixing Pingyao in 1991 and Zhang Bao in the 1994 version of Romance of the Three Kingdoms"
+    ]
   },
   {
     "id": "20260613-aldon-smith",
@@ -124526,7 +124538,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "她给自己办过一场生前告别会，把想说的话都说完，然后安静地走了。"
+    "summaryCN": "她给自己办过一场生前告别会，把想说的话都说完，然后安静地走了。",
+    "bioEn": "Chen Min'er was born in Hong Kong, China in 1959. In 1979 she enrolled in the eighth class of TVB's artist training programme, the same class as her future husband Liu Kai-chi. With her fresh, elegant looks and eloquence, she became one of TVB's leading actresses in the 1980s.\n\nShe starred opposite Andy Lau in The Foxbat and also appeared in Tianjiang Caishen, Shenyong CID and Nan'er Bense, often playing teachers, social workers and lawyers. She married Liu Kai-chi in 1987 and had three sons; their youngest son developed leukaemia at the age of three and died at five.\n\nAfter Liu Kai-chi died of stomach cancer in 2021, she lived a low-profile life. A chronic illness sufferer, she underwent major surgery in 2025; before the operation she settled her affairs with her two sons and held a 'farewell while still alive' gathering, saying that if death came she was 'OK'. She died at Prince of Wales Hospital on the morning of 12 June 2026.",
+    "factsEn": [
+      "Enrolled in the eighth class of TVB's artist training programme in 1979, the same class as Liu Kai-chi",
+      "Starred opposite Andy Lau in The Foxbat and also appeared in Tianjiang Caishen and Nan'er Bense",
+      "Held a 'farewell while still alive' gathering before major surgery in 2025 and settled her affairs with her family"
+    ]
   },
   {
     "id": "20260612-al-closter",
@@ -127000,7 +127018,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "港姐季军、抗癌四年，她把自己的病房写成日记，一直写到最后一页才停笔。"
+    "summaryCN": "港姐季军、抗癌四年，她把自己的病房写成日记，一直写到最后一页才停笔。",
+    "bioEn": "Ng Man-yan was born in Hong Kong, China in October 1974. She entered show business after placing third in the 1998 Miss Hong Kong pageant, becoming a TVB artist. She appeared in series such as Jieshi de Tonghua, Qingmi Dahua Wang and Kung Fu Football, and also worked as a programme host.\n\nShe was diagnosed with breast cancer in 2022, announced a relapse in 2024, and in 2025 the disease progressed to stage IV, spreading to her coccyx and liver; in 2026 it spread to her brain. During treatment she was swindled out of all her savings and sold the gold jewellery from her wedding to pay for medication, while politely declining friends' offers to raise money for her. She recorded her battle with cancer as a video diary and held a memorial service for herself while still alive, saying this helped her overcome her fear of death. In 2025 she released her first song, Chongsheng (Rebirth), winning the 'Newcomer I Support' award at the Metro Radio Hits Awards.\n\nShe died in her sleep at a hospital in the early morning of 9 June 2026, aged 51.",
+    "factsEn": [
+      "Placed third in the 1998 Miss Hong Kong pageant, contestant number 6",
+      "Released the single Chongsheng (Rebirth) in 2025 and won a newcomer award at the Metro Radio Hits Awards",
+      "Was swindled out of her savings during cancer treatment and sold her wedding gold to pay medical bills"
+    ]
   },
   {
     "id": "20260609-albert-sans",
@@ -128069,7 +128093,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "在鸡蛋大小的心脏里硬开出一条通路，他为无数先心病孩子争回了完整的一生。"
+    "summaryCN": "在鸡蛋大小的心脏里硬开出一条通路，他为无数先心病孩子争回了完整的一生。",
+    "bioEn": "Zhou Aiqing graduated from the Department of Paediatrics at Shanghai Second Medical College in 1961 and spent nearly sixty years working in paediatric cardiology at Xinhua Hospital. He was one of the pioneers of paediatric cardiovascular medicine at Xinhua Hospital and formerly served as director of the Cardiology Department at Shanghai Children's Medical Center.\n\nIn the early 1980s he pioneered clinical research in China on cyanotic congenital heart disease in infants. In 1981 he published the first systematic report on balloon atrial septostomy for neonatal complete transposition of the great arteries, and went on to develop more than ten interventional diagnostic and therapeutic techniques that were firsts in China. From 1986 to 1989 he led the development of a domestically produced balloon dilation catheter, filling a gap in the country. He was chief editor of China's first monograph on interventional diagnosis and treatment of congenital heart disease, Cardiac Catheterization: Diagnosis and Treatment of Congenital Heart Disease.\n\nHe often said, 'Children are not miniature adults.' He died in Shanghai at 19:54 on 8 June 2026, aged 89.",
+    "factsEn": [
+      "Published China's first systematic report on neonatal balloon atrial septostomy in 1981",
+      "Led the development of a domestically produced balloon dilation catheter, filling a domestic technological gap",
+      "Received the China Paediatrician Lifetime Achievement Award and the China Interventional Cardiology Lifetime Achievement Award"
+    ]
   },
   {
     "id": "2026-06-08-河野洋平",
@@ -128097,7 +128127,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "胰腺癌",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "一份承认强征「慰安妇」并谢罪的谈话，让他在历史的账本上留下了自己的名字。"
+    "summaryCN": "一份承认强征「慰安妇」并谢罪的谈话，让他在历史的账本上留下了自己的名字。",
+    "bioEn": "Yohei Kono was born in Kanagawa Prefecture in 1937; his father, Ichiro Kono, was also a prominent political figure. First elected to the House of Representatives in 1967, he went on to serve as Chief Cabinet Secretary, Minister of Foreign Affairs and Speaker of the House of Representatives, and also led the Liberal Democratic Party, though he never became prime minister.\n\nIn August 1993, as Chief Cabinet Secretary, he issued the 'Kono Statement', through which the Japanese government acknowledged for the first time that the military had been directly involved in setting up 'comfort stations' and forcibly recruiting local women in the Korean Peninsula, China and elsewhere, and expressed apology and remorse. Together with the 'Murayama Statement', it became a cornerstone of Japan's post-war historical understanding. He opposed prime ministers' visits to Yasukuni Shrine and upheld the one-China principle. From 2006 he served as chairman of the Japan International Trade Promotion Association, leading delegations to China almost every year thereafter.\n\nHe died of pancreatic cancer on 8 June 2026, aged 89. On his deathbed he said tearfully that he wanted to visit China once more.",
+    "factsEn": [
+      "Issued the Kono Statement in 1993, acknowledging the Japanese military's forced recruitment of 'comfort women' and apologizing",
+      "Became chairman of the Japan International Trade Promotion Association in 2006 and visited China almost every year thereafter",
+      "Long opposed Japanese prime ministers' visits to Yasukuni Shrine and upheld the one-China principle"
+    ]
   },
   {
     "id": "20260608-alain-schifres",
@@ -129685,7 +129721,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "挥泪斩马谡那一场，他把悔恨与不甘全留在眼眶里，四十年后仍被人反复回看。"
+    "summaryCN": "挥泪斩马谡那一场，他把悔恨与不甘全留在眼眶里，四十年后仍被人反复回看。",
+    "bioEn": "Zhang Zhizhong was born in Wanrong, Shanxi, in February 1957. In 1979 he was admitted to the spoken-drama class of the Shanxi Drama School, and in 1983 he joined the Shanxi Modern Drama Theatre, spending more than forty years on stage and starring in over twenty plays and more than fifty television dramas and comic skits.\n\nAudiences remember him best for two television roles: Ma Su in the 1994 Romance of the Three Kingdoms and Chao Gai in the 1998 Water Margin. In the famous 'weeping execution of Ma Su' scene he conveyed remorse and bitter disappointment to the bone; the latter role was the 'Heavenly King with the Pagoda', whose story runs from the hijacking of the birthday gifts convoy to his death by an arrow at Zengtou Market. On stage he played Xu Lingxiang in Beginning of Autumn and Phagpa in The Imperial Preceptor of the Yuan Dynasty: Phagpa. He won the Plum Blossom Award for Chinese Theatre in 2000 and the Golden Lion Award for Chinese Spoken Drama the following year. He was also a delegate to the 17th National Congress of the Communist Party of China and received a special government allowance from the State Council.\n\nHe died of illness in Taiyuan on the afternoon of 6 June 2026, aged 70.",
+    "factsEn": [
+      "Played Ma Su in the 1994 Romance of the Three Kingdoms and Chao Gai in the 1998 Water Margin",
+      "Won the Plum Blossom Award for Chinese Theatre in 2000 for the play The Imperial Preceptor of the Yuan Dynasty: Phagpa",
+      "The play Beginning of Autumn, in which he starred, was performed more than a hundred times on both sides of the Taiwan Strait"
+    ]
   },
   {
     "id": "20260606-abdul-ganiyu-ambali",
@@ -132655,7 +132697,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "周润发当年差点被艺训班刷掉，是他投了那一票；香港舞台剧半个班底，也是他带出来的。"
+    "summaryCN": "周润发当年差点被艺训班刷掉，是他投了那一票；香港舞台剧半个班底，也是他带出来的。",
+    "bioEn": "Chung King-fai was born in Hong Kong, China in March 1937, with ancestral roots in Taishan, Guangdong. He earned a bachelor's degree from Oklahoma Baptist University and a Master of Fine Arts from the Yale School of Drama. He joined TVB as a senior director in 1967 and was promoted to programme manager the same year.\n\nIn 1971 he proposed to TVB the establishment of a one-year artist training course and personally taught the first four intakes; Chow Yun-fat's awkward audition nearly cost him a place, and Chung cast the decisive vote in his favour. From 1983 to 2001 he served as the founding dean of the School of Drama at the Hong Kong Academy for Performing Arts, and in 1984 he founded the Hong Kong Drama Association.\n\nOn stage he directed more than eighty productions, won the Hong Kong Drama Award for Best Actor eight times and Best Director four times, and received the Silver Bauhinia Star in 2013. On television he appeared in Tiansun Yeye, Legal Mavericks and Line Walker, and narrated Stories of Other Lands. He withdrew from public life after a colorectal cancer diagnosis in 2016.",
+    "factsEn": [
+      "Proposed the TVB artist training course in 1971 and taught the first four intakes",
+      "Served as founding dean of the School of Drama at the Hong Kong Academy for Performing Arts from 1983 to 2001",
+      "Won the Hong Kong Drama Award for Best Actor eight times and Best Director four times, and received the Silver Bauhinia Star in 2013"
+    ]
   },
   {
     "id": "20260603-a-k-m-rahmatullah",
@@ -133704,7 +133752,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "《你把我灌醉》在华语乐坛唱了三十多年，作曲的那个人自己在夏威夷安静地走了。"
+    "summaryCN": "《你把我灌醉》在华语乐坛唱了三十多年，作曲的那个人自己在夏威夷安静地走了。",
+    "bioEn": "David Huang was born in Hong Kong, China in September 1964. His mother was Zhang Lüheng, and his maternal grandfather was Zhang Xuesen, a younger brother of Zhang Xueliang. He grew up in Hawaii as a child. At university a teacher gave him a guitar, and he taught himself to play and to compose. He debuted in 1988 with his first album David Huang; the 1990 album Rang Meigeren Xin Sui established his footing, and 'Ni Ba Wo Guan Zui' from the 1994 album Shouxia Liuqing became a much-loved classic of Chinese-language pop.\n\nA singer, songwriter and arranger, he won the Golden Melody Award for Best Arranger for Qiutian 1944 (Autumn 1944). At the end of December 2025 he left Taiwan, China and moved to Hawaii; relatives said that in the final month of his life he still looked forward to starting afresh with his music.\n\nHe died at his sister's home in Honolulu on 2 June 2026 (Honolulu time; 3 June Beijing time), aged 61; his family announced the news through a statement from their lawyer.",
+    "factsEn": [
+      "The title track of the 1990 album Rang Meigeren Xin Sui became one of his signature songs",
+      "'Ni Ba Wo Guan Zui' was covered by A-Mei, Huang Xiaohu, Jam Hsiao and others",
+      "Won the Golden Melody Award for Best Arranger for Qiutian 1944 (Autumn 1944)"
+    ]
   },
   {
     "id": "2026-06-01-魏宗万",
@@ -133732,7 +133786,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他把鹰视狼顾演成一眼定格的阴影，三十多年过去，提起司马懿仍是他那张脸。"
+    "summaryCN": "他把鹰视狼顾演成一眼定格的阴影，三十多年过去，提起司马懿仍是他那张脸。",
+    "bioEn": "Wei Zongwan was born in Shanghai in November 1938. In his early years he worked as a fitter at the Shanghai Turbine Works, and only gained admission to the Shanghai Theatre Academy after taking the entrance examination three times. After graduating in 1963 he joined the Shanghai People's Art Theatre, spending more than twenty years on the spoken-drama stage before formally shifting to film and television at the age of 44.\n\nHe made his film debut in 1983 with One and Eight, and in 1993 won the Golden Rooster Award for Best Supporting Actor for his role as Lao Gui in San Mao Joins the Army. He played Sima Yi in Romance of the Three Kingdoms in 1994 and Gao Qiu in Water Margin in 1998; these two villains, one outwardly upright and one wholly sinister, both became irreplaceable screen figures. Throughout his life he declined commercial endorsements and variety shows, believing an actor's value lay solely in his roles.\n\nHe died of illness at Huadong Hospital in Shanghai on 1 June 2026, aged 89; the farewell ceremony was held at the Longhua Funeral Home on 5 June.",
+    "factsEn": [
+      "Made his film debut in 1983 in One and Eight",
+      "Won the Golden Rooster Award for Best Supporting Actor in 1993 for the role of Lao Gui in San Mao Joins the Army",
+      "Hou Baolin once gave him four lines of advice: 'Get it just right, leave room; better too little than too much.'"
+    ]
   },
   {
     "id": "20260601-alan-haselhurst",
@@ -134598,7 +134658,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "疾病（未详）",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "为了弄清歼-8 抖振的来由，他瞒着家人坐上教练机，三次跟到天上去看。"
+    "summaryCN": "为了弄清歼-8 抖振的来由，他瞒着家人坐上教练机，三次跟到天上去看。",
+    "bioEn": "Gu Songfen was born in Suzhou, Jiangsu, in February 1930; his father was the sinologist Gu Tinglong. When Japanese forces bombed Beiping in 1937, the seven-year-old resolved to design aircraft, and on his tenth birthday he received a model aircraft from his uncle. He graduated from the Department of Aeronautics at Shanghai Jiao Tong University in 1951.\n\nHis first assignment was the aerodynamic design of the JJ-1 trainer; with no precedent in China, he cycled to the library of Beihang University to copy foreign references. When the J-8 project was launched in 1964, he first served as deputy chief designer in charge of aerodynamics and later as chief designer; to investigate buffeting caused by engine exhaust, he secretly flew three times in a trainer aircraft to observe at close range, without telling his family.\n\nHe laid the foundation for China's aerodynamic design of subsonic and supersonic aircraft, was the only person in Chinese aviation to be an academician of both the Chinese Academy of Sciences and the Chinese Academy of Engineering, and won the 2020 State Preeminent Science and Technology Award. He died in Beijing at 21:11 on 31 May 2026.",
+    "factsEn": [
+      "The only dual academician of the Chinese Academy of Sciences and the Chinese Academy of Engineering in China's aviation sector; elected a member of the Chinese Academy of Sciences in 1991",
+      "Led the aerodynamic and overall design of the JJ-1, J-8 and J-8II",
+      "Winner of the 2020 State Preeminent Science and Technology Award and also of a Special Prize of the State Science and Technology Progress Award"
+    ]
   },
   {
     "id": "2026-05-31-菅原洋一",
@@ -134627,7 +134693,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "淋巴瘤",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "他把探戈的低音唱成日本歌谣，红白歌会连着二十二年为他留了位置。"
+    "summaryCN": "他把探戈的低音唱成日本歌谣，红白歌会连着二十二年为他留了位置。",
+    "bioEn": "Yoichi Sugahara was born on 21 August 1933 in Kakogawa, Hyogo Prefecture. He became fascinated with tango in middle school and graduated at the top of his class from the vocal music special course at Kunitachi College of Music, after which he sang in tango cafés until bandleader Shinpei Hayakawa spotted him; he debuted as a tango singer in 1958.\n\nIn 1967 'Shiritakunai' (I Don't Want to Know) sold 800,000 copies, and he made his first appearance on NHK's Kōhaku Uta Gassen, going on to appear for 22 consecutive years as a mainstay of the White Team. In 1968 'Dare mo Inai' (Nobody Is There) won the vocal prize at the Japan Record Awards, and in 1970 'Kyō de Owakare' (Parting Today) won the Japan Record Award. In later years he continued his 'neo-classical concerts' with live singing and live accompaniment, and in April 2026 he still took the stage in a wheelchair in Ueno, Tokyo.\n\nHe died of malignant lymphoma at a hospital in Tokyo at 9:26 a.m. on 31 May 2026, aged 92.",
+    "factsEn": [
+      "'Shiritakunai' sold more than 800,000 copies in 1967",
+      "Appeared on NHK's Kōhaku Uta Gassen for 22 consecutive years",
+      "Won the Japan Record Award in 1970 with 'Kyō de Owakare'",
+      "Gave a concert in Ueno, Tokyo one month before his death"
+    ]
   },
   {
     "id": "2026-05-31-陈宝存",
@@ -134656,7 +134729,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "晋铎六十余载，他在澳门六座堂区之间搬来搬去，一句「去哪里服务，就去那里」。"
+    "summaryCN": "晋铎六十余载，他在澳门六座堂区之间搬来搬去，一句「去哪里服务，就去那里」。",
+    "bioEn": "Chen Baocun was born in Macao, China on 5 March 1937, was baptised at the Church of Our Lady of Hope the following 21 April, and was ordained a priest on 28 June 1964. Over more than sixty years his pastoral ministry took him across Macao, China: Our Lady of Hope, St. Anthony's, the Cathedral, Our Lady of Carmel, Our Lady of Fátima and St. Lawrence's, most often as parish priest.\n\nBesides parish work, he was spiritual director of the Legion of Mary and director of the John XXIII Social Service Centre; from 1981 he also served as pastoral chaplain to all the elderly homes run by Caritas, and from 1991 to 1992 he was principal of Shengshan School. In 2014 he became assistant parish priest at St. Anthony's, and formally retired on 31 August 2018. Parishioners remembered him as diligent, humble and a good listener.\n\nHe died of illness at Macao Union Hospital in Macao, China on 31 May 2026, aged 89.",
+    "factsEn": [
+      "Ordained a priest on 28 June 1964 and served for more than sixty years",
+      "Served as parish priest or assistant parish priest at six parishes in Macao, China",
+      "Served as pastoral chaplain to Caritas elderly homes from 1981",
+      "The funeral Mass was held on 13 June 2026"
+    ]
   },
   {
     "id": "20260531-alan-l-gropman",
@@ -135406,7 +135486,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Julio_Le_Parc",
-    "summaryCN": "他让观众走进作品，伸手拨动光影——艺术从此不只是「看」，还可以被触碰。"
+    "summaryCN": "他让观众走进作品，伸手拨动光影——艺术从此不只是「看」，还可以被触碰。",
+    "bioEn": "Julio Le Parc was born on 23 September 1928 in Palmira, Mendoza, Argentina, and left home at thirteen to study painting in Buenos Aires. In 1958 he won a French government scholarship and went to Paris, never truly leaving. In 1960 he co-founded the Groupe de Recherche d'Art Visuel (GRAV) with François Morellet and others, treating light, movement, reflection and the footsteps of viewers as artistic materials.\n\nIn 1966 he won the grand prize for painting at the Venice Biennale; two years later he was expelled from France for taking part in the May 1968 events, but continued his experiments with light and movement. His works are held by the Museum of Modern Art in New York, the Centre Pompidou and Tate Modern. He did not live to see the major retrospective Tate had scheduled to open on 11 June.\n\nHe died in Paris on 30 May 2026, aged 97.",
+    "factsEn": [
+      "Co-founded the Groupe de Recherche d'Art Visuel (GRAV) in 1960",
+      "Won the grand prize for painting at the Venice Biennale in 1966",
+      "His works are held by the Museum of Modern Art in New York, the Centre Pompidou and Tate",
+      "The Tate retrospective opened twelve days after his death"
+    ]
   },
   {
     "id": "2026-05-30-郑琇月",
@@ -135435,7 +135522,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "一首〈白色的爱〉唱遍全台，而她最懂的，是歌里那些进工厂养家的女工。"
+    "summaryCN": "一首〈白色的爱〉唱遍全台，而她最懂的，是歌里那些进工厂养家的女工。",
+    "bioEn": "Zheng Xiuyue was born in New Taipei City, Taiwan, China and worked her way through school as a teenager, packaging products at the Wei Wang company. Her brother entered her in a singing contest run by the Chen Heping Variety Troupe; she won first place and was spotted by Yueqiu Records, launching her singing career. She once shared the stage with Feng Feifei.\n\nIn 1977 she released her debut album, The Story of a Female Worker, singing about her own path in life; unexpectedly it became an anthem for working women of that era and was later adapted into a film of the same name. She made hits of 'Baise de Ai', 'Niuli Ge', 'Liuyue Molii' and 'Ke'ai de Huarui', working with leading Taiwanese-language song figures such as Lin Lihan, Yang Sanlang, Zhou Tianwang and Wu Jinhuai. After marrying she faded from the music scene and ran a hot-spring resort in Beitou with her husband; her daughter He Yiqi also became a singer.\n\nShe died of lung adenocarcinoma in the early hours of 30 May 2026, aged 69.",
+    "factsEn": [
+      "'Baise de Ai' was the theme song of the television series of the same name and became a hit across Taiwan, China in 1979",
+      "Released her debut album The Story of a Female Worker in 1977",
+      "Worked as a packaging worker at the Wei Wang company and studied part-time before her debut",
+      "Her daughter He Yiqi followed in her footsteps and also became a singer"
+    ]
   },
   {
     "id": "20260530-b-s-dhaliwal",
@@ -136118,7 +136212,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "贴上胡子是黄麒英，摘下胡子是李莲英——一张脸在正邪之间来回，人唤千面如来。"
+    "summaryCN": "贴上胡子是黄麒英，摘下胡子是李莲英——一张脸在正邪之间来回，人唤千面如来。",
+    "bioEn": "Liu Xun was born in Beijing on 10 April 1939. He entered a Peking opera training school at six, receiving guidance from masters such as Li Wanchun and Gai Jiaotian, and after graduating in 1958 joined the China National Peking Opera Company, where he taught for more than twenty years. In 1980 he moved south to Hong Kong, China and became an instructor at the Hong Kong Academy for Performing Arts, turning to the study of Cantonese opera; noted performers such as Law Kar-ying and Liza Wang studied under him.\n\nIn 1986 he served as opera coach for Tsui Hark's Peking Opera Blues and also took a small cameo role, entering the film industry as a newcomer at the age of 47. He went on to play supporting roles in nearly a hundred Hong Kong films: the eunuch Gu Jinfu in The Swordsman (1990) earned him a nomination for Best Supporting Actor at the 10th Hong Kong Film Awards, while roles such as Jia Ting in New Dragon Inn, Li Lianying in Hail the Judge and Huang Qiying in Once Upon a Time in China established him in both upright and villainous parts.\n\nHe died in Hong Kong, China on the afternoon of 29 May 2026, aged 87.",
+    "factsEn": [
+      "Nominated for Best Supporting Actor at the Hong Kong Film Awards in 1990 for The Swordsman",
+      "Coordinator and artistic director of the Chinese opera programme at the Hong Kong Academy for Performing Arts",
+      "Opera teacher to noted Cantonese opera performers such as Law Kar-ying and Liza Wang",
+      "Named an Honorary Fellow of the Hong Kong Academy for Performing Arts in 2019"
+    ]
   },
   {
     "id": "2026-05-29-刘红梅",
@@ -136147,7 +136248,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "荧幕上她只演了几场配角，讲台上她却把中国音乐剧的第一批学生带了出来。"
+    "summaryCN": "荧幕上她只演了几场配角，讲台上她却把中国音乐剧的第一批学生带了出来。",
+    "bioEn": "Liu Hongmei was born in December 1965. She practised martial arts from childhood and won a children's wushu championship, later switching to dance; her physical training led Jet Li to cast her, and she played Luo Bing in Fong Sai-yuk and the sister of Liu Jin in Tai Chi Master. In the CCTV version of Water Margin she played the wife of Jiang the Gate God; with few scenes, she nevertheless left a memorable face.\n\nShe graduated from the Performance Department of the Central Academy of Drama in 1991 and stayed on to teach for more than thirty years. She was one of the pioneers of the academy's musical theatre programme, serving as head of the Musical Theatre Department and Communist Party of China branch secretary of the Performance Department, bringing West Side Story and Crazy for You into the classroom and adapting Ba Jin's Family into a musical. Sun Honglei, Jin Dong and Zhang Xincheng were among her students. In 2025 she received the Beijing March 8th Red Banner Medal.\n\nShe died of illness in Beijing in the early morning of 29 May 2026, aged 61.",
+    "factsEn": [
+      "Graduated from the Performance Department of the Central Academy of Drama in 1991 and joined its faculty",
+      "Served as head of the Musical Theatre Department and Communist Party of China branch secretary of the Performance Department at the Central Academy of Drama",
+      "Her students included actors such as Sun Honglei, Jin Dong and Zhang Xincheng",
+      "Played the wife of Jiang the Gate God in the CCTV version of Water Margin"
+    ]
   },
   {
     "id": "2026-05-29-埃德加·莫兰",
@@ -136176,7 +136284,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Morin",
-    "summaryCN": "他用「复杂性」三个字提醒世人：把事物拆成零件来理解，就永远理解不了它。"
+    "summaryCN": "他用「复杂性」三个字提醒世人：把事物拆成零件来理解，就永远理解不了它。",
+    "bioEn": "Edgar Morin was born in Paris in 1921, originally named Edgar Nahoum. During the Second World War he joined the Resistance, using the pseudonym 'Morin', which he kept for the rest of his life. In 1950 he joined the French National Centre for Scientific Research and eventually became a research director, moving between philosophy, sociology, anthropology and biology.\n\nHe set out his lifelong thinking in the six-volume La Méthode (Method), arguing that knowledge cannot be compartmentalized and that reality is a whole woven from relations, feedback and uncertainty; from this he developed the ideas of 'complex thinking' and 'polycrisis', both widely invoked today. He wrote more than a hundred books, translated into over thirty languages, and received honorary doctorates from thirty-eight universities.\n\nHe died in Paris on 29 May 2026, forty days short of his 105th birthday.",
+    "factsEn": [
+      "The six-volume La Méthode is a foundational work of complexity thought",
+      "Developed the concept of 'polycrisis', holding that different crises are intertwined",
+      "Received honorary doctorates from thirty-eight universities",
+      "Joined the French Resistance during the Second World War, using the pseudonym Morin"
+    ]
   },
   {
     "id": "20260529-bill-clapp",
@@ -136833,7 +136948,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他是马连良的亲传弟子，也在《西游记》里当过那个笑呵呵给人添寿的福星。"
+    "summaryCN": "他是马连良的亲传弟子，也在《西游记》里当过那个笑呵呵给人添寿的福星。",
+    "bioEn": "An Yunwu was born in Beijing in June 1948. In 1958 he entered the Beijing Opera School, where Wang Shaolou, a disciple of Yu Shuyan, taught him the fundamentals of the Tan–Yu school; in 1962 principal Ma Lianliang personally taught him Shen Tou Ci Tang, which he then premiered. In 1975 he became a formal disciple of Ma Zuiliang and also sought instruction from Ma-school masters such as Ye Shengchang and Wang Jinlu.\n\nA first-class actor at the Beijing Jingju Theatre, he specialized in laosheng roles, combining the southern Qi and northern Ma styles in singing and recitation. His representative works include Silang Visits His Mother, Wulong Yuan and Hai Rui Dismissed from Office. In 1993 he received a nomination award in the laosheng category of the Mei Lanfang Gold Prize Competition, and in 2017 the 24th Global Chinese Culture and Arts Heritage Award.\n\nAudiences know him best for his cameo as the 'God of Fortune' in CCTV's Journey to the West. In his later years he was long engaged in teaching Peking opera. He died of illness in Beijing at 20:42 on 28 May 2026, aged 78.",
+    "factsEn": [
+      "Entered the Beijing Opera School in 1958 and was personally taught Shen Tou Ci Tang by Ma Lianliang in 1962",
+      "Representative works include Silang Visits His Mother, Wulong Yuan and Hai Rui Dismissed from Office; received a nomination at the 1993 Mei Lanfang Gold Prize Competition",
+      "Received the 24th Global Chinese Culture and Arts Heritage Award in 2017"
+    ]
   },
   {
     "id": "2026-05-28-119",
@@ -136861,7 +136982,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Abdrabbuh_Mansur_Hadi",
-    "summaryCN": "在萨利赫的影子里当了十七年副总统，又被推上总统席，最后客死利雅得。"
+    "summaryCN": "在萨利赫的影子里当了十七年副总统，又被推上总统席，最后客死利雅得。",
+    "bioEn": "Hadi was born into a tribal family in Abyan Province in southern Yemen in September 1945. He studied at the Nasser Higher Military Academy in Egypt and the Frunze Military Academy in the Soviet Union, took part in the 1967 struggle for South Yemeni independence, and served in the South Yemeni army as an armoured corps staff officer and deputy chief of staff for logistics.\n\nAfter the unification of North and South Yemen in 1990 he became an adviser to the Presidential Council; in May 1994 he was appointed minister of defence and from October that year served as vice president. Amid political turmoil in 2011, Saleh transferred power, and in February 2012 Hadi was elected president as the sole candidate.\n\nIn September 2014 Houthi forces captured Sana'a and he went into exile in Saudi Arabia; in 2015 Saudi Arabia and other countries launched Operation Decisive Storm. In April 2022 he transferred power to the newly formed Presidential Leadership Council. He died in Riyadh on 28 May 2026, aged 80.",
+    "factsEn": [
+      "Served as Yemen's minister of defence in 1994 and as vice president from October of that year",
+      "Elected president as the sole candidate in February 2012 and transferred power in April 2022",
+      "Went into exile in Saudi Arabia after Houthi forces captured Sana'a in 2014 and lived in Riyadh for years"
+    ]
   },
   {
     "id": "20260528-abdrabbuh-mansour-hadi",
@@ -138040,7 +138167,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他把「信用」当本钱，从格子布、预铸工法做到大润发，最后把九成五的财产签给了公益。"
+    "summaryCN": "他把「信用」当本钱，从格子布、预铸工法做到大润发，最后把九成五的财产签给了公益。",
+    "bioEn": "Samuel Yin was born in Taipei, Taiwan, China in 1950, with ancestral roots in Rizhao, Shandong. As a youth he was a troublesome, rebellious child and was once sent to a reformatory, but he went on to earn a doctorate. At 26 he took over his father's Ruentex Textiles and built it into a group spanning real estate, finance, retail and biotechnology.\n\nIn 1996 he founded the RT-Mart hypermarket chain; its first store on the Chinese mainland opened in Shanghai in 1997, and in 2009, with revenue of 40.4 billion yuan, it overtook Carrefour to become the mainland's largest retailer. He established the Guanghua Education Foundation in 1989; in 1994 he donated funds to help rename and reorganize Peking University's School of Business Administration as the Guanghua School of Management, serving as its founding chairman. In 2012 he pledged NT$3 billion to establish the Tang Prize.\n\nHe died at Taipei Veterans General Hospital in the early hours of 26 May 2026, aged 76. In accordance with his wishes, his family set up no mourning hall and held no public memorial service.",
+    "factsEn": [
+      "Founded RT-Mart in 1996 and opened its first mainland store in Shanghai in 1997",
+      "Pledged NT$3 billion to establish the Tang Prize in 2012",
+      "Founding chairman of Peking University's Guanghua School of Management",
+      "Left a will donating 95 percent of his property to charitable causes"
+    ]
   },
   {
     "id": "2026-05-25-桑尼·罗林斯",
@@ -138069,7 +138203,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Sonny_Rollins",
-    "summaryCN": "1956 年那张《Saxophone Colossus》，让次中音萨克斯从此有了自己的标高。"
+    "summaryCN": "1956 年那张《Saxophone Colossus》，让次中音萨克斯从此有了自己的标高。",
+    "bioEn": "Sonny Rollins was born in Harlem, New York in 1930. He studied piano as a boy, then took up the alto saxophone before switching to the tenor. In 1949 he served ten months in prison for armed robbery; after his release he overcame his drug addiction. In the early 1950s he worked with Miles Davis, Thelonious Monk and Charlie Parker, recording Tenor Madness and Saxophone Colossus over the next few years and becoming a defining figure of hard bop.\n\nBetween 1959 and 1961 he twice withdrew from the stage, practising alone late at night on the Williamsburg Bridge, where the wind covered the sound so as not to disturb anyone; after his return he released The Bridge. He refused to be confined to bebop, incorporating calypso, Latin and funk into his vocabulary. He stopped public performances in 2012 because of pulmonary fibrosis, but continued to practise every day.",
+    "factsEn": [
+      "Recorded the album Saxophone Colossus in 1956, a landmark of hard bop",
+      "Practised alone on the Williamsburg Bridge for nearly three years so as not to disturb neighbours",
+      "Received the Kennedy Center Honors in 2011, one of the highest honours in jazz",
+      "Released more than 60 albums in his career and won two Grammy Awards"
+    ]
   },
   {
     "id": "20260525-antonio-salim-curiati",
@@ -142159,7 +142300,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Barney_Frank",
-    "summaryCN": "在这个国家最讲权力的地方，他先承认自己是谁，再去改写华尔街的规则。"
+    "summaryCN": "在这个国家最讲权力的地方，他先承认自己是谁，再去改写华尔街的规则。",
+    "bioEn": "Barney Frank was born in Bayonne, New Jersey in 1940 and grew up in a Jewish working-class family. After graduating from Harvard University he served on the staff of the mayor of Boston, was elected to the Massachusetts House of Representatives in 1972, and entered the U.S. House of Representatives in 1981, representing a suburban Boston district for thirty-two years.\n\nIn 1987 he became the first U.S. federal legislator to come out voluntarily as gay, and in 2012 the first gay lawmaker to marry while in office. He chaired the House Financial Services Committee from 2007 to 2011 and, after the financial crisis, co-authored the Dodd–Frank Wall Street Reform and Consumer Protection Act of 2010 with Senator Dodd, tightening regulation of banks. In April 2026 he entered hospice care for congestive heart failure and died at his home in Ogunquit, Maine on 19 May.",
+    "factsEn": [
+      "Served in the U.S. House of Representatives from 1981 to 2013, representing Massachusetts's 4th district",
+      "Became the first U.S. federal legislator to come out voluntarily as gay in 1987",
+      "Co-author of the 2010 Dodd–Frank Act",
+      "Helped establish the Consumer Financial Protection Bureau during his tenure"
+    ]
   },
   {
     "id": "20260519-aglaia-kremezi",
@@ -142961,7 +143109,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "心力衰竭",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "他把美国的杂货铺搬进日本的街角，然后改造成一座 24 小时运转的生活基础设施。"
+    "summaryCN": "他把美国的杂货铺搬进日本的街角，然后改造成一座 24 小时运转的生活基础设施。",
+    "bioEn": "Toshifumi Suzuki was born in Sakaki, Nagano Prefecture in 1932. After graduating from Chuo University's Faculty of Economics in 1956, he first joined Tokyo Shuppan Hanbai (now Tohan), moving to Ito-Yokado in 1963. In 1973 he led the agreement with the American company Southland Corporation to establish York Seven, and the following year opened Japan's first 7-Eleven in Toyosu, Tokyo.\n\nHe overturned the conventional wisdom that bigger stores were better, rewriting Japan's retail efficiency standards with dense store networks, joint distribution and single-item management, and brought ATMs, utility bill payments and parcel collection into the small stores, making convenience stores part of community infrastructure. He stepped down as chairman in 2016 amid a personnel controversy and became honorary adviser. He died of heart failure in Tokyo on 18 May 2026; the company issued an obituary notice on 25 May.",
+    "factsEn": [
+      "Opened Japan's first 7-Eleven store in Toyosu, Tokyo in 1974",
+      "Led 7-Eleven's reverse takeover of the American Southland Corporation",
+      "Introduced single-item management and joint distribution, establishing the convenience store operating model",
+      "Became president of Ito-Yokado and chairman of 7-Eleven Japan in 1992"
+    ]
   },
   {
     "id": "20260518-abome-lelephant",
@@ -145004,7 +145159,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Phelps",
-    "summaryCN": "他证明了通胀换不来就业，从此各国央行多了一条不肯让步的底线。"
+    "summaryCN": "他证明了通胀换不来就业，从此各国央行多了一条不肯让步的底线。",
+    "bioEn": "Edmund Phelps was born in Evanston, Illinois in 1933 and grew up by the Hudson River in New York. At university he moved from the humanities to economics, earning his doctorate at Yale University in 1959 under Nobel laureate James Tobin. From 1971 he taught at Columbia University, which became his main academic base for the next half-century.\n\nTwo papers in 1967 and 1968 shook the belief, embodied in the Phillips curve, that inflation could permanently buy lower unemployment. He argued that once expectations are correctly anticipated, unemployment returns to a natural rate determined by structural factors. The stagflation of the 1970s bore out this judgement, and inflation targeting subsequently became the framework of central banks. He won the Nobel Prize in Economics in 2006 and in later years turned to research on economic dynamism, with Mass Flourishing as a representative work of that period.",
+    "factsEn": [
+      "Won the 2006 Nobel Prize in Economics for his analysis of intertemporal trade-offs in macroeconomic policy",
+      "Proposed the natural rate of unemployment theory in 1968, seen as an intellectual source of inflation targeting",
+      "Was founding director of Columbia University's Center on Capitalism and Society",
+      "Was appointed an honorary professor at Renmin University of China and received an honorary doctorate from Tsinghua University"
+    ]
   },
   {
     "id": "20260515-alan-morton",
@@ -148725,7 +148887,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "中国大陆第一个「国际保险」专业、第一个保险系，都是他在教研室里一点点办起来的。"
+    "summaryCN": "中国大陆第一个「国际保险」专业、第一个保险系，都是他在教研室里一点点办起来的。",
+    "bioEn": "Li Jixiong was born in Suzhou, Jiangsu in 1931. He entered the insurance business in 1948, and in 1955 enrolled in the insurance special course at the Central Finance Cadre School, joining its faculty the following year. For seventy years afterwards he did just one thing: teaching insurance as an academic discipline.\n\nIn 1980 he led the creation of China's first 'International Insurance' major, and in 1986 he promoted the establishment of the country's first insurance department, serving as its head. In 1993 he introduced the British actuarial curriculum and set up an insurance actuarial research institute. As chief editor of Introduction to Insurance and Marine Insurance, he laid the framework for Chinese insurance textbooks. In 2017 he received the China Finance Discipline Lifetime Achievement Award and was named one of the world's ten outstanding experts in insurance education and research by the International Insurance Society.\n\nHe died of illness in Beijing at 8 a.m. on 10 May 2026, aged 95.",
+    "factsEn": [
+      "Led the creation of China's first 'International Insurance' major in 1980",
+      "Promoted the establishment of China's first insurance department in 1986",
+      "Was chief editor of textbooks including Introduction to Insurance and Marine Insurance",
+      "Received the China Finance Discipline Lifetime Achievement Award in 2017"
+    ]
   },
   {
     "id": "20260510-abraham-foxman",
@@ -149369,7 +149538,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他提出「五化一体」，让中国的大口径火炮第一次整套卖到十几个国家。"
+    "summaryCN": "他提出「五化一体」，让中国的大口径火炮第一次整套卖到十几个国家。",
+    "bioEn": "Su Zhezi was born in Xianyang, Shaanxi in December 1935. After graduating from the Beijing Institute of Technology in 1959, he was assigned to State-Owned Factory No. 674, first working on China's first-generation light tank and later on a large-calibre 152 mm self-propelled howitzer.\n\nHe later led the development of export-oriented 155 mm self-propelled guns and wheeled self-propelled gun systems, and was the first to propose the 'five-in-one' design concept of informatization, digitization, automation, mechanization and self-propulsion. He produced China's first artillery fire system that was complex, long-range, capable of day-and-night operations and highly informatized, breaking the Western monopoly in main self-propelled artillery equipment.\n\nThe equipment became a 'star product' on the international arms market, exported to more than ten countries and generating nearly US$3 billion in foreign exchange. He was elected an academician of the Chinese Academy of Engineering in 2005 and received the National Science Conference Award, two first prizes and one second prize of the State Science and Technology Progress Award.",
+    "factsEn": [
+      "Chief designer of export-oriented 155 mm self-propelled guns and wheeled self-propelled gun systems, exported to more than ten countries",
+      "Received two first prizes and one second prize of the State Science and Technology Progress Award as well as the National Science Conference Award",
+      "Graduated from the Beijing Institute of Technology in 1959 and worked on the first-generation light tank and the 152 mm self-propelled howitzer"
+    ]
   },
   {
     "id": "20260509-alan-gribben",
@@ -150093,7 +150268,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Festus_Mogae",
-    "summaryCN": "在一个被艾滋病拖垮的国度，他第一个站出来说：我们检测，我们治疗。"
+    "summaryCN": "在一个被艾滋病拖垮的国度，他第一个站出来说：我们检测，我们治疗。",
+    "bioEn": "Festus Mogae was born in Serowe in central Botswana in 1939 and studied economics in the United Kingdom. After the country's independence in 1966 he entered government service, working for many years in the Ministry of Finance and Development Planning, later serving as minister of finance and vice president. He succeeded to the presidency in 1998 and served until 2008.\n\nDuring his tenure Botswana was one of Africa's fastest-growing economies, with diamond revenues channelled into infrastructure and education. Most praised was his open response to HIV/AIDS: when infection rates were among the highest in the world, he promoted one of the earliest national free antiretroviral treatment programmes on the continent, sharply reducing AIDS-related deaths; the model was later copied by many countries. He received the Ibrahim Prize for Achievement in African Leadership in 2008. He died in Gaborone on the morning of 8 May 2026, and Botswana declared three days of national mourning.",
+    "factsEn": [
+      "Served as Botswana's third president from 1998 to 2008",
+      "Promoted the establishment of Africa's first national free antiretroviral treatment programme",
+      "Received the Ibrahim Prize for Achievement in African Leadership in 2008",
+      "Botswana declared three days of national mourning after his death"
+    ]
   },
   {
     "id": "2026-05-08-铃木光司",
@@ -150122,7 +150304,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "一盒录像带，七天期限，一口井。他让全世界的电视机都变得可疑。"
+    "summaryCN": "一盒录像带，七天期限，一口井。他让全世界的电视机都变得可疑。",
+    "bioEn": "Koji Suzuki was born in Hamamatsu, Shizuoka Prefecture in 1957 and graduated from Keio University's Department of French Literature. He debuted in 1990 when Rakuen (Paradise) won an excellence award at the Japan Fantasy Novel Award. In 1991 he published Ring, about a cursed videotape and a seven-day deadline; together with its sequels Spiral, Loop and Birthday, it formed a bestselling series.\n\nHideo Nakata adapted it for the screen in 1998; the image of Sadako crawling out of a television screen became a classic of film history and sparked the wave of Japanese horror films known as J-Horror, which Hollywood remade twice. He won the Yoshikawa Eiji Prize for New Writers in 1996 for Spiral. In 2025 he published Ubiquitous, his first full-length horror novel in sixteen years. He died of illness at a hospital in Tokyo on the afternoon of 8 May 2026.",
+    "factsEn": [
+      "Published Ring in 1991; Sadako became a global horror icon",
+      "Won the 17th Yoshikawa Eiji Prize for New Writers in 1996 for Spiral",
+      "The English translation of Edge won the Shirley Jackson Award for Best Novel in 2013",
+      "Received the Bram Stoker Award for Lifetime Achievement in 2022"
+    ]
   },
   {
     "id": "20260508-abdelwahab-doukkali",
@@ -150647,7 +150836,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他给太极写了四十年的词，第一首《红色跑车》在电台响起时，他才二十岁。"
+    "summaryCN": "他给太极写了四十年的词，第一首《红色跑车》在电台响起时，他才二十岁。",
+    "bioEn": "Yin Kwai, whose real name was Lu Qianyou, was born in North Point, Hong Kong, China on 30 July 1965, of mixed Chinese and Italian descent. In secondary school he was a classmate of Lei Youhui, lead singer of the band Tai Chi; in 1985 he handed over both the music and lyrics of Hongse Paoche, entering the world of lyric writing and becoming Tai Chi's 'house lyricist'.\n\nHe wrote more than sixty lyrics for Tai Chi, including 'Mitu', 'Jinqu' and 'Quan Renlei Gaoge', and most of the lyrics on the concept album Mi were his. He also wrote lyrics for Jacky Cheung's 'Zhi Yuan Yisheng Ai Yiren', Leslie Cheung's 'Jue Bu Keyi', Danny Chan's 'Huanxiang' and Hacken Lee's 'Hui Shou'. In 1999 Sammi Cheng's song 'Chaqu' won the Gold Song Gold Award at the Jade Solid Gold Best Ten Music Awards.\n\nHe also formed the avant-garde group Yuli Jigou with Chen Huiyang and Yu Liji, winning the New Forces Group Gold Award at the Ultimate Song Chart Awards. His health was poor in later years, and he died on 7 May 2026, aged 60.",
+    "factsEn": [
+      "Wrote more than sixty lyrics for Tai Chi, including 'Mitu', 'Jinqu' and 'Quan Renlei Gaoge'",
+      "The song 'Chaqu' he wrote for Sammi Cheng won the Gold Song Gold Award at the 1999 Jade Solid Gold Best Ten Music Awards",
+      "Formed the group Yuli Jigou with Chen Huiyang and Yu Liji, winning the New Forces Group Gold Award at the Ultimate Song Chart Awards"
+    ]
   },
   {
     "id": "20260507-ake-axelsson",
@@ -151402,7 +151597,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他把全国的矿脉画成一张图谱，八十岁后又拉起数千人的队伍，去编一部《中国矿产地质志》。"
+    "summaryCN": "他把全国的矿脉画成一张图谱，八十岁后又拉起数千人的队伍，去编一部《中国矿产地质志》。",
+    "bioEn": "Chen Yuchuan was born in Pinghu, Zhejiang in December 1934. After graduating from the Department of Geological Exploration at the Donetsk Polytechnic Institute in the Soviet Union in 1959, he began as a research group leader at the Institute of Mineral Deposits Geology of the Ministry of Geology, later serving as director of the Geology Department of the Ministry of Geology and Mineral Resources, president of the Chinese Academy of Geological Sciences and chief engineer of the Ministry of Geology and Mineral Resources. He was elected an academician of the Chinese Academy of Engineering in 1997.\n\nHe helped establish and refine the theory of 'metallogenic series', placing scattered ore deposits within the framework of regional geological evolution. On this basis he advanced national research on metallogenic patterns and mineral resource prediction and evaluation, promoted breakthroughs in tungsten and tin prospecting in the Nanling region, and for many years guided field exploration.\n\nAround 2010, at nearly eighty, he took on the compilation of the Geology of Mineral Resources of China, bringing together hundreds of institutions and thousands of geologists across the country to take stock of China's mineral resources. He often said that geological research means going out into nature to read the 'wordless book'.",
+    "factsEn": [
+      "Graduated from the Donetsk Polytechnic Institute in the Soviet Union in 1959 and was elected an academician of the Chinese Academy of Engineering in 1997",
+      "Helped establish and refine the metallogenic series theory and promoted prospecting breakthroughs including tungsten and tin deposits in the Nanling region",
+      "Led the compilation of the Geology of Mineral Resources of China around 2010, bringing together thousands of geologists"
+    ]
   },
   {
     "id": "2026-05-06-特德·特纳",
@@ -151431,7 +151632,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Ted_Turner",
-    "summaryCN": "他把新闻从每天三个固定时段里拽出来，改成一条永不关灯、二十四小时亮着的频道。"
+    "summaryCN": "他把新闻从每天三个固定时段里拽出来，改成一条永不关灯、二十四小时亮着的频道。",
+    "bioEn": "Ted Turner was born in Cincinnati, Ohio in 1938. He inherited an outdoor advertising company from his father and built it into Turner Broadcasting, which came to include TBS, TNT, Cartoon Network and Turner Classic Movies. On 1 June 1980 CNN went on air as the world's first 24-hour rolling news channel.\n\nDuring the 1991 Gulf War, live pictures from Baghdad made CNN a name known around the world, and Time named him Person of the Year that same year. He was also a yachtsman who won the America's Cup, bought large Western ranches to raise bison, and donated US$1 billion to the United Nations in 1997. He spoke without restraint and was nicknamed 'the Mouth of the South'. He died at his home in Florida on 6 May 2026, aged 87.",
+    "factsEn": [
+      "Founded CNN in 1980, the world's first 24-hour news channel",
+      "Named Time magazine's Person of the Year in 1991",
+      "Donated US$1 billion to the United Nations in 1997",
+      "His company included TBS, TNT, Cartoon Network and Turner Classic Movies"
+    ]
   },
   {
     "id": "20260506-aimable-karasira",
@@ -152291,7 +152499,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "学者出身的总理，在卢泰愚、金泳三、金大中三朝都被倚重，却始终像个讲台上的教授。"
+    "summaryCN": "学者出身的总理，在卢泰愚、金泳三、金大中三朝都被倚重，却始终像个讲台上的教授。",
+    "bioEn": "Lee Hong-koo was born in Kaesong in 1934. He enrolled in Seoul National University's Law School but left before graduating to go to the United States, majoring in philosophy at Emory University and later earning a master's and a doctorate in political science at Yale University. He returned home in 1969 and taught in Seoul National University's Department of Political Science for twenty years, becoming a leading Korean scholar of the history of Western political thought; in 1986 he served as president of the Korean Political Science Association.\n\nHe entered politics in 1988 as head of the National Unification Board, later serving as special assistant to the president for political affairs and ambassador to the United Kingdom. In 1994 he became deputy prime minister and minister of unification; that December Kim Young-sam appointed him the 28th prime minister, a post he left in December 1995. He was ambassador to the United States from 1998 to 2000. He wrote An Introduction to Political Science and A Century of Marxism, and received Japan's Grand Cordon of the Order of the Rising Sun in 2014.",
+    "factsEn": [
+      "Served as South Korea's 28th prime minister from December 1994 to December 1995",
+      "Was ambassador to the United States from 1998 to 2000, having previously served as ambassador to the United Kingdom",
+      "Served as head of the National Unification Board and as deputy prime minister and minister of unification",
+      "Received Japan's Grand Cordon of the Order of the Rising Sun and honorary doctorates from Emory University and the University of Sheffield"
+    ]
   },
   {
     "id": "20260505-bill-smalley-cricketer",
@@ -153130,7 +153345,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "190 厘米的身高配上大外刈，他在蒙特利尔把 93 公斤级的金牌留在了日本。"
+    "summaryCN": "190 厘米的身高配上大外刈，他在蒙特利尔把 93 公斤级的金牌留在了日本。",
+    "bioEn": "Kazuhiro Ninomiya was born in Fukuoka in 1946. After graduating from Hakata High School he entered Tenri University, and later studied at the Seiki Juku founded by Isao Okano, the middleweight champion at the 1964 Tokyo Olympics. He joined the Fukuoka Prefectural Police in 1972 and that year placed third at the All Japan Judo Championships.\n\nAt the 1976 Montreal Olympics he won the men's 93 kg light-heavyweight final, becoming Japan's only Olympic gold medallist in that class, and also won gold in the open category at the 1973 World Championships. He later served for many years as chief instructor of the Fukuoka Prefectural Police, officiated as a judo referee at the 2000 Sydney Olympics and was president of the Kyushu Judo Association. Standing 190 cm tall, he was known for his sweeping osoto-gari. He died at a hospital in Fukuoka on 4 May 2026 of aspiration pneumonia and renal failure.",
+    "factsEn": [
+      "Won gold in judo's men's 93 kg class at the 1976 Montreal Olympics",
+      "Won the open category at the 1973 World Judo Championships",
+      "Served as a judo referee at the 2000 Sydney Olympics",
+      "Served as chief instructor of the Fukuoka Prefectural Police and president of the Kyushu Judo Association"
+    ]
   },
   {
     "id": "2026-05-04-大野雄二",
@@ -153159,7 +153381,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "那段前奏一响，爵士乐就从东京的俱乐部里跑出来，钻进了一部动画片。"
+    "summaryCN": "那段前奏一响，爵士乐就从东京的俱乐部里跑出来，钻进了一部动画片。",
+    "bioEn": "Yuji Ohno was born in Atami, Shizuoka Prefecture in 1941. He began learning piano in primary school, taught himself jazz in high school, and joined the light music club at Keio University while a student, starting his professional career as a member of the Koji Fujie Quintet. He later played in the Hideo Shiraki Quintet and his own trio, turning to composition after the band disbanded.\n\nHe scored films such as The Inugami Family and Ningen no Shomei, and from 1977 took over the music for the second season of Lupin III, writing the fast yet plaintive Lupin III Theme with female chorus; he supplied music for the series for nearly half a century. He was also a key figure in Japanese jazz fusion, forming Lupintic Five in 2006. He died in his sleep of old age at his home in Tokyo on the morning of 4 May 2026; his agency announced the news on 13 May.",
+    "factsEn": [
+      "Composed music for the Lupin III series from 1977 for nearly half a century",
+      "Scored films including The Inugami Family and Ningen no Shomei",
+      "The Straw Hat Song became widely popular in China with the film Ningen no Shomei",
+      "Formed Yuji Ohno & Lupintic Five in 2006"
+    ]
   },
   {
     "id": "20260504-alexis-dipanda-mouelle",
@@ -154507,7 +154736,13 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "《秋天的童话》的统筹、《纵横四海》的监制，她的名字从不出现在海报中央。"
+    "summaryCN": "《秋天的童话》的统筹、《纵横四海》的监制，她的名字从不出现在海报中央。",
+    "bioEn": "Gu Weili, whose family roots were in Shandong, graduated from the Department of English and Translation at the University of Hong Kong, China and began her career as an assistant director at Rediffusion Television. She joined Cinema City in 1983 and moved to D&B Films in 1985, responsible for executive production, budgets and shooting schedules.\n\nAt D&B she produced many films by Clifton Ko, Fung Sai-hung and Ronny Yu, including Chixin de Wo and Fugui Biren, and was also the coordinator of An Autumn's Tale. In 1991 she co-founded Milestone Films with John Woo and Terence Chang; their first production, Once a Thief, had to be completed in two and a half months for the Lunar New Year release, which she coordinated, followed by Hard Boiled and Wo Ai Niuwenchai.\n\nIn the mid-1990s she left the film industry for charity work, co-founding the Hong Kong Blood Cancer Foundation with Dr. Liang Xiansun and serving as its chairwoman for over twenty years. Her younger brother is director Vincent Kok, and her niece is actress Koko Kwok. She died in her sleep on 2 May 2026.",
+    "factsEn": [
+      "Produced or coordinated An Autumn's Tale, the Fugui Biren series, Once a Thief and Hard Boiled",
+      "Co-founded Milestone Films with John Woo and Terence Chang in 1991",
+      "Chairwoman of the Hong Kong Blood Cancer Foundation for over twenty years; her younger brother is director Vincent Kok"
+    ]
   },
   {
     "id": "20260502-alex-zanardi",
@@ -155264,7 +155499,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Alex_Zanardi",
-    "summaryCN": "两条腿留在赛道上的人，用一双手把自己重新推上了残奥会的领奖台。"
+    "summaryCN": "两条腿留在赛道上的人，用一双手把自己重新推上了残奥会的领奖台。",
+    "bioEn": "Alex Zanardi was born in Bologna in 1966 and built his first go-kart at thirteen from his father's spare parts. He entered Formula One in 1991, driving for Jordan, Lotus and Williams, and scored only one point in more than forty Grands Prix. After moving to the American CART series, he won the championship in both 1997 and 1998.\n\nIn 2001 he suffered a severe crash at the Lausitzring in Germany, losing both legs; his heart stopped seven times. He returned to racing with modified controls, later switching to handcycling, and won four gold and two silver medals at the 2012 London and 2016 Rio Paralympics. In June 2020 he was struck by a truck during a handcycling race, sustaining serious head injuries, and never fully recovered. He died in Bologna on 1 May 2026.",
+    "factsEn": [
+      "Won consecutive CART series championships in 1997 and 1998",
+      "Lost both legs in the 2001 Lausitzring crash and returned to racing a year and a half later",
+      "Won two golds in the handcycling H4 road race and time trial at the 2012 London Paralympics",
+      "Won four Paralympic golds and two silvers, and received the Laureus World Sports Award for Comeback of the Year"
+    ]
   },
   {
     "id": "20260501-alfredrick-hughes",
@@ -155992,7 +156234,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "从 1969 年起他把画倒过来画，让人先看见颜色和笔触，再认出画里的人。"
+    "summaryCN": "从 1969 年起他把画倒过来画，让人先看见颜色和笔触，再认出画里的人。",
+    "bioEn": "Georg Baselitz was born on 23 January 1938 in Deutschbaselitz, Saxony, originally named Hans-Georg Bruno Kern; he later adopted his birthplace as his artistic name. In 1956 he entered the Academy of Fine and Applied Arts in East Berlin but was expelled for 'sociopolitical immaturity' after failing to complete assigned painting tasks; in 1957 he transferred to West Berlin.\n\nHis first solo exhibition in 1963 and The Big Night Down the Drain caused controversy, and he was briefly prosecuted by the public prosecutor's office for obscenity. From 1969 he painted figures and landscapes upside down, forcing viewers to see structure before content; this became his signature for more than half a century. In the late 1970s he turned to wood sculpture and bronze, and the nine-metre-high Null Cathedral was installed in front of the Institut de France.\n\nAlong with Anselm Kiefer, Gerhard Richter and Jörg Immendorff, he was regarded as a central figure in German post-war art; the Centre Pompidou held a major retrospective of his work in 2021. He died in Salzburg, Austria on 30 April 2026, aged 88.",
+    "factsEn": [
+      "Began painting upside down in 1969, creating one of the most recognizable techniques in post-war painting",
+      "The 1963 work The Big Night Down the Drain was prosecuted by German prosecutors for obscenity",
+      "The Centre Pompidou in Paris held a career retrospective of his work in 2021",
+      "Settled in Salzburg in 2013, died there, and a posthumous exhibition opened in Venice"
+    ]
   },
   {
     "id": "20260430-abdollah-movahed",
@@ -156539,7 +156788,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他用霰弹枪法把测序从慢工变成闪电战，也让「人造生命」不再只是比喻。"
+    "summaryCN": "他用霰弹枪法把测序从慢工变成闪电战，也让「人造生命」不再只是比喻。",
+    "bioEn": "Craig Venter was born in Salt Lake City, Utah on 14 October 1946 and served in the U.S. Navy during the Vietnam War. He later earned a bachelor's degree in biochemistry and a doctorate in physiology and pharmacology at the University of California, San Diego, and established his own laboratory at the NIH in 1984.\n\nIn 1992 he founded the nonprofit Institute for Genomic Research (TIGR), and in 1995 completed the whole-genome sequencing of Haemophilus influenzae. In 1998 he founded Celera Genomics, racing the public Human Genome Project with the 'whole-genome shotgun' method; in 2001 both sides published draft sequences of the human genome almost simultaneously. He later led global ocean sampling expeditions and in 2010 created the world's first synthetic cell.\n\nHe died on 29 April 2026, aged 79, after a brief hospital stay in San Diego, following a recent cancer diagnosis and unexpected side effects during treatment. He was named among Time magazine's 100 most influential people in 2007 and 2008.",
+    "factsEn": [
+      "Completed the whole-genome sequencing of Haemophilus influenzae in 1995, the first such achievement",
+      "Published a draft human genome sequence almost simultaneously with the public Human Genome Project in 2001",
+      "Created the world's first synthetic cell in 2010",
+      "Named to Time magazine's list of the 100 most influential people in 2007 and 2008"
+    ]
   },
   {
     "id": "20260429-aiko-sato-writer",
@@ -156594,7 +156850,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "疾病（未详）",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "从黑龙江基层公安系统成长起来的公安部领导，长期分管全国公安政法工作。"
+    "summaryCN": "从黑龙江基层公安系统成长起来的公安部领导，长期分管全国公安政法工作。",
+    "bioEn": "Bai Jingfu was born in July 1945 in Fengrun, Hebei. He began working in August 1970 and joined the Communist Party of China in April 1973. From 1973 to 1985 he served as deputy director of the office of the Qitaihe municipal Party committee in Heilongjiang, deputy procurator-general of the municipal procuratorate, head of the municipal public security bureau, deputy mayor and deputy secretary of the municipal Party committee. From 1985 to 1988 he was a member of the standing committee of the Heilongjiang provincial Party committee, secretary of its political and legal committee, and head of the provincial public security department. From 1988 to 1991 he was head and Party group secretary of the Heilongjiang public security department and secretary-general of the provincial Party committee's political and legal committee. From 1991 to 1993 he served as vice minister and Party committee member of the Ministry of Public Security; from 1993 to 2005 as vice minister and deputy Party secretary; and from 2005 to 2008 as vice minister in charge of day-to-day work and deputy Party secretary. He was an alternate member of the 16th Central Committee of the Communist Party of China and a member of its 17th Central Committee. He died of illness in Beijing on 29 April 2026, aged 81.",
+    "factsEn": [
+      "Born in July 1945 in Fengrun, Hebei; began working in August 1970",
+      "From 1985 served as a member of the standing committee of the Heilongjiang provincial Party committee, secretary of its political and legal committee, and head of the provincial public security department",
+      "Became vice minister of public security in 1991 and served as vice minister in charge of day-to-day work (at ministerial level) from 2005 to 2008",
+      "Member of the 17th Central Committee of the Communist Party of China"
+    ]
   },
   {
     "id": "20260429-carla-van-zon",
@@ -159986,7 +160249,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他把急腹症从「手术一统天下」里拉出来，用「以法为突破口、抓法求理」蹚出一条中西医结合的路。"
+    "summaryCN": "他把急腹症从「手术一统天下」里拉出来，用「以法为突破口、抓法求理」蹚出一条中西医结合的路。",
+    "bioEn": "Wu Xianzhong was born in Xinmin, Liaoning in the eighth month of the Chinese lunar calendar in 1925, of Manchu ethnicity. In 1948 he joined Tianjin Central Hospital, now the General Hospital of Tianjin Medical University. He served as president of Tianjin Nankai Hospital, president of Tianjin Medical College and chairman of the Chinese Association of Integrated Traditional and Western Medicine.\n\nHe was the first in China to advocate a new approach to research on traditional Chinese medicine theory—'taking methods as the breakthrough and seeking principles through methods'—and established and refined a new system for diagnosing and treating acute abdominal diseases through integrated Chinese and Western medicine, changing the surgical model in which 'surgery reigned supreme'. In 1975 he founded China's first institute of integrated traditional Chinese and Western medicine.\n\nIn 1996 he was elected an academician of the Chinese Academy of Engineering; he was among the first National Master Chinese Medicine practitioners and a representative inheritor of national intangible cultural heritage. He likened the three forces of Chinese medicine, Western medicine and integrated medicine to 'the army, navy and air force' rather than 'the kingdoms of Wei, Shu and Wu'. He died in Tianjin at 9:32 on 24 April 2026, aged 101.",
+    "factsEn": [
+      "Founded China's first institute of integrated traditional Chinese and Western medicine in 1975",
+      "His work was recognized by the World Health Organization in 1982 as a world-leading medical project",
+      "The project 'Application of the Tongli Gongxia Method in Abdominal Surgery' received the State Science and Technology Progress Award, second class, in 2003",
+      "Elected an academician of the Chinese Academy of Engineering in 1996 and named one of the first National Master Chinese Medicine practitioners"
+    ]
   },
   {
     "id": "20260424-beau-starr",
@@ -160909,7 +161179,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Manfred_T._Reetz",
-    "summaryCN": "他让化学家在试管里给酶做育种，从此分子也能被一代代挑选出来。"
+    "summaryCN": "他让化学家在试管里给酶做育种，从此分子也能被一代代挑选出来。",
+    "bioEn": "Manfred T. Reetz was an internationally renowned organic chemist, an academician of the German Academy of Sciences Leopoldina and the Academia Europaea, who served as director of the Max Planck Institute for Coal Research in Germany for twenty years.\n\nHe was one of the pioneers of directed evolution of enzymes, combining directed evolution with asymmetric catalysis and advancing biocatalysis from theory to industrial practice; in 2018 he received the International Biocatalysis Lifetime Achievement Award (Biocat Award). From 2017 he was appointed a distinguished professor at the Tianjin Institute of Industrial Biotechnology of the Chinese Academy of Sciences, and received the CAS International Outstanding Scientist title, training a group of talents in biocatalysis in China.\n\nHe died of illness on 23 April 2026, aged 83. The Tianjin Institute of Industrial Biotechnology issued an obituary, saying that his academic vision had helped move the field from theory to broad practice.",
+    "factsEn": [
+      "Served as director of the Max Planck Institute for Coal Research in Germany for twenty years",
+      "Received the International Biocatalysis Lifetime Achievement Award (Biocat Award) in 2018",
+      "Appointed a distinguished professor at the Chinese Academy of Sciences' Tianjin Institute of Industrial Biotechnology in 2017",
+      "Academician of the German Academy of Sciences Leopoldina and Academia Europaea, and an International Outstanding Scientist of the Chinese Academy of Sciences"
+    ]
   },
   {
     "id": "20260423-abdullah-rahi",
@@ -161792,7 +162069,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他只当了五年部长，此后三十三年再没设过这个部，煤油核电第一次坐进同一间屋子。"
+    "summaryCN": "他只当了五年部长，此后三十三年再没设过这个部，煤油核电第一次坐进同一间屋子。",
+    "bioEn": "Huang Yicheng was born in Zaoyang, Hubei in October 1926. He joined the revolution in March 1939, serving as a propagandist for the New Fourth Army in Queshan, Henan, and later studied at the Yan'an Academy of Natural Sciences; he joined the Communist Party of China in August 1945.\n\nAfter the founding of New China, he served successively as director of the Second Branch of the Shenyang No. 1 Machinery General Factory, deputy director and chief engineer of the Harbin Turbine Works, and director and chief engineer of the Beijing Heavy Electrical Machinery Factory, leading the design and manufacture of China's first 25,000 to 200,000 kW steam turbine. In 1979 he was transferred to the State Planning Commission, becoming deputy director in 1982, where he oversaw energy, transport and infrastructure, promoted energy conservation and reduced oil use, and freed up start-up capital for enterprises such as Huaneng and Shenhua.\n\nIn 1988 the State Council abolished the four ministries of coal, petroleum, water conservancy and electric power, and nuclear industry, establishing New China's first and only Ministry of Energy; he became its first minister, serving until 1993, and led the formulation of the Eighth Five-Year Plan for the energy industry. He died in Beijing on 22 April 2026, aged 99.",
+    "factsEn": [
+      "Served as minister of energy from 1988 to 1993, the only minister the ministry ever had",
+      "Led the design and manufacture of China's first 25,000 to 200,000 kW steam turbine",
+      "At the State Planning Commission promoted energy conservation and reduced oil use, freeing up funds for the establishment of Huaneng and other energy enterprises",
+      "Served as a member of the Standing Committee of the Eighth National People's Congress and deputy director of its Finance and Economics Committee"
+    ]
   },
   {
     "id": "20260422-acharya-chandana",
@@ -163873,7 +164157,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他把「模式识别」带回中国，提出语义—句法方法，成了汉王手写识别的理论底座。"
+    "summaryCN": "他把「模式识别」带回中国，提出语义—句法方法，成了汉王手写识别的理论底座。",
+    "bioEn": "Dai Ruwei was born in Shiping, Yunnan on 31 December 1932. After graduating from the Department of Mathematics and Mechanics at Peking University in 1955, he was selected to join the Institute of Mechanics of the Chinese Academy of Sciences, becoming the first student supervised by Qian Xuesen after his return to China. In 1958 he participated in the translation into Chinese of Engineering Cybernetics.\n\nIn the early 1970s he pioneered pattern recognition research in China. In 1980 he went to Purdue University to work with K. S. Fu, combining statistical and syntactic pattern recognition and proposing 'semantic–syntactic pattern recognition', which became the theoretical basis of Hanwang handwriting recognition. The handwritten digit recognition system he led was used for automatic sorting of postal mail and won the State Science and Technology Progress Award, first class.\n\nIn the 1990s he worked with Qian Xuesen to develop the methodology of 'open complex giant systems'. In 1991 he was elected a member of the Chinese Academy of Sciences. He died in Beijing at 10:11 on 19 April 2026, aged 94.",
+    "factsEn": [
+      "Selected to join the CAS Institute of Mechanics in 1955 and became the first student supervised by Qian Xuesen after his return to China",
+      "Participated in the Chinese translation of Engineering Cybernetics in 1958",
+      "His handwritten digit recognition system was used for automatic mail sorting and won a first-class State Science and Technology Progress Award",
+      "Elected a member (academician) of the Chinese Academy of Sciences in 1991"
+    ]
   },
   {
     "id": "20260419-adrienne-staples",
@@ -164801,7 +165092,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他用三集片子把故宫的修复师推成主角，又从《水浒传》的章回体里找到了剪这些慢日常的办法。"
+    "summaryCN": "他用三集片子把故宫的修复师推成主角，又从《水浒传》的章回体里找到了剪这些慢日常的办法。",
+    "bioEn": "Ye Jun was born in Hubei in 1983. In 2002 he entered Tsinghua University as the top-scoring liberal arts candidate in Huangshi's college entrance examination, later earning a graduate degree there. He worked successively at Shanghai Television, CCTV and iQIYI.\n\nHis three-part documentary Masters in the Forbidden City systematically traced the history of cultural relic restoration in China for the first time, bringing the Palace Museum's restorers in front of the camera; the filming team was usually only five people, and during editing he found a narrative method in the chaptered structure of Water Margin. He also co-directed Every Treasure Tells a Story, which tells the story of one artefact in each five-minute episode.\n\nMasters in the Forbidden City was named among China's Ten Most Influential Documentaries and won Best Documentary at the Academy Awards of the China Collegiate Film and Television Association, with a Douban score of 9.4. On 18 April 2026 he died of acute gastric bleeding at his residence, aged only 43.",
+    "factsEn": [
+      "Entered Tsinghua University in 2002 as the top liberal arts candidate in Huangshi's college entrance examination",
+      "Masters in the Forbidden City scored 9.4 on Douban and went viral on Bilibili",
+      "Co-directed Every Treasure Tells a Story, with each five-minute episode about one artefact",
+      "Died of acute gastric bleeding while alone at his residence"
+    ]
   },
   {
     "id": "2026-04-18-山崎和佳奈",
@@ -164830,7 +165128,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "那句「新一」她喊了三十年，最后一个剧场版成了没来得及告别的遗作。"
+    "summaryCN": "那句「新一」她喊了三十年，最后一个剧场版成了没来得及告别的遗作。",
+    "bioEn": "Wakana Yamazaki was born in Yokohama, Kanagawa Prefecture on 21 March 1965 and grew up in Kyoto. After graduating from Doshisha University's Faculty of Engineering, she joined Omron Software developing ATMs, and on weekends studied voice acting at Aoni Juku's Osaka school; two years later she resigned and moved to Tokyo, joining Aoni Production in 1990.\n\nWhen Detective Conan began airing in 1996, she became the first voice of Ran Mori, missing almost no episodes for nearly thirty years, making her one of the longest-serving voice actors for a single character in Japanese animation history. She also voiced Nojiko in One Piece, Moko Atsuki in Marmalade Boy and Nene in Samurai Warriors, and long served as a narrator for television programmes and Tokyo Disney Resort. In 2025 she received the 19th Seiyu Awards' Kei Tomiyama · Kazue Takahashi Award.\n\nOn 16 February 2026 she stopped all work for health reasons, and the role of Ran Mori was taken over by Akemi Okamura. She died of illness on 18 April, aged 61; her agency Aoni Production did not announce her death until 15 May. The film then in theatres, Detective Conan: The Fallen Angel on the Expressway, became her last work.",
+    "factsEn": [
+      "Voiced Ran Mori in Detective Conan for nearly thirty years from 1996, missing almost no episodes",
+      "Received the Kei Tomiyama · Kazue Takahashi Award at the 19th Seiyu Awards in 2025",
+      "Died of illness on 18 April; her agency announced her death only on 15 May",
+      "Her final film, The Fallen Angel on the Expressway, had completed all its voice recording"
+    ]
   },
   {
     "id": "20260418-aldo-roy",
@@ -165524,7 +165829,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "45 岁才调入长影当专业演员，51 岁凭《田野又是青纱帐》拿下第一届金凤凰奖。"
+    "summaryCN": "45 岁才调入长影当专业演员，51 岁凭《田野又是青纱帐》拿下第一届金凤凰奖。",
+    "bioEn": "Liu Tingyao was born in Fengcheng, Liaoning in March 1936. From 1964 he served as troupe leader, director and actor in the Jiju, Peking opera, spoken drama and cultural performance troupes of the Baicheng region, creating and directing more than thirty theatrical works; it was here that he laid his foundations in performance and directing.\n\nIn 1981 he was transferred to Changchun Film Studio as a professional film actor, and in 1989 became head of its actors' troupe. He appeared in more than twenty films and television works, including Yanming Lake Side, The Sword-Bearing General, Outwitting the Beauty Snake, The Fields Are Again a Green Curtain, The Crazy Town, The Chongqing Negotiations and The July 7th Incident, also serving as assistant director on three of them.\n\nIn 1987 he won the first Golden Phoenix Award of the Chinese Film Performance Art Society for The Fields Are Again a Green Curtain. He died in Changchun at 11:53 on the morning of 17 April 2026, aged 90.",
+    "factsEn": [
+      "Became head of the Changchun Film Studio actors' troupe in 1989",
+      "Won the first Golden Phoenix Award of the Chinese Film Performance Art Society in 1987",
+      "Created and directed more than thirty theatrical works in the Baicheng region",
+      "Appeared in more than twenty films including The Chongqing Negotiations, The July 7th Incident and The Crazy Town"
+    ]
   },
   {
     "id": "2026-04-17-纳塔莉·贝伊",
@@ -165553,7 +165865,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "路易体痴呆",
     "causeCategory": "疾病",
     "wikipedia": "https://en.wikipedia.org/wiki/Nathalie_Baye",
-    "summaryCN": "四座凯撒奖、八十部电影，她惯于把情绪压到最低，再让它自己溢出来。"
+    "summaryCN": "四座凯撒奖、八十部电影，她惯于把情绪压到最低，再让它自己溢出来。",
+    "bioEn": "Nathalie Baye was born in Mainvilliers, Eure, France on 6 July 1948. She entered the film industry in the 1970s, first working with François Truffaut on Day for Night, then winning the 1981 César Award for Best Supporting Actress for Jean-Luc Godard's Every Man for Himself.\n\nShe won Best Supporting Actress again in 1982 and Best Actress in 1983 for La Balance; in 2006 she won Best Actress for the second time with The Young Lieutenant. Besides four César Awards, in 1999 she won the Volpi Cup for Best Actress at the Venice Film Festival for An Affair of Love. She appeared in about eighty films, from Day for Night and Every Man for Himself to Steven Spielberg's Catch Me If You Can, and in later years played a French aristocrat in Downton Abbey: A New Era.\n\nShe died of complications from Lewy body dementia at her home in Paris on 17 April 2026, aged 77. Her family informed Agence France-Presse the next day, and President Emmanuel Macron paid tribute in a written statement, calling her an indispensable figure in the history of French cinema.",
+    "factsEn": [
+      "Won four César Awards, including three consecutive years from 1981 to 1983",
+      "Won Best Actress at the Venice Film Festival in 1999 for An Affair of Love",
+      "Played Leonardo DiCaprio's mother in Catch Me If You Can",
+      "Her daughter is actress Laura Smet, whose father is singer Johnny Hallyday"
+    ]
   },
   {
     "id": "20260417-avelina-besoli-baco",
@@ -167065,7 +167384,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "心脏病",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "一副金框眼镜加一撇八字胡，让他在亚视演了三十多年反派，最后一部戏是《叔·叔》。"
+    "summaryCN": "一副金框眼镜加一撇八字胡，让他在亚视演了三十多年反派，最后一部戏是《叔·叔》。",
+    "bioEn": "Jiang Tu, originally named Cai Zhixiang, was born in Hong Kong, China in 1936 into a Cantonese opera family: his mother Feng Xiahua was a female performer of bearded male roles, and his uncle Feng Xiahun and aunt Chu Xiuyun were both renowned performers. At nineteen he followed his uncle to Foshan to perform with a Cantonese opera troupe.\n\nIn 1964 he joined Sun Luen Film Company under the stage name Jiang Tao, making black-and-white Cantonese films; in 1971 he moved into television, returning to Rediffusion in 1978 and then serving ATV for more than thirty years, fading from the screen in 2010 due to hearing loss. His representative works include Folk Tales, The Book and the Sword and Luk Siu-fung, and he was usually seen in gold-rimmed glasses with a moustache.\n\nIn 2019 he returned to act in the film Suk Suk, playing an elderly gay man known as 'Chiu'e'; it became his final film. He never married and left a will donating his estate to charity, entrusting Louis Koo and Tin Kai-man with handling his affairs. He died of heart disease on 15 April 2026, aged 89.",
+    "factsEn": [
+      "Joined Sun Luen Film Company in 1964 under the stage name Jiang Tao and entered television in 1971",
+      "Served Rediffusion and ATV for more than thirty years and faded from the screen in 2010 due to hearing loss",
+      "Played Chiu'e in Suk Suk in 2019, his final film role",
+      "Received the Outstanding Performing Arts Award from the Hong Kong Performing Artistes Guild in 2023"
+    ]
   },
   {
     "id": "20260415-alexander-morton",
@@ -168522,7 +168848,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "斯皮尔伯格的《人工智能》用了他的故事；战锤 40K 的第一部小说也出自他的手。"
+    "summaryCN": "斯皮尔伯格的《人工智能》用了他的故事；战锤 40K 的第一部小说也出自他的手。",
+    "bioEn": "Ian Watson was born in St Albans, England on 20 April 1943. After studying English literature at Balliol College, Oxford, he taught English in Tanzania and Tokyo, returning to Britain in 1970 to teach futures studies at Birmingham Polytechnic; in 1976 he resigned to write full-time.\n\nHis first novel, The Embedding, won the John W. Campbell Memorial Award in 1973, and The Jonah Kit won the British Science Fiction Association Award in 1975. In 1990 he wrote Inquisitor, the first novel set in the Warhammer 40,000 universe, almost single-handedly defining the tone of that world; he also wrote a story treatment for Stanley Kubrick's planned A.I.\n\nIn later years he settled in Gijón, Spain, and in 2024 the European Science Fiction Society named him a European SF Grand Master. He died on 13 April 2026, aged 82. In accordance with his wishes, a friend said: 'Don't buy flowers—buy books.'",
+    "factsEn": [
+      "The Embedding won the John W. Campbell Memorial Award in 1973",
+      "The Jonah Kit won the British Science Fiction Association Award in 1975",
+      "Wrote Inquisitor, the first Warhammer 40,000 novel, in 1990",
+      "Named a European Science Fiction Grand Master by the European Science Fiction Society in 2024"
+    ]
   },
   {
     "id": "2026-04-13-108",
@@ -168551,7 +168884,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "1987 年他放弃家里已具规模的工厂去造导弹，后来他的论证约八成装到了部队上。"
+    "summaryCN": "1987 年他放弃家里已具规模的工厂去造导弹，后来他的论证约八成装到了部队上。",
+    "bioEn": "Feng Yufang was born in Yuyao, Zhejiang in January 1963. After graduating from the National University of Defense Technology in 1987, with his father's factory already quite large, many urged him to return home and take over the family business, but he chose to enter the field of missile weapon development.\n\nFor many years he worked on the equipment demonstration of nuclear and conventional warheads for ground-to-ground ballistic missiles, leading the establishment of a technical research system for a certain type of equipment; all his proposals were approved for development, and about 80 percent have been fielded. As the first contributor, he received four second-class State Science and Technology Progress Awards and one second-class State Technological Invention Award.\n\nHe was a researcher at the Rocket Force Academy, with a professional technical grade of 3 and the rank of major general, and was elected an academician of the Chinese Academy of Engineering in 2017. He said, 'The strength of the Rocket Force is the direction of my progress.' He died on 13 April 2026, aged 63.",
+    "factsEn": [
+      "Graduated from the National University of Defense Technology in 1987 and earned a doctorate from the China Aerospace Science and Technology Corporation's First Academy in 2008",
+      "As first contributor, received four second-class State Science and Technology Progress Awards and one second-class State Technological Invention Award",
+      "Elected an academician of the Chinese Academy of Engineering in 2017, with the rank of major general in the professional technical corps",
+      "About 80 percent of the equipment he led the demonstration for has been fielded"
+    ]
   },
   {
     "id": "20260413-al-gunn",
@@ -169485,7 +169825,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "心脏骤停",
     "causeCategory": "疾病",
     "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
-    "summaryCN": "她在宝莱坞唱了八十年，录下一万两千多首歌，最后因一场胸部感染住进孟买医院。"
+    "summaryCN": "她在宝莱坞唱了八十年，录下一万两千多首歌，最后因一场胸部感染住进孟买医院。",
+    "bioEn": "Asha Bhosle was born in Sangli, Maharashtra on 8 September 1933; her elder sister was Lata Mangeshkar. At ten she recorded her first song for the 1943 Marathi film Majha Bal, and in 1948 she entered Hindi cinema.\n\nHer voice could handle almost anything: slow lyrical songs, folk music, dance numbers and jazz. She recorded more than 12,000 songs in over twenty languages, and Guinness World Records certified her as the most recorded artist; collaborations with British musician Boy George brought her fame in the West.\n\nShe won two National Film Awards and seven Filmfare Awards for Best Female Playback Singer, received the Dadasaheb Phalke Award in 2000 and the Padma Vibhushan, and was twice nominated for a Grammy. She died in Mumbai on 12 April 2026 of multiple organ failure after cardiac arrest, aged 92.",
+    "factsEn": [
+      "Recorded more than 12,000 songs, certified by Guinness World Records as the most recorded artist",
+      "Recorded her first song at age ten for the 1943 Marathi film Majha Bal",
+      "Received the Dadasaheb Phalke Award in 2000 and the Padma Vibhushan",
+      "Her funeral was held with state honours at Shivaji Park in Mumbai, and Prime Minister Narendra Modi issued a tribute"
+    ]
   },
   {
     "id": "20260412-aldo-cacioppo",
@@ -170053,7 +170400,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他是诺兰兄弟的叔叔，在《蝙蝠侠》里坐过韦恩企业的董事会，也在《疑犯追踪》里演了最安静的那个反派。"
+    "summaryCN": "他是诺兰兄弟的叔叔，在《蝙蝠侠》里坐过韦恩企业的董事会，也在《疑犯追踪》里演了最安静的那个反派。",
+    "bioEn": "John Nolan was born in London on 22 May 1938, uncle to Christopher and Jonathan Nolan. An early student of the London Drama Centre, he played in Romeo and Juliet at the Richmond Theatre in his youth, which led to his joining the Royal Shakespeare Company.\n\nHe appeared in more than fifty films and television productions. He had cameos in his nephew's Following, Batman Begins, The Dark Knight Rises and Dunkirk, most memorably as Wayne Enterprises director Douglas Fredericks; in Person of Interest he played former MI6 agent John Greer, appearing in twenty-eight episodes.\n\nHis final work was the 2024 series Dune: Prophecy. He died in Stratford on 11 April 2026, aged 87. Christopher Nolan said, 'My uncle John was the first artist I ever knew.'",
+    "factsEn": [
+      "Played the villain John Greer in Person of Interest, appearing in twenty-eight episodes",
+      "Appeared in Following, Batman Begins, The Dark Knight Rises and Dunkirk",
+      "His final work was the 2024 series Dune: Prophecy",
+      "His wife was actress Kim Hartman; they married in 1975"
+    ]
   },
   {
     "id": "2026-04-11-郭道晖",
@@ -170082,7 +170436,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他把「刀制」与「水治」讲成一句人人都懂的话，法治从此换了写法。"
+    "summaryCN": "他把「刀制」与「水治」讲成一句人人都懂的话，法治从此换了写法。",
+    "bioEn": "Guo Daohui was born in Changsha, Hunan in August 1928, with ancestral roots in Xiangyin. His great-grandfather Guo Luntao, along with Guo Songtao and Guo Kuntao, was known as one of the 'Three Talents of the Guo Family of Xiangyin'. In 1947 he entered Tsinghua University's Department of Electrical Engineering; in 1948 he joined the Communist Party of China and worked underground, and was also the sponsor of Zhu Rongji's Party membership.\n\nIn 1979, at the age of 51, he transferred to the Legislative Affairs Commission of the Standing Committee of the National People's Congress, serving as head of the state law group and deputy director of the research office, and taking part in the secretarial work for discussions of the draft 1982 Constitution. From 1987 he was director of the Research Department of the China Law Society, and from 1989 to 1998 editor-in-chief of Chinese Legal Science, promoting 'rights-based' jurisprudence and human rights issues as academic consensus.\n\nHe was the first to advocate the theory of presumed rights, originally proposed the legal category of 'social power', and used the metaphors of 'zhi' with the knife radical and 'zhi' with the water radical to distinguish rule by law from rule of law. He authored more than twenty books, including The Spirit of Law in Our Times, totalling over four million Chinese characters. Along with Jiang Ping and Li Buyun, he was known as one of the 'Three Elders of Chinese Rule of Law'. He died in Beijing at 5:33 on 11 April 2026, aged 98.",
+    "factsEn": [
+      "Known with Jiang Ping and Li Buyun as one of the 'Three Elders of Chinese Rule of Law', and the oldest and longest-lived of the three",
+      "Transferred to the NPC Standing Committee's Legislative Affairs Commission in 1979 and took part in the secretarial work for discussions of the draft 1982 Constitution",
+      "Served as editor-in-chief of Chinese Legal Science from 1989 to 1998",
+      "First advocated the theory of presumed rights and originally proposed the legal category of 'social power'"
+    ]
   },
   {
     "id": "20260411-amivi-homawoo",
@@ -170880,7 +171241,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "心脏病发作",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "《中国家庭》《刁蛮公主逍遥王》的导演，在 62 岁这年倒在了心梗上，追悼会定在八宝山竹厅。"
+    "summaryCN": "《中国家庭》《刁蛮公主逍遥王》的导演，在 62 岁这年倒在了心梗上，追悼会定在八宝山竹厅。",
+    "bioEn": "Wen Chenglin was born in Beijing and worked in the industry for more than thirty years. In 1995 he directed the thirty-episode television series Deep Lanes of the Ancient Capital, launching his directing career; in 1997 Chinese Family won an excellence award from the National Television Association.\n\nHis later works varied in style: Magpies Flying Southeast, The Spoiled Princess and the Carefree King, Floating Life Like Water, Shout When Happiness Comes, You Won't Regret Marrying Me, Our Parents' Sixty Years and In the Name of the Mother, mostly family-ethics and period dramas. He was a member of the Television Drama Directors' Professional Committee of the China Radio and Television Federation and worked for many years at the Beijing Television Art Center.\n\nHe died at 11:31 on the morning of 10 April 2026 after emergency treatment failed following a sudden heart attack, aged 62; a memorial service was held on 12 April in the Bamboo Hall of the main ceremony building at the Babaoshan Funeral Home in Beijing.",
+    "factsEn": [
+      "Began his directing career in 1995 with the thirty-episode series Deep Lanes of the Ancient Capital",
+      "Chinese Family won an excellence award from the National Television Association in 1997",
+      "Other representative works include Magpies Flying Southeast, Floating Life Like Water and Foster Mother",
+      "The memorial service was held at the Babaoshan Funeral Home in Beijing on 12 April 2026"
+    ]
   },
   {
     "id": "2026-04-10-104",
@@ -170909,7 +171277,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他抵押自己的房子拍完《92 黑玫瑰对黑玫瑰》，又把张国荣和常盘贵子凑进了《星月童话》。"
+    "summaryCN": "他抵押自己的房子拍完《92 黑玫瑰对黑玫瑰》，又把张国荣和常盘贵子凑进了《星月童话》。",
+    "bioEn": "Zheng Zhenbang entered the industry in the late 1980s. In his early years he studied in Japan, graduating from the Department of Film and Television at Nippon Engineering College; because of his fluent Japanese, he served as a crew interpreter when Alan Tam and Jackie Chan filmed in Japan.\n\nAfter returning to Hong Kong, China, he worked his way up from continuity clerk to assistant director, producer, planner, coordinator, executive director and finally producer, with Hong Kong–Japan collaborations as his main line: he helped drive projects such as Leslie Cheung and Takako Tokiwa in Moonlight Express, Takeshi Kaneshiro in Sleepless Town, and Aaron Kwok and Norika Fujiwara in China Strike Force. While making 92 Black Rose vs. Black Rose, he mortgaged his own property to support the production.\n\nIn recent years he produced Lao Li, The Four Great Constables: The Finale and Dang Kou Feng Yun. He was a close friend of Leslie Cheung and also acted as agent for actress Kathy Chow. He died on 10 April 2026; the news was confirmed by Tin Kai-man.",
+    "factsEn": [
+      "Helped drive Hong Kong–Japan co-productions such as Moonlight Express, Sleepless Town and China Strike Force",
+      "Mortgaged his property to support the production of 92 Black Rose vs. Black Rose",
+      "In his early years produced Linghuan Xiansheng and Moyu Feilong",
+      "His death was confirmed to the media by Tin Kai-man of the Hong Kong Performing Artistes Guild"
+    ]
   },
   {
     "id": "20260410-aldwyth",
@@ -171788,7 +172163,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "前列腺癌",
     "causeCategory": "疾病",
     "wikipedia": "https://en.wikipedia.org/wiki/Afrika_Bambaataa",
-    "summaryCN": "1982 年那首《Planet Rock》把卡夫特的电子声接上布朗克斯的鼓机，电放克从此有了名字。"
+    "summaryCN": "1982 年那首《Planet Rock》把卡夫特的电子声接上布朗克斯的鼓机，电放克从此有了名字。",
+    "bioEn": "Afrika Bambaataa, whose real name was Lance Taylor, was born in the South Bronx, New York on 17 April 1957, the son of Jamaican and Barbadian immigrants; as a teenager he was one of the leaders of the street gang known as the Black Spades.\n\nIn 1973 he transformed the gang into the Universal Zulu Nation, using the '15 Principles of Belief' and a hip-hop peace declaration to replace neighbourhood violence with parties, graffiti and breakdancing. In 1982, collaborating with Arthur Baker and Soulsonic Force, he sampled Kraftwerk's Trans-Europe Express and added the TR-808 on Planet Rock, setting the template for electro-funk.\n\nIn his later years he was accused by several men of sexually abusing minors, which he denied; in 2025 he lost a civil lawsuit in New York by default. He died of prostate cancer in Pennsylvania on 9 April 2026, aged 68.",
+    "factsEn": [
+      "Planet Rock sampled Kraftwerk and used the TR-808, laying the foundation of electro-funk in 1982",
+      "Founded the Universal Zulu Nation in 1973, replacing gang violence with a hip-hop peace declaration",
+      "Recognized with DJ Kool Herc and Grandmaster Flash as one of hip-hop's three founding figures",
+      "Lost a civil sexual abuse lawsuit in New York by default in May 2025"
+    ]
   },
   {
     "id": "20260409-afrika-bambaataa",
@@ -172432,7 +172814,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Mario_Adorf",
-    "summaryCN": "他把反派当成剧本里最有趣的角色：拒过《教父》，演过《温内图》的桑特，也演过《锡鼓》里的父亲。"
+    "summaryCN": "他把反派当成剧本里最有趣的角色：拒过《教父》，演过《温内图》的桑特，也演过《锡鼓》里的父亲。",
+    "bioEn": "Mario Adorf was born in Zurich on 8 September 1930 to a German mother and an Italian father, and grew up in Mayen in Germany's Eifel region; after studying criminology he turned to theatre.\n\nHe won the German Film Award for Best New Actor in 1957 for Heiye Shaxing and played the villain Santer in the first Winnetou film in 1963, after which he became known for villainous roles. He later appeared in The Lost Honour of Katharina Blum and Lola, and played Oskar's father in The Tin Drum in 1979. He turned down an offer from The Godfather.\n\nHis screen career spanned nearly seventy years with more than 200 film and television credits, working with Rainer Werner Fassbinder, Volker Schlöndorff, Billy Wilder and Sam Peckinpah. He received an honorary German Film Award in 2004. He died of illness at his Paris home on 8 April 2026, aged 95.",
+    "factsEn": [
+      "Won the German Film Award for Best New Actor in 1957 for Heiye Shaxing",
+      "Played the villain Santer in the first Winnetou film in 1963",
+      "The Tin Drum won the Academy Award for Best Foreign Language Film in 1979, in which he played Oskar's father",
+      "Received an honorary German Film Award in 2004 and an honorary award at the Locarno Film Festival in 2016"
+    ]
   },
   {
     "id": "20260408-abass-kaboua",
@@ -173255,7 +173644,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Mircea_Lucescu",
-    "summaryCN": "执教最后一场是 0 比 1 输给土耳其、无缘世界杯；十二天后，他在布加勒斯特去世，享年 80 岁。"
+    "summaryCN": "执教最后一场是 0 比 1 输给土耳其、无缘世界杯；十二天后，他在布加勒斯特去世，享年 80 岁。",
+    "bioEn": "Mircea Lucescu was born in Bucharest in 1945. As a player he was a winger for Dinamo București, winning seven league titles, and captained Romania at the 1970 World Cup in Mexico.\n\nHe became Romania's national team coach in 1981 and led the side to its first European Championship finals in 1984; he later coached Inter Milan, Galatasaray and Dynamo Kyiv, and from 2004 spent twelve years at Shakhtar Donetsk, winning eight Ukrainian league titles and the 2009 UEFA Cup. Over forty-seven years of coaching he won thirty-eight trophies.\n\nIn August 2024, aged seventy-nine, he returned to the national team after a thirty-eight-year absence; on 26 March 2026 the team lost 0–1 to Turkey and failed to qualify for the World Cup. On 29 March he suffered a heart attack at a pre-training meeting, resigned on 2 April, and died in Bucharest on the evening of 7 April.",
+    "factsEn": [
+      "Made more than sixty appearances for Romania as a player and captained the side at the 1970 World Cup",
+      "Coached for forty-seven years, winning thirty-eight trophies in 1,668 matches",
+      "Led Shakhtar Donetsk to the 2009 UEFA Cup",
+      "Coached Inter Milan, Galatasaray, Beşiktaş and Dynamo Kyiv"
+    ]
   },
   {
     "id": "20260407-adolf-scherwitzl",
@@ -173794,7 +174190,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他给「大动脉炎」定了名，也让放射科医生第一次被要求先做临床医生、再看片子。"
+    "summaryCN": "他给「大动脉炎」定了名，也让放射科医生第一次被要求先做临床医生、再看片子。",
+    "bioEn": "Liu Yuqing was born in Fengrun, Hebei in 1923. After graduating from the former National Shenyang Medical College in 1948, he trained in the radiology department of Peking Union Medical College Hospital in 1950 and was transferred in 1956 to the hospital later known as Fu Wai Hospital.\n\nHe created a cardiac X-ray diagnostic method combining X-ray, clinical findings and electrocardiography, proposed the term 'aortitis', pioneered the introduction of digital subtraction angiography, developed clinical applications of cardiovascular magnetic resonance imaging, and advocated a 'big imaging' disciplinary system breaking down barriers between technology and clinical practice. In 1994 he was elected an academician of the Chinese Academy of Engineering.\n\nHe led the drafting of China's first Standards and Implementation Plan for Resident Training in Medical Imaging, and continued to attend daily film-reading sessions in the radiology department even after turning eighty. He died in Beijing on 6 April 2026, aged 103.",
+    "factsEn": [
+      "Elected an academician of the Chinese Academy of Engineering in 1994, one of the first academicians in its Medical and Health Sciences Division",
+      "Proposed the term 'aortitis' and carried out systematic radiological research on the condition",
+      "Led the drafting of China's first Standards and Implementation Plan for Resident Training in Medical Imaging",
+      "Received a second-class State Science and Technology Progress Award and the fourth Guanghua Engineering Science and Technology Award"
+    ]
   },
   {
     "id": "20260406-alvaro-cassuto",
@@ -174535,7 +174938,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "从家具修理厂到金宝街，她挣下的钱最后大多变成了紫檀与老城门。"
+    "summaryCN": "从家具修理厂到金宝街，她挣下的钱最后大多变成了紫檀与老城门。",
+    "bioEn": "Chen Lihua was born in Beijing in April 1941, a descendant of the eighth generation of the Yehe Nara clan and from a family of the Plain Yellow Banner. After dropping out of high school she ran a furniture repair workshop; having grown up with family hardwood furniture, she developed a keen eye for distinguishing red sandalwood (zitan) and yellow rosewood (huanghuali). In 1981 she moved to Hong Kong, China, where a batch of antique Ming and Qing furniture brought her her first fortune, after which she turned to real estate.\n\nIn 1988 she founded Fuhua International Group in Hong Kong, China, and in the 1990s returned to Beijing to invest; her signature projects were Chang'an Club and the Jinbao Street redevelopment—the 730-metre old street was rebuilt into a high-end commercial landmark, pioneering the development model of 'municipal works driving urban renovation'. In 2001, with 5.5 billion yuan, she ranked sixth on the Forbes list of mainland China's wealthiest people, and later topped various lists of wealthy women many times.\n\nShe built the China Red Sandalwood Museum in 1999, collecting and restoring zitan carvings and sixteen old Beijing city gates; in 2011 zitan carving techniques were inscribed on the national intangible cultural heritage list. She died in Beijing at 20:50 on 5 April 2026, aged 85.",
+    "factsEn": [
+      "Ranked sixth on the Forbes list of mainland China's wealthiest people in 2001 with 5.5 billion yuan, becoming the mainland's wealthiest woman",
+      "Founded China's first private museum devoted to red sandalwood in 1999",
+      "The 730-metre Jinbao Street redevelopment pioneered the model of municipal works driving urban renovation",
+      "Her husband is Chi Zhongrui, who played Tang Sanzang in the 1986 television series Journey to the West"
+    ]
   },
   {
     "id": "20260405-a-b-m-anowarul-haque",
@@ -175377,7 +175787,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "她画了六十年湖南田埂上的女人，也把湖南的工笔画一路推到了全国。"
+    "summaryCN": "她画了六十年湖南田埂上的女人，也把湖南的工笔画一路推到了全国。",
+    "bioEn": "Zheng Xiaojuan was born in Jinjing, Changsha, Hunan in December 1940. In 1958 she entered the Fine Arts Department of Hunan College of Literature and Art, graduating from the Fine Arts Department of Hunan Normal College in 1963. She worked successively as a middle-school art teacher, an art officer at a cultural centre and an art editor at a publishing house.\n\nShe established herself with meticulous-style (gongbi) figure painting. Works such as Titmouse, Drying Chillies, Song Festival and Love of the Earth were selected for the 4th through 9th National Art Exhibitions and collected by the National Art Museum of China, the National Museum of China and the China National Academy of Painting. From 1984 to 1990 she was president and editor-in-chief of the Hunan Fine Arts Publishing House, editing Chinese Contemporary Women Painters, Chinese Gongbi Painting 1900–1997 and Contemporary Chinese Line Drawing Art, leaving a systematic documentary record of the genre.\n\nIn 1991 director Ding Yinnan cast her as Deng Yingchao in the film Zhou Enlai. She died in Changsha at 7:42 on 4 April 2026, aged 86.",
+    "factsEn": [
+      "Her works were selected for the 4th through 9th National Art Exhibitions, with several collected by the National Art Museum of China and the National Museum of China",
+      "Served as president and editor-in-chief of the Hunan Fine Arts Publishing House from 1984 to 1990",
+      "Played Deng Yingchao in the film Zhou Enlai directed by Ding Yinnan",
+      "She and her husband Jiang Kun were known as a distinguished artistic couple; in 2024 the Hunan Museum of Art held a special exhibition for them"
+    ]
   },
   {
     "id": "20260404-arne-olsen",
@@ -175891,7 +176308,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "「白纸扇」陈耀话不多，可他在洪兴的每一次开口，都在改这个社团的走向。"
+    "summaryCN": "「白纸扇」陈耀话不多，可他在洪兴的每一次开口，都在改这个社团的走向。",
+    "bioEn": "Li Daoyu was born in Hong Kong, China in 1955, originally named Li Daoyu. After graduating from the sixth class of TVB's artist training programme in 1977, he played small roles in television dramas for several years before moving into film, where his cool, underworld demeanour led to frequent roles as policemen and gangsters.\n\nIn 1996 he played Chan Yiu, the 'White Paper Fan' of the Hung Hing triad, in Young and Dangerous, returning in six sequels and spin-offs; with limited screen time he nevertheless influenced the plot every time, becoming one of the series' most compelling supporting actors. As Hong Kong films declined he left the screen for business; his last film was My Wife Is a Gambling Master in 2008, and in 2023 he made a cameo in the TVB series Yiwu Qingcheng.\n\nHe died in Hong Kong, China on 3 April 2026 after falling while drunk, striking the back of his head and suffering a cerebral haemorrhage. His family announced the news on 4 April; several media outlets initially reported his age as 58, but Hong Kong Film Workers Association spokesman Tin Kai-man later confirmed he was born in 1955 and had died at 71.",
+    "factsEn": [
+      "Graduated from the sixth class of TVB's artist training programme in 1977",
+      "Played Hung Hing strategist Chan Yiu in seven Young and Dangerous films",
+      "Made a cameo in Yiwu Qingcheng in 2023, his final on-screen appearance",
+      "His age was initially misreported as 58 but corrected to 71 after verification by Tin Kai-man"
+    ]
   },
   {
     "id": "20260403-andrew-perry",
@@ -178461,7 +178885,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Chan_Santokhi",
-    "summaryCN": "他当检察官时查过那桩十二月谋杀案，当上总统后又把债务谈完，2025 年平静交出权力。"
+    "summaryCN": "他当检察官时查过那桩十二月谋杀案，当上总统后又把债务谈完，2025 年平静交出权力。",
+    "bioEn": "Chandrikapersad Santokhi was born in Lelydorp, Suriname in 1959. He received police training in the Netherlands and, after returning home, worked for many years in the justice system; from 2005 to 2018 he served as minister of justice and police and was chairman of the Progressive Reform Party.\n\nEarly in his career, as a prosecutor, he took part in investigating the 1982 December Murders, executions of opponents that took place under Dési Bouterse's military regime. He was elected president of Suriname in 2020 and led debt restructuring during his term; after the 2025 election he handed power to opposition leader Jennifer Simons and remained a member of the National Assembly after leaving office.\n\nHe died at the Academic Hospital in Paramaribo on 30 March 2026, aged 67, reportedly of cardiac arrest; Suriname held a state funeral for him on 7 April.",
+    "factsEn": [
+      "President of Suriname from 2020 to 2025 and chairman of the Progressive Reform Party",
+      "Minister of Justice and Police of Suriname from 2005 to 2018",
+      "Took part in the investigation of the 1982 December Murders early in his career",
+      "Suriname held a state funeral for him on 7 April 2026"
+    ]
   },
   {
     "id": "20260330-abu-taher-nadwi",
@@ -179592,7 +180023,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Liamine_Z%C3%A9roual",
-    "summaryCN": "1995 年他赢下阿尔及利亚第一次多党总统选举，四年后自己提前把权力交了出去。"
+    "summaryCN": "1995 年他赢下阿尔及利亚第一次多党总统选举，四年后自己提前把权力交了出去。",
+    "bioEn": "Liamine Zéroual was born in Batna in eastern Algeria in 1941. In 1957, at sixteen, he joined the National Liberation Army to fight in the war of independence, and after independence continued his military career, training in Cairo, the Soviet Union and France. In 1988 he became commander-in-chief of the army; in 1990 he left the military over disagreement with a reorganization plan and became ambassador to Romania.\n\nIn 1993 he was appointed minister of defence; in January 1994 the Supreme Security Council chose him as head of state, and in 1995 he won Algeria's first multiparty presidential election. He governed during the fiercest years of the civil war and promoted negotiations with the opposition. In 1998 he announced his early departure, handing over power in April 1999.\n\nHe died at the Mohamed Seghir Nekkache Military Hospital in Algiers on 28 March 2026, aged 84.",
+    "factsEn": [
+      "President of Algeria from 1994 to 1999",
+      "Won Algeria's first multiparty presidential election in 1995",
+      "Veteran of the war of independence and commander-in-chief of the army from 1988",
+      "Announced his early departure in 1998 and handed over power in 1999"
+    ]
   },
   {
     "id": "20260328-alex-duong",
@@ -180362,7 +180800,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Jean-Pierre_Faye",
-    "summaryCN": "他提出马蹄铁理论：极左和极右不是一条直线的两端，而是弯过来彼此靠近的两个尖端。"
+    "summaryCN": "他提出马蹄铁理论：极左和极右不是一条直线的两端，而是弯过来彼此靠近的两个尖端。",
+    "bioEn": "Jean-Pierre Faye was born in Paris in 1925. As a young man he moved to the southwestern border because of the war; he earned degrees in law and economics in 1947 and passed the agrégation in philosophy in 1950. He was an editor of the avant-garde literary journal Tel Quel and later founded another journal, Change; in 1964 he won the Prix Renaudot for his novel The Sluice Gate.\n\nIn 1972 he published Le Langage totalitaire (Totalitarian Language), studying how the state and ideologies misuse language, and proposed the 'horseshoe theory': the far left and far right of the political spectrum are not diametrically opposed but converge and display similar features. In 1983 he co-authored a blue-book report with Jacques Derrida and others that led to the founding of the International College of Philosophy; he later sharply criticized Derrida's position on Heidegger.\n\nHe died in Toulouse on 26 March 2026, aged 100.",
+    "factsEn": [
+      "Won the Prix Renaudot in 1964 for the novel The Sluice Gate",
+      "Published Le Langage totalitaire (Totalitarian Language) in 1972, proposing the horseshoe theory",
+      "Helped bring about the founding of the International College of Philosophy in 1983",
+      "Long criticized the issue of anti-Semitism in Heidegger's thought"
+    ]
   },
   {
     "id": "20260326-ahmad-kaabour",
@@ -180932,7 +181377,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Kluge",
-    "summaryCN": "处女作拿银狮，两年后拿金狮，他和二十多个年轻导演一起宣告旧电影已经死了。"
+    "summaryCN": "处女作拿银狮，两年后拿金狮，他和二十多个年轻导演一起宣告旧电影已经死了。",
+    "bioEn": "Alexander Kluge was born in Halberstadt, Germany in 1932 and at thirteen witnessed his hometown almost destroyed in an air raid. He studied law, history and church music, earning a doctorate in law in 1956; he worked as a lawyer and also served as legal adviser at the Frankfurt Institute for Social Research, which brought him into contact with Theodor Adorno.\n\nIn 1958 he worked as an assistant to Fritz Lang and moved into film. In 1962 he was among more than twenty young directors who signed the Oberhausen Manifesto. His debut Yesterday Girl won the Silver Lion at Venice in 1966, and Artists under the Big Top: Perplexed won the Golden Lion in 1968. In 1977 he published The Air Raid on Halberstadt on 8 April 1945, assembling reports, photographs and memories. In later years he ran a television production company.\n\nHe died at his home in Munich on 25 March 2026, aged 94.",
+    "factsEn": [
+      "Was one of the signatories of the Oberhausen Manifesto in 1962",
+      "Yesterday Girl won the Silver Lion at the Venice Film Festival in 1966",
+      "Artists under the Big Top: Perplexed won the Golden Lion in 1968",
+      "Published The Air Raid on Halberstadt on 8 April 1945 in 1977"
+    ]
   },
   {
     "id": "2026-03-25-095",
@@ -180961,7 +181413,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "1964 年他放弃了去英国留学，一纸调令把他送进青海的 221 基地，去造核弹的遥测系统。"
+    "summaryCN": "1964 年他放弃了去英国留学，一纸调令把他送进青海的 221 基地，去造核弹的遥测系统。",
+    "bioEn": "Li Youping was born in Quanzhou, Fujian in May 1935. In 1953 he entered Nanjing Institute of Technology to study radio engineering, and joined the Communist Party of China in 1956. In 1963 he was selected for a Ministry of Higher Education programme to study in the UK, but in October the following year a transfer order sent him to the 221 Base in Qinghai, where he devoted himself to nuclear weapons electronics.\n\nIn 1965 he proposed that the Ninth Academy develop its own re-entry telemetry system for nuclear weapons rather than adopt a general-purpose metre-wave scheme, and for more than twenty years he led the design of China's first-generation nuclear warhead telemetry system, becoming a principal founder of China's nuclear weapons electronics. In later years he continued work on network architecture and national standards for content metadata. He served as executive deputy director and director of the Science and Technology Committee of the China Academy of Engineering Physics, and was elected an academician of the Chinese Academy of Engineering in 1999.\n\nHe died in Beijing on 25 March 2026, aged 91.",
+    "factsEn": [
+      "Elected an academician of the Chinese Academy of Engineering in 1999 and worked long at the China Academy of Engineering Physics",
+      "A founder of China's first-generation nuclear warhead telemetry system",
+      "Gave up studying in the UK in 1964 and was transferred to the 221 Base in Qinghai",
+      "Served as director of the Science and Technology Committee of the China Academy of Engineering Physics"
+    ]
   },
   {
     "id": "20260325-abdikalyk-akmatov",
@@ -181556,7 +182015,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "肺癌",
     "causeCategory": "疾病",
     "wikipedia": "https://en.wikipedia.org/wiki/Birut%C4%97_Galdikas",
-    "summaryCN": "她在婆罗洲的沼泽里守了五十多年，替世界上最沉默的一种猿类做记录、当辩护人。"
+    "summaryCN": "她在婆罗洲的沼泽里守了五十多年，替世界上最沉默的一种猿类做记录、当辩护人。",
+    "bioEn": "Birutė Galdikas was born in Wiesbaden, Germany in 1946 to Lithuanian refugee parents and grew up in Toronto, studying at the University of British Columbia and the University of California, Los Angeles. She was one of three women primate researchers chosen by Louis Leakey and, together with Jane Goodall and Dian Fossey, was known as one of Leakey's three angels.\n\nIn 1971 she entered the Tanjung Puting reserve in Indonesian Borneo and established a research station later named after Leakey; over the next fifty-plus years she continuously observed wild orangutans, becoming the most important field observer of the species. In 1986 she founded the Orangutan Foundation International, rescuing infants that had lost their mothers and promoting rainforest conservation.\n\nShe died of lung cancer and pulmonary fibrosis in Los Angeles on 24 March 2026, aged 79, seven weeks short of her eightieth birthday.",
+    "factsEn": [
+      "Established an orangutan research station at Tanjung Puting in Borneo in 1971",
+      "Founded Orangutan Foundation International in 1986",
+      "Known with Jane Goodall and Dian Fossey as one of Leakey's three angels",
+      "Died in Los Angeles of complications from lung cancer and pulmonary fibrosis"
+    ]
   },
   {
     "id": "2026-03-24-093",
@@ -181585,7 +182051,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他的名字几十年不能见报，四座国家科技进步一等奖的年份是 1985、1998、1999、2001。"
+    "summaryCN": "他的名字几十年不能见报，四座国家科技进步一等奖的年份是 1985、1998、1999、2001。",
+    "bioEn": "Wei Zhengyao was born in Shanghai in 1936, with ancestral roots in Cixi, Zhejiang. In 1951, at fifteen, he enlisted in the army, first assigned to study foreign languages at the PLA Foreign Languages College, and later took advanced study in the Department of Western Languages at Peking University.\n\nFor more than half a century afterwards he worked on the covert front of military information technology, serving as assistant researcher, associate researcher and researcher in a department of the General Staff, researcher at an institute of the General Staff, and researcher at an institute of the People's Liberation Army Cyberspace Force. He led several major national research projects and was elected an academician of the Chinese Academy of Engineering in 1999. He won the State Science and Technology Progress Award, first class, four times—in 1985, 1998, 1999 and 2001—as well as military science and technology progress awards, and was awarded a personal first-class merit.\n\nHe died in Beijing on 24 March 2026, aged 90.",
+    "factsEn": [
+      "Elected an academician of the Chinese Academy of Engineering in 1999 and served at an institute of the Cyberspace Force",
+      "Won the first-class State Science and Technology Progress Award in 1985, 1998, 1999 and 2001",
+      "Enlisted at fifteen in 1951 and studied at the PLA Foreign Languages College",
+      "Long engaged in classified research in military information technology"
+    ]
   },
   {
     "id": "20260324-birute-galdikas",
@@ -182132,7 +182605,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "她做的开关晶体管装进了为两弹一星配套的计算机，也为后来的大规模集成电路铺了路。"
+    "summaryCN": "她做的开关晶体管装进了为两弹一星配套的计算机，也为后来的大规模集成电路铺了路。",
+    "bioEn": "Wu Dexin was born in Leting, Hebei in December 1936. After graduating from Tsinghua University's Department of Radio and Electronic Engineering in 1961 as one of the university's first semiconductor graduates, she joined the Chinese Academy of Sciences' Institute of Semiconductors. In 1986 she transferred to the CAS Microelectronics Center, serving as its director from 1991 to 1997.\n\nAt the Institute of Semiconductors she took on the project of planar high-speed switching transistors, solving the key problem of increasing switching speed and bringing device performance to international levels of the day, supplying core components for the 109C computer paired with the 'Two Bombs, One Satellite' programme. At the Microelectronics Center she led the development of China's first 4K and 16K DRAMs and developed double-layer polysilicon and differential oxidation processes, reversing the country's long-standing low yield in large-scale integrated circuits.\n\nShe died in Beijing on 23 March 2026, aged 90.",
+    "factsEn": [
+      "Elected a member (academician) of the Chinese Academy of Sciences in 1991",
+      "Supplied core components for the 109C computer paired with the 'Two Bombs, One Satellite' programme",
+      "Led the development of China's first 4K and 16K DRAMs",
+      "Member of the Standing Committees of the Ninth and Tenth National People's Congresses"
+    ]
   },
   {
     "id": "20260323-benjamin-clement-eghan",
@@ -182673,7 +183153,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "手术并发症",
     "causeCategory": "疾病",
     "wikipedia": "https://en.wikipedia.org/wiki/Lionel_Jospin",
-    "summaryCN": "他给法国人改出一周三十五小时工作制，也在 2002 年那场初选里被极右翼挤出了决选。"
+    "summaryCN": "他给法国人改出一周三十五小时工作制，也在 2002 年那场初选里被极右翼挤出了决选。",
+    "bioEn": "Lionel Jospin was born in Meudon, near Paris in 1937. He studied at Sciences Po and the École nationale d'administration, worked as a diplomat in his early years, joined the Socialist Party in 1971, and succeeded François Mitterrand as first secretary of the party in 1981.\n\nHe was minister of national education from 1988 to 1992. In 1997 he brought together the Socialist, Communist and Green parties into a plural left, won the National Assembly election and became prime minister, entering a period of cohabitation with President Jacques Chirac. During his five years in office he introduced the 35-hour working week, universal health coverage and civil partnership contracts, and reduced the presidential term from seven to five years through a referendum. In the first round of the 2002 presidential election he came third and was eliminated as left-wing votes were split, after which he stepped back from the forefront of politics.\n\nHe died on 22 March 2026, aged 88.",
+    "factsEn": [
+      "Prime Minister of France from 1997 to 2002, in cohabitation with President Jacques Chirac",
+      "Introduced the 35-hour working week and universal health coverage during his tenure",
+      "Served two terms as first secretary of the Socialist Party, from 1981 to 1988 and from 1995 to 1997",
+      "Was edged out of the runoff by a far-right candidate in the first round of the 2002 presidential election"
+    ]
   },
   {
     "id": "20260322-andrew-pawley",
@@ -183839,7 +184326,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/J._Michael_Bishop",
-    "summaryCN": "他和瓦穆斯证明：那些能致癌的基因，原本就住在每一个正常细胞的基因组里。"
+    "summaryCN": "他和瓦穆斯证明：那些能致癌的基因，原本就住在每一个正常细胞的基因组里。",
+    "bioEn": "J. Michael Bishop was born in York, Pennsylvania in 1936 and completed primary school at a rural school with only two classrooms. After graduating from Gettysburg College in 1957, he earned his MD from Harvard Medical School in 1962, then interned at Massachusetts General Hospital and did virology research at the National Institutes of Health.\n\nIn 1968 he joined the University of California, San Francisco, where he worked with Harold Varmus on the Rous sarcoma virus. In the 1970s they discovered that the so-called viral oncogene actually came from the host cell's own proto-oncogene, redefining cancer as a genetic disease. This work earned him and Varmus the 1989 Nobel Prize in Physiology or Medicine. He served as the university's chancellor from 1998 to 2009, overseeing the expansion of the Mission Bay campus.\n\nHe died in San Francisco on 20 March 2026, aged 90.",
+    "factsEn": [
+      "Shared the 1989 Nobel Prize in Physiology or Medicine with Harold Varmus",
+      "Discovered the cellular origin of retroviral oncogenes",
+      "Served as chancellor of the University of California, San Francisco from 1998 to 2009",
+      "Received the Lasker Award for Basic Medical Research in 1982"
+    ]
   },
   {
     "id": "2026-03-20-088",
@@ -183868,7 +184362,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "从第一颗原子弹试验的遥控发端机，到三峡工程的通信网，他都在总设计的签字栏里。"
+    "summaryCN": "从第一颗原子弹试验的遥控发端机，到三峡工程的通信网，他都在总设计的签字栏里。",
+    "bioEn": "Sun Yu was born in Zhaodong, Heilongjiang in April 1936. After graduating from Tsinghua University in 1962, he joined the 54th Research Institute of the China Electronics Technology Group, serving successively as deputy chief engineer, deputy director and chief expert group leader. He was elected an academician of the Chinese Academy of Engineering in 1995.\n\nOne of the founders of China's defence communications, he took part in developing the transmitting terminal of the remote-control system for China's first atomic bomb test and the first-generation rocket test remote-control system, and led the overall design of the first-generation intercontinental ballistic missile flight safety control system. He also led the development of China's first long-range digital scatter transmission system, first digital stored-program-controlled telephone exchange, first integrated services digital network and broadband ISDN, and completed the overall design of the Three Gorges Project communication network, earning a reputation as a pioneer of integrated digital communications.\n\nHe died in Beijing on 20 March 2026, aged 89.",
+    "factsEn": [
+      "Elected an academician of the Chinese Academy of Engineering in 1995 and worked long at the 54th Research Institute",
+      "Took part in developing the transmitting terminal of the remote-control system for China's first atomic bomb test",
+      "Led the overall design of the Three Gorges Project communication network",
+      "Served as chief designer of the military's strategic communication system"
+    ]
   },
   {
     "id": "2026-03-20-089",
@@ -183897,7 +184398,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mueller",
-    "summaryCN": "九一一前八天接手联邦调查局，十六年后以特别检察官身份把一份 448 页的报告交到国会。"
+    "summaryCN": "九一一前八天接手联邦调查局，十六年后以特别检察官身份把一份 448 页的报告交到国会。",
+    "bioEn": "Robert Mueller was born in New York in 1944. After undergraduate study at Princeton he earned a law degree from New York University. During the Vietnam War he served as a Marine Corps officer, receiving the Bronze Star and Purple Heart.\n\nIn September 2001, eight days before the September 11 attacks, he became director of the Federal Bureau of Investigation, transforming it into an intelligence and law-enforcement agency centred on counterterrorism. His tenure was extended to 2013, making him the longest-serving FBI director after J. Edgar Hoover. In 2017 he was appointed special counsel to investigate Russian interference in the 2016 U.S. election and whether President Donald Trump had obstructed justice; in 2019 he delivered a 448-page report that found Russian interference had occurred but drew no conclusion on whether the president had committed a crime. In 2021 he was diagnosed with Parkinson's disease.\n\nHe died on the evening of 20 March 2026, aged 81.",
+    "factsEn": [
+      "Director of the Federal Bureau of Investigation from 2001 to 2013",
+      "Served as special counsel investigating 'Russiagate' from 2017 to 2019",
+      "Vietnam War veteran awarded the Bronze Star and Purple Heart",
+      "Diagnosed with Parkinson's disease in 2021, made public in 2025"
+    ]
   },
   {
     "id": "20260320-agosto-machado",
@@ -184721,7 +185229,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Chuck_Norris",
-    "summaryCN": "在罗马斗兽场和李小龙对打的那几分钟，让他从此不必再向任何人证明自己会功夫。"
+    "summaryCN": "在罗马斗兽场和李小龙对打的那几分钟，让他从此不必再向任何人证明自己会功夫。",
+    "bioEn": "Chuck Norris was born in Ryan, Oklahoma in 1940. He joined the U.S. Air Force in 1958 and began practising tang soo do at a base in South Korea; after leaving the service he competed in karate tournaments and remained undefeated for years.\n\nIn 1972 he played the karate master Colt in Bruce Lee's The Way of the Dragon, and the Colosseum duel became a classic sequence in kung fu cinema. He later starred in action films such as An Eye for an Eye and Delta Force, and from 1993 to 2001 starred in the television series Walker, Texas Ranger, becoming American television's most enduring tough-guy image and rediscovered by younger generations through internet memes. He also founded the martial art Chun Kuk Do.\n\nHe died in Hawaii on 19 March 2026 after being hospitalized for illness, aged 86; his family said his death was sudden.",
+    "factsEn": [
+      "Played opposite Bruce Lee in The Way of the Dragon in 1972",
+      "Starred in the television series Walker, Texas Ranger from 1993 to 2001",
+      "Joined the U.S. Air Force in 1958 and began martial arts training at a base in South Korea",
+      "Founded the martial art Chun Kuk Do"
+    ]
   },
   {
     "id": "20260319-alessandro-finazzi-agro",
@@ -185397,7 +185912,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Heisuke_Hironaka",
-    "summaryCN": "三十一岁在家里想通了奇点怎么消解，1970 年拿到菲尔兹奖，此后半生仍在这道题上打转。"
+    "summaryCN": "三十一岁在家里想通了奇点怎么消解，1970 年拿到菲尔兹奖，此后半生仍在这道题上打转。",
+    "bioEn": "Heisuke Hironaka was born in Yamaguchi Prefecture, Japan in 1931, the seventh of fifteen children. He entered Kyoto University's Faculty of Science in 1950, went to Harvard University in 1957 to study under Oscar Zariski, and earned his doctorate in 1960.\n\nIn 1964 he published Resolution of Singularities of an Algebraic Variety over a Field of Characteristic Zero, proving that algebraic varieties of any dimension can have their singularities resolved through a sequence of transformations, extending earlier results limited to three dimensions. He won the Fields Medal in 1970, becoming the second Japanese to receive it after Kunihiko Kodaira. From 1976 he was also a professor at Kyoto University, served as director of its Research Institute for Mathematical Sciences from 1983 to 1985 and as president of Yamaguchi University from 1996 to 2002. He received the Order of Culture in 1975 at the age of 44.\n\nHe died at his home in Tokyo on 18 March 2026, aged 94.",
+    "factsEn": [
+      "Won the Fields Medal in 1970, the second Japanese mathematician to do so",
+      "Published the 1964 paper on resolution of singularities of algebraic varieties over a field of characteristic zero",
+      "Served as president of Yamaguchi University from 1996 to 2002",
+      "Received the Order of Culture in 1975, the first person born in the Showa era to do so"
+    ]
   },
   {
     "id": "20260318-della-hadley",
@@ -187436,7 +187958,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Len_Deighton",
-    "summaryCN": "《伊普克雷斯档案》把间谍从跑车和赌场拉回办公室政治，也让迈克尔·凯恩一炮而红。"
+    "summaryCN": "《伊普克雷斯档案》把间谍从跑车和赌场拉回办公室政治，也让迈克尔·凯恩一炮而红。",
+    "bioEn": "Len Deighton was born in Marylebone, London in 1929, to parents who worked as a chauffeur and a cook for a wealthy family. After serving in the Royal Air Force he attended the Royal College of Art, worked as an advertising illustrator, designed covers for more than 200 books and invented a cooking strip that presented recipes as comic strips.\n\nIn 1962, more or less for fun, he wrote The IPCRESS File, whose first print run of 4,000 copies sold out on the day of publication. Its spy has no name and no sports car—only office infighting and betrayal, breaking with Bond-style romance. He went on to write Funeral in Berlin, The Billion Dollar Brain and a nine-book series featuring Bernard Samson, as well as Second World War novels such as Bomber and SS-GB and several cookbooks.\n\nHe died on the island of Guernsey on 15 March 2026, aged 97.",
+    "factsEn": [
+      "His 1962 debut The IPCRESS File sold out its first print run on the day of release",
+      "The novel was adapted into a film in 1965 starring Michael Caine",
+      "Wrote nine spy novels featuring Bernard Samson",
+      "Also wrote Second World War works such as Bomber and SS-GB and several cookbooks"
+    ]
   },
   {
     "id": "20260315-abdulrahman-al-bishi",
@@ -188337,7 +188866,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Habermas",
-    "summaryCN": "他花一辈子证明，人与人之间除了权力和金钱，还能靠讲道理达成共识。"
+    "summaryCN": "他花一辈子证明，人与人之间除了权力和金钱，还能靠讲道理达成共识。",
+    "bioEn": "Jürgen Habermas was born in Germany in 1929 with a congenital cleft lip and palate, undergoing several operations in childhood that made him especially sensitive to problems of communication. He studied in Göttingen, Zurich and Bonn, and in the 1950s became an assistant to Theodor Adorno at the Frankfurt Institute for Social Research.\n\nIn 1961 he obtained his habilitation with The Structural Transformation of the Public Sphere, and in 1964 succeeded Max Horkheimer to the chair of philosophy and sociology at the University of Frankfurt. In 1971 he moved to Starnberg as director of an institute of the Max Planck Society, returned to Frankfurt in 1983 and retired in 1994. The Theory of Communicative Action, published in 1981, is regarded as one of the most important philosophical works of the second half of the twentieth century; his concepts of the public sphere, communicative rationality and discourse ethics became common vocabulary in the humanities and social sciences.\n\nHe died in Starnberg on 14 March 2026, aged 96.",
+    "factsEn": [
+      "Published The Structural Transformation of the Public Sphere in 1962",
+      "Published The Theory of Communicative Action in 1981",
+      "Directed a Max Planck Society institute from 1971 to 1983",
+      "A core figure of the second generation of the Frankfurt School, with more than fifty books to his name"
+    ]
   },
   {
     "id": "20260314-amelia-casadei",
@@ -189137,7 +189673,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "癌症",
     "causeCategory": "疾病",
     "wikipedia": "https://en.wikipedia.org/wiki/Paul_R._Ehrlich",
-    "summaryCN": "1968 年他写下《人口炸弹》，说养活全人类的战役已经结束，这本书让他被赞美也被骂了半个世纪。"
+    "summaryCN": "1968 年他写下《人口炸弹》，说养活全人类的战役已经结束，这本书让他被赞美也被骂了半个世纪。",
+    "bioEn": "Paul Ehrlich was born in Philadelphia in 1932, earned his doctorate at the University of Kansas in 1957 and began teaching at Stanford University in 1959, studying the genetics and dynamics of butterfly populations. In 1964 he and Peter Raven co-authored a paper on coevolution that laid the foundation for the field, and he helped promote the designation of Jasper Ridge as a nature reserve at Stanford.\n\nIn 1968 The Population Bomb, co-written with his wife Anne, became a bestseller, arguing that population growth would lead to mass famine; it galvanized the American environmental movement and kept him debating the limits of population and resources for decades. He co-founded Zero Population Growth and received the Crafoord Prize, the Tyler Prize for Environmental Achievement and a MacArthur Award.\n\nHe died of complications from cancer in Palo Alto on 13 March 2026, aged 93.",
+    "factsEn": [
+      "Published The Population Bomb in 1968, a bestseller that year",
+      "Published the foundational coevolution paper with Peter Raven in 1964",
+      "Co-founded Zero Population Growth in 1968",
+      "Received the Crafoord Prize and the Tyler Prize for Environmental Achievement"
+    ]
   },
   {
     "id": "2026-03-13-082",
@@ -189166,7 +189709,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "summaryCN": "他那把带着布鲁斯味道的吉他，在摩托头的轰鸣里替莱米压了三十二年阵脚。"
+    "summaryCN": "他那把带着布鲁斯味道的吉他，在摩托头的轰鸣里替莱米压了三十二年阵脚。",
+    "bioEn": "Phil Campbell was born in Pontypridd, Wales in 1961. After forming several bands in his early years, he joined Motörhead in 1984 and stayed with Lemmy Kilmister through the band's remaining thirty years.\n\nThe band's longest-serving guitarist, he brought punk's raw edge and blues bends into heavy metal, performing tracks from albums such as Ace of Spades, Orgasmatron and 1916. The band disbanded after Lemmy's death in 2015, and he continued touring with his three sons in Phil Campbell and the Bastard Sons.\n\nHe died in intensive care on 13 March 2026 following a complex major operation, aged 64; his family said he passed away peacefully.",
+    "factsEn": [
+      "Guitarist for Motörhead from 1984 to 2015, the band's longest-serving guitarist",
+      "Formed Phil Campbell and the Bastard Sons after the band's breakup in 2015",
+      "Performed classic tracks including 'Ace of Spades' with the band",
+      "Died of complications after complex major surgery, as announced by his family"
+    ]
   },
   {
     "id": "20260313-aleksandr-karin",
@@ -191061,7 +191611,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Salih_Muslim",
-    "summaryCN": "他在科巴尼出生，在埃尔比勒的医院去世，遗体越过边境口岸，葬回故乡。"
+    "summaryCN": "他在科巴尼出生，在埃尔比勒的医院去世，遗体越过边境口岸，葬回故乡。",
+    "bioEn": "Saleh Muslim was born in 1951 in a village near Kobani in Aleppo Province, Syria. In 1970 he went to Istanbul Technical University to study chemical engineering, graduating in 1977. After the 2003 Qamishli incident, he was arrested and imprisoned for seven months for writing a letter to Bashar al-Assad.\n\nA founding member of the Democratic Union Party, he served as co-chair from 2010 to 2017 and again from 2022 to 2024. During the civil war he lobbied abroad for a Kurdish autonomy plan; his son was killed fighting the Islamic State. In later years he served on the party's Presidential Council.\n\nHe died of long-standing kidney disease at a hospital in Erbil on 11 March 2026, aged 75, and his body was returned to Kobani for burial.",
+    "factsEn": [
+      "Founding member of the Democratic Union Party and twice its co-chair",
+      "Graduated in chemical engineering from Istanbul Technical University in 1977",
+      "His son was killed in combat against the Islamic State",
+      "Died in Erbil of complications from long-standing kidney disease"
+    ]
   },
   {
     "id": "20260311-catherine-nolan",
@@ -191778,7 +192335,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Susan_Haack",
-    "summaryCN": "她把认识论写成一张填字游戏：线索当证据，纵横交叉的答案彼此印证，谁也不靠谁打底。"
+    "summaryCN": "她把认识论写成一张填字游戏：线索当证据，纵横交叉的答案彼此印证，谁也不靠谁打底。",
+    "bioEn": "Susan Haack was born in Buckinghamshire, England in 1945. Educated at Oxford and Cambridge, she earned a PhD in philosophy from the University of Cambridge in 1972. She has taught at the University of Miami since 1990 and was also appointed professor of law in 2000.\n\nHer work spans the philosophy of logic, epistemology, philosophy of science and philosophy of law. In Evidence and Inquiry (1993) she proposed 'foundherentism', using the analogy of a crossword puzzle: empirical evidence is like across clues and the coherence of answers like down clues, an attempt to bypass the difficulties of both foundationalism and coherentism. She called herself a neo-classical pragmatist in the Peircean tradition, defended the reliability of science in Defending Science—Within Reason, and brought questions of evidence and proof into the courtroom.\n\nShe died in Miami on 10 March 2026, aged 80.",
+    "factsEn": [
+      "Published Evidence and Inquiry in 1993, proposing foundherentism",
+      "Published Philosophy of Logics in 1978, arguing for logical pluralism",
+      "Taught at the University of Miami from 1990 and was appointed professor of law in 2000",
+      "Drew on Charles Peirce's neo-classical pragmatism"
+    ]
   },
   {
     "id": "20260310-abdulwahab-darawshe",
@@ -192461,7 +193025,14 @@ window.ARCHIVE_2026 = [
     "causeOfDeath": "疾病（未详）",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "summaryCN": "从吉林基层做到安徽省委书记，长期主政地方并任全国人大农委副主任。"
+    "summaryCN": "从吉林基层做到安徽省委书记，长期主政地方并任全国人大农委副主任。",
+    "bioEn": "Wang Jinshan was born in February 1945 in Gongzhuling, Jilin. He began working in September 1967 and joined the Communist Party of China in February 1971. From 1964 to 1967 he studied at the Siping Teachers' Junior College in Jilin Province. From 1983 he served as vice governor of Jilin Province; from 1988 as deputy secretary of the Baicheng prefectural Party committee, commissioner of the administrative office and secretary of the prefectural Party committee. From 1991 he served as deputy head of the Organization Department of the Jilin provincial Party committee, member of its standing committee, head of the Organization Department, and deputy secretary of the provincial Party committee concurrently secretary of its political and legal committee. In 1996 he became deputy secretary of the Zhejiang provincial Party committee; in 1998 deputy secretary of the Party group and vice chairman of the board of the All-China Federation of Supply and Marketing Cooperatives, later its Party secretary. From 2002 he served as deputy secretary of the Anhui provincial Party committee, vice governor, acting governor and governor; from 2007 to 2010 as secretary of the Anhui provincial Party committee and chairman of its People's Congress Standing Committee. From 2010 he served as deputy director of the Agriculture and Rural Affairs Committee of the Eleventh and Twelfth National People's Congresses. He was a member of the 16th and 17th Central Committees of the Communist Party of China. He died in Hefei at 17:09 on 9 March 2026 after medical treatment failed, aged 81.",
+    "factsEn": [
+      "Born in February 1945 in Gongzhuling, Jilin; began working in September 1967",
+      "Vice governor of Jilin Province from 1983 and deputy secretary of the Zhejiang provincial Party committee in 1996",
+      "Governor of Anhui Province from 2002 to 2007 and secretary of the Anhui provincial Party committee from 2007 to 2010",
+      "Member of the 16th and 17th Central Committees of the Communist Party of China"
+    ]
   },
   {
     "id": "20260309-alexander-butterfield",
