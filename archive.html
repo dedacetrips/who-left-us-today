@@ -1306,40 +1306,15 @@ $("#langSwitch").addEventListener("click", e => {
   const b = e.target.closest("button[data-lang]");
   if (b) setLang(b.dataset.lang, true);
 });
-/* IP 判断：中国 -> 中文，其他 -> 英文；手动选择(localStorage)优先 */
+/* 浏览器语言判断：中文 -> 中文，其他 -> 英文；手动选择(localStorage)优先。
+   不再请求外部 IP 接口，避免 CORS / 429 报错与首屏语言闪烁。 */
 function detectLangByIP(){
-  // 1) 手动选择优先
   try {
     const saved = localStorage.getItem(LS_KEY);
     if (saved==="zh" || saved==="en"){ setLang(saved, false); return; }
   } catch(e){}
-  // 2) IP 接口（多个备选，任一可用即可）
-  const endpoints = [
-    "https://ipwho.is/",
-    "https://ipapi.co/json/"
-  ];
-  let done = false;
-  const fallback = () => {
-    if (done) return; done = true;
-    // 3) 浏览器语言兜底
-    const nav = (navigator.language||"").toLowerCase();
-    setLang(nav.startsWith("zh") ? "zh" : "en", false);
-  };
-  let pending = endpoints.length;
-  endpoints.forEach(url => {
-    const ctl = new AbortController();
-    const t = setTimeout(() => ctl.abort(), 3500);
-    fetch(url, {signal: ctl.signal}).then(r => r.json()).then(d => {
-      clearTimeout(t);
-      if (done) return;
-      let country = d.country_code || d.countryCode || d.country || "";
-      if (typeof country==="string" && country.length>2) country = d.country_code || d.countryCode || "";
-      country = String(country).toUpperCase();
-      if (country){ done = true; setLang(country==="CN" ? "zh" : "en", false); }
-      else if (--pending===0) fallback();
-    }).catch(() => { clearTimeout(t); if (--pending===0) fallback(); });
-  });
-  setTimeout(fallback, 4200);
+  const primary = (navigator.language || (navigator.languages && navigator.languages[0]) || "").toLowerCase();
+  setLang(primary.startsWith("zh") ? "zh" : "en", false);
 }
 
 /* ── 启动：优先读 URL hash，否则默认最新年份 ── */

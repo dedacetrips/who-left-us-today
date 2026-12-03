@@ -77,32 +77,10 @@
   function detect(cb) {
     const stored = readStored();
     if (stored) { cb(stored); return; }
-    const endpoints = ["https://ipwho.is/", "https://ipapi.co/json/"];
-    let done = false, pending = endpoints.length;
-    const fallback = () => {
-      if (done) return;
-      done = true;
-      const nav = (navigator.language || "").toLowerCase();
-      cb(nav.startsWith("zh") ? "zh" : "en");
-    };
-    endpoints.forEach(url => {
-      const ctl = new AbortController();
-      const timer = setTimeout(() => ctl.abort(), 3500);
-      fetch(url, { signal: ctl.signal })
-        .then(r => r.json())
-        .then(d => {
-          clearTimeout(timer);
-          if (done) return;
-          let country = d.country_code || d.countryCode || d.country || "";
-          if (typeof country === "string" && country.length > 2) {
-            country = d.country_code || d.countryCode || "";
-          }
-          country = String(country).toUpperCase();
-          if (country) { done = true; cb(country === "CN" ? "zh" : "en"); }
-          else if (--pending === 0) fallback();
-        })
-        .catch(() => { clearTimeout(timer); if (--pending === 0) fallback(); });
-    });
+    /* 纯浏览器语言判断：不请求外部 IP 接口，避免 CORS / 429 报错与首屏语言闪烁。
+       用户始终可以通过右上角语言按钮手动覆盖（手动值写入 localStorage，优先于这里）。 */
+    const primary = (navigator.language || (navigator.languages && navigator.languages[0]) || "").toLowerCase();
+    cb(primary.startsWith("zh") ? "zh" : "en");
   }
 
   function init() {
