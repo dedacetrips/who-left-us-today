@@ -1184,8 +1184,8 @@ function obitHTML(o){
     else { flush(); out += `<p>${mdInline(s)}</p>`; }
   });
   flush();
-  let src = o.source || "";
-  if (en && src.trim() === "（无）") src = "(none)";
+  let src = en ? (o.sourceEn || o.source || "") : (o.source || "");
+  if (en && (!src || src.trim() === "（无）")) src = "(none)";
   return `<div class="obit-body">${out}</div>${src ? `<div class="obit-src">${en?"Source":"来源"}：${escHtml(src)}</div>` : ""}`;
 }
 
