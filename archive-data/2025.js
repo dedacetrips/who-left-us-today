@@ -69,7 +69,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国音乐人、歌手词曲作者“、”"
+    "identityCN": "美国音乐人、创作歌手"
   },
   {
     "id": "20251231-carolyn-r-dimmick",
@@ -141,7 +141,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国政治人物、院士u.s.家庭1991驻1997"
+    "identityCN": "美国政治人物、联邦众议员"
   },
   {
     "id": "20251231-dooz-kawa",
@@ -165,7 +165,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国文艺界人士"
+    "identityCN": "法国说唱歌手"
   },
   {
     "id": "20251231-elizabeth-kelly",
@@ -262,7 +262,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国作家、慈善家、's"
+    "identityCN": "英国作家、慈善家"
   },
   {
     "id": "20251231-godiya-akwashiki",
@@ -286,7 +286,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "尼日利亚政治人物、参议员2019"
+    "identityCN": "尼日利亚政治人物、参议员"
   },
   {
     "id": "20251231-gokmen-ozdenak",
@@ -499,7 +499,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "捷克奥运1988、1992"
+    "identityCN": "捷克举重运动员、奥运选手"
   },
   {
     "id": "20251231-john-mulrooney",
@@ -1347,7 +1347,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯公众人物"
+    "identityCN": "俄罗斯魔术师"
   },
   {
     "id": "20251230-emilija-soklic",
@@ -1562,7 +1562,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰政治人物省议员1998驻2003、2011驻2015"
+    "identityCN": "北爱尔兰政治人物、议员"
   },
   {
     "id": "20251230-joseph-hartzler",
@@ -1682,7 +1682,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": "枪击",
     "causeCategory": "暴力冲突",
     "wikipedia": null,
-    "identityCN": "美国牙医、30、2025、.驻、.儿童、.’、10、2026、谋杀"
+    "identityCN": "美国牙医"
   },
   {
     "id": "20251230-killing-of-monique-and-spencer-tepe-2",
@@ -1706,7 +1706,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": "枪击",
     "causeCategory": "暴力冲突",
     "wikipedia": null,
-    "identityCN": "美国教育家、30、2025、.、驻驻、.儿童、.’、10、2026、谋杀"
+    "identityCN": "美国幼儿教育工作者"
   },
   {
     "id": "20251230-laurence-thomas",
@@ -1967,7 +1967,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "埃及记者、驻"
+    "identityCN": "埃及记者、基地组织顾问"
   },
   {
     "id": "20251229-annie-salager",
@@ -2037,7 +2037,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙公众人物"
+    "identityCN": "西班牙教会职员"
   },
   {
     "id": "20251229-claude-cantini",
@@ -2108,7 +2108,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利体育界人士"
+    "identityCN": "意大利赛艇运动员"
   },
   {
     "id": "20251229-desire-dubounet",
@@ -2486,7 +2486,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国体育1968、1972"
+    "identityCN": "英国射击运动员、奥运选手"
   },
   {
     "id": "20251229-kristaq-eksarko",
@@ -2532,7 +2532,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国女演员"
   },
   {
     "id": "20251229-michael-j-schumacher",
@@ -2579,7 +2579,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国女低音"
   },
   {
     "id": "20251229-pedro-camus",
@@ -2604,7 +2604,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙足球运动员、后卫男子'1976"
+    "identityCN": "西班牙足球运动员、中后卫"
   },
   {
     "id": "20251229-pepe-sakurai",
@@ -2909,7 +2909,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9394"
+    "identityCN": ""
   },
   {
     "id": "20251228-allwell-ademola",
@@ -3384,7 +3384,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5758"
+    "identityCN": ""
   },
   {
     "id": "20251228-monic-cecconi-botella",
@@ -3551,7 +3551,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度公众人物"
+    "identityCN": "印度纪录片导演"
   },
   {
     "id": "20251228-seyyed-ali-shafiei",
@@ -3573,7 +3573,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8485"
+    "identityCN": ""
   },
   {
     "id": "20251228-sigmund-abeles",
@@ -3595,7 +3595,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9091"
+    "identityCN": ""
   },
   {
     "id": "20251228-silvan-kindle",
@@ -3762,7 +3762,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大媒体人"
   },
   {
     "id": "20251227-bahram-beyzai",
@@ -4662,7 +4662,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国网络视频博主"
   },
   {
     "id": "20251226-aldo-maria-brachetti-peretti",
@@ -4898,7 +4898,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国歌手、词曲作者\"'"
+    "identityCN": "美国节奏布鲁斯歌手、词曲作者"
   },
   {
     "id": "20251226-issam-makhoul",
@@ -5040,7 +5040,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国海洋环保人士"
   },
   {
     "id": "20251226-manas-pitisan",
@@ -5230,7 +5230,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "罗马尼亚文艺界人士"
+    "identityCN": "罗马尼亚剧作家"
   },
   {
     "id": "20251226-shirin-yazdanbakhsh",
@@ -5349,7 +5349,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯公众人物"
+    "identityCN": "俄罗斯陆军军官"
   },
   {
     "id": "20251225-abdul-mukti-keliobas",
@@ -5541,7 +5541,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "荷兰政治人物、1978驻1995"
+    "identityCN": "荷兰政治人物、弗里斯兰文化倡导者"
   },
   {
     "id": "20251225-howie-klein",
@@ -6045,7 +6045,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "护士、政治人物参议员1979驻1983"
+    "identityCN": "关岛护士、政治人物、参议员"
   },
   {
     "id": "20251224-claire-ortiz-hill",
@@ -6118,7 +6118,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国体育界人士"
+    "identityCN": "德国赛艇运动员"
   },
   {
     "id": "20251224-george-cowden",
@@ -6643,7 +6643,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本商人、外交官大使驻2010驻2012"
+    "identityCN": "日本商人、外交官、驻华大使"
   },
   {
     "id": "20251224-vincent-lardo",
@@ -6689,7 +6689,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "墨西哥公众人物"
+    "identityCN": "墨西哥贩毒集团头目"
   },
   {
     "id": "20251224-zhai-junjie",
@@ -6758,7 +6758,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "乌克兰公众人物"
+    "identityCN": "乌克兰链球运动员"
   },
   {
     "id": "20251223-andrei-stocker",
@@ -6852,7 +6852,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "c.78"
+    "identityCN": ""
   },
   {
     "id": "20251223-christian-rovsing",
@@ -6949,7 +6949,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "中非政治人物、女性's社会活动家、教授"
+    "identityCN": "中非政治人物、妇女权益活动家、教授"
   },
   {
     "id": "20251223-duncan-mckenzie-mcharg",
@@ -6995,7 +6995,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国媒体人"
   },
   {
     "id": "20251223-francesc-nello",
@@ -7113,7 +7113,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大女性'社会活动家"
+    "identityCN": "加拿大妇女健康权益活动家"
   },
   {
     "id": "20251223-jean-gainche",
@@ -7135,7 +7135,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国公路自行车运动员"
   },
   {
     "id": "20251223-jean-jacques-croteau",
@@ -7611,7 +7611,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "挪威公众人物"
+    "identityCN": "挪威冬季两项运动员"
   },
   {
     "id": "20251223-uwe-kockisch",
@@ -7659,7 +7659,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯体育界人士"
+    "identityCN": "俄罗斯国际象棋棋手"
   },
   {
     "id": "20251223-vasil-ringov",
@@ -8133,7 +8133,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国国际象棋特级大师"
   },
   {
     "id": "20251222-jontho",
@@ -8157,7 +8157,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "挪威文艺界人士"
+    "identityCN": "挪威歌手"
   },
   {
     "id": "20251222-juli-erickson",
@@ -8299,7 +8299,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国女喜剧演员"
   },
   {
     "id": "20251222-natalya-boyarskaya",
@@ -8395,7 +8395,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": "跌倒",
     "causeCategory": "意外事故",
     "wikipedia": null,
-    "identityCN": "美国音乐人、词曲作者\"流行"
+    "identityCN": "美国音乐人、词曲作者"
   },
   {
     "id": "20251222-rich-mcgeorge",
@@ -8799,7 +8799,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国公园管理员"
   },
   {
     "id": "20251221-celso-bugallo",
@@ -8869,7 +8869,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国体育界人士"
+    "identityCN": "法国击剑运动员"
   },
   {
     "id": "20251221-eduardo-mendieta",
@@ -9036,7 +9036,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国政治人物、1993驻2002"
+    "identityCN": "美国政治人物、州参议员"
   },
   {
     "id": "20251221-katina",
@@ -9058,7 +9058,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国虎鲸"
   },
   {
     "id": "20251221-laila-bokhari",
@@ -9179,7 +9179,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "叙利亚'i学者"
+    "identityCN": "叙利亚沙斐仪派学者"
   },
   {
     "id": "20251221-rob-burgess",
@@ -9321,7 +9321,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本超级人瑞"
   },
   {
     "id": "20251221-taisto-tahkamaa",
@@ -10005,7 +10005,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰裔法国公众人物"
+    "identityCN": "波兰贵族"
   },
   {
     "id": "20251220-terry-omalley-seidler",
@@ -10049,7 +10049,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国汉学家"
   },
   {
     "id": "20251220-vicente-ruiz-maturana",
@@ -10519,7 +10519,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国海军少将"
   },
   {
     "id": "20251219-kevin-arkadie",
@@ -11232,7 +11232,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6667"
+    "identityCN": ""
   },
   {
     "id": "20251218-ethan-mcleod",
@@ -11446,7 +11446,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "60/61"
+    "identityCN": ""
   },
   {
     "id": "20251218-kozu-takeshi",
@@ -11636,7 +11636,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "葡萄牙公众人物"
+    "identityCN": "葡萄牙电台播音员"
   },
   {
     "id": "20251218-oscar-allain",
@@ -11780,7 +11780,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国演员、'"
+    "identityCN": "美国演员、喜剧演员"
   },
   {
     "id": "20251218-robert-goodman-psychiatrist",
@@ -11851,7 +11851,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国密码破译员、老兵"
   },
   {
     "id": "20251218-ryan-mcdonough",
@@ -12968,7 +12968,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "女中音"
   },
   {
     "id": "20251217-victor-grossman",
@@ -13489,7 +13489,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国兽医医院1961"
+    "identityCN": "美国兽医"
   },
   {
     "id": "20251216-lusanda-dumke",
@@ -13795,7 +13795,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国短视频博主"
   },
   {
     "id": "20251216-yang-hsien",
@@ -14007,7 +14007,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "北爱尔兰保皇派"
   },
   {
     "id": "20251215-eddie-thornton",
@@ -14029,7 +14029,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "牙买加公众人物"
+    "identityCN": "牙买加小号手"
   },
   {
     "id": "20251215-eva-giberti",
@@ -14077,7 +14077,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国军政界人士"
+    "identityCN": "美国公务员"
   },
   {
     "id": "20251215-garrett-ford-sr",
@@ -14433,7 +14433,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚出生警察警察1996驻2002"
+    "identityCN": "澳大利亚警察、新南威尔士州警察总监"
   },
   {
     "id": "20251215-rachael-carpani",
@@ -14527,7 +14527,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国地主"
   },
   {
     "id": "20251215-somachandra-de-silva",
@@ -14976,7 +14976,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚奥运男子’1960"
+    "identityCN": "澳大利亚赛艇运动员、奥运选手"
   },
   {
     "id": "20251214-prafulla-govinda-baruah",
@@ -15647,7 +15647,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "菲律宾天主教主教、主教2011"
+    "identityCN": "菲律宾天主教主教"
   },
   {
     "id": "20251213-manny-guerra",
@@ -15763,7 +15763,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "伊朗公众人物"
+    "identityCN": "伊朗阿亚图拉"
   },
   {
     "id": "20251213-paul-de-nooijer",
@@ -15905,7 +15905,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴勒斯坦公众人物"
+    "identityCN": "巴勒斯坦伊斯兰武装分子"
   },
   {
     "id": "20251213-richard-bell-american-football-coach",
@@ -15929,7 +15929,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国足球教练教练1982"
+    "identityCN": "美式橄榄球教练"
   },
   {
     "id": "20251213-sandra-segal-ikuta",
@@ -16668,7 +16668,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": "疾病（未详）",
     "causeCategory": "疾病",
     "wikipedia": null,
-    "identityCN": "德国1968奥运奖牌得主"
+    "identityCN": "德国铅球运动员、奥运银牌得主"
   },
   {
     "id": "20251212-nermin-abadan-unat",
@@ -16907,7 +16907,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰公众人物"
+    "identityCN": "波兰宣传员"
   },
   {
     "id": "20251211-arthur-l-carter",
@@ -17094,7 +17094,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国剧作家"
   },
   {
     "id": "20251211-david-gold-talk-radio-host",
@@ -17857,7 +17857,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "葡萄牙公众人物"
+    "identityCN": "葡萄牙顾问"
   },
   {
     "id": "20251210-marcelo-nascimento-da-rocha",
@@ -17879,7 +17879,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西顾问"
   },
   {
     "id": "20251210-mark-jay-mirsky",
@@ -19463,7 +19463,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞士公众人物"
+    "identityCN": "瑞士企业家"
   },
   {
     "id": "20251208-tom-copeland",
@@ -20197,7 +20197,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利女飞行员"
   },
   {
     "id": "20251206-herman-deinum",
@@ -20978,7 +20978,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国杀人犯"
   },
   {
     "id": "20251205-margaret-jane-wray",
@@ -21170,7 +21170,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20251205-roy-kramer",
@@ -21265,7 +21265,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本文艺界人士"
+    "identityCN": "日本男低音"
   },
   {
     "id": "20251204-abdulaziz-sachedina",
@@ -21359,7 +21359,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国摩托车赛道车手"
   },
   {
     "id": "20251204-bung-moktar-radin",
@@ -21786,7 +21786,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "斯里兰卡演员、3d"
+    "identityCN": "斯里兰卡演员、导演、编剧"
   },
   {
     "id": "20251204-patrick-galan",
@@ -22101,7 +22101,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国神父、学者穆斯林基督教;前'"
+    "identityCN": "美国耶稣会神父、伊斯兰与基督教关系学者"
   },
   {
     "id": "20251204-yasser-abu-shabab",
@@ -22123,7 +22123,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴勒斯坦公众人物"
+    "identityCN": "巴勒斯坦民兵领袖"
   },
   {
     "id": "20251204-yutaka-nakajima",
@@ -22191,7 +22191,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞士公众人物"
+    "identityCN": "瑞士生物信息学家"
   },
   {
     "id": "20251203-anatoli-belyayev",
@@ -22287,7 +22287,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西社科界人士"
+    "identityCN": "巴西治安法官"
   },
   {
     "id": "20251203-barry-dempster",
@@ -22453,7 +22453,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "牙买加社科界人士"
+    "identityCN": "牙买加大律师、治安法官"
   },
   {
     "id": "20251203-epy-kusnandar",
@@ -22979,7 +22979,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加蓬公众人物"
+    "identityCN": "加蓬社交名流"
   },
   {
     "id": "20251202-claude",
@@ -23001,7 +23001,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国短吻鳄"
   },
   {
     "id": "20251202-coleen-seng",
@@ -23332,7 +23332,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国世袭贵族"
   },
   {
     "id": "20251202-michel-van-hulten",
@@ -23663,7 +23663,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国中情局特工"
   },
   {
     "id": "20251201-hennie-van-zyl",
@@ -24351,7 +24351,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20251130-erwin-jutzet",
@@ -24422,7 +24422,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯公众人物"
+    "identityCN": "俄罗斯超级人瑞"
   },
   {
     "id": "20251130-ko-lay-inwa-gonyi",
@@ -25084,7 +25084,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚体育界人士"
+    "identityCN": "澳大利亚马球运动员"
   },
   {
     "id": "20251129-jose-luis-olivas",
@@ -25226,7 +25226,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "捷克公众人物"
+    "identityCN": "捷克诈骗犯"
   },
   {
     "id": "20251129-manuel-miranda",
@@ -25297,7 +25297,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯公众人物"
+    "identityCN": "俄罗斯速度滑冰运动员"
   },
   {
     "id": "20251129-pelayo-correa",
@@ -25531,7 +25531,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国毒理学家"
   },
   {
     "id": "20251129-toni-lamond",
@@ -25577,7 +25577,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国珠宝商"
   },
   {
     "id": "20251129-william-coleridge-5th-baron-coleridge",
@@ -25599,7 +25599,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国世袭贵族"
   },
   {
     "id": "20251129-william-jenkins",
@@ -26161,7 +26161,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6869"
+    "identityCN": ""
   },
   {
     "id": "20251128-vladimir-susin",
@@ -26279,7 +26279,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国贵族、社交名流"
   },
   {
     "id": "20251127-ann-margaret-ferrante",
@@ -27240,7 +27240,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7778"
+    "identityCN": ""
   },
   {
     "id": "20251126-shpat-kasapi",
@@ -27806,7 +27806,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞典公众人物"
+    "identityCN": "瑞典突厥学家"
   },
   {
     "id": "20251125-lorenzo-buffon",
@@ -28116,7 +28116,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利打击乐手"
   },
   {
     "id": "20251124-byeon-yung-jeon",
@@ -28378,7 +28378,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "匈牙利体育界人士"
+    "identityCN": "匈牙利击剑运动员"
   },
   {
     "id": "20251124-jim-jacumin",
@@ -28448,7 +28448,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20251124-june-flewett",
@@ -28542,7 +28542,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7576"
+    "identityCN": ""
   },
   {
     "id": "20251124-liliya-yudina",
@@ -29007,7 +29007,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5657"
+    "identityCN": ""
   },
   {
     "id": "20251123-ian-lees",
@@ -29245,7 +29245,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国老兵"
   },
   {
     "id": "20251123-skye-gyngell",
@@ -29601,7 +29601,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大黑帮成员"
   },
   {
     "id": "20251122-hugh-oneill-3rd-baron-rathcavan",
@@ -29856,7 +29856,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度公众人物"
+    "identityCN": "印度飞行员"
   },
   {
     "id": "20251122-paul-costelloe",
@@ -30229,7 +30229,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国空手道运动员"
   },
   {
     "id": "20251121-fred-durhal-jr",
@@ -30607,7 +30607,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国民意调查员、政治顾问"
   },
   {
     "id": "20251121-mart-kruus",
@@ -30629,7 +30629,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱沙尼亚公众人物"
+    "identityCN": "爱沙尼亚昆虫学家"
   },
   {
     "id": "20251121-masaharu-udo",
@@ -30700,7 +30700,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9293"
+    "identityCN": ""
   },
   {
     "id": "20251121-milan-cuda",
@@ -31032,7 +31032,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国超级人瑞"
   },
   {
     "id": "20251121-zdenek-konecny",
@@ -31983,7 +31983,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7677"
+    "identityCN": ""
   },
   {
     "id": "20251119-dragoslav-d-siljak",
@@ -32308,7 +32308,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国管风琴制造师"
   },
   {
     "id": "20251119-okechukwu-ezea",
@@ -32593,7 +32593,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙公众人物"
+    "identityCN": "西班牙斗牛士"
   },
   {
     "id": "20251118-andre-aubry",
@@ -32805,7 +32805,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "中国台湾公众人物"
+    "identityCN": "中国台湾血液学家"
   },
   {
     "id": "20251118-dimitrios-stamatis",
@@ -32875,7 +32875,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国英雄男高音"
   },
   {
     "id": "20251118-herb-cox",
@@ -32897,7 +32897,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7475"
+    "identityCN": ""
   },
   {
     "id": "20251118-jean-marie-petitclerc",
@@ -33035,7 +33035,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度公众人物"
+    "identityCN": "印度纳萨尔派毛主义武装分子"
   },
   {
     "id": "20251118-marcos-vizcaya-retana",
@@ -33267,7 +33267,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8384"
+    "identityCN": ""
   },
   {
     "id": "20251118-toru-rokukawa",
@@ -33526,7 +33526,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "中国台湾公众人物"
+    "identityCN": "中国台湾血液学家"
   },
   {
     "id": "20251117-ellen-kessler",
@@ -33932,7 +33932,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20251117-olga-temonen",
@@ -34427,7 +34427,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "匈牙利公众人物"
+    "identityCN": "匈牙利铁饼运动员"
   },
   {
     "id": "20251116-inger-teien",
@@ -35710,7 +35710,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国场记"
   },
   {
     "id": "20251114-michele-audin",
@@ -37254,7 +37254,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙公众人物"
+    "identityCN": "西班牙超级人瑞"
   },
   {
     "id": "20251111-anna-laura-braghetti",
@@ -37276,7 +37276,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利政治武装分子"
   },
   {
     "id": "20251111-antasari-azhar",
@@ -37990,7 +37990,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "土耳其公众人物"
+    "identityCN": "土耳其加密货币交易员、诈骗犯"
   },
   {
     "id": "20251111-geert-versnick",
@@ -38637,7 +38637,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度公众人物"
+    "identityCN": "印度民俗学家"
   },
   {
     "id": "20251111-josep-antoni-rom-rodriguez",
@@ -38965,7 +38965,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国教育理论家、宣传员"
   },
   {
     "id": "20251111-mladen-zizovic",
@@ -39228,7 +39228,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰文艺界人士"
+    "identityCN": "波兰说唱歌手"
   },
   {
     "id": "20251111-ray-drummond",
@@ -39634,7 +39634,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20251111-yuri-nikolaev",
@@ -40158,7 +40158,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚体育界人士"
+    "identityCN": "澳大利亚赛艇运动员"
   },
   {
     "id": "20251021-abdelkader-moutaa",
@@ -40252,7 +40252,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国政治策略师"
   },
   {
     "id": "20251021-daniel-hoeffel",
@@ -40563,7 +40563,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国女性'社会活动家、政治人物"
+    "identityCN": "法国妇女权益活动家、政治人物"
   },
   {
     "id": "20251021-moshe-hauer",
@@ -41083,7 +41083,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国体育界人士"
+    "identityCN": "美国国际象棋棋手"
   },
   {
     "id": "20251020-duncan-davidson",
@@ -41367,7 +41367,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "苏联公众人物"
+    "identityCN": "苏联人"
   },
   {
     "id": "20251020-mikhail-bakharev",
@@ -41461,7 +41461,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国剧作家"
   },
   {
     "id": "20251020-nebojsa-pavkovic",
@@ -41818,7 +41818,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴勒斯坦公众人物"
+    "identityCN": "巴勒斯坦囚犯"
   },
   {
     "id": "20251019-marcel-weyland",
@@ -42026,7 +42026,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国踢拳手"
   },
   {
     "id": "20251018-eduardo-ermita",
@@ -42263,7 +42263,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国社交名流"
   },
   {
     "id": "20251018-leonid-hrach",
@@ -42285,7 +42285,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "苏联公众人物"
+    "identityCN": "苏联人"
   },
   {
     "id": "20251018-martin-townsend",
@@ -42453,7 +42453,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "埃及文艺界人士"
+    "identityCN": "埃及剧作家"
   },
   {
     "id": "20251018-roy-jacobsen",
@@ -42547,7 +42547,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利教育家"
   },
   {
     "id": "20251018-stavros-demosthenous",
@@ -42996,7 +42996,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "挪威公众人物"
+    "identityCN": "挪威冬季两项运动员"
   },
   {
     "id": "20251017-otto-frassdorf",
@@ -43139,7 +43139,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8182"
+    "identityCN": ""
   },
   {
     "id": "20251017-tomiichi-murayama",
@@ -43733,7 +43733,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "4243"
+    "identityCN": ""
   },
   {
     "id": "20251016-pesi-fonua",
@@ -44085,7 +44085,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国负鼠"
   },
   {
     "id": "20251015-ivan-zafirov",
@@ -44490,7 +44490,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "荷兰体育界人士"
+    "identityCN": "荷兰篮球运动员"
   },
   {
     "id": "20251015-richard-p-cueroni",
@@ -44512,7 +44512,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国海岸警卫队上将"
   },
   {
     "id": "20251015-roberta-alexander",
@@ -44701,7 +44701,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利跨性别演员"
   },
   {
     "id": "20251014-drew-struzan",
@@ -45417,7 +45417,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国作曲家、\")"
+    "identityCN": "美国作曲家、编曲家"
   },
   {
     "id": "20251013-jackie-burch",
@@ -45485,7 +45485,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "立陶宛公众人物"
+    "identityCN": "立陶宛跳高运动员"
   },
   {
     "id": "20251013-liv-koltzow",
@@ -45533,7 +45533,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国文艺界人士"
+    "identityCN": "英国唱片骑师"
   },
   {
     "id": "20251013-miss-major-griffin-gracy",
@@ -45675,7 +45675,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大冤狱囚犯"
   },
   {
     "id": "20251013-sandy-alomar-sr",
@@ -45721,7 +45721,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "尼日利亚公众人物"
+    "identityCN": "尼日利亚福音派布道者"
   },
   {
     "id": "20251013-wan-runnan",
@@ -45906,7 +45906,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利发明家"
   },
   {
     "id": "20251012-dobromir-zhechev",
@@ -46693,7 +46693,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "匈牙利体育界人士"
+    "identityCN": "匈牙利击剑运动员"
   },
   {
     "id": "20251010-dinny-lowry",
@@ -47094,7 +47094,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国随军牧师"
   },
   {
     "id": "20251010-syed-manzoorul-islam",
@@ -47402,7 +47402,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20251009-hoa-nguyen",
@@ -47663,7 +47663,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国摩门教领袖"
   },
   {
     "id": "20251009-varinder-singh-ghuman",
@@ -47708,7 +47708,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯体育界人士"
+    "identityCN": "俄罗斯花样滑冰运动员"
   },
   {
     "id": "20251009-wanda-perdelwitz",
@@ -47802,7 +47802,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国选美冠军"
   },
   {
     "id": "20251008-catarina-de-albuquerque",
@@ -47964,7 +47964,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国社交名流"
   },
   {
     "id": "20251008-justin-woodward",
@@ -48152,7 +48152,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "马来西亚公众人物"
+    "identityCN": "马来西亚毒贩"
   },
   {
     "id": "20251008-rajvir-jawanda",
@@ -48296,7 +48296,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "比利时文艺界人士"
+    "identityCN": "比利时歌手"
   },
   {
     "id": "20251008-yen-cheng-kuo",
@@ -48486,7 +48486,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8788"
+    "identityCN": ""
   },
   {
     "id": "20251007-frank-evers",
@@ -48581,7 +48581,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国保龄球运动员"
   },
   {
     "id": "20251007-halid-beslic",
@@ -48649,7 +48649,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西宗教领袖"
   },
   {
     "id": "20251007-karlinah-djaja-atmadja-wirahadikusumah",
@@ -48910,7 +48910,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国单簧管手"
   },
   {
     "id": "20251007-ziedonis-cevers",
@@ -49195,7 +49195,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度尼西亚社科界人士"
+    "identityCN": "印度尼西亚检察官"
   },
   {
     "id": "20251006-erin-pizzey",
@@ -49219,7 +49219,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国男子'社会活动家、小说家"
+    "identityCN": "英国男性权益活动家、小说家"
   },
   {
     "id": "20251006-eva-bysing",
@@ -49407,7 +49407,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西'教练"
+    "identityCN": "巴西五人制足球守门员教练"
   },
   {
     "id": "20251006-margaret-markey",
@@ -49877,7 +49877,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西超级人瑞"
   },
   {
     "id": "20251005-kimberly-hebert-gregory",
@@ -50091,7 +50091,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国文艺界人士"
+    "identityCN": "法国剧作家"
   },
   {
     "id": "20251004-amilcar-tanuri",
@@ -50740,7 +50740,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度尼西亚公众人物"
+    "identityCN": "印度尼西亚登山家"
   },
   {
     "id": "20251003-coby-timp",
@@ -51002,7 +51002,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国小轮车赛车手"
   },
   {
     "id": "20251003-jerry-leggio",
@@ -51240,7 +51240,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度文艺界人士"
+    "identityCN": "印度传记作家"
   },
   {
     "id": "20251003-the-hien",
@@ -51378,7 +51378,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国登山家"
   },
   {
     "id": "20251002-boguslaw-fornalczyk",
@@ -51755,7 +51755,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国精神分析师"
   },
   {
     "id": "20251002-karen-soli",
@@ -52114,7 +52114,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "匈牙利公众人物"
+    "identityCN": "匈牙利贵族"
   },
   {
     "id": "20251001-april-march",
@@ -52320,7 +52320,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20251001-joshua-allen",
@@ -52863,7 +52863,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国跳台滑雪运动员"
   },
   {
     "id": "20250930-lawrence-moten",
@@ -53148,7 +53148,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "苏联公众人物"
+    "identityCN": "苏联人"
   },
   {
     "id": "20250929-aleksandr-bushkov",
@@ -53602,7 +53602,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "芬兰体育界人士"
+    "identityCN": "芬兰台球运动员"
   },
   {
     "id": "20250929-nurul-majid-mahmud-humayun",
@@ -53650,7 +53650,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250929-paulo-soares",
@@ -53836,7 +53836,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "荷兰公众人物"
+    "identityCN": "荷兰皮肤科医生"
   },
   {
     "id": "20250929-yashwant-sardeshpande",
@@ -53976,7 +53976,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度公众人物"
+    "identityCN": "印度文学界人士"
   },
   {
     "id": "20250928-carlo-sassi",
@@ -54188,7 +54188,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8687"
+    "identityCN": ""
   },
   {
     "id": "20250928-jill-godmilow",
@@ -54469,7 +54469,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "公众人物"
+    "identityCN": "选美冠军"
   },
   {
     "id": "20250928-vaughn-miller",
@@ -54679,7 +54679,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国贵族"
   },
   {
     "id": "20250927-georg-stefan-troller",
@@ -55093,7 +55093,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国中提琴手"
   },
   {
     "id": "20250926-angelito-antonio",
@@ -55610,7 +55610,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250926-ronald-jensen",
@@ -55770,7 +55770,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "捷克公众人物"
+    "identityCN": "捷克冬季两项运动员"
   },
   {
     "id": "20250925-arthur-s-reber",
@@ -55936,7 +55936,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "马来西亚公众人物"
+    "identityCN": "马来西亚毒贩"
   },
   {
     "id": "20250925-frantisek-ledecky",
@@ -56240,7 +56240,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国神秘学家"
   },
   {
     "id": "20250925-shewarge-amare-alene",
@@ -56336,7 +56336,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯军政界人士"
+    "identityCN": "俄罗斯副手"
   },
   {
     "id": "20250925-voddie-baucham",
@@ -56710,7 +56710,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西超级人瑞"
   },
   {
     "id": "20250924-jean-pierre-kuskowiak",
@@ -57015,7 +57015,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国刺客"
   },
   {
     "id": "20250924-shoichi-komatsu",
@@ -57205,7 +57205,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度体育界人士"
+    "identityCN": "印度举重运动员"
   },
   {
     "id": "20250923-bob-oldis",
@@ -58081,7 +58081,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰裔美国公众人物"
+    "identityCN": "波兰游击队员、大屠杀幸存者"
   },
   {
     "id": "20250922-avraham-rinat",
@@ -58315,7 +58315,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大钢铁工人、劳工领袖"
   },
   {
     "id": "20250922-reynante-tolentino",
@@ -58409,7 +58409,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国唱片骑师"
   },
   {
     "id": "20250922-ron-friedman",
@@ -58595,7 +58595,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8283"
+    "identityCN": ""
   },
   {
     "id": "20250922-wally-warning",
@@ -58712,7 +58712,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "伊朗驻"
+    "identityCN": "伊朗人、因向摩萨德出售安全情报被定罪"
   },
   {
     "id": "20250921-bernie-parent",
@@ -59586,7 +59586,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国文艺界人士"
+    "identityCN": "英国唱片骑师"
   },
   {
     "id": "20250920-jonathan-gonzalez",
@@ -59748,7 +59748,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "韩国公众人物"
+    "identityCN": "韩国网络主播、网络视频博主"
   },
   {
     "id": "20250920-oscar-almaraz-smer",
@@ -60311,7 +60311,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加纳文艺界人士"
+    "identityCN": "加纳剧作家"
   },
   {
     "id": "20250919-riff-markowitz",
@@ -60357,7 +60357,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国媒体人"
   },
   {
     "id": "20250919-sam-sparks",
@@ -60499,7 +60499,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7总统"
+    "identityCN": "印度尼西亚首任总统的第七任妻子"
   },
   {
     "id": "20250919-zubeen-garg",
@@ -60831,7 +60831,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度77历史学家"
+    "identityCN": "印度历史学家"
   },
   {
     "id": "20250918-gary-faigin",
@@ -61349,7 +61349,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国场记"
   },
   {
     "id": "20250917-d-d-lewis",
@@ -62398,7 +62398,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞典文艺界人士"
+    "identityCN": "瑞典歌手"
   },
   {
     "id": "20250915-antony-maitland",
@@ -62444,7 +62444,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国发型师"
   },
   {
     "id": "20250915-bob-milano",
@@ -62562,7 +62562,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国农学家"
   },
   {
     "id": "20250915-habib-boromand-dashghapu",
@@ -62632,7 +62632,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "葡萄牙公众人物"
+    "identityCN": "葡萄牙跳伞运动员"
   },
   {
     "id": "20250915-jesus-martinez-ross",
@@ -62704,7 +62704,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚文艺界人士"
+    "identityCN": "澳大利亚大提琴家"
   },
   {
     "id": "20250915-julia-marie-gaiser",
@@ -62726,7 +62726,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "奥地利公众人物"
+    "identityCN": "奥地利滑冰运动员"
   },
   {
     "id": "20250915-matteo-franzoso",
@@ -63118,7 +63118,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国发型师"
   },
   {
     "id": "20250914-aaron-jaffe",
@@ -63212,7 +63212,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "伊朗体育界人士"
+    "identityCN": "伊朗通巴克鼓手"
   },
   {
     "id": "20250914-beverly-thomson",
@@ -64232,7 +64232,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "孟加拉国文艺界人士"
+    "identityCN": "孟加拉国歌手"
   },
   {
     "id": "20250912-andrei-chemerkin",
@@ -65466,7 +65466,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": "遇刺",
     "causeCategory": "暴力冲突",
     "wikipedia": null,
-    "identityCN": "公众人物"
+    "identityCN": "政治活动家"
   },
   {
     "id": "20250910-chris-steele-perkins",
@@ -65844,7 +65844,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国冲浪用品商"
   },
   {
     "id": "20250910-sergeant-getulio",
@@ -65984,7 +65984,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "3州长将军"
+    "identityCN": "圣基茨和尼维斯第三任总督"
   },
   {
     "id": "20250909-ervin-j-rokke",
@@ -66054,7 +66054,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国体育界人士"
+    "identityCN": "美国举重运动员"
   },
   {
     "id": "20250909-kazuko-yoshiyuki",
@@ -66381,7 +66381,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西词曲作者"
   },
   {
     "id": "20250908-aza-takho-godi",
@@ -66449,7 +66449,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "新西兰公众人物"
+    "identityCN": "新西兰教育家"
   },
   {
     "id": "20250908-dan-runte",
@@ -66519,7 +66519,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰爱尔兰曲棍球运动员"
   },
   {
     "id": "20250908-dina-nath-bhagat",
@@ -67175,7 +67175,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20250907-duane-ankney",
@@ -67765,7 +67765,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "韩国公众人物"
+    "identityCN": "韩国网络主播、网络视频博主"
   },
   {
     "id": "20250906-peter-truscott",
@@ -67859,7 +67859,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20250906-stuart-comberbach",
@@ -68189,7 +68189,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7273"
+    "identityCN": ""
   },
   {
     "id": "20250905-katharine-duchess-of-kent",
@@ -68517,7 +68517,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "中国台湾公众人物"
+    "identityCN": "中国台湾汉学家"
   },
   {
     "id": "20250904-giorgio-armani",
@@ -68633,7 +68633,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9697"
+    "identityCN": ""
   },
   {
     "id": "20250904-joseph-mcneil",
@@ -70119,7 +70119,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "62/63"
+    "identityCN": ""
   },
   {
     "id": "20250901-david-warburton",
@@ -70615,7 +70615,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴勒斯坦公众人物"
+    "identityCN": "巴勒斯坦伊斯兰武装分子"
   },
   {
     "id": "20250831-akinwale-arobieke",
@@ -70639,7 +70639,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国罪犯"
   },
   {
     "id": "20250831-alfred-hilsberg",
@@ -71434,7 +71434,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5960"
+    "identityCN": ""
   },
   {
     "id": "20250831-ronald-claver",
@@ -72049,7 +72049,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "3637"
+    "identityCN": ""
   },
   {
     "id": "20250830-fernand-tomasi",
@@ -72567,7 +72567,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国环保人士"
   },
   {
     "id": "20250830-merrick-bobb",
@@ -72591,7 +72591,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250830-michael-bywater",
@@ -72758,7 +72758,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "以色列社科界人士"
+    "identityCN": "以色列律师"
   },
   {
     "id": "20250830-ramon-tolosa",
@@ -73447,7 +73447,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "哥伦比亚体育界人士"
+    "identityCN": "哥伦比亚举重运动员"
   },
   {
     "id": "20250829-oscar-zijlstra",
@@ -73608,7 +73608,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "古巴公众人物"
+    "identityCN": "古巴打击乐手"
   },
   {
     "id": "20250829-zhanna-kolodub",
@@ -73962,7 +73962,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9697"
+    "identityCN": ""
   },
   {
     "id": "20250828-jurgen-bartsch",
@@ -74721,7 +74721,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "韩国体育界人士"
+    "identityCN": "韩国射箭运动员"
   },
   {
     "id": "20250827-purple-aki",
@@ -74745,7 +74745,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国罪犯"
   },
   {
     "id": "20250827-sarah-minear",
@@ -75055,7 +75055,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "多米尼加文艺界人士"
+    "identityCN": "多米尼加剧作家"
   },
   {
     "id": "20250826-hassan-douhan",
@@ -77352,7 +77352,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国金融家"
   },
   {
     "id": "20250824-richard-hobert",
@@ -79220,7 +79220,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250821-anna-zaborska",
@@ -79594,7 +79594,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国布道者"
   },
   {
     "id": "20250821-johan-vermeersch",
@@ -79805,7 +79805,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6970"
+    "identityCN": ""
   },
   {
     "id": "20250821-mike-fisher",
@@ -79875,7 +79875,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "土耳其公众人物"
+    "identityCN": "土耳其网络主播"
   },
   {
     "id": "20250821-phil-latreille",
@@ -80612,7 +80612,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国网络主播"
   },
   {
     "id": "20250820-john-bartley",
@@ -80752,7 +80752,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国萨克斯手"
   },
   {
     "id": "20250820-mohammed-shaalan",
@@ -81464,7 +81464,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国体育界人士"
+    "identityCN": "美国花样滑冰运动员"
   },
   {
     "id": "20250819-stanley-mcgeagh",
@@ -81982,7 +81982,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "芬兰公众人物"
+    "identityCN": "芬兰跳台滑雪运动员"
   },
   {
     "id": "20250818-nissar",
@@ -83118,7 +83118,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "60s"
+    "identityCN": ""
   },
   {
     "id": "20250816-george-ramjiawansingh",
@@ -84980,7 +84980,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250814-gideon-kleinman",
@@ -85234,7 +85234,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250814-mark-mcardle",
@@ -86576,7 +86576,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7677"
+    "identityCN": ""
   },
   {
     "id": "20250812-danielle-spencer",
@@ -86668,7 +86668,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7677"
+    "identityCN": ""
   },
   {
     "id": "20250812-goh-cheng-liang",
@@ -86879,7 +86879,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "乌克兰公众人物"
+    "identityCN": "乌克兰情报官员"
   },
   {
     "id": "20250812-noel-tovey",
@@ -87731,7 +87731,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加纳公众人物"
+    "identityCN": "加纳女王"
   },
   {
     "id": "20250811-nazima",
@@ -88628,7 +88628,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "阿塞拜疆公众人物"
+    "identityCN": "阿塞拜疆空手道运动员"
   },
   {
     "id": "20250809-arif-mohammadov",
@@ -88650,7 +88650,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "阿塞拜疆公众人物"
+    "identityCN": "阿塞拜疆空手道运动员"
   },
   {
     "id": "20250809-asher-watkins",
@@ -88672,7 +88672,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国狩猎者"
   },
   {
     "id": "20250809-audu-ogbeh",
@@ -88930,7 +88930,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8283"
+    "identityCN": ""
   },
   {
     "id": "20250809-jaume-obrador-soler",
@@ -89685,7 +89685,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国宇航员"
   },
   {
     "id": "20250808-leo-windtner",
@@ -90533,7 +90533,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "阿根廷人权'社会活动家"
+    "identityCN": "阿根廷人权活动家"
   },
   {
     "id": "20250806-fleg",
@@ -90555,7 +90555,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6162"
+    "identityCN": ""
   },
   {
     "id": "20250806-francois-gouges",
@@ -92724,7 +92724,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚军政界人士"
+    "identityCN": "澳大利亚公务员"
   },
   {
     "id": "20250804-lori-cannon",
@@ -93566,7 +93566,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国文艺界人士"
+    "identityCN": "英国唱片骑师"
   },
   {
     "id": "20250803-jan-dukszta",
@@ -93708,7 +93708,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "南非公众人物"
+    "identityCN": "南非超级人瑞"
   },
   {
     "id": "20250803-mauricio-silveira",
@@ -95221,7 +95221,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利文艺界人士"
+    "identityCN": "意大利说唱歌手"
   },
   {
     "id": "20250801-jose-paes",
@@ -95435,7 +95435,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "罗马尼亚体育界人士"
+    "identityCN": "罗马尼亚赛艇运动员"
   },
   {
     "id": "20250801-maryam-hosseinian",
@@ -96186,7 +96186,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9193"
+    "identityCN": ""
   },
   {
     "id": "20250731-robert-e-pursley",
@@ -96773,7 +96773,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国冬季两项运动员"
   },
   {
     "id": "20250730-lotfy-labib",
@@ -96819,7 +96819,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本超级人瑞"
   },
   {
     "id": "20250730-paul-coe",
@@ -97093,7 +97093,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国宗教领袖"
   },
   {
     "id": "20250729-carl-auteried-jr",
@@ -97685,7 +97685,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰赛马教练"
   },
   {
     "id": "20250728-g-holmes-braddock",
@@ -98067,7 +98067,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利体育界人士"
+    "identityCN": "意大利马球运动员"
   },
   {
     "id": "20250728-sandra-grimes",
@@ -98089,7 +98089,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国情报人员"
   },
   {
     "id": "20250728-stepan-zhiryakov",
@@ -99250,7 +99250,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8687"
+    "identityCN": ""
   },
   {
     "id": "20250725-gerard-lecuyer",
@@ -100067,7 +100067,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250724-khanhuseyn-kazimli",
@@ -100137,7 +100137,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20250724-michael-ochs",
@@ -100441,7 +100441,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国毒贩"
   },
   {
     "id": "20250723-brian-owen",
@@ -100534,7 +100534,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国85歌手"
+    "identityCN": "美国歌手"
   },
   {
     "id": "20250723-george-kooymans",
@@ -100864,7 +100864,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度文艺界人士"
+    "identityCN": "印度剧作家"
   },
   {
     "id": "20250723-ray-godkin",
@@ -101195,7 +101195,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国文艺界人士"
+    "identityCN": "英国唱片骑师"
   },
   {
     "id": "20250722-edward-zaikouski",
@@ -101457,7 +101457,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "荷兰公众人物"
+    "identityCN": "荷兰超级人瑞"
   },
   {
     "id": "20250722-jane-kessler",
@@ -101738,7 +101738,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6970"
+    "identityCN": ""
   },
   {
     "id": "20250722-mian-muhammad-azhar",
@@ -101784,7 +101784,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7071"
+    "identityCN": ""
   },
   {
     "id": "20250722-mikhail-tarasenko",
@@ -101875,7 +101875,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国飞行员"
   },
   {
     "id": "20250722-patrick-sawyerr",
@@ -102017,7 +102017,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250722-rumena-trifonova",
@@ -102325,7 +102325,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国短视频博主"
   },
   {
     "id": "20250721-jaroslav-polak",
@@ -102724,7 +102724,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250721-urszula-koziol",
@@ -103624,7 +103624,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "沙特阿拉伯公众人物"
+    "identityCN": "沙特王子"
   },
   {
     "id": "20250719-al-walid-ibn-khalid",
@@ -103646,7 +103646,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "沙特阿拉伯院士王室成员.\"\"驻2005军事"
+    "identityCN": "沙特王室成员"
   },
   {
     "id": "20250719-alain-anziani",
@@ -105864,7 +105864,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "奥地利公众人物"
+    "identityCN": "奥地利跳伞运动员"
   },
   {
     "id": "20250717-fello-subervi",
@@ -105961,7 +105961,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国男低音"
   },
   {
     "id": "20250717-gilberto-severini",
@@ -106294,7 +106294,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250717-tommy-gallagher",
@@ -107027,7 +107027,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8485"
+    "identityCN": ""
   },
   {
     "id": "20250716-roseann-bentley",
@@ -107146,7 +107146,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7475"
+    "identityCN": ""
   },
   {
     "id": "20250716-wagner-basilio",
@@ -107264,7 +107264,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国汉学家"
   },
   {
     "id": "20250715-andrey-sokolov",
@@ -107832,7 +107832,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰百岁老人"
   },
   {
     "id": "20250715-victor-mcelheny",
@@ -108813,7 +108813,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度83演员、政治人物"
+    "identityCN": "印度演员、政治人物"
   },
   {
     "id": "20250713-mario-mactas",
@@ -108862,7 +108862,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "捷克文艺界人士"
+    "identityCN": "捷克剧作家"
   },
   {
     "id": "20250713-muhammadu-buhari",
@@ -108956,7 +108956,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9091"
+    "identityCN": ""
   },
   {
     "id": "20250713-sikiru-kayode-adetona",
@@ -109356,7 +109356,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国工会领袖"
   },
   {
     "id": "20250711-balaram-gharti-magar",
@@ -109448,7 +109448,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国超级人瑞、老兵"
   },
   {
     "id": "20250711-fanny-howe",
@@ -109730,7 +109730,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6566"
+    "identityCN": ""
   },
   {
     "id": "20250711-max-mcalary",
@@ -110132,7 +110132,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "乌克兰公众人物"
+    "identityCN": "乌克兰上校"
   },
   {
     "id": "20250710-ivan-voronych",
@@ -110154,7 +110154,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "乌克兰公众人物"
+    "identityCN": "乌克兰上校"
   },
   {
     "id": "20250710-james-carter-cathcart",
@@ -111292,7 +111292,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5960"
+    "identityCN": ""
   },
   {
     "id": "20250708-edward-lucyk",
@@ -111810,7 +111810,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "新西兰文艺界人士"
+    "identityCN": "新西兰壁画家"
   },
   {
     "id": "20250707-douglas-loeffler",
@@ -112236,7 +112236,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20250707-simon-groot",
@@ -112302,7 +112302,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国魔术师"
   },
   {
     "id": "20250706-earl-pilgrim",
@@ -112467,7 +112467,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "乌克兰公众人物"
+    "identityCN": "乌克兰国际象棋特级大师"
   },
   {
     "id": "20250706-pedro-aguayo",
@@ -112962,7 +112962,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国剧作家"
   },
   {
     "id": "20250705-rudy-silbaugh",
@@ -113033,7 +113033,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "匈牙利裔美国公众人物"
+    "identityCN": "匈牙利大屠杀幸存者"
   },
   {
     "id": "20250704-brian-pennicott",
@@ -113453,7 +113453,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "葡萄牙公众人物"
+    "identityCN": "葡萄牙打击乐手"
   },
   {
     "id": "20250704-mark-snow",
@@ -113686,7 +113686,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6263"
+    "identityCN": ""
   },
   {
     "id": "20250704-suet-nei",
@@ -113782,7 +113782,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250703-andre-filipe-da-silva",
@@ -113852,7 +113852,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本跳台滑雪运动员"
   },
   {
     "id": "20250703-billy-hunter",
@@ -115332,7 +115332,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国布道者"
   },
   {
     "id": "20250701-john-mew",
@@ -115354,7 +115354,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9697"
+    "identityCN": ""
   },
   {
     "id": "20250701-lucian-leape",
@@ -116956,7 +116956,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国驯马师"
   },
   {
     "id": "20250628-carlos-schvartzman",
@@ -117528,7 +117528,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国体育界人士"
+    "identityCN": "美国国际象棋棋手"
   },
   {
     "id": "20250628-ralph-katzman",
@@ -117743,7 +117743,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "亚美尼亚公众人物"
+    "identityCN": "亚美尼亚国际象棋特级大师"
   },
   {
     "id": "20250628-tim-pollard",
@@ -118099,7 +118099,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本文艺界人士"
+    "identityCN": "玻利维亚说唱歌手"
   },
   {
     "id": "20250627-oscar-carrillo",
@@ -118522,7 +118522,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞典公众人物"
+    "identityCN": "瑞典罪犯"
   },
   {
     "id": "20250626-davoud-sheikhian",
@@ -120271,7 +120271,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国体育界人士"
+    "identityCN": "法国击剑运动员"
   },
   {
     "id": "20250624-gidon-graetz",
@@ -120935,7 +120935,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰公众人物"
+    "identityCN": "波兰船长"
   },
   {
     "id": "20250623-dilip-doshi",
@@ -121143,7 +121143,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本空手道运动员"
   },
   {
     "id": "20250623-yuriy-parfyonov",
@@ -121401,7 +121401,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利情报官员"
   },
   {
     "id": "20250622-franco-testa",
@@ -121756,7 +121756,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "'革命家"
+    "identityCN": "伊朗伊斯兰革命卫队成员"
   },
   {
     "id": "20250621-claus-p-schnorr",
@@ -121897,7 +121897,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5960"
+    "identityCN": ""
   },
   {
     "id": "20250621-helen-de-cruz",
@@ -122155,7 +122155,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "芬兰公众人物"
+    "identityCN": "芬兰标枪运动员"
   },
   {
     "id": "20250621-roger-haight",
@@ -122536,7 +122536,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "智利女演员、'社会活动家"
+    "identityCN": "智利女演员、演员权益活动家"
   },
   {
     "id": "20250620-gailard-sartain",
@@ -122750,7 +122750,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰赛马教练"
   },
   {
     "id": "20250620-maria-voce",
@@ -122796,7 +122796,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "哥斯达黎加公众人物"
+    "identityCN": "哥斯达黎加超级人瑞"
   },
   {
     "id": "20250620-mary-alice-dorrance-malone",
@@ -123178,7 +123178,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "挪威歌手、儿童's作家"
+    "identityCN": "挪威歌手、儿童文学作家"
   },
   {
     "id": "20250619-guy-husson",
@@ -123222,7 +123222,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰贵族"
   },
   {
     "id": "20250619-henry-mountcharles-8th-marquess-conyngham",
@@ -123244,7 +123244,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰贵族"
   },
   {
     "id": "20250619-james-prime",
@@ -123456,7 +123456,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱沙尼亚文艺界人士"
+    "identityCN": "爱沙尼亚大提琴家"
   },
   {
     "id": "20250619-terry-callan",
@@ -123690,7 +123690,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "肯尼亚公众人物"
+    "identityCN": "肯尼亚布道者"
   },
   {
     "id": "20250618-giuseppe-gaspari",
@@ -124848,7 +124848,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大劳工领袖"
   },
   {
     "id": "20250616-emerenzio-barbieri",
@@ -124916,7 +124916,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "伊朗公众人物"
+    "identityCN": "伊朗情报官员"
   },
   {
     "id": "20250616-hassan-mohaqiq",
@@ -124938,7 +124938,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "伊朗公众人物"
+    "identityCN": "伊朗情报官员"
   },
   {
     "id": "20250616-hiroshi-matsumoto",
@@ -125245,7 +125245,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "81/82"
+    "identityCN": ""
   },
   {
     "id": "20250616-vaclav-touzimsky",
@@ -125604,7 +125604,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "4546"
+    "identityCN": ""
   },
   {
     "id": "20250615-jose-martins-jr",
@@ -125766,7 +125766,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "伊朗公众人物"
+    "identityCN": "伊朗情报官员"
   },
   {
     "id": "20250615-mostafa-mohsin-montu",
@@ -126712,7 +126712,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "公众人物"
+    "identityCN": "海军少将"
   },
   {
     "id": "20250613-aliosman-imamov",
@@ -126873,7 +126873,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7677"
+    "identityCN": ""
   },
   {
     "id": "20250613-enrique-marzal-santafe",
@@ -127011,7 +127011,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7172"
+    "identityCN": ""
   },
   {
     "id": "20250613-graham-gund",
@@ -127033,7 +127033,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8485"
+    "identityCN": ""
   },
   {
     "id": "20250613-hamilton-wanasinghe",
@@ -127077,7 +127077,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6465"
+    "identityCN": ""
   },
   {
     "id": "20250613-hubert-buchberger",
@@ -127291,7 +127291,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6465"
+    "identityCN": ""
   },
   {
     "id": "20250613-mohammad-mehdi-tehranchi",
@@ -127313,7 +127313,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5960"
+    "identityCN": ""
   },
   {
     "id": "20250613-peter-rice",
@@ -127974,7 +127974,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9798"
+    "identityCN": ""
   },
   {
     "id": "20250612-lucien-nedzi",
@@ -129347,7 +129347,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7778"
+    "identityCN": ""
   },
   {
     "id": "20250609-eric-bhat",
@@ -129607,7 +129607,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国赛马教练"
   },
   {
     "id": "20250609-raymond-destin",
@@ -130262,7 +130262,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "古巴公众人物"
+    "identityCN": "古巴打击乐手"
   },
   {
     "id": "20250607-clark-platon",
@@ -130428,7 +130428,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "文艺界人士"
+    "identityCN": "摩尔多瓦说唱歌手"
   },
   {
     "id": "20250607-luis-jalandoni",
@@ -130780,7 +130780,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9697"
+    "identityCN": ""
   },
   {
     "id": "20250606-doug-eggers",
@@ -131563,7 +131563,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国工会领袖"
   },
   {
     "id": "20250605-leorne-belem",
@@ -132352,7 +132352,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "罗马尼亚文艺界人士"
+    "identityCN": "罗马尼亚说唱歌手"
   },
   {
     "id": "20250604-sukur-ali-ahmed",
@@ -132566,7 +132566,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国文艺界人士"
+    "identityCN": "英国歌手"
   },
   {
     "id": "20250603-eugen-doga",
@@ -134724,7 +134724,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9293"
+    "identityCN": ""
   },
   {
     "id": "20250530-gracia-baylor",
@@ -135459,7 +135459,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "南非公众人物"
+    "identityCN": "南非人"
   },
   {
     "id": "20250528-birgitta-wallace",
@@ -136306,7 +136306,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6465"
+    "identityCN": ""
   },
   {
     "id": "20250527-cathy-hudgins",
@@ -136872,7 +136872,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8081"
+    "identityCN": ""
   },
   {
     "id": "20250527-presley-chweneyagae",
@@ -137470,7 +137470,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "政治人物、女性'社会活动家"
+    "identityCN": "瓦努阿图政治人物、妇女权益活动家"
   },
   {
     "id": "20250526-nestor-carino",
@@ -137840,7 +137840,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国赛马教练"
   },
   {
     "id": "20250525-donald-dwight",
@@ -137936,7 +137936,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰文艺界人士"
+    "identityCN": "波兰唱片骑师"
   },
   {
     "id": "20250525-john-george-vlazny",
@@ -138292,7 +138292,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "4142"
+    "identityCN": ""
   },
   {
     "id": "20250524-adam-ramey",
@@ -138316,7 +138316,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国歌手"
   },
   {
     "id": "20250524-anne-merriman",
@@ -138384,7 +138384,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "4142"
+    "identityCN": ""
   },
   {
     "id": "20250524-ella-mae-smith",
@@ -138454,7 +138454,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国世袭贵族"
   },
   {
     "id": "20250524-gary-pierce",
@@ -138735,7 +138735,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本编曲家"
   },
   {
     "id": "20250524-mukul-dev",
@@ -138973,7 +138973,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "牙买加文艺界人士"
+    "identityCN": "牙买加键盘手"
   },
   {
     "id": "20250524-sir-derek-reffell",
@@ -139139,7 +139139,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国体育界人士"
+    "identityCN": "美国台球运动员"
   },
   {
     "id": "20250523-hassan-kamshad",
@@ -139424,7 +139424,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5354"
+    "identityCN": ""
   },
   {
     "id": "20250523-sebastiao-salgado",
@@ -139993,7 +139993,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6970"
+    "identityCN": ""
   },
   {
     "id": "20250522-oscar-franklin-smith",
@@ -140556,7 +140556,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本超级人瑞"
   },
   {
     "id": "20250521-nancy-doe",
@@ -140743,7 +140743,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙社科界人士"
+    "identityCN": "西班牙律师"
   },
   {
     "id": "20250520-benjamin-ritchie",
@@ -141408,7 +141408,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6667"
+    "identityCN": ""
   },
   {
     "id": "20250520-mr-srinivasan",
@@ -141643,7 +141643,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7778"
+    "identityCN": ""
   },
   {
     "id": "20250519-aurora-clavel",
@@ -142071,7 +142071,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "哥伦比亚公众人物"
+    "identityCN": "哥伦比亚游击队员"
   },
   {
     "id": "20250519-rubi-sanz-gamo",
@@ -142559,7 +142559,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8889"
+    "identityCN": ""
   },
   {
     "id": "20250518-robson-mrombe",
@@ -142675,7 +142675,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "北爱尔兰保皇派"
   },
   {
     "id": "20250517-brian-glanville",
@@ -142817,7 +142817,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8586"
+    "identityCN": ""
   },
   {
     "id": "20250517-manolis-papadopoulos",
@@ -142911,7 +142911,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "白俄罗斯公众人物"
+    "identityCN": "白俄罗斯标枪运动员"
   },
   {
     "id": "20250517-oleg-sonajalg",
@@ -143051,7 +143051,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国文艺界人士"
+    "identityCN": "法国说唱歌手"
   },
   {
     "id": "20250517-yaak-karsunke",
@@ -143569,7 +143569,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9293"
+    "identityCN": ""
   },
   {
     "id": "20250516-peter-lax",
@@ -143785,7 +143785,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国键盘手"
   },
   {
     "id": "20250515-bobby-franklin",
@@ -144308,7 +144308,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "墨西哥公众人物"
+    "identityCN": "墨西哥网红"
   },
   {
     "id": "20250515-yasunao-tone",
@@ -144807,7 +144807,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9091"
+    "identityCN": ""
   },
   {
     "id": "20250513-eddie-marzuki-nalapraya",
@@ -145137,7 +145137,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "捷克裔德国体育界人士"
+    "identityCN": "捷克国际象棋棋手"
   },
   {
     "id": "20250512-abdel-ghani-al-kikli",
@@ -145368,7 +145368,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利老兵"
   },
   {
     "id": "20250512-hemaben-acharya",
@@ -145440,7 +145440,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "突尼斯文艺界人士"
+    "identityCN": "突尼斯说唱歌手"
   },
   {
     "id": "20250512-mary-perez-de-marranzini",
@@ -145718,7 +145718,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7677"
+    "identityCN": ""
   },
   {
     "id": "20250511-arjun-menon",
@@ -145884,7 +145884,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国铅球运动员"
   },
   {
     "id": "20250511-lisa-brown-miller",
@@ -146000,7 +146000,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8384"
+    "identityCN": ""
   },
   {
     "id": "20250511-sabu",
@@ -146355,7 +146355,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5758"
+    "identityCN": ""
   },
   {
     "id": "20250510-mustafa-zaman-abbasi",
@@ -146543,7 +146543,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8283"
+    "identityCN": ""
   },
   {
     "id": "20250509-alphonso-lingis",
@@ -146950,7 +146950,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大老兵"
   },
   {
     "id": "20250509-joan-de-sagarra",
@@ -147282,7 +147282,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国文艺界人士"
+    "identityCN": "说唱歌手"
   },
   {
     "id": "20250508-abdul-rauf-azhar",
@@ -147304,7 +147304,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴基斯坦公众人物"
+    "identityCN": "巴基斯坦伊斯兰武装分子"
   },
   {
     "id": "20250508-alexey-gogua",
@@ -147871,7 +147871,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8384"
+    "identityCN": ""
   },
   {
     "id": "20250507-iain-finlay",
@@ -148210,7 +148210,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250506-alamuddin-dimyati-rois",
@@ -148354,7 +148354,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国体育界人士"
+    "identityCN": "德国国际象棋棋手"
   },
   {
     "id": "20250506-gerald-thomas-walsh",
@@ -148727,7 +148727,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20250506-shozo-sato",
@@ -149111,7 +149111,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利体育界人士"
+    "identityCN": "意大利赛艇运动员"
   },
   {
     "id": "20250505-jake-findlay",
@@ -149229,7 +149229,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5758"
+    "identityCN": ""
   },
   {
     "id": "20250505-karel-paukert",
@@ -149509,7 +149509,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7576"
+    "identityCN": ""
   },
   {
     "id": "20250504-aleftina-evdokimova",
@@ -149860,7 +149860,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8889"
+    "identityCN": ""
   },
   {
     "id": "20250504-peter-mcparland",
@@ -149978,7 +149978,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "128"
+    "identityCN": ""
   },
   {
     "id": "20250504-sonni-gwanle-tyoden",
@@ -150640,7 +150640,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8788"
+    "identityCN": ""
   },
   {
     "id": "20250503-warren-i-cohen",
@@ -151444,7 +151444,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8182"
+    "identityCN": ""
   },
   {
     "id": "20250501-juana-gutierrez",
@@ -151510,7 +151510,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰贵族"
   },
   {
     "id": "20250501-mudabbir-hossain-chowdhury",
@@ -151578,7 +151578,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰贵族"
   },
   {
     "id": "20250501-sean-sherwin",
@@ -151600,7 +151600,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20250501-sir-christopher-airy",
@@ -151900,7 +151900,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西超级人瑞"
   },
   {
     "id": "20250430-jamie-mcmann",
@@ -152440,7 +152440,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8788"
+    "identityCN": ""
   },
   {
     "id": "20250429-cora-sue-collins",
@@ -152650,7 +152650,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国跳台滑雪运动员"
   },
   {
     "id": "20250429-mike-peters",
@@ -152812,7 +152812,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "公众人物"
+    "identityCN": "向导"
   },
   {
     "id": "20250429-valeriu-tabara",
@@ -153117,7 +153117,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本超级人瑞"
   },
   {
     "id": "20250428-peter-bosustow",
@@ -154179,7 +154179,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "澳大利亚公众人物"
+    "identityCN": "澳大利亚摩托车赛道车手"
   },
   {
     "id": "20250425-david-paton",
@@ -154436,7 +154436,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国滑冰运动员"
   },
   {
     "id": "20250425-wayne-angell",
@@ -155050,7 +155050,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国飞行员"
   },
   {
     "id": "20250424-roy-phillips",
@@ -155700,7 +155700,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "波兰公众人物"
+    "identityCN": "波兰标枪运动员"
   },
   {
     "id": "20250423-waltraut-haas",
@@ -156645,7 +156645,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20250421-jaroslav-kubecka",
@@ -157444,7 +157444,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国裁判"
   },
   {
     "id": "20250420-karen-durbin",
@@ -158498,7 +158498,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8788"
+    "identityCN": ""
   },
   {
     "id": "20250418-nikola-pokrivac",
@@ -158875,7 +158875,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7778"
+    "identityCN": ""
   },
   {
     "id": "20250417-irene-aderenti",
@@ -159085,7 +159085,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞典公众人物"
+    "identityCN": "瑞典小号手"
   },
   {
     "id": "20250417-nuno-guerreiro",
@@ -159717,7 +159717,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙公众人物"
+    "identityCN": "西班牙公路自行车运动员"
   },
   {
     "id": "20250416-joaquin-galera",
@@ -159739,7 +159739,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙公众人物"
+    "identityCN": "西班牙公路自行车运动员"
   },
   {
     "id": "20250416-joel-krosnick",
@@ -159763,7 +159763,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国大提琴家"
   },
   {
     "id": "20250416-john-l-ray",
@@ -160450,7 +160450,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "以色列公众人物"
+    "identityCN": "以色列社交名流"
   },
   {
     "id": "20250415-richard-armitage",
@@ -160800,7 +160800,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "以色列公众人物"
+    "identityCN": "以色列情报官员"
   },
   {
     "id": "20250414-andrea-blaugrund-nevins",
@@ -161154,7 +161154,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国唱片骑师"
   },
   {
     "id": "20250414-john-mills",
@@ -161247,7 +161247,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国老兵"
   },
   {
     "id": "20250414-larry-donovan",
@@ -161575,7 +161575,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国环保人士"
   },
   {
     "id": "20250413-elena-kogut",
@@ -161949,7 +161949,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "5960"
+    "identityCN": ""
   },
   {
     "id": "20250412-abdulla-mmmdov",
@@ -162841,7 +162841,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "挪威公众人物"
+    "identityCN": "挪威跳高运动员"
   },
   {
     "id": "20250411-peter-ruhring",
@@ -163811,7 +163811,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8283"
+    "identityCN": ""
   },
   {
     "id": "20250409-kim-shin-jo",
@@ -164159,7 +164159,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰爱尔兰曲棍球运动员"
   },
   {
     "id": "20250408-dan-murray",
@@ -164227,7 +164227,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8182"
+    "identityCN": ""
   },
   {
     "id": "20250408-dominicans",
@@ -164297,7 +164297,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20250408-keith-bakker",
@@ -164791,7 +164791,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国金融家"
   },
   {
     "id": "20250407-al-barile",
@@ -165053,7 +165053,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "冰岛公众人物"
+    "identityCN": "冰岛国际象棋特级大师"
   },
   {
     "id": "20250407-greg-millen",
@@ -165504,7 +165504,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7677"
+    "identityCN": ""
   },
   {
     "id": "20250407-shigeaki-hattori",
@@ -166449,7 +166449,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国地主"
   },
   {
     "id": "20250404-dave-taht",
@@ -166567,7 +166567,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国儿童's作家"
+    "identityCN": "美国儿童文学作家"
   },
   {
     "id": "20250404-john-nelson",
@@ -166709,7 +166709,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6970"
+    "identityCN": ""
   },
   {
     "id": "20250404-nancy-huddleston-packer",
@@ -167516,7 +167516,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰爱尔兰曲棍球运动员"
   },
   {
     "id": "20250403-michael-hurley",
@@ -170031,7 +170031,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8889"
+    "identityCN": ""
   },
   {
     "id": "20250329-gunter-benser",
@@ -170242,7 +170242,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250328-alexander-ollongren",
@@ -170476,7 +170476,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8687"
+    "identityCN": ""
   },
   {
     "id": "20250328-gordon-h-brown",
@@ -171561,7 +171561,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8788"
+    "identityCN": ""
   },
   {
     "id": "20250327-nels-ackerson",
@@ -172369,7 +172369,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "墨西哥公众人物"
+    "identityCN": "毒贩"
   },
   {
     "id": "20250326-mickey-harmon",
@@ -173408,7 +173408,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8384"
+    "identityCN": ""
   },
   {
     "id": "20250325-werner-otto",
@@ -173810,7 +173810,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国世袭贵族"
   },
   {
     "id": "20250324-valerie-howarth-baroness-howarth-of-breckland",
@@ -173880,7 +173880,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国文艺界人士"
+    "identityCN": "英国唱片骑师"
   },
   {
     "id": "20250323-bill-mercer",
@@ -175025,7 +175025,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "埃及公众人物"
+    "identityCN": "埃及神职人员"
   },
   {
     "id": "20250321-afdera-franchetti",
@@ -175047,7 +175047,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利社交名流"
   },
   {
     "id": "20250321-athanase-matti-shaba-matoka",
@@ -175259,7 +175259,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利体育界人士"
+    "identityCN": "意大利马球运动员"
   },
   {
     "id": "20250321-issam-al-daalis",
@@ -175402,7 +175402,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯裔英国公众人物"
+    "identityCN": "俄罗斯英国"
   },
   {
     "id": "20250321-parvaneh-etemadi",
@@ -175568,7 +175568,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7475"
+    "identityCN": ""
   },
   {
     "id": "20250320-alain-jaubert",
@@ -175898,7 +175898,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6869"
+    "identityCN": ""
   },
   {
     "id": "20250320-peter-sedgley",
@@ -176252,7 +176252,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7576"
+    "identityCN": ""
   },
   {
     "id": "20250319-claudio-lembo",
@@ -177248,7 +177248,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰爱尔兰曲棍球运动员"
   },
   {
     "id": "20250318-hocine-zehouane",
@@ -177296,7 +177296,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "捷克文艺界人士"
+    "identityCN": "捷克剧作家"
   },
   {
     "id": "20250318-jean-michel",
@@ -177558,7 +177558,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国网络视频博主"
   },
   {
     "id": "20250318-paddy-hemingway",
@@ -177580,7 +177580,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰飞行员"
   },
   {
     "id": "20250318-peter-farrelly",
@@ -177626,7 +177626,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国世袭贵族"
   },
   {
     "id": "20250318-shu-shengyou",
@@ -178141,7 +178141,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰飞行员"
   },
   {
     "id": "20250317-jonathan-durham",
@@ -178570,7 +178570,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250316-anatol-bors",
@@ -178708,7 +178708,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利萨克斯手"
   },
   {
     "id": "20250316-burton-tansky",
@@ -179035,7 +179035,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴基斯坦公众人物"
+    "identityCN": "巴基斯坦神职人员"
   },
   {
     "id": "20250316-nita-lowey",
@@ -180331,7 +180331,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国单簧管手"
   },
   {
     "id": "20250313-miguel-macedo",
@@ -180566,7 +180566,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国大提琴家"
   },
   {
     "id": "20250313-sven-coomer",
@@ -181008,7 +181008,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国女王"
   },
   {
     "id": "20250312-merrill-douglas",
@@ -181645,7 +181645,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "保加利亚体育界人士"
+    "identityCN": "保加利亚举重运动员"
   },
   {
     "id": "20250311-robert-t-kuhn",
@@ -182475,7 +182475,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "南非文艺界人士"
+    "identityCN": "南非剧作家"
   },
   {
     "id": "20250309-attila-monostori",
@@ -183228,7 +183228,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "尼日利亚公众人物"
+    "identityCN": "尼日利亚政治发言人"
   },
   {
     "id": "20250307-dusan-caplovic",
@@ -183798,7 +183798,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20250306-jack-kibbie",
@@ -184672,7 +184672,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8788"
+    "identityCN": ""
   },
   {
     "id": "20250304-arthur-firstenberg",
@@ -184788,7 +184788,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国萨克斯手"
   },
   {
     "id": "20250304-carl-dean",
@@ -184810,7 +184810,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国商人、驻"
+    "identityCN": "美国商人、多莉·帕顿的丈夫"
   },
   {
     "id": "20250304-felicia-minei-behr",
@@ -184904,7 +184904,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国宣传员"
   },
   {
     "id": "20250304-gerd-stern",
@@ -184975,7 +184975,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "法国公众人物"
+    "identityCN": "法国萨克斯手"
   },
   {
     "id": "20250304-jeffrey-runnings",
@@ -185519,7 +185519,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "罗马尼亚公众人物"
+    "identityCN": "罗马尼亚标枪运动员"
   },
   {
     "id": "20250303-flor-procuna",
@@ -185681,7 +185681,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国世袭贵族"
   },
   {
     "id": "20250303-jozef-markus",
@@ -185751,7 +185751,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "u.s.'s21"
+    "identityCN": "美国联邦众议员"
   },
   {
     "id": "20250303-nick-gandon",
@@ -185917,7 +185917,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰裔英国公众人物"
+    "identityCN": "爱尔兰世袭贵族"
   },
   {
     "id": "20250302-alain-gree",
@@ -186009,7 +186009,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国神职人员"
   },
   {
     "id": "20250302-buvaisar-saitiev",
@@ -186250,7 +186250,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国歌手\""
+    "identityCN": "美国歌手"
   },
   {
     "id": "20250301-carson-jones",
@@ -187577,7 +187577,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利公众人物"
+    "identityCN": "意大利罪犯"
   },
   {
     "id": "20250228-stanislaw-gebhardt",
@@ -187693,7 +187693,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "俄罗斯公众人物"
+    "identityCN": "俄罗斯国际象棋特级大师"
   },
   {
     "id": "20250227-christopher-hughes",
@@ -188021,7 +188021,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "新西兰公众人物"
+    "identityCN": "新西兰赛马教练"
   },
   {
     "id": "20250227-p-raju",
@@ -189376,7 +189376,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "爱尔兰爱尔兰曲棍球运动员"
   },
   {
     "id": "20250225-robert-john",
@@ -189969,7 +189969,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国社科界人士"
+    "identityCN": "美国律师"
   },
   {
     "id": "20250224-hasan-celebi",
@@ -190371,7 +190371,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6263"
+    "identityCN": ""
   },
   {
     "id": "20250224-michael-brotherton",
@@ -190437,7 +190437,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "巴西公众人物"
+    "identityCN": "巴西长笛手"
   },
   {
     "id": "20250224-richard-m-langworth",
@@ -193132,7 +193132,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8182"
+    "identityCN": ""
   },
   {
     "id": "20250219-al-valdes",
@@ -193180,7 +193180,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国罪犯"
   },
   {
     "id": "20250219-chantal-de-spiegeleer",
@@ -193897,7 +193897,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国体育界人士"
+    "identityCN": "美国台球运动员"
   },
   {
     "id": "20250218-denzil-meyrick",
@@ -196896,7 +196896,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国赛马教练"
   },
   {
     "id": "20250214-genevieve-page",
@@ -197110,7 +197110,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20250214-william-r-lucas",
@@ -197527,7 +197527,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "塞内加尔社科界人士"
+    "identityCN": "塞内加尔治安法官"
   },
   {
     "id": "20250213-nike-arrighi",
@@ -197575,7 +197575,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度文艺界人士"
+    "identityCN": "印度歌手"
   },
   {
     "id": "20250213-richard-dindo",
@@ -198949,7 +198949,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国宗教领袖"
   },
   {
     "id": "20250211-mike-mcginness",
@@ -200515,7 +200515,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国贵族"
   },
   {
     "id": "20250208-matt-doyle",
@@ -200826,7 +200826,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度75作家、电视主持人"
+    "identityCN": "印度作家、电视主持人"
   },
   {
     "id": "20250207-eurides-brito-da-silva",
@@ -201394,7 +201394,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "西班牙公众人物"
+    "identityCN": "西班牙女中音"
   },
   {
     "id": "20250206-andrzej-marchel",
@@ -201624,7 +201624,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9293"
+    "identityCN": ""
   },
   {
     "id": "20250206-norma-sebre",
@@ -201717,7 +201717,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国体育界人士"
+    "identityCN": "德国国际象棋棋手"
   },
   {
     "id": "20250206-satoru-abe",
@@ -201837,7 +201837,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国体育界人士"
+    "identityCN": "英国国际象棋棋手"
   },
   {
     "id": "20250206-tatiana-bayeva",
@@ -201905,7 +201905,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6667"
+    "identityCN": ""
   },
   {
     "id": "20250206-virginia-halas-mccaskey",
@@ -202875,7 +202875,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国裔葡萄牙公众人物"
+    "identityCN": "英国宗教领袖"
   },
   {
     "id": "20250204-amer-el-touni",
@@ -202897,7 +202897,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "埃及公众人物"
+    "identityCN": "埃及苏菲派学者"
   },
   {
     "id": "20250204-andre-ducret",
@@ -203037,7 +203037,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国萨克斯手"
   },
   {
     "id": "20250204-jackie-king",
@@ -203059,7 +203059,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7980"
+    "identityCN": ""
   },
   {
     "id": "20250204-jean-pierre-razat",
@@ -203363,7 +203363,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国男低音"
   },
   {
     "id": "20250204-peter-penlington",
@@ -203649,7 +203649,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250203-anil-bharathi",
@@ -204000,7 +204000,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国飞行员"
   },
   {
     "id": "20250203-helga-de-alvear",
@@ -204044,7 +204044,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "7879"
+    "identityCN": ""
   },
   {
     "id": "20250203-johannes-hubner",
@@ -204136,7 +204136,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国著名\"\""
+    "identityCN": "德国书商、网络红人"
   },
   {
     "id": "20250203-lim-tze-peng",
@@ -204320,7 +204320,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "奥地利公众人物"
+    "identityCN": "奥地利单簧管手"
   },
   {
     "id": "20250203-rich-dauer",
@@ -205528,7 +205528,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "101/102"
+    "identityCN": ""
   },
   {
     "id": "20250201-malcolm-peyton",
@@ -207071,7 +207071,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国海军少将"
   },
   {
     "id": "20250130-sonja-wiesmann",
@@ -207992,7 +207992,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国宗教领袖"
   },
   {
     "id": "20250129-ralf-dieter-fischer",
@@ -208301,7 +208301,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6869"
+    "identityCN": ""
   },
   {
     "id": "20250128-alma-rosa-aguirre",
@@ -208802,7 +208802,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "沙特阿拉伯公众人物"
+    "identityCN": "沙特王子"
   },
   {
     "id": "20250128-neil-hensrud",
@@ -208944,7 +208944,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "奥地利公众人物"
+    "identityCN": "奥地利跳台滑雪运动员"
   },
   {
     "id": "20250127-clyde-vickers",
@@ -210035,7 +210035,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国说唱歌手"
   },
   {
     "id": "20250125-drazen-dalipagic",
@@ -210084,7 +210084,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "冰岛85.足球运动员、政治人物"
+    "identityCN": "冰岛足球运动员、政治人物"
   },
   {
     "id": "20250125-gernot-rumpf",
@@ -211528,7 +211528,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "印度公众人物"
+    "identityCN": "印度打击乐手"
   },
   {
     "id": "20250123-ken-wydro",
@@ -212850,7 +212850,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "30s"
+    "identityCN": ""
   },
   {
     "id": "20250122-tabish-mehdi",
@@ -213726,7 +213726,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利社科界人士"
+    "identityCN": "意大利治安法官"
   },
   {
     "id": "20250121-richard-j-howrigan",
@@ -214955,7 +214955,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国唱片骑师"
   },
   {
     "id": "20250119-carlos-arellano-lennox",
@@ -215097,7 +215097,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "意大利体育界人士"
+    "identityCN": "意大利国际象棋棋手"
   },
   {
     "id": "20250119-fernanda-maria",
@@ -215816,7 +215816,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国网红"
   },
   {
     "id": "20250118-dave-lucas",
@@ -216054,7 +216054,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "斯里兰卡文艺界人士"
+    "identityCN": "斯里兰卡剧作家"
   },
   {
     "id": "20250118-lorenzo-infantino",
@@ -216100,7 +216100,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "奥地利公众人物"
+    "identityCN": "奥地利超级人瑞"
   },
   {
     "id": "20250118-mickey-roth",
@@ -216384,7 +216384,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国网红"
   },
   {
     "id": "20250117-colin-macneil",
@@ -218300,7 +218300,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "肯尼亚律师、女性'社会活动家"
+    "identityCN": "肯尼亚律师、妇女权益活动家"
   },
   {
     "id": "20250115-lee-hoesung",
@@ -218463,7 +218463,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "6667"
+    "identityCN": ""
   },
   {
     "id": "20250115-nello-altomare",
@@ -219674,7 +219674,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加纳公众人物"
+    "identityCN": "加纳萨克斯手"
   },
   {
     "id": "20250114-thelma-hopkins",
@@ -219696,7 +219696,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "爱尔兰公众人物"
+    "identityCN": "北爱尔兰跳高运动员"
   },
   {
     "id": "20250114-tony-book",
@@ -220502,7 +220502,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国政治策略师"
   },
   {
     "id": "20250113-susan-koehn",
@@ -221029,7 +221029,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "9495"
+    "identityCN": ""
   },
   {
     "id": "20250112-olga-marlin",
@@ -221528,7 +221528,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "加拿大公众人物"
+    "identityCN": "加拿大超级人瑞"
   },
   {
     "id": "20250111-jose-cha-cha-jimenez",
@@ -221853,7 +221853,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国公众人物"
+    "identityCN": "美国罪犯"
   },
   {
     "id": "20250110-gilbert-normand",
@@ -222211,7 +222211,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "南非社科界人士"
+    "identityCN": "南非律师"
   },
   {
     "id": "20250110-paquita-ors",
@@ -224236,7 +224236,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "8990"
+    "identityCN": ""
   },
   {
     "id": "20250107-ruthko",
@@ -224260,7 +224260,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "柬埔寨文艺界人士"
+    "identityCN": "柬埔寨说唱歌手"
   },
   {
     "id": "20250107-walter-martos",
@@ -224990,7 +224990,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "4950"
+    "identityCN": ""
   },
   {
     "id": "20250105-colm-connolly",
@@ -225062,7 +225062,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "'s艺术家、歌剧演员"
+    "identityCN": "蒙古人民艺术家、功勋艺术家、歌剧演员"
   },
   {
     "id": "20250105-derek-parker",
@@ -225516,7 +225516,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "美国文艺界人士"
+    "identityCN": "美国剧作家"
   },
   {
     "id": "20250105-riro",
@@ -225560,7 +225560,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "德国公众人物"
+    "identityCN": "德国国际象棋特级大师"
   },
   {
     "id": "20250105-s-a-khaleque",
@@ -225582,7 +225582,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "20012006)"
+    "identityCN": ""
   },
   {
     "id": "20250105-sajad-haider",
@@ -225650,7 +225650,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "英国公众人物"
+    "identityCN": "英国女王"
   },
   {
     "id": "20250105-william-leo-higi",
@@ -226216,7 +226216,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "日本公众人物"
+    "identityCN": "日本超级人瑞"
   },
   {
     "id": "20250104-zlatko-dupovac",
@@ -226550,7 +226550,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "文艺界人士"
+    "identityCN": "唱片骑师"
   },
   {
     "id": "20250103-la-chunga",
@@ -226596,7 +226596,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "公众人物"
+    "identityCN": "公主"
   },
   {
     "id": "20250103-maria-grazia-sestero",
@@ -227572,7 +227572,7 @@ window.ARCHIVE_2025 = [
     "causeOfDeath": null,
     "causeCategory": null,
     "wikipedia": null,
-    "identityCN": "瑞士公众人物"
+    "identityCN": "瑞士社交名流"
   },
   {
     "id": "20250101-john-b-oreilly",
