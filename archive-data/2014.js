@@ -88827,28 +88827,6 @@ window.ARCHIVE_2014 = [
     "identityCN": "白俄罗斯音乐人"
   },
   {
-    "id": "20140517-miss-beazley",
-    "date": "2014-05-17",
-    "name": "Miss Beazley",
-    "nameOrig": "Miss Beazley",
-    "country": "美国;英国",
-    "age": 9,
-    "fields": [],
-    "identity": "American-born Scottish terrier",
-    "summary": "",
-    "bio": "",
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": "https://www.dead-people.com/miss-beazley",
-    "region": "",
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": "https://en.wikipedia.org/wiki/Miss_Beazley_(dog)",
-    "identityCN": "美国出生"
-  },
-  {
     "id": "20140517-olivier-chesneau",
     "date": "2014-05-17",
     "name": "Olivier Chesneau",

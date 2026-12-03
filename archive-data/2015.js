@@ -26572,28 +26572,6 @@ window.ARCHIVE_2015 = [
     "identityCN": "美国公众人物"
   },
   {
-    "id": "20151027-tillman",
-    "date": "2015-10-27",
-    "name": "Tillman",
-    "nameOrig": "Tillman",
-    "country": "美国;英国",
-    "age": null,
-    "fields": [],
-    "identity": "American skateboarding English bulldog",
-    "summary": "",
-    "bio": "",
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": "https://www.dead-people.com/tillman",
-    "region": "",
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": "https://en.wikipedia.org/wiki/Tillman_(dog)",
-    "identityCN": "美国公众人物"
-  },
-  {
     "id": "20151027-tshepo-ngwane",
     "date": "2015-10-27",
     "name": "Tshepo Ngwane",

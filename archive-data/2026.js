@@ -1,4 +1,3 @@
-// 2026 年逝世人物（已合并线上精选表完整字段，2026-12-03 增量更新；summary 英文化 + summaryCN 中文简介）
 window.ARCHIVE_2026 = [
   {
     "id": "20261202-indrajit-sharma",
@@ -78352,31 +78351,6 @@ window.ARCHIVE_2026 = [
     "identityEn": "Libyan military officer, director of the Military Intelligence Department"
   },
   {
-    "id": "20260810-jackie-and-shadow",
-    "date": "2026-08-10",
-    "name": "Jackie",
-    "nameOrig": "Jackie",
-    "country": null,
-    "age": null,
-    "fields": [
-      "其他"
-    ],
-    "identity": "Jackie, subjects of Friends of Big Bear Valley livestreams.",
-    "summary": null,
-    "bio": null,
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": "The New York Times",
-    "region": null,
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": null,
-    "identityCN": "公众人物",
-    "identityEn": "subjects of Friends of Big Bear Valley livestreams"
-  },
-  {
     "id": "20260810-james-mchugh-gaelic-footballer",
     "date": "2026-08-10",
     "name": "James McHugh",
@@ -80813,31 +80787,6 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "美国公众人物",
     "identityEn": "American Navy captain, heart failure"
-  },
-  {
-    "id": "20260807-ha-dinh-duc",
-    "date": "2026-08-07",
-    "name": "Hà Đình Đức",
-    "nameOrig": "Hà Đình Đức",
-    "country": "越南",
-    "age": 86,
-    "fields": [
-      "科技"
-    ],
-    "identity": "Hà Đình Đức, Hoan Kiem turtle.",
-    "summary": null,
-    "bio": null,
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": "laodong.vn",
-    "region": null,
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": null,
-    "identityCN": "科技界人士",
-    "identityEn": "Hoan Kiem turtle"
   },
   {
     "id": "20260807-jim-miller-australian-footballer-born-1919",
@@ -146721,31 +146670,6 @@ window.ARCHIVE_2026 = [
     "identityEn": "American Episcopal bishop"
   },
   {
-    "id": "20260514-timmy",
-    "date": "2026-05-14",
-    "name": "Timmy",
-    "nameOrig": "Timmy",
-    "country": "丹麦;德国",
-    "age": null,
-    "fields": [
-      "其他"
-    ],
-    "identity": "Timmy, a humpback whale also known as Hope, died on May 14, 2026, when his body was discovered near the Danish island of Anholt.",
-    "summary": null,
-    "bio": null,
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": null,
-    "region": null,
-    "verified": "auto",
-    "causeOfDeath": "未公开",
-    "causeCategory": "未公开",
-    "wikipedia": null,
-    "identityCN": "公众人物",
-    "identityEn": "humpback whale also known as Hope"
-  },
-  {
     "id": "20260514-valie-export",
     "date": "2026-05-14",
     "name": "Valie Export",
@@ -167779,31 +167703,6 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "澳大利亚足球运动员",
     "identityEn": "Australian footballer who played for Richmond and Collingwood"
-  },
-  {
-    "id": "20260415-ned",
-    "date": "2026-04-15",
-    "name": "Ned New Zealand snail dies",
-    "nameOrig": "Ned New Zealand snail dies",
-    "country": "新西兰",
-    "age": null,
-    "fields": [
-      "其他"
-    ],
-    "identity": "Ned, a New Zealand snail known for its left-spiralling shell, died on April 15, 2026.",
-    "summary": null,
-    "bio": null,
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": null,
-    "region": null,
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": null,
-    "identityCN": "新西兰公众人物",
-    "identityEn": "New Zealand snail known for its left-spiralling shell"
   },
   {
     "id": "20260415-nelson-calzadilla",
@@ -244721,29 +244620,6 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "叙利亚演员",
     "identityEn": "Syrian actor"
-  },
-  {
-    "id": "20260111-ai",
-    "date": "2026-01-11",
-    "name": "Ai",
-    "nameOrig": "Ai",
-    "country": null,
-    "age": 49,
-    "fields": [],
-    "identity": "chimpanzee",
-    "summary": null,
-    "bio": null,
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": null,
-    "region": null,
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": null,
-    "identityCN": "公众人物",
-    "identityEn": "chimpanzee"
   },
   {
     "id": "20260111-alvaro-pena-rojas",

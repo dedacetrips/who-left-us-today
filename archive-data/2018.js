@@ -11798,28 +11798,6 @@ window.ARCHIVE_2018 = [
     "identityCN": "美国广播主持人"
   },
   {
-    "id": "20181205-maiko",
-    "date": "2018-12-05",
-    "name": "舞妓",
-    "nameOrig": "Maiko",
-    "country": "",
-    "age": 7,
-    "fields": [],
-    "identity": "United States military working dog",
-    "summary": "",
-    "bio": "",
-    "facts": [],
-    "obit": null,
-    "portrait": null,
-    "source": "",
-    "region": "",
-    "verified": "auto",
-    "causeOfDeath": null,
-    "causeCategory": null,
-    "wikipedia": null,
-    "identityCN": "军事"
-  },
-  {
     "id": "20181205-michael-mccomie",
     "date": "2018-12-05",
     "name": "Michael McComie",
