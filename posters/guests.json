@@ -1,0 +1,20 @@
+{
+  "bella": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#FF5C9A",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {"label": "小红书", "value": "小刘的生死日记"},
+      {"label": "公众号", "value": "小刘的生死日记"},
+      {"label": "邮箱",   "value": "outsiderart_bj@163.com"}
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 41,
+    "texture": "diagonal",
+    "grain": 5
+  }
+}

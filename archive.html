@@ -442,6 +442,17 @@ body::before{
 .nav-btn:hover{border-color:var(--ink);background:var(--paper-3)}
 .nav-btn:disabled{opacity:.28;cursor:default}
 .nav-btn:disabled:hover{border-color:var(--line-2);background:transparent}
+/* 下载人物卡片 */
+.card-dl-btn{
+  width:100%;margin-top:20px;padding:12px 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  border:1px solid var(--line-2);background:transparent;color:var(--ink);
+  font-family:var(--sans);font-size:13px;letter-spacing:.06em;cursor:pointer;
+  transition:border-color .2s,background .2s;
+}
+.card-dl-btn:hover{border-color:var(--ink-3);background:rgba(255,255,255,.025)}
+.card-dl-btn:disabled{opacity:.5;cursor:wait}
+.card-dl-btn svg{width:16px;height:16px;flex:0 0 16px}
 
 /* 回到顶部 */
 .to-top{
@@ -1213,6 +1224,10 @@ function openSheet(idx){
       <br>${en?"Date of death":"逝世日期"}：${en?fmtEn(x.d):fmtCn(x.d)}（${en?WEEK_EN[dt.getDay()]:WEEK[dt.getDay()]}）
       ${x.wiki ? `<br>${en?"Wikipedia":"维基百科"}：<a class="wiki-link" href="${escHtml(x.wiki)}" target="_blank" rel="noopener noreferrer">${en?"View entry":"查看条目"} ↗</a>` : ""}
     </div>
+    <button class="card-dl-btn" id="cardDlBtn" title="${en?"Download a shareable portrait card":"下载可分享的人物卡片"}">
+      <span id="cardDlLabel">${en?"Download portrait card":"生成人物档案卡片"}</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v3h16v-3"/></svg>
+    </button>
     <div class="sheet-nav">
       <button class="nav-btn" id="prevBtn" ${curIdx<=0?"disabled":""}>${en?"← Previous":"← 前一位"}</button>
       <button class="nav-btn" id="nextBtn" ${curIdx>=DATA.length-1?"disabled":""}>${en?"Next →":"后一位 →"}</button>
@@ -1224,7 +1239,222 @@ function openSheet(idx){
   sheet.focus({ preventScroll: true });
   $("#prevBtn").onclick = () => openSheet(curIdx-1);
   $("#nextBtn").onclick = () => openSheet(curIdx+1);
+  $("#cardDlBtn").onclick = () => downloadCard(x);
   bindObit(x);
+}
+
+/* ── 下载人物档案卡片（纯前端 Canvas，3:4 / 1080×1440，离线可用） ──
+   头像规则：有 portrait 就放在顶部居中，没有则整体纯文字排版。 */
+let PORTRAIT_B64 = null;
+function loadPortraitB64(){
+  if (PORTRAIT_B64) return Promise.resolve();
+  if (window.PORTRAITS_B64){ PORTRAIT_B64 = window.PORTRAITS_B64; return Promise.resolve(); }
+  return new Promise((resolve, reject) => {
+    sriLoad("archive-data/portraits-b64.js", {
+      check: () => !!window.PORTRAITS_B64,
+      onload: () => { PORTRAIT_B64 = window.PORTRAITS_B64; resolve(); },
+      onerror: () => resolve() // 头像数据加载失败时降级为无头像版
+    });
+  });
+}
+function loadImg(src){
+  return new Promise(resolve => {
+    const im = new Image();
+    im.onload = () => resolve(im);
+    im.onerror = () => resolve(null);
+    im.src = src;
+  });
+}
+/* 按像素宽度折行：中文逐字、英文按词，避免在单词中间断开 */
+function wrapText(ctx, text, maxW){
+  const out = [];
+  for (const para of String(text||"").split(/\n/)){
+    const tokens = para.match(/[\u4e00-\u9fff]|[^\s\u4e00-\u9fff]+\s*|\s+/g) || [];
+    let line = "";
+    for (const tk of tokens){
+      const test = line + tk;
+      if (ctx.measureText(test).width > maxW && line.trim()){
+        out.push(line.trimEnd()); line = tk.trimStart();
+      } else line = test;
+    }
+    if (line.trim()) out.push(line.trimEnd());
+  }
+  return out;
+}
+async function downloadCard(x){
+  const btn = $("#cardDlBtn");
+  if (!btn || btn.disabled) return;
+  const en = LANG==="en";
+  const label = $("#cardDlLabel");
+  const old = label ? label.textContent : "";
+  if (label) label.textContent = en ? "Generating…" : "生成中…";
+  btn.disabled = true;
+  try {
+    await document.fonts.ready;
+    await loadPortraitB64();
+    // 头像：按 portrait 字段决定有无（文件名取路径末段）
+    const pf = x.portrait ? String(x.portrait).split("/").pop() : null;
+    const faceSrc = (pf && PORTRAIT_B64 && PORTRAIT_B64[pf]) ? PORTRAIT_B64[pf] : null;
+    const face = faceSrc ? await loadImg(faceSrc) : null;
+
+    const W = 1080, H = 1440, S = 1;
+    const cv = document.createElement("canvas");
+    cv.width = W*S; cv.height = H*S;
+    const ctx = cv.getContext("2d");
+    ctx.scale(S, S);
+
+    // 背景
+    ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
+
+    // 几何圆弧线条（纪念碑式克制），与样张一致
+    ctx.strokeStyle = "rgba(255,255,255,.10)"; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(540, 700, 360, 0, Math.PI*2); ctx.stroke();
+    ctx.strokeStyle = "rgba(255,255,255,.06)"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.arc(540, 700, 520, 0, Math.PI*2); ctx.stroke();
+    ctx.strokeStyle = "rgba(255,255,255,.07)"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(84,300); ctx.lineTo(996,300); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(84,1150); ctx.lineTo(996,1150); ctx.stroke();
+    ctx.strokeStyle = "rgba(255,255,255,.05)";
+    ctx.beginPath(); ctx.moveTo(540,120); ctx.lineTo(540,1320); ctx.stroke();
+
+    // 轻微颗粒噪点（低强度）
+    try {
+      const grid = 6, seedImg = ctx.getImageData(0,0,W,H);
+      const d = seedImg.data;
+      for (let i=0;i<d.length;i+=4*grid){
+        const n = (Math.random()*2-1)*4;
+        d[i]=Math.max(0,Math.min(255,d[i]+n));
+        d[i+1]=Math.max(0,Math.min(255,d[i+1]+n));
+        d[i+2]=Math.max(0,Math.min(255,d[i+2]+n));
+      }
+      ctx.putImageData(seedImg,0,0);
+    } catch(e){ /* 忽略：某些环境 getImageData 受限 */ }
+
+    // 顶部信息（居中）
+    const y = parseD(x.d);
+    const dateStr = `${y.getFullYear()}.${pad(y.getMonth()+1)}.${pad(y.getDate())}`;
+    ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
+    ctx.fillStyle = "#777";
+    ctx.font = '18px "SF Mono",Menlo,Consolas,monospace';
+    ctx.fillText(`WHO LEFT US . TODAY  /  ${dateStr}`, 540, 118);
+
+    // 文本字段（跟随当前语言）
+    const name = trName(x);
+    const orig = (x.n && x.n!==name) || x.o ? (en ? (x.o||x.n||"") : (x.o||"")) : "";
+    const identity = trIdentity(x);
+    const summary = trSummary(x);
+    const cause = x.cause ? trCause(x.cause) : "";
+    // 出生年（从中文 bio 提取，英文模式从 bioEn 缺失时回退中文）
+    const bioSrc = x.bio || "";
+    const bm = bioSrc.match(/(1[89]\d{2}|20\d{2})\s*年\s*生/);
+    const by = bm ? bm[1] : "";
+
+    let cursor = face ? 190 : 250;
+    // 头像（有则加，无则跳过并让文字区整体下移居中）
+    if (face){
+      const F = 210;
+      ctx.save();
+      ctx.strokeStyle = "#444"; ctx.lineWidth = 1;
+      ctx.strokeRect(540-F/2, cursor, F, F);
+      // 白线头像是透明底：直接绘制，object-fit:contain + padding
+      const pad = 12, avail = F - pad*2;
+      const iw = face.naturalWidth, ih = face.naturalHeight;
+      const sc = Math.min(avail/iw, avail/ih);
+      const dw = iw*sc, dh = ih*sc;
+      ctx.drawImage(face, 540-dw/2, cursor + pad + (avail-dh)/2, dw, dh);
+      ctx.restore();
+      cursor += F + 40;
+    }
+
+    // 姓名
+    ctx.fillStyle = "#fff";
+    ctx.font = '116px "Noto Serif CJK SC","Songti SC",serif';
+    ctx.fillText(name, 540, cursor + 116*0.92);
+    cursor += 116*1.12 + 4;
+
+    // 英文名
+    if (orig){
+      ctx.fillStyle = "#888";
+      ctx.font = '28px "SF Mono",Menlo,Consolas,monospace';
+      ctx.fillText(orig, 540, cursor + 24);
+      cursor += 28*1.1 + 14;
+    }
+
+    // 生卒年：有出生年显示 1930—2026，无出生年只显示卒年
+    ctx.fillStyle = "#fff"; ctx.font = '60px "SF Mono",Menlo,Consolas,monospace';
+    const yearStr = by ? `${by}—${y.getFullYear()}` : String(y.getFullYear());
+    ctx.fillText(yearStr, 540, cursor + 52);
+    cursor += 60*1.05 + 8;
+
+    // 分隔线
+    ctx.fillStyle = "#fff"; ctx.fillRect(540-55, cursor, 110, 2);
+    cursor += 2 + 28;
+
+    // 身份
+    if (identity){
+      ctx.fillStyle = "#a8a8a8";
+      ctx.font = '27px "Noto Serif CJK SC","Songti SC",serif';
+      const ilines = wrapText(ctx, identity, 830);
+      ilines.forEach((ln,i) => ctx.fillText(ln, 540, cursor + 27 + i*44));
+      cursor += ilines.length*44 + 10;
+    }
+
+    // 一句话简介
+    if (summary){
+      ctx.fillStyle = "#cfcfcf";
+      ctx.font = '29px "Noto Serif CJK SC","Songti SC",serif';
+      const slines = wrapText(ctx, summary, 830);
+      slines.slice(0,4).forEach((ln,i) => ctx.fillText(ln, 540, cursor + 29 + i*54));
+      cursor += Math.min(slines.length,4)*54 + 8;
+    }
+
+    // 事实行：卒日 / 享年 / 国家
+    const facts = [
+      [en?"Date":"卒日", `${y.getMonth()+1}.${y.getDate()}`],
+      [en?"Age":"享年", x.age ? `${x.age}${en?"":" 岁"}` : (en?"Unknown":"未详")],
+      [en?"Country":"国家", x.c ? trCountry(x.c) : (en?"Unknown":"未详")]
+    ];
+    ctx.font = '19px "SF Mono",Menlo,Consolas,monospace';
+    const colW = 260, startX = 540 - colW;
+    facts.forEach((f,i) => {
+      const cx = startX + i*colW;
+      ctx.fillStyle = "#888"; ctx.font = '19px "SF Mono",Menlo,Consolas,monospace';
+      ctx.fillText(f[0], cx, 1180);
+      ctx.fillStyle = "#fff"; ctx.font = '26px "Noto Serif CJK SC","Songti SC",serif';
+      const vLines = wrapText(ctx, f[1], colW-16);
+      ctx.fillText(vLines[0]||"", cx, 1218);
+    });
+    if (cause){ /* 死因较长，卡面空间有限，此处不展开 */ }
+
+    // 底部品牌
+    ctx.strokeStyle = "#333"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(84,1300); ctx.lineTo(996,1300); ctx.stroke();
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#fff"; ctx.font = '26px "Noto Serif CJK SC","Songti SC",serif';
+    ctx.fillText(en?"Who Left Us Today":"今天谁离开了我们", 84, 1346);
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#666"; ctx.font = '18px "SF Mono",Menlo,Consolas,monospace';
+    ctx.fillText("wholeleftus.today", 996, 1346);
+
+    // 导出下载
+    cv.toBlob(blob => {
+      if (!blob) throw new Error("canvas export failed");
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${en?"WHO_LEFT_US":"今天谁离开了我们"}-${x.id}-card.png`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+      if (label) label.textContent = en ? "Downloaded ✓" : "已下载 ✓";
+      setTimeout(() => { if (label) label.textContent = old; }, 1800);
+    }, "image/png");
+  } catch(err){
+    console.error("卡片生成失败", err);
+    if (label) label.textContent = en ? "Failed, retry" : "失败，点此重试";
+    setTimeout(() => { if (label) label.textContent = old; }, 2200);
+  } finally {
+    btn.disabled = false;
+  }
 }
 function closeSheet(){
   overlay.classList.remove("show");
