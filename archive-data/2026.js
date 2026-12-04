@@ -441,7 +441,7 @@ window.ARCHIVE_2026 = [
       "2026 年 12 月 1 日安详离世，享年 96 岁"
     ],
     "obit": true,
-    "portrait": null,
+    "portrait": "assets/portraits/20261201-warren-buffett.webp",
     "source": "伯克希尔-哈撒韦公司官方公告（2026-12-01）/ 新华社、央视新闻、中新社",
     "region": null,
     "verified": "manual",
