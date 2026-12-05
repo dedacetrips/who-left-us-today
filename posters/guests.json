@@ -16,5 +16,40 @@
     "outlineKernel": 41,
     "texture": "diagonal",
     "grain": 5
+  },
+  "bella-v2": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#FF5C9A",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {"label": "小红书", "value": "小刘的生死日记"},
+      {"label": "公众号", "value": "小刘的生死日记"},
+      {"label": "邮箱",   "value": "outsiderart_bj@163.com"}
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 41,
+    "texture": "diagonal",
+    "grain": 5
+  },
+  "gaona": {
+    "source": "source-gaona.jpg",
+    "serial": "S06",
+    "topic": "真人图书馆",
+    "topicColor": "#FF5C9A",
+    "name": "高娜（语嫣）",
+    "bio": "国家二级心理咨询师｜婚姻家庭咨询师\n【与生命对话】公益心理团体发起者\n喜欢咖啡｜追求自在｜吃喝玩乐｜放肆生活",
+    "socials": [
+      {"label": "小红书", "value": "爱旅行的女心理咨询师高娜"},
+      {"label": "公众号", "value": "心灵魔法咖啡屋"}
+    ],
+    "personHeight": 2180,
+    "personTop": -70,
+    "outlineKernel": 41,
+    "texture": "diagonal",
+    "grain": 5
   }
 }

@@ -104,6 +104,18 @@ p{margin:0 0 18px}
 .qr-card{padding:0}
 .qr-card img{width:100%;height:auto;display:block}
 
+/* ── 分享嘉宾 ── */
+.guest-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:0 0 26px}
+.guest-card{border:1px solid var(--line);background:var(--paper-2);transition:border-color .18s;overflow:hidden}
+.guest-card:hover{border-color:var(--ink-3)}
+.guest-poster{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#111}
+.guest-meta{padding:14px 14px 16px}
+.guest-head{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+.guest-sid{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--ink-4)}
+.guest-topic{font-family:var(--serif);font-size:15px;color:var(--ink)}
+.guest-name{font-family:var(--serif);font-size:13px;color:var(--ink-3);margin:0}
+.guest-more{margin:34px 0 0;padding-top:22px;border-top:1px solid var(--line);text-align:center;font-family:var(--serif);font-size:14px;letter-spacing:.08em;color:var(--ink-3)}
+
 /* ── 页脚 ── */
 footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:20px;padding:34px 18px 44px;text-align:center}
 footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
@@ -122,6 +134,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   .hero{padding-top:52px}
   .service-grid{grid-template-columns:repeat(2,1fr)}
   .service{min-height:82px}
+  .guest-grid{grid-template-columns:1fr}
   .join{grid-template-columns:1fr}
   .qr-card{max-width:320px;margin:0 auto}
 }
@@ -169,8 +182,16 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
     <p class="story-foot" id="storyFoot"></p>
   </section>
 
+  <section id="guests">
+    <p class="kicker" id="guestKicker">02 / 分享嘉宾</p>
+    <h2 id="guestTitle">已完成海报的分享嘉宾</h2>
+    <p class="desc" id="guestDesc">按话题编号排序，空缺编号暂不展示。</p>
+    <div class="guest-grid" id="guestGrid"></div>
+    <p class="guest-more" id="guestMore">更多嘉宾邀约中</p>
+  </section>
+
   <section id="speakers">
-    <p class="kicker" id="speakerKicker">02 / 招募讲者</p>
+    <p class="kicker" id="speakerKicker">03 / 招募讲者</p>
     <h2 id="speakerTitle">关于死亡，我们或许需要知道的32件事。</h2>
     <p class="desc" id="speakerDesc">如果你正在从事32件事之一，希望您可以与我们分享故事、经历、经验。</p>
     <div class="service-grid" id="serviceGrid"></div>
@@ -182,7 +203,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   </section>
 
   <section id="companions">
-    <p class="kicker" id="companionKicker">03 / 同行者</p>
+    <p class="kicker" id="companionKicker">04 / 同行者</p>
     <h2 id="companionTitle">我们想找八共创者，一起从零到一完成这次挑战</h2>
     <p class="desc" id="companionDesc">如果您对生命之夜感兴趣，也希望参与共创，参与这件有意义的事情。</p>
 
@@ -283,6 +304,11 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
     ["S29","悲伤抚慰热线"], ["S30","丧亲陪伴与哀伤辅导"], ["S31","纪念仪式与和解空间"], ["S32","志愿者转化与反哺"]
   ];
 
+  const GUESTS = [
+    {sid:"S03", topic:"死亡咖啡馆", topicEn:"Death Cafe", name:"Bella（小刘）", nameEn:"Bella (Xiao Liu)", poster:"posters/bella-v2-poster.png"},
+    {sid:"S06", topic:"真人图书馆", topicEn:"Human Library", name:"高娜（语嫣）", nameEn:"Gao Na (Yuyan)", poster:"posters/gaona-poster.png"}
+  ].sort((a,b)=>Number(a.sid.replace(/\D/g,""))-Number(b.sid.replace(/\D/g,"")));
+
   const P = {
     zh: [
       "今年，我身边离开了好多位朋友，关系都很近。我从来没想过，会遇上这样一个年份。",
@@ -317,12 +343,13 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
       storyQuote:"每年过年的最后一天，\n本来就是该想一想下一年怎么过的日子。",
       storyName:"所以我给它取名——生命之夜。",
       storyFoot:"一个晚上，让我了解：生命教育 · 生前规划 · 安宁疗护 · 临终陪伴 · 殡葬服务 · 哀伤支持",
-      speakerKicker:"02 / 招募讲者", speakerTitle:"关于死亡，我们或许需要知道的32件事。",
+      guestKicker:"02 / 分享嘉宾", guestTitle:"已完成海报的分享嘉宾", guestDesc:"按话题编号排序，空缺编号暂不展示。", guestMore:"更多嘉宾邀约中",
+      speakerKicker:"03 / 招募讲者", speakerTitle:"关于死亡，我们或许需要知道的32件事。",
       speakerDesc:"如果你正在从事32件事之一，希望您可以与我们分享故事、经历、经验。",
       serviceNote:"S1—S32，等你来领其中一张。",
       bringTitle:"我们希望您可以",
       bring:["一个故事、一段经验抑或您觉得大家应该知道的","在十五分钟顺利完成分享","当日分享亦或录制好的视频"],
-      companionKicker:"03 / 同行者", companionTitle:"我们想找八共创者，一起从零到一完成这次挑战",
+      companionKicker:"04 / 同行者", companionTitle:"我们想找八共创者，一起从零到一完成这次挑战",
       companionDesc:"如果您对生命之夜感兴趣，也希望参与共创，参与这件有意义的事情。",
       scheduleTitle:"八组分工", scheduleIntro:"每组一人，每组四场，正好一小时。",
       thGroup:"组", thTime:"时间", thRange:"场次", thNote:"说明",
@@ -352,12 +379,13 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
       storyQuote:"The last day of the year is, after all, a day for thinking about how to live the next one.",
       storyName:"So I gave it a name — Life Night.",
       storyFoot:"In one evening, let me understand: life education · advance planning · palliative care · end-of-life companionship · funeral services · grief support",
-      speakerKicker:"02 / SPEAKERS", speakerTitle:"Thirty-two things we may need to know about death.",
+      guestKicker:"02 / SHARING GUESTS", guestTitle:"Sharing guests with finished posters", guestDesc:"Ordered by topic number; vacant numbers are omitted.", guestMore:"More guests are being invited",
+      speakerKicker:"03 / SPEAKERS", speakerTitle:"Thirty-two things we may need to know about death.",
       speakerDesc:"If you are working on one of these thirty-two things, we hope you can share your story, experience and lessons with us.",
       serviceNote:"S1—S32. Come and claim one of them.",
       bringTitle:"What we hope you can bring",
       bring:["A story, an experience, or something you believe everyone should know","Complete the sharing smoothly in fifteen minutes","A live session on the day, or a pre-recorded video"],
-      companionKicker:"03 / COMPANIONS", companionTitle:"We are looking for eight co-creators to take this challenge from zero to one with us",
+      companionKicker:"04 / COMPANIONS", companionTitle:"We are looking for eight co-creators to take this challenge from zero to one with us",
       companionDesc:"If you are interested in Life Night and want to co-create, join us in doing something meaningful.",
       scheduleTitle:"Eight groups", scheduleIntro:"One person per group, four sessions per group, exactly one hour.",
       thGroup:"Group", thTime:"Time", thRange:"Sessions", thNote:"Note",
@@ -404,6 +432,20 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
     $("#storyParas").innerHTML = P[LANG].map(x=>`<p>${esc(x)}</p>`).join("");
     $("#storyQuote").textContent=L.storyQuote; $("#storyName").textContent=L.storyName;
     $("#storyFoot").textContent=L.storyFoot;
+
+    $("#guestKicker").textContent=L.guestKicker; $("#guestTitle").textContent=L.guestTitle;
+    $("#guestDesc").textContent=L.guestDesc; $("#guestMore").textContent=L.guestMore;
+    $("#guestGrid").innerHTML = GUESTS.map(g=>{
+      const topic = LANG==="en" ? g.topicEn : g.topic;
+      const name = LANG==="en" ? g.nameEn : g.name;
+      return `<article class="guest-card">
+        <img class="guest-poster" src="${esc(g.poster)}" alt="${esc(name)} · ${esc(topic)}">
+        <div class="guest-meta">
+          <div class="guest-head"><span class="guest-sid">${esc(g.sid)}</span><span class="guest-topic">${esc(topic)}</span></div>
+          <p class="guest-name">${esc(name)}</p>
+        </div>
+      </article>`;
+    }).join("");
 
     $("#speakerKicker").textContent=L.speakerKicker; $("#speakerTitle").textContent=L.speakerTitle;
     $("#speakerDesc").textContent=L.speakerDesc; $("#serviceNote").textContent=L.serviceNote;

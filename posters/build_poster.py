@@ -72,10 +72,9 @@ body { position:relative; background:#111 url('__PORTRAIT__') center/cover no-re
   background:rgba(255,255,255,.50); }
 .bio { position:absolute; left:60px; top:1510px; width:1420px; font-size:42px;
   line-height:1.6; font-weight:400; color:rgba(255,255,255,.96); letter-spacing:1px; }
-.rule2 { position:absolute; left:60px; top:1690px; width:1480px; height:2px;
-  background:rgba(255,255,255,.20); }
-.socials { position:absolute; left:60px; top:1725px; font-size:35px; line-height:1.74;
-  color:rgba(255,255,255,.95); letter-spacing:1px; }
+.socials { position:absolute; left:60px; top:1690px; font-size:35px; line-height:1.74;
+  color:rgba(255,255,255,.95); letter-spacing:1px; width:max-content;
+  border-top:2px solid rgba(255,255,255,.20); padding-top:33px; }
 .socials .row { display:flex; }
 .socials .label { width:152px; flex:none; }
 .socials .value { color:rgba(255,255,255,.98); }
@@ -87,7 +86,6 @@ body { position:relative; background:#111 url('__PORTRAIT__') center/cover no-re
 <div class="name">__NAME__</div>
 <div class="rule1"></div>
 <div class="bio">__BIO__</div>
-<div class="rule2"></div>
 <div class="socials">__SOCIALS__</div>
 </body></html>"""
 
