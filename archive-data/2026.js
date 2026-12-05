@@ -11,7 +11,7 @@ window.ARCHIVE_2026 = [
       "军政"
     ],
     "identity": "中共安徽省委原书记、省政协原主席，第十三至十五届中央委员。",
-    "summary": "从基层木工成长为省委书记，主政安徽期间推动农村改革与工业化；2026 年 12 月 4 日在合肥逝世，享年 94 岁。",
+    "summary": "Rose from a grassroots carpenter to provincial party secretary, advancing rural reform and industrialisation during his tenure in Anhui; died in Hefei on 4 December 2026, aged 94.",
     "summaryCN": "从基层木工成长为省委书记，主政安徽期间推动农村改革与工业化；2026 年 12 月 4 日在合肥逝世，享年 94 岁。",
     "bio": "卢荣景，1933 年生，安徽庐江人，中国共产党优秀党员、忠诚的共产主义战士，中共安徽省委原书记、省政协原主席。他早年从基层做起，当过木工，后长期在安徽工作，历任中共安徽省委书记、安徽省政协主席等职。卢荣景是中国共产党第十三届、十四届、十五届中央委员，党的十四大、十五大、十六大代表，第七届全国人大代表，第九届、十届全国政协常委。他在主政安徽期间推动农村改革、工业化与基础设施建设，为安徽经济社会发展和党的建设作出重要贡献。据中国新闻网 2026 年 12 月 4 日报道，卢荣景因病医治无效，于当日 14 时 18 分在合肥逝世，享年 94 岁。",
     "facts": [
@@ -31,8 +31,14 @@ window.ARCHIVE_2026 = [
     "wikipedia": null,
     "identityCN": "中共安徽省委原书记、省政协原主席",
     "identityEn": "Former secretary of the Anhui Provincial Committee of the CPC and chairman of the Anhui CPPCC",
-    "bioEn": null,
-    "factsEn": null
+    "bioEn": "Lu Rongjing, born in 1933 in Lujiang, Anhui, was an outstanding member of the Communist Party of China and a loyal communist fighter, and former secretary of the Anhui Provincial Committee of the CPC and former chairman of the Anhui CPPCC. Starting from grassroots work as a carpenter, he spent most of his career in Anhui, serving as secretary of the provincial party committee and chairman of the provincial CPPCC. He was a member of the 13th, 14th and 15th Central Committees of the CPC, a delegate to the 14th, 15th and 16th Party Congresses, a deputy to the 7th National People's Congress, and a member of the Standing Committee of the 9th and 10th National Committees of the CPPCC. During his tenure in Anhui he promoted rural reform, industrialisation and infrastructure development, making important contributions to the province's economic and social development and party building. According to China News Service on 4 December 2026, he died of illness in Hefei at 14:18 that day, aged 94.",
+    "factsEn": [
+      "Born in 1933 in Lujiang, Anhui; rose from a grassroots carpenter",
+      "Former secretary of the Anhui Provincial Committee of the CPC and chairman of the Anhui CPPCC",
+      "Member of the 13th, 14th and 15th Central Committees of the CPC",
+      "Delegate to the 14th, 15th and 16th Party Congresses; deputy to the 7th National People's Congress; member of the Standing Committee of the 9th and 10th CPPCC National Committees",
+      "Died of illness in Hefei at 14:18 on 4 December 2026, aged 94"
+    ]
   },
   {
     "id": "20261203-ruan-ding-dong",
@@ -92,7 +98,7 @@ window.ARCHIVE_2026 = [
       "体育"
     ],
     "identity": "主持人、演员、五子棋棋手",
-    "summary": "1968 年生于吉林长春，毕业于哈尔滨工业大学；主持《说吧》《那小嘴》《阳光大道》等节目，是中国连珠运动开拓者、五子棋荣誉九段。12-03 媒体公布其因心血管疾病去世，终年 58 岁，具体死期未披露。",
+    "summary": "Born in 1968 in Changchun, Jilin, and a graduate of Harbin Institute of Technology, he hosted programmes including Shuoba, Na Xiaozui and Yangguang Dadao and was a pioneer of Chinese renju and an honorary ninth dan in five-in-a-row. Media reported his death from cardiovascular disease on 3 December 2026, aged 58; the exact date of death was not disclosed.",
     "summaryCN": "1968 年生于吉林长春，毕业于哈尔滨工业大学；主持《说吧》《那小嘴》《阳光大道》等节目，是中国连珠运动开拓者、五子棋荣誉九段。12-03 媒体公布其因心血管疾病去世，终年 58 岁。",
     "bio": "那威（叶赫那拉·声威），1968 年 1 月 30 日生于吉林省长春市，毕业于哈尔滨工业大学，中国内地主持人、演员、五子棋棋手。他身形魁梧、谈吐风趣，以背带裤形象和犀利点评为观众熟知，曾主持凤凰卫视《说吧》、旅游卫视《那小嘴》、中央电视台《阳光大道》、北京卫视《才高八斗》《越猜越开心》《男人世界》等多档节目。\n\n主持人身份之外，那威是中国连珠（五子棋）的开拓者，被授予五子棋荣誉九段。自 20 世纪 90 年代初期以来，他对连珠在中国的普及与发展、尤其在北京地区的推动作出积极贡献，也为中国连珠融入国际行列、加强国际交流作出贡献。1996 年，他开始主持《黑白世界》连珠讲座。2017 年 9 月任国际连珠联盟名誉主席，生前任中国职工文化体育协会棋牌分会顾问。\n\n演员生涯中，他出演过《大内密探灵灵狗》《警察故事2013》《异人之下》《家和万事兴之双喜临门》《带着孩子结婚》《丁香花开》《地下交通站》等影视作品，近年来在《正阳门下小女人》《精英律师》《一场遇见爱情的旅行》《鸣龙少年》《共饮一江水》等剧中客串，并参演电影《风味快餐车》《人间一天》《改邪归正》《忽如一夜春风来》等。2025 年自编自导自演电影《猫心鼠胆》；2026 年参演英达执导的话剧《钦差大臣》，同年 11 月 14、15 日仍在演出。其个人社交媒体最后一条视频更新于 2026 年 10 月 30 日，内容为请学五子棋的学生吃饭。\n\n2026 年 12 月 3 日，社交平台有博主发文悼念，晚间现代快报记者致电其微博工作联系人何小姐，对方称消息属实；新京报经多方交叉核实，其好友称已从家属处确认那威去世；与那威关系交好的英达确认，他因心血管疾病去世，终年 58 岁。其商务负责人表示具体情况不便透露、后续将发布官方通告。截至本条归档时，**具体死亡日期未披露**，公开资料仅记其卒于 2026 年 12 月。",
     "facts": [
@@ -349,7 +355,7 @@ window.ARCHIVE_2026 = [
     "identity": "尼夫赫族作家、政论家，用尼夫赫语与俄语写作。",
     "summary": "Member of the USSR Union of Writers and chairman of the Russian Union of Writers; long advocated for the rights and culture of Sakhalin's indigenous peoples.",
     "summaryCN": "苏联作家协会成员、俄罗斯作家协会主席，长期为萨哈林岛原住民权益与文化发声。",
-    "bio": "Vladimir Sangi, a Nivkh writer and publicist who wrote in Nivkh and Russian, died December 1, 2026, aged 91. He was born in 1935 in the nomadic settlement of Nabil, now a village in Sakhalin Oblast. Sangi graduated from Herzen University in 1959 and joined the Union of Soviet Writers in 1962. He completed advanced literary courses in 1965 and joined the Communist Party of the Soviet Union in 1967. After settling in Moscow in the mid-1960s, he became chairman of the Union of Russian Writers in 1975. Following perestroika, he returned to Sakhalin, where in 1993 he was elected chief of the tribes of eastern Sakhalin and the Tym River basin. He was also a member of the International League for Human Rights under the United Nations Economic and Social Council. His honors included the Order of the Badge of Honour, the Order of Friendship and the Order For Merit in Culture and Art, as well as the Jubilee Medal for the 100th anniversary of Lenin's birth.",
+    "bio": "弗拉基米尔·桑吉（Vladimir Sangi），尼夫赫族作家、政论家，以尼夫赫语和俄语写作，于 2026 年 12 月 1 日逝世，享年 91 岁。他 1935 年生于纳比尔游牧聚落（今为萨哈林州的一个村庄）。桑吉 1959 年毕业于赫尔岑大学，1962 年加入苏联作家协会，1965 年完成高等文学课程，1967 年加入苏联共产党。1960 年代中期定居莫斯科后，他于 1975 年出任俄罗斯作家协会主席。改革时期之后，他回到萨哈林岛，1993 年当选萨哈林东部及特米河流域各部落的首领。他还曾任联合国经济及社会理事会下属国际人权联盟成员。他先后获荣誉勋章、友谊勋章、文化艺术功勋勋章，以及纪念列宁诞辰 100 周年纪念奖章。",
     "facts": [
       "1935 年生于萨哈林州纳比尔（原游牧聚落），尼夫赫族",
       "1959 年毕业于赫尔岑大学，1962 年加入苏联作家协会",
@@ -389,7 +395,7 @@ window.ARCHIVE_2026 = [
     "identity": "印度政治家、法学家，2024 年起任国会议员，曾任加尔各答高等法院法官。",
     "summary": "Began in Bengali theatre before moving through the judiciary and parliamentary politics; elected to parliament in 2024.",
     "summaryCN": "早年投身孟加拉戏剧，后半生横跨司法与议会政治，2024 年当选国会议员。",
-    "bio": "Abhijit Gangopadhyay, an Indian politician and jurist who served as a member of Parliament from 2024, died on December 1, 2026, aged 64. He also served as a judge of the Calcutta High Court. Born in Kolkata on August 20, 1962, he attended Mitra Institution (Main), completing his schooling there in 1979, and later studied law at Hazra Law College. His career spanned the judiciary and parliamentary politics. He was born to Gobindo Ganguly and Shovana Ganguly, and was also known as Abhijit Ganguly. His biography records an involvement in Bengali theatre during his college years: he acted with the theatre group Amitra Chanda and last appeared in a play in 1986.",
+    "bio": "阿布吉特·甘戈帕迪亚伊（Abhijit Gangopadhyay），印度政治家、法学家，2024 年起任国会议员，于 2026 年 12 月 1 日逝世，享年 64 岁。他还曾任加尔各答高等法院法官。他 1962 年 8 月 20 日生于加尔各答，就读于 Mitra Institution（Main），1979 年完成中学学业，后在 Hazra Law College 学习法律。他的职业生涯横跨司法与议会政治。他原名 Abhijit Ganguly，父母为 Gobindo Ganguly 与 Shovana Ganguly。其生平还记录了大学时代参与孟加拉戏剧的经历：他曾在 Amitra Chanda 剧团演出，最后一次登台是在 1986 年。",
     "facts": [
       "1962 年 8 月 20 日生于加尔各答，1979 年完成中学学业",
       "在 Hazra Law College 学习法律",
