@@ -725,11 +725,14 @@ const OBIT_LEVEL_EN = {
 };
 function trObitLevel(v){ return isEn() ? (OBIT_LEVEL_EN[v] || v) : v; }
 
-/* 列式压缩（cols 键名 + rows 行数组）还原成对象数组，兼容旧的对象数组格式。 */
-const _dd = window.DEATHS_DATA;
+/* 列式压缩（cols 键名 + rows 行数组）还原成对象数组，兼容旧的对象数组格式。
+   数据契约兼容：规范格式是 DEATHS_DATA + DEATHS_META；
+   部分历史补录脚本曾写成 DEATHS_PREVIEW {cols, rows, meta}，这里一并兜住，
+   避免首屏脚本读到 undefined 后中途崩溃。 */
+const _dd = window.DEATHS_DATA || window.DEATHS_PREVIEW;
 const COLS = (_dd && _dd.cols) || [];
-const META = window.DEATHS_META || null;
-let TOTAL = META ? META.total : 0;
+let META = window.DEATHS_META || (window.DEATHS_PREVIEW && window.DEATHS_PREVIEW.meta) || null;
+let TOTAL = META ? (META.total || 0) : 0;
 function toRaw(r){ const o = {}; for (let i = 0; i < COLS.length; i++) o[COLS[i]] = r[i]; return o; }
 function toData(x){
   return {
@@ -744,6 +747,21 @@ function toData(x){
 let RAW = Array.isArray(_dd) ? _dd : (_dd && Array.isArray(_dd.rows) ? _dd.rows.map(toRaw) : []);
 let DATA = RAW.map(toData);
 if (!TOTAL) TOTAL = DATA.length;   /* 兼容无 META 的旧数据 */
+/* 旧格式只有 total/count 时，先用预览 50 条推导展示所需的统计值；
+   后台 deaths-rest.js 到位后 recalcStats() 会用全量覆盖。 */
+if (META && (META.avgAge === undefined || !META.dateMin || !META.dateMax || !META.fieldCounts || !Object.keys(META.fieldCounts).length)){
+  const ages = DATA.map(x => x.age || 0);
+  const ds = DATA.map(x => x.d).filter(Boolean).sort();
+  const fc = {};
+  DATA.forEach(x => (x.f || []).forEach(f => { fc[f] = (fc[f] || 0) + 1; }));
+  META = Object.assign({}, META, {
+    total: TOTAL,
+    avgAge: Math.round(ages.reduce((a,b) => a + b, 0) / (ages.length || 1)),
+    dateMin: ds[0] || META.dateMin || "2026-01-01",
+    dateMax: ds[ds.length - 1] || META.dateMax || "2026-12-11",
+    fieldCounts: Object.keys(fc).length ? fc : (META.fieldCounts || {})
+  });
+}
 let PORTRAITS = {};
 DATA.forEach(x => { if (x.portrait) PORTRAITS[x.n] = x.portrait; });
 

@@ -172,8 +172,10 @@ def main():
     dd['rows'].sort(key=lambda r: str(r[ci['date']] or ''), reverse=True)
     (BASE/'data/deaths.js').write_text('window.DEATHS_DATA = ' + json.dumps(dd, ensure_ascii=False, separators=(',',':')) + ';\n', encoding='utf-8')
     pv, rest = dd['rows'][:50], dd['rows'][50:]
-    (BASE/'data/deaths-preview.js').write_text('window.DEATHS_PREVIEW = ' + json.dumps({'cols':cols,'rows':pv,'meta':{'total':len(dd['rows']),'count':len(pv)}}, ensure_ascii=False, separators=(',',':')) + ';\n', encoding='utf-8')
-    (BASE/'data/deaths-rest.js').write_text('window.DEATHS_REST = ' + json.dumps({'cols':cols,'rows':rest}, ensure_ascii=False, separators=(',',':')) + ';\n', encoding='utf-8')
+    # 统一走 canonical splitter：写出 DEATHS_DATA + DEATHS_META + DEATHS_REST，
+    # 并同步刷新 SRI，避免首页数据契约不一致导致首屏脚本中断。
+    import split_deaths
+    split_deaths.main()
     print('deaths', len(dd['rows']), '+', len(home), 'preview', len(pv), 'rest', len(rest))
 
     ot = (BASE/'data/obits.js').read_text(encoding='utf-8')
