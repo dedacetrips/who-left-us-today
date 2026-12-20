@@ -19,11 +19,35 @@ guests.json 字段：
   bio           简介，用 \n 换行
   socials       社交信息 [{"label":"小红书","value":"..."}, ...]
   topicColor    标题颜色，默认亮玫粉 #FF5C9A
+  topicFontSize 标题字号，默认 200；超过 6 字自动缩放，避免换行溢出
   personHeight  人物放大高度，默认 2180（满版）
   personTop     人物顶部留白，默认 30
   outlineKernel 白色描边核大小，默认 41
   texture       背景纹理：diagonal(默认) / geo / grid / none
   grain         颗粒强度，默认 5
+  theme         主题：dark(默认深底白字) / light(浅底 + textColor 文字)
+  bgColor       light 主题底色，默认 #EAE9E5
+  textColor     light 主题文字色，默认 #E1D57D
+  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本)
+  personColor   人物色彩：gray(默认黑白) / color(保留原图彩色)
+  outlineColor  人物描边色，默认 #FFFFFF 白色
+  outlineSolid  描边是否加实（淡化区域也保持实色），默认 false
+  backdrop      人物下层几何色块：none(默认) / shard(不规则多边形) / arch(拱形) / diag(斜切)
+  backdropColor 几何色块颜色，默认 #D0021B
+
+【标准模板 · 2026-12-19 定稿】
+guests.json 里的 `_template` 是标准样式基线，渲染时所有嘉宾自动继承。
+新嘉宾只需添加内容字段即可，无需重复视觉参数：
+  source    原图文件名（放 posters/ 下）
+  serial    话题编号，如 S07
+  topic / topicEn   话题中英文
+  name / nameEn     姓名的中英文（脚本从 name 派生名字显示；英文名需单独写入页面 GUESTS）
+  bio       简介，用 \\n 换行
+  socials   [{"label":"小红书","value":"..."}, ...]
+若某嘉宾需要不同于标准模板的视觉，可在该嘉宾配置里覆盖任意 DEFAULTS 参数。
+
+标准样式（无红圈衬底）：暖沙底 #EDE0C8 + 咖啡简笔画 + 白描边彩色人物 + 深棕黑字，
+backdrop=none。改动标准样式请只改 `_template`，不要逐个嘉宾改。
 """
 import json, sys, html
 from pathlib import Path
@@ -38,12 +62,81 @@ W, H = 1600, 2133
 
 DEFAULTS = {
     "topicColor": "#FF5C9A",
+    "topicFontSize": 200,
     "personHeight": 2180,
     "personTop": 30,
     "outlineKernel": 41,
     "texture": "diagonal",
     "grain": 5,
+    # 浅色主题：theme=light 时生效
+    "theme": "dark",
+    "bgColor": "#EAE9E5",
+    "textColor": "#E1D57D",
+    "doodles": "none",
+    "personColor": "gray",
+    "outlineColor": "#FFFFFF",
+    "outlineSolid": False,
+    "backdrop": "none",
+    "backdropColor": "#D0021B",
 }
+
+
+def hex_rgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def rgba(h, a):
+    r, g, b = hex_rgb(h)
+    return f"rgba({r},{g},{b},{a})"
+
+
+def brightness(h):
+    r, g, b = hex_rgb(h)
+    return 0.299 * r + 0.587 * g + 0.114 * b
+
+
+def theme_colors(cfg):
+    """按底色自动返回模板配色。支持任意 bgColor/textColor，明暗纹理自适应。"""
+    theme = cfg.get("theme", "dark")
+    default_bg = "#EAE9E5" if theme == "light" else "#111111"
+    default_txt = "#E1D57D" if theme == "light" else "#ffffff"
+    bg = cfg.get("bgColor", default_bg)
+    txt = cfg.get("textColor", default_txt)
+    light = brightness(bg) > 150
+    if light:
+        shadow = "0 1px 3px rgba(0,0,0,.35)"
+        top = f"linear-gradient(to bottom, {rgba(bg,.94)} 0%, {rgba(bg,.58)} 50%, {rgba(bg,0)} 100%)"
+        bottom = f"linear-gradient(to top, {rgba(bg,.98)} 0%, {rgba(bg,.92)} 30%, {rgba(bg,.62)} 58%, {rgba(bg,.16)} 82%, {rgba(bg,0)} 100%)"
+        texture, tex_scale = (20, 20, 20), .45
+        topic_shadow = "0 2px 8px rgba(0,0,0,.30)"
+        name_shadow = shadow
+    else:
+        shadow = "0 1px 8px rgba(0,0,0,.75)"
+        top = f"linear-gradient(to bottom, {rgba(bg,.80)} 0%, {rgba(bg,.44)} 50%, {rgba(bg,0)} 100%)"
+        bottom = f"linear-gradient(to top, {rgba(bg,.96)} 0%, {rgba(bg,.86)} 30%, {rgba(bg,.64)} 58%, {rgba(bg,.30)} 82%, {rgba(bg,0)} 100%)"
+        texture, tex_scale = (255, 255, 255), 1.0
+        topic_shadow = "0 3px 24px rgba(0,0,0,.60)"
+        name_shadow = "0 2px 10px rgba(0,0,0,.92), 0 0 22px rgba(0,0,0,.75)"
+    return {
+        "bodyBg": bg,
+        "bodyColor": txt,
+        "topShade": top,
+        "bottomShade": bottom,
+        "brand": rgba(txt, .95),
+        "serial": rgba(txt, .92),
+        "topicShadow": topic_shadow,
+        "nameColor": txt,
+        "nameShadow": name_shadow,
+        "shadow": shadow,
+        "rule1": rgba(txt, .36),
+        "bio": rgba(txt, .97),
+        "rule2": rgba(txt, .20),
+        "social": rgba(txt, .95),
+        "socialValue": txt,
+        "texture": texture,
+        "textureScale": tex_scale,
+    }
 
 # ---------------------------------------------------------------- 文字模板
 TPL = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
@@ -52,32 +145,31 @@ TPL = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
 @page { size:1600px 2133px; margin:0; }
 * { margin:0; padding:0; box-sizing:border-box; }
 html,body { width:1600px; height:2133px; margin:0; overflow:hidden; }
-body { position:relative; background:#111 url('__PORTRAIT__') center/cover no-repeat;
-  font-family:"Noto Serif CJK SC","Songti SC","SimSun",serif; color:#fff; }
+body { position:relative; background:__BODY_BG__ url('__PORTRAIT__') center/cover no-repeat;
+  font-family:"Noto Serif CJK SC","Songti SC","SimSun",serif; color:__BODY_COLOR__; }
 .top-shade { position:absolute; inset:0 0 auto 0; height:380px;
-  background:linear-gradient(to bottom, rgba(0,0,0,.78) 0%, rgba(0,0,0,.42) 50%, rgba(0,0,0,0) 100%); }
+  background:__TOP_SHADE__; }
 .bottom-shade { position:absolute; left:0; right:0; bottom:0; height:1160px;
-  background:linear-gradient(to top, rgba(0,0,0,.94) 0%, rgba(0,0,0,.84) 30%,
-  rgba(0,0,0,.62) 58%, rgba(0,0,0,.28) 82%, rgba(0,0,0,0) 100%); }
+  background:__BOTTOM_SHADE__; }
 .brand { position:absolute; bottom:58px; right:62px; font-size:24px; letter-spacing:3px;
-  font-weight:400; color:rgba(255,255,255,.92); text-shadow:0 1px 8px rgba(0,0,0,.75); }
+  font-weight:400; color:__BRAND_COLOR__; text-shadow:__SHADOW__; }
 .serial { position:absolute; top:68px; right:62px; font-size:26px; letter-spacing:2px;
-  color:rgba(255,255,255,.90); text-shadow:0 1px 8px rgba(0,0,0,.75); }
+  color:__SERIAL_COLOR__; text-shadow:__SHADOW__; }
 .topic { position:absolute; top:70px; left:0; right:0; text-align:center;
-  font-family:"Ma Shan Zheng",cursive; font-size:200px; font-weight:400;
-  letter-spacing:8px; color:__TOPIC_COLOR__; text-shadow:0 3px 24px rgba(0,0,0,.60); }
+  font-family:"Ma Shan Zheng",cursive; font-size:__TOPIC_SIZE__px; font-weight:400;
+  letter-spacing:8px; color:__TOPIC_COLOR__; text-shadow:__TOPIC_SHADOW__; white-space:nowrap; }
 .name { position:absolute; left:60px; top:1360px; font-size:84px; font-weight:600;
-  letter-spacing:2px; color:#fff; text-shadow:0 2px 10px rgba(0,0,0,.92), 0 0 22px rgba(0,0,0,.75); }
+  letter-spacing:2px; color:__NAME_COLOR__; text-shadow:__NAME_SHADOW__; }
 .rule1 { position:absolute; left:60px; top:1480px; width:1480px; height:2px;
-  background:rgba(255,255,255,.50); }
+  background:__RULE1__; }
 .bio { position:absolute; left:60px; top:1510px; width:1420px; font-size:42px;
-  line-height:1.6; font-weight:400; color:rgba(255,255,255,.96); letter-spacing:1px; }
+  line-height:1.6; font-weight:400; color:__BIO_COLOR__; letter-spacing:1px; text-shadow:__SHADOW__; }
 .socials { position:absolute; left:60px; top:1690px; font-size:35px; line-height:1.74;
-  color:rgba(255,255,255,.95); letter-spacing:1px; width:max-content;
-  border-top:2px solid rgba(255,255,255,.20); padding-top:33px; }
+  color:__SOCIAL_COLOR__; letter-spacing:1px; width:max-content;
+  border-top:2px solid __RULE2__; padding-top:33px; text-shadow:__SHADOW__; }
 .socials .row { display:flex; }
 .socials .label { width:152px; flex:none; }
-.socials .value { color:rgba(255,255,255,.98); }
+.socials .value { color:__SOCIAL_VALUE__; }
 </style></head><body>
 <div class="top-shade"></div><div class="bottom-shade"></div>
 <div class="brand">冥冥之中 · 生命之夜</div>
@@ -105,8 +197,8 @@ def get_cutout(gid, g, force=False):
     return cut
 
 
-def add_outline(cut, kernel):
-    """沿轮廓加白色描边，人物转灰度。描边在人物下层。"""
+def add_outline(cut, kernel, keep_color=False, outline_color=(255, 255, 255), outline_solid=False):
+    """沿轮廓加描边。默认白色、人物转灰度；keep_color=True 保留原图彩色。描边在人物下层。"""
     rgba = np.array(cut)
     alpha = rgba[:, :, 3]
     k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kernel, kernel))
@@ -114,15 +206,24 @@ def add_outline(cut, kernel):
     dil = cv2.GaussianBlur(dil, (0, 0), 2)
     _, dil = cv2.threshold(dil, 118, 255, cv2.THRESH_BINARY)
     ring = np.clip(dil.astype(np.int16) - alpha.astype(np.int16), 0, 255).astype(np.uint8)
+    if outline_solid:
+        h = ring.shape[0]
+        ramp = np.clip((0.82 * h - np.arange(h)[:, None]) / (0.27 * h), 0, 1).astype(np.float32)
+        ring = (ring * ramp).astype(np.uint8)
 
     outline = np.zeros_like(rgba)
-    outline[:, :, :3] = 255
+    outline[:, :, :3] = outline_color
     outline[:, :, 3] = ring
 
-    gray = cv2.cvtColor(rgba[:, :, :3], cv2.COLOR_RGB2GRAY)
-    gray = cv2.convertScaleAbs(gray, alpha=1.08, beta=-6)
     person = np.zeros_like(rgba)
-    person[:, :, :3] = np.stack([gray] * 3, axis=-1)
+    if keep_color:
+        rgb = rgba[:, :, :3].astype(np.int16)
+        rgb = np.clip(rgb * 1.04 - 2, 0, 255).astype(np.uint8)
+        person[:, :, :3] = rgb
+    else:
+        gray = cv2.cvtColor(rgba[:, :, :3], cv2.COLOR_RGB2GRAY)
+        gray = cv2.convertScaleAbs(gray, alpha=1.08, beta=-6)
+        person[:, :, :3] = np.stack([gray] * 3, axis=-1)
     person[:, :, 3] = alpha
 
     layer = Image.fromarray(outline)
@@ -130,17 +231,23 @@ def add_outline(cut, kernel):
     return layer
 
 
-def make_gradient():
-    arr = np.zeros((H, W, 3), dtype=np.uint8)
-    for y in range(H):
-        v = int(44 - 16 * (y / H))
-        arr[y, :, :] = v
+def make_gradient(cfg):
+    """底色渐变：任意 bgColor 都按 ±6 做轻微明暗渐变，保持平面质感。"""
+    bg = cfg.get("bgColor") or ("#EAE9E5" if cfg.get("theme") == "light" else "#111111")
+    base = np.array(hex_rgb(bg), dtype=np.int16)
+    shift = np.linspace(6, -6, H, dtype=np.int16)[:, None, None]
+    arr = np.repeat(np.clip(base[None, None, :] + shift, 0, 255).astype(np.uint8), W, axis=1)
     return Image.fromarray(arr).convert("RGBA")
 
 
-def add_texture(bg, kind):
+def add_texture(bg, kind, cfg):
     if kind == "none":
         return bg
+    colors = theme_colors(cfg)
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def fill(alpha):
+        return (*rgb, int(255 * alpha * scale))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     if kind == "diagonal":
@@ -149,18 +256,236 @@ def add_texture(bg, kind):
             (-200, 1730, 1800, 430, 1, .28), (200, 2200, 1900, 900, 1, .35),
             (-100, 480, 1200, 2100, 1, .22),
         ]:
-            d.line([(x1, y1), (x2, y2)], fill=(255, 255, 255, int(255 * a)), width=w)
+            d.line([(x1, y1), (x2, y2)], fill=fill(a), width=w)
     elif kind == "geo":
-        d.polygon([(0, H), (0, int(H * .35)), (W, int(H * .75))], outline=(255, 255, 255, 80))
-        d.line([(0, int(H * .35)), (W, int(H * .75))], fill=(255, 255, 255, 100), width=2)
-        d.line([(W, int(H * .75)), (W, H)], fill=(255, 255, 255, 80), width=2)
-        d.line([(W, 0), (0, H)], fill=(255, 255, 255, 50), width=1)
-        d.line([(int(W * .86), 0), (int(W * .86), int(H * .55))], fill=(255, 255, 255, 55), width=1)
+        d.polygon([(0, H), (0, int(H * .35)), (W, int(H * .75))], outline=fill(.31))
+        d.line([(0, int(H * .35)), (W, int(H * .75))], fill=fill(.39), width=2)
+        d.line([(W, int(H * .75)), (W, H)], fill=fill(.31), width=2)
+        d.line([(W, 0), (0, H)], fill=fill(.20), width=1)
+        d.line([(int(W * .86), 0), (int(W * .86), int(H * .55))], fill=fill(.22), width=1)
     elif kind == "grid":
         for x in range(0, W, 160):
-            d.line([(x, 0), (x, H)], fill=(255, 255, 255, 22), width=1)
+            d.line([(x, 0), (x, H)], fill=fill(.086), width=1)
         for y in range(0, H, 160):
-            d.line([(0, y), (W, y)], fill=(255, 255, 255, 18), width=1)
+            d.line([(0, y), (W, y)], fill=fill(.071), width=1)
+    bg.alpha_composite(layer)
+    return bg
+
+
+def add_cafe_doodles(bg, colors):
+    """浅色主题上的咖啡馆简笔画：杯子、蒸汽、咖啡豆、勺子。"""
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def cup(cx, cy, s):
+        # 碟子
+        d.ellipse([cx - 60*s, cy + 58*s, cx + 60*s, cy + 80*s], outline=line, width=max(2, int(5*s)))
+        # 杯身
+        d.line([(cx - 48*s, cy - 8*s), (cx - 38*s, cy + 52*s), (cx + 38*s, cy + 52*s), (cx + 48*s, cy - 8*s)],
+               fill=line, width=max(2, int(5*s)), joint="curve")
+        d.ellipse([cx - 48*s, cy - 28*s, cx + 48*s, cy + 12*s], outline=line, width=max(2, int(5*s)))
+        # 杯把
+        d.arc([cx + 44*s, cy - 16*s, cx + 92*s, cy + 38*s], start=270, end=90, fill=line, width=max(2, int(5*s)))
+        # 蒸汽
+        for off in (-22, 0, 22):
+            x = cx + off*s
+            d.line([(x, cy - 42*s), (x - 9*s, cy - 62*s), (x + 7*s, cy - 84*s), (x - 3*s, cy - 104*s)],
+                   fill=thin, width=max(2, int(4*s)), joint="curve")
+
+    def bean(cx, cy, s, tilt=0):
+        d.ellipse([cx - 20*s, cy - 11*s, cx + 20*s, cy + 11*s], outline=line, width=max(2, int(4*s)))
+        d.line([(cx - 13*s, cy + 4*s - tilt*s), (cx, cy - 4*s + tilt*s), (cx + 13*s, cy + 4*s - tilt*s)],
+               fill=thin, width=max(2, int(3*s)), joint="curve")
+
+    def spoon(cx, cy, s):
+        d.ellipse([cx - 13*s, cy - 22*s, cx + 13*s, cy + 10*s], outline=line, width=max(2, int(4*s)))
+        d.line([(cx, cy + 10*s), (cx + 8*s, cy + 62*s)], fill=line, width=max(2, int(4*s)))
+
+    cup(210, 560, 1.05)
+    cup(1360, 640, .78)
+    bean(150, 1080, 1.0, 1)
+    bean(205, 1125, .75, -1)
+    bean(1330, 1060, .9, -1)
+    bean(1390, 1110, .7, 1)
+    spoon(1235, 1245, .9)
+    d.arc([1160, 1010, 1320, 1170], start=200, end=340, fill=thin, width=3)
+    d.arc([100, 700, 240, 840], start=20, end=160, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
+def add_support_doodles(bg, colors):
+    """心理精神社会支持主题简笔画：小人围坐团体咨询、一对一倾诉、对话气泡、心、握手。"""
+    import math
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def person(cx, cy, s, facing=1):
+        """坐着的简笔小人：圆头 + 身体 + 侧身朝向。cy 为头顶。"""
+        r = 13 * s
+        d.ellipse([cx - r, cy, cx + r, cy + 2 * r], outline=line, width=max(2, int(4 * s)))
+        by = cy + 2 * r
+        bh = 40 * s
+        # 身体（略向 facing 侧倾）
+        d.line([(cx, by), (cx + facing * 6 * s, by + bh)], fill=line, width=max(2, int(4 * s)))
+        # 腿（盘坐）
+        d.line([(cx + facing * 6 * s, by + bh), (cx - 16 * s, by + bh + 8 * s)], fill=thin, width=max(2, int(3 * s)))
+        d.line([(cx + facing * 6 * s, by + bh), (cx + 18 * s, by + bh + 8 * s)], fill=thin, width=max(2, int(3 * s)))
+        # 手臂（伸向圆心）
+        d.line([(cx, by + 12 * s), (cx + facing * 20 * s, by + 20 * s)], fill=line, width=max(2, int(3 * s)))
+
+    def bubble(cx, cy, s, w=54, h=36):
+        """对话气泡：圆角矩形 + 小尾巴 + 三点。"""
+        d.rounded_rectangle([cx - w * s, cy - h * s, cx + w * s, cy + h * s],
+                            radius=14 * s, outline=line, width=max(2, int(4 * s)))
+        d.polygon([(cx - 14 * s, cy + h * s - 2), (cx - 4 * s, cy + h * s + 18 * s),
+                   (cx + 10 * s, cy + h * s - 2)], outline=line)
+        d.line([(cx - 14 * s, cy + h * s - 2), (cx - 4 * s, cy + h * s + 18 * s),
+                (cx + 10 * s, cy + h * s - 2)], fill=line, width=max(2, int(3 * s)))
+        for dx in (-18, 0, 18):
+            d.ellipse([cx + dx * s - 3 * s, cy - 3 * s, cx + dx * s + 3 * s, cy + 3 * s], fill=thin)
+
+    def heart(cx, cy, s):
+        """心形（参数方程）。"""
+        pts = []
+        for i in range(0, 64):
+            t = i / 63 * 2 * math.pi
+            x = 16 * math.sin(t) ** 3
+            y = 13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)
+            pts.append((cx + x * s, cy - y * s))
+        d.line(pts, fill=line, width=max(2, int(3 * s)), joint="curve")
+
+    # 左上一对一倾诉：两个小人对坐 + 中间对话气泡
+    person(180, 430, 1.0, facing=1)
+    person(340, 430, 1.0, facing=-1)
+    bubble(260, 360, .95)
+    # 右上团体围坐：一圈小人朝向中心 + 中心心形
+    gcx, gcy, gs = 1385, 400, .78
+    for deg in (0, 60, 120, 180, 240, 300):
+        a = math.radians(deg)
+        px = gcx + 78 * math.cos(a)
+        py = gcy + 52 * math.sin(a)
+        face = 1 if px < gcx else -1
+        person(px, py, gs, facing=face)
+    heart(gcx, gcy - 6, .95)
+
+    # 左中：心 + 对话气泡
+    heart(150, 940, 1.05)
+    bubble(180, 1080, .6)
+    # 右中：两人 + 心
+    person(1290, 1010, .85, facing=1)
+    person(1420, 1010, .85, facing=-1)
+    heart(1355, 990, .6)
+    # 右下：大对话气泡
+    bubble(1330, 1250, .8)
+    # 左下的弧线点缀（围坐感）
+    d.arc([80, 1180, 300, 1400], start=20, end=170, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
+def add_book_doodles(bg, colors):
+    """真人图书馆主题简笔画：翻开的书本、叠放的书、对话气泡、人像（人以书为介交流）。"""
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def open_book(cx, cy, s):
+        """翻开的书：左右两页 + 书脊 + 文字横线。"""
+        d.line([(cx, cy + 6*s), (cx - 70*s, cy - 6*s), (cx - 70*s, cy + 54*s), (cx, cy + 66*s)],
+               fill=line, width=max(2, int(4*s)), joint="curve")
+        d.line([(cx, cy + 6*s), (cx + 70*s, cy - 6*s), (cx + 70*s, cy + 54*s), (cx, cy + 66*s)],
+               fill=line, width=max(2, int(4*s)), joint="curve")
+        d.line([(cx, cy + 6*s), (cx, cy + 66*s)], fill=line, width=max(2, int(3*s)))
+        for i in range(3):
+            y = cy + 18*s + i * 12*s
+            d.line([(cx - 54*s, y), (cx - 10*s, y + 2*s)], fill=thin, width=max(2, int(2*s)))
+            d.line([(cx + 10*s, y + 2*s), (cx + 54*s, y)], fill=thin, width=max(2, int(2*s)))
+
+    def stacked_books(cx, cy, s):
+        """叠放的书本。"""
+        for i in range(3):
+            y = cy - i * 16*s
+            w = (58 - i * 4) * s
+            d.rounded_rectangle([cx - w, y - 10*s, cx + w, y + 8*s], radius=3*s,
+                                outline=line, width=max(2, int(3*s)))
+            d.line([(cx - w + 6*s, y), (cx + w - 6*s, y)], fill=thin, width=max(2, int(2*s)))
+
+    def bubble(cx, cy, s):
+        """对话气泡。"""
+        d.ellipse([cx - 46*s, cy - 28*s, cx + 46*s, cy + 28*s], outline=line, width=max(2, int(4*s)))
+        d.polygon([(cx - 14*s, cy + 22*s), (cx - 24*s, cy + 42*s), (cx + 8*s, cy + 24*s)], outline=line)
+        d.line([(cx - 14*s, cy + 22*s), (cx - 24*s, cy + 42*s), (cx + 8*s, cy + 24*s)], fill=line, width=max(2, int(3*s)))
+        for dx in (-18, 0, 18):
+            d.ellipse([cx + dx*s - 3*s, cy - 3*s, cx + dx*s + 3*s, cy + 3*s], fill=thin)
+
+    def person_head(cx, cy, s):
+        """小人头像（真人图书馆的"人"）。"""
+        r = 20*s
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=line, width=max(2, int(4*s)))
+        d.arc([cx - 34*s, cy + 8*s, cx + 34*s, cy + 60*s], start=200, end=340, fill=line, width=max(2, int(4*s)))
+
+    # 左上：翻开的书 + 对话气泡
+    open_book(205, 470, 1.0)
+    bubble(215, 660, .6)
+    # 右上：叠放的书 + 人像
+    stacked_books(1380, 420, 1.1)
+    person_head(1370, 560, .9)
+    # 左中：人像 + 翻开的书
+    person_head(160, 980, .75)
+    open_book(190, 1140, .6)
+    # 右中：对话气泡 + 叠书
+    bubble(1350, 1000, .65)
+    stacked_books(1370, 1200, .7)
+    d.arc([90, 720, 300, 920], start=20, end=160, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
+def add_backdrop(bg, cfg):
+    """人物下层的几何色块衬底，参考杂志封面做法。"""
+    kind = cfg.get("backdrop", "none")
+    if kind == "none":
+        return bg
+    color = hex_rgb(cfg.get("backdropColor", "#D0021B"))
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    fill = color + (255,)
+    if kind == "shard":
+        pts = [
+            (int(W * .27), int(H * .16)), (int(W * .74), int(H * .12)),
+            (int(W * .90), int(H * .30)), (int(W * .83), int(H * .55)),
+            (int(W * .63), int(H * .70)), (int(W * .30), int(H * .62)),
+            (int(W * .18), int(H * .38)),
+        ]
+        d.polygon(pts, fill=fill)
+    elif kind == "arch":
+        d.ellipse([int(W * .16), int(H * .13), int(W * .84), int(H * .72)], fill=fill)
+    elif kind == "diag":
+        d.polygon([(0, int(H * .30)), (W, int(H * .10)), (W, int(H * .72)), (0, int(H * .58))], fill=fill)
     bg.alpha_composite(layer)
     return bg
 
@@ -175,9 +500,16 @@ def add_grain(img, strength):
 
 def build_background(gid, g, person, cfg):
     """纹理画在人物下层，颗粒只作用于背景，人物保持干净。"""
-    bg = make_gradient()
-    bg = add_texture(bg, cfg["texture"])
+    bg = make_gradient(cfg)
+    bg = add_texture(bg, cfg["texture"], cfg)
     bg = add_grain(bg.convert("RGB"), cfg["grain"]).convert("RGBA")
+    if cfg.get("doodles") == "cafe":
+        bg = add_cafe_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "support":
+        bg = add_support_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "book":
+        bg = add_book_doodles(bg, theme_colors(cfg))
+    bg = add_backdrop(bg, cfg)
 
     th = cfg["personHeight"]
     tw = int(person.width * th / person.height)
@@ -199,13 +531,30 @@ def render(gid, g, bg_path, cfg):
         f'<span class="value">{html.escape(s["value"])}</span></div>'
         for s in g.get("socials", [])
     )
+    c = theme_colors(cfg)
     page = (TPL.replace("__PORTRAIT__", html.escape(bg_path.name))
                .replace("__SERIAL__", html.escape(g.get("serial", "")))
                .replace("__TOPIC__", html.escape(g.get("topic", "")))
                .replace("__NAME__", html.escape(g.get("name", "")))
                .replace("__BIO__", bio)
                .replace("__SOCIALS__", socials)
-               .replace("__TOPIC_COLOR__", html.escape(cfg["topicColor"])))
+               .replace("__BODY_BG__", c["bodyBg"])
+               .replace("__BODY_COLOR__", c["bodyColor"])
+               .replace("__TOP_SHADE__", c["topShade"])
+               .replace("__BOTTOM_SHADE__", c["bottomShade"])
+               .replace("__BRAND_COLOR__", c["brand"])
+               .replace("__SERIAL_COLOR__", c["serial"])
+               .replace("__TOPIC_COLOR__", html.escape(cfg["topicColor"]))
+               .replace("__TOPIC_SIZE__", str(int(cfg.get("topicFontSize", 200))))
+               .replace("__TOPIC_SHADOW__", c["topicShadow"])
+               .replace("__NAME_COLOR__", c["nameColor"])
+               .replace("__NAME_SHADOW__", c["nameShadow"])
+               .replace("__SHADOW__", c["shadow"])
+               .replace("__RULE1__", c["rule1"])
+               .replace("__BIO_COLOR__", c["bio"])
+               .replace("__RULE2__", c["rule2"])
+               .replace("__SOCIAL_COLOR__", c["social"])
+               .replace("__SOCIAL_VALUE__", c["socialValue"]))
     tmp = ROOT / f".tmpl-{gid}.html"
     tmp.write_text(page, encoding="utf-8")
     out = ROOT / f"{gid}-poster.png"
@@ -222,11 +571,32 @@ def render(gid, g, bg_path, cfg):
     return out
 
 
-def build(gid, g, force=False):
+def load_config():
+    """读取 guests.json，返回（嘉宾字典, 标准模板参数）。
+
+    `_template`（下划线开头）是标准样式模板，不参与渲染；新嘉宾只写内容字段
+    （source/serial/topic/topicEn/name/nameEn/bio/socials）即可自动继承模板参数。
+    """
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    tpl = data.get("_template", {})
+    tpl = {k: v for k, v in tpl.items() if not k.startswith("_")}
+    guests = {k: v for k, v in data.items() if not k.startswith("_")}
+    return guests, tpl
+
+
+def build(gid, g, force=False, tpl=None):
     cfg = dict(DEFAULTS)
-    cfg.update({k: g[k] for k in DEFAULTS if k in g})
+    if tpl:                                   # 标准模板作为基线
+        cfg.update({k: tpl[k] for k in DEFAULTS if k in tpl})
+    cfg.update({k: g[k] for k in DEFAULTS if k in g})   # 嘉宾特例覆盖
+    # 长话题自动缩字号：>6 字线性收敛，确保单行不溢出 1600px 画面
+    n = len(g.get("topic", ""))
+    if n > 6 and "topicFontSize" not in g and not (tpl and "topicFontSize" in tpl):
+        cfg["topicFontSize"] = max(110, int(1250 / n))
     cut = get_cutout(gid, g, force)
-    person = add_outline(cut, cfg["outlineKernel"])
+    person = add_outline(cut, cfg["outlineKernel"], cfg.get("personColor") == "color",
+                         hex_rgb(cfg.get("outlineColor", "#FFFFFF")),
+                         cfg.get("outlineSolid", False))
     person.save(ROOT / f"{gid}-cutout-outline.png")
     bg = build_background(gid, g, person, cfg)
     out = render(gid, g, bg, cfg)
@@ -235,14 +605,14 @@ def build(gid, g, force=False):
 
 
 def main():
-    data = json.loads(DATA.read_text(encoding="utf-8"))
+    data, tpl = load_config()
     force = "--force" in sys.argv
     ids = [a for a in sys.argv[1:] if not a.startswith("--")] or list(data.keys())
     for gid in ids:
         if gid not in data:
             print(f"未找到嘉宾: {gid}")
             continue
-        build(gid, data[gid], force)
+        build(gid, data[gid], force, tpl)
 
 
 if __name__ == "__main__":

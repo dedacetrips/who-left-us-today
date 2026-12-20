@@ -1,4 +1,20 @@
 {
+  "_template": {
+    "_comment": "标准海报模板（2026-12-19 定稿）。新嘉宾只需提供 source/serial/topic/topicEn/name/nameEn/bio/socials 内容字段，视觉参数自动继承本模板；如个别嘉宾需特例，可在本嘉宾配置里覆盖同名参数。",
+    "topicColor": "#2A2018",
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 34,
+    "texture": "none",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#EDE0C8",
+    "textColor": "#2A2018",
+    "doodles": "cafe",
+    "personColor": "color",
+    "outlineColor": "#FFFFFF",
+    "backdrop": "none"
+  },
   "bella": {
     "source": "source-portrait.jpg",
     "serial": "S03",
@@ -7,9 +23,18 @@
     "name": "Bella（小刘）",
     "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
     "socials": [
-      {"label": "小红书", "value": "小刘的生死日记"},
-      {"label": "公众号", "value": "小刘的生死日记"},
-      {"label": "邮箱",   "value": "outsiderart_bj@163.com"}
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
     ],
     "personHeight": 2180,
     "personTop": 30,
@@ -25,9 +50,18 @@
     "name": "Bella（小刘）",
     "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
     "socials": [
-      {"label": "小红书", "value": "小刘的生死日记"},
-      {"label": "公众号", "value": "小刘的生死日记"},
-      {"label": "邮箱",   "value": "outsiderart_bj@163.com"}
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
     ],
     "personHeight": 2180,
     "personTop": 30,
@@ -35,21 +69,311 @@
     "texture": "diagonal",
     "grain": 5
   },
+  "bella-light": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#111111",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 41,
+    "texture": "diagonal",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#EAE9E5",
+    "textColor": "#111111",
+    "doodles": "cafe"
+  },
+  "bella-light-color": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#111111",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 41,
+    "texture": "diagonal",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#EAE9E5",
+    "textColor": "#111111",
+    "doodles": "cafe",
+    "personColor": "color"
+  },
+  "bella-light-red": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#111111",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 72,
+    "outlineColor": "#D0021B",
+    "outlineSolid": true,
+    "texture": "diagonal",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#EAE9E5",
+    "textColor": "#111111",
+    "doodles": "cafe",
+    "personColor": "color"
+  },
   "gaona": {
     "source": "source-gaona.jpg",
     "serial": "S06",
     "topic": "真人图书馆",
-    "topicColor": "#FF5C9A",
+    "doodles": "book",
     "name": "高娜（语嫣）",
     "bio": "国家二级心理咨询师｜婚姻家庭咨询师\n【与生命对话】公益心理团体发起者\n喜欢咖啡｜追求自在｜吃喝玩乐｜放肆生活",
     "socials": [
-      {"label": "小红书", "value": "爱旅行的女心理咨询师高娜"},
-      {"label": "公众号", "value": "心灵魔法咖啡屋"}
+      {
+        "label": "小红书",
+        "value": "爱旅行的女心理咨询师高娜"
+      },
+      {
+        "label": "公众号",
+        "value": "心灵魔法咖啡屋"
+      }
+    ]
+  },
+  "bella-editorial": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#111111",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
     ],
     "personHeight": 2180,
-    "personTop": -70,
+    "personTop": 30,
+    "outlineKernel": 30,
+    "texture": "none",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#F4F0E8",
+    "textColor": "#111111",
+    "doodles": "none",
+    "personColor": "color",
+    "outlineColor": "#FFFFFF",
+    "backdrop": "shard",
+    "backdropColor": "#D0021B"
+  },
+  "bella-emerald": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#E4573D",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
     "outlineKernel": 41,
     "texture": "diagonal",
-    "grain": 5
+    "grain": 5,
+    "theme": "dark",
+    "bgColor": "#123028",
+    "textColor": "#F2EAD5",
+    "doodles": "none",
+    "personColor": "color",
+    "outlineColor": "#FFFFFF"
+  },
+  "bella-crimson": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#FFF4E6",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 41,
+    "texture": "none",
+    "grain": 5,
+    "theme": "dark",
+    "bgColor": "#C8102E",
+    "textColor": "#FFF4E6",
+    "doodles": "none",
+    "personColor": "color",
+    "outlineColor": "#FFFFFF"
+  },
+  "bella-sand": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#2A2018",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 34,
+    "texture": "none",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#EDE0C8",
+    "textColor": "#2A2018",
+    "doodles": "none",
+    "personColor": "color",
+    "outlineColor": "#FFFFFF",
+    "backdrop": "arch",
+    "backdropColor": "#C0392B"
+  },
+  "bella-final": {
+    "source": "source-portrait.jpg",
+    "serial": "S03",
+    "topic": "死亡咖啡馆",
+    "topicColor": "#2A2018",
+    "name": "Bella（小刘）",
+    "bio": "00 后死亡教育从业者，英国心理学本硕，\n戏剧疗愈／行动式疗法实践者，安宁疗护志愿者。",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "公众号",
+        "value": "小刘的生死日记"
+      },
+      {
+        "label": "邮箱",
+        "value": "outsiderart_bj@163.com"
+      }
+    ],
+    "personHeight": 2180,
+    "personTop": 30,
+    "outlineKernel": 34,
+    "texture": "none",
+    "grain": 5,
+    "theme": "light",
+    "bgColor": "#EDE0C8",
+    "textColor": "#2A2018",
+    "doodles": "cafe",
+    "personColor": "color",
+    "outlineColor": "#FFFFFF",
+    "backdrop": "none"
+  },
+  "gaona-s16": {
+    "source": "source-gaona-yuyan.jpg",
+    "serial": "S16",
+    "topic": "心理精神社会支持",
+    "doodles": "support",
+    "name": "高娜（语嫣）",
+    "bio": "国家二级心理咨询师｜婚姻家庭咨询师\n【与生命对话】公益心理团体发起者\n喜欢咖啡｜追求自在｜吃喝玩乐｜放肆生活",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "爱旅行的女心理咨询师高娜"
+      },
+      {
+        "label": "公众号",
+        "value": "心灵魔法咖啡屋"
+      },
+      {
+        "label": "微信",
+        "value": "ALXyuyan1431"
+      }
+    ]
   }
 }
