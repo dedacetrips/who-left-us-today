@@ -28,7 +28,7 @@ guests.json 字段：
   theme         主题：dark(默认深底白字) / light(浅底 + textColor 文字)
   bgColor       light 主题底色，默认 #EAE9E5
   textColor     light 主题文字色，默认 #E1D57D
-  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本)
+  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树)
   personColor   人物色彩：gray(默认黑白) / color(保留原图彩色)
   outlineColor  人物描边色，默认 #FFFFFF 白色
   outlineSolid  描边是否加实（淡化区域也保持实色），默认 false
@@ -465,6 +465,80 @@ def add_book_doodles(bg, colors):
     return bg
 
 
+def add_memorial_doodles(bg, colors):
+    """生命终章工作坊主题简笔画：纽扣、生命树、告别信笺、心。"""
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def button(cx, cy, s):
+        """纽扣：外圈 + 内圈 + 四孔 + 十字缝线。"""
+        r = 46*s
+        d.ellipse([cx-r, cy-r, cx+r, cy+r], outline=line, width=max(2, int(4*s)))
+        d.ellipse([cx-r+9*s, cy-r+9*s, cx+r-9*s, cy+r-9*s], outline=thin, width=max(2, int(2*s)))
+        # 四孔
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                hx, hy = cx + dx*15*s, cy + dy*15*s
+                d.ellipse([hx-5*s, hy-5*s, hx+5*s, hy+5*s], fill=line)
+        # 十字缝线
+        d.line([(cx-15*s, cy-15*s), (cx+15*s, cy+15*s)], fill=thin, width=max(2, int(2*s)))
+        d.line([(cx+15*s, cy-15*s), (cx-15*s, cy+15*s)], fill=thin, width=max(2, int(2*s)))
+
+    def life_tree(cx, cy, s):
+        """生命树：树干 + 分叉 + 圆形树冠。cy 为树冠中心。"""
+        # 树冠
+        for dx, dy, r in [(-38,0,30),(38,0,30),(0,-32,34),(0,10,26)]:
+            d.ellipse([cx+dx*s-r*s, cy+dy*s-r*s, cx+dx*s+r*s, cy+dy*s+r*s], outline=line, width=max(2, int(3*s)))
+        # 树干
+        d.line([(cx, cy+26*s), (cx, cy+110*s)], fill=line, width=max(2, int(5*s)))
+        d.line([(cx, cy+80*s), (cx-30*s, cy+60*s)], fill=thin, width=max(2, int(3*s)))
+        d.line([(cx, cy+70*s), (cx+28*s, cy+52*s)], fill=thin, width=max(2, int(3*s)))
+        # 地面
+        d.arc([cx-52*s, cy+108*s, cx+52*s, cy+140*s], start=200, end=340, fill=thin, width=max(2, int(3*s)))
+
+    def letter(cx, cy, s):
+        """告别信笺：矩形 + 折角 + 文字横线 + 心。"""
+        w, h = 60*s, 44*s
+        d.rounded_rectangle([cx-w, cy-h, cx+w, cy+h], radius=6*s, outline=line, width=max(2, int(4*s)))
+        for i in range(3):
+            y = cy - 18*s + i*16*s
+            d.line([(cx-42*s, y), (cx+42*s, y)], fill=thin, width=max(2, int(2*s)))
+        # 封口小三角
+        d.line([(cx-w, cy-h), (cx, cy-6*s), (cx+w, cy-h)], fill=line, width=max(2, int(3*s)))
+
+    def heart(cx, cy, s):
+        import math
+        pts=[]
+        for i in range(0, 64):
+            t=i/63*2*math.pi
+            x=16*math.sin(t)**3
+            y=13*math.cos(t)-5*math.cos(2*t)-2*math.cos(3*t)-math.cos(4*t)
+            pts.append((cx+x*s, cy-y*s))
+        d.line(pts, fill=line, width=max(2, int(3*s)), joint="curve")
+
+    # 左上：纽扣 + 心
+    button(200, 470, 1.05)
+    heart(200, 660, .8)
+    # 右上：生命树
+    life_tree(1380, 560, 1.0)
+    # 左中：告别信笺
+    letter(180, 1000, .95)
+    # 右中：纽扣 + 心
+    button(1360, 1080, .8)
+    heart(1360, 1260, .6)
+    d.arc([90, 1180, 300, 1380], start=20, end=170, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
 def add_backdrop(bg, cfg):
     """人物下层的几何色块衬底，参考杂志封面做法。"""
     kind = cfg.get("backdrop", "none")
@@ -509,6 +583,8 @@ def build_background(gid, g, person, cfg):
         bg = add_support_doodles(bg, theme_colors(cfg))
     elif cfg.get("doodles") == "book":
         bg = add_book_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "memorial":
+        bg = add_memorial_doodles(bg, theme_colors(cfg))
     bg = add_backdrop(bg, cfg)
 
     th = cfg["personHeight"]

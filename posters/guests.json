@@ -375,5 +375,19 @@
         "value": "ALXyuyan1431"
       }
     ]
+  },
+  "songmin-s33": {
+    "source": "source-songmin.jpg",
+    "serial": "S33",
+    "topic": "生命终章工作坊",
+    "doodles": "memorial",
+    "name": "宋敏",
+    "bio": "社会工作师｜清华大学社会工作专业硕士\n「生命终章工作坊」发起人\n从事死亡相关工作 10 年：葬礼策划、安宁疗护、死亡叙事研究",
+    "socials": [
+      {
+        "label": "微信",
+        "value": "songmin-studio"
+      }
+    ]
   }
 }
