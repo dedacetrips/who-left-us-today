@@ -28,7 +28,7 @@ guests.json 字段：
   theme         主题：dark(默认深底白字) / light(浅底 + textColor 文字)
   bgColor       light 主题底色，默认 #EAE9E5
   textColor     light 主题文字色，默认 #E1D57D
-  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树)
+  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树) / classroom(生日教育·课桌书本上课)
   personColor   人物色彩：gray(默认黑白) / color(保留原图彩色)
   outlineColor  人物描边色，默认 #FFFFFF 白色
   outlineSolid  描边是否加实（淡化区域也保持实色），默认 false
@@ -539,6 +539,93 @@ def add_memorial_doodles(bg, colors):
     return bg
 
 
+def add_classroom_doodles(bg, colors):
+    """生日教育主题简笔画：课桌、翻开的书、叠书、铅笔、举手听课的小人。"""
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def desk(cx, cy, s):
+        """课桌：桌面 + 斜书板 + 两条桌腿。"""
+        # 桌面（略斜的矩形）
+        d.polygon([(cx-70*s, cy-6*s), (cx+70*s, cy-6*s), (cx+64*s, cy+14*s), (cx-64*s, cy+14*s)],
+                  outline=line)
+        d.line([(cx-70*s, cy-6*s), (cx+70*s, cy-6*s), (cx+64*s, cy+14*s), (cx-64*s, cy+14*s), (cx-70*s, cy-6*s)],
+               fill=line, width=max(2, int(4*s)), joint="curve")
+        # 桌腿
+        d.line([(cx-56*s, cy+15*s), (cx-58*s, cy+78*s)], fill=line, width=max(2, int(4*s)))
+        d.line([(cx+56*s, cy+15*s), (cx+58*s, cy+78*s)], fill=line, width=max(2, int(4*s)))
+        # 桌上摊开的书
+        d.line([(cx, cy+2*s), (cx-44*s, cy-6*s), (cx-44*s, cy+16*s), (cx, cy+22*s)],
+               fill=thin, width=max(2, int(2*s)), joint="curve")
+        d.line([(cx, cy+2*s), (cx+44*s, cy-6*s), (cx+44*s, cy+16*s), (cx, cy+22*s)],
+               fill=thin, width=max(2, int(2*s)), joint="curve")
+        d.line([(cx, cy+2*s), (cx, cy+22*s)], fill=thin, width=max(2, int(2*s)))
+
+    def open_book(cx, cy, s):
+        """翻开的书：左右两页 + 书脊 + 文字横线。"""
+        d.line([(cx, cy+6*s), (cx-70*s, cy-6*s), (cx-70*s, cy+54*s), (cx, cy+66*s)],
+               fill=line, width=max(2, int(4*s)), joint="curve")
+        d.line([(cx, cy+6*s), (cx+70*s, cy-6*s), (cx+70*s, cy+54*s), (cx, cy+66*s)],
+               fill=line, width=max(2, int(4*s)), joint="curve")
+        d.line([(cx, cy+6*s), (cx, cy+66*s)], fill=line, width=max(2, int(3*s)))
+        for i in range(3):
+            y = cy + 18*s + i*12*s
+            d.line([(cx-54*s, y), (cx-10*s, y+2*s)], fill=thin, width=max(2, int(2*s)))
+            d.line([(cx+10*s, y+2*s), (cx+54*s, y)], fill=thin, width=max(2, int(2*s)))
+
+    def stacked_books(cx, cy, s):
+        """叠放的书本。"""
+        for i in range(3):
+            y = cy - i*16*s
+            w = (58 - i*4)*s
+            d.rounded_rectangle([cx-w, y-10*s, cx+w, y+8*s], radius=3*s,
+                                outline=line, width=max(2, int(3*s)))
+            d.line([(cx-w+6*s, y), (cx+w-6*s, y)], fill=thin, width=max(2, int(2*s)))
+
+    def student(cx, cy, s):
+        """举手听课的小人：头 + 身体 + 举起的手臂。"""
+        r = 24*s
+        d.ellipse([cx-r, cy-r, cx+r, cy+r], outline=line, width=max(2, int(4*s)))
+        # 身体（肩到下摆的梯形）
+        d.line([(cx-34*s, cy+30*s), (cx-40*s, cy+96*s)], fill=line, width=max(2, int(4*s)))
+        d.line([(cx+34*s, cy+30*s), (cx+40*s, cy+96*s)], fill=line, width=max(2, int(4*s)))
+        d.line([(cx-40*s, cy+96*s), (cx+40*s, cy+96*s)], fill=line, width=max(2, int(4*s)))
+        # 举起的手臂
+        d.line([(cx+30*s, cy+44*s), (cx+58*s, cy+8*s)], fill=line, width=max(2, int(4*s)))
+        d.ellipse([cx+52*s, cy-2*s, cx+64*s, cy+10*s], outline=thin, width=max(2, int(2*s)))
+
+    def pencil(cx, cy, s):
+        """斜放的铅笔：笔身 + 笔尖 + 橡皮端。"""
+        # 笔身双线
+        d.line([(cx-46*s, cy+30*s), (cx+34*s, cy-50*s)], fill=line, width=max(2, int(7*s)))
+        # 笔尖三角
+        d.polygon([(cx+34*s, cy-50*s), (cx+48*s, cy-64*s), (cx+46*s, cy-44*s)], outline=line)
+        d.line([(cx+46*s, cy-62*s), (cx+50*s, cy-58*s)], fill=thin, width=max(2, int(2*s)))
+
+    # 左上：课桌 + 翻开的书
+    desk(210, 470, 1.05)
+    open_book(210, 660, .55)
+    # 右上：举手小人 + 叠书
+    student(1370, 520, .95)
+    stacked_books(1370, 780, .9)
+    # 左中：叠书 + 铅笔
+    stacked_books(180, 1080, .85)
+    pencil(300, 1210, .8)
+    # 右中：课桌 + 翻开的书
+    desk(1370, 1180, .9)
+    d.arc([90, 1200, 300, 1400], start=20, end=170, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
 def add_backdrop(bg, cfg):
     """人物下层的几何色块衬底，参考杂志封面做法。"""
     kind = cfg.get("backdrop", "none")
@@ -585,6 +672,8 @@ def build_background(gid, g, person, cfg):
         bg = add_book_doodles(bg, theme_colors(cfg))
     elif cfg.get("doodles") == "memorial":
         bg = add_memorial_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "classroom":
+        bg = add_classroom_doodles(bg, theme_colors(cfg))
     bg = add_backdrop(bg, cfg)
 
     th = cfg["personHeight"]

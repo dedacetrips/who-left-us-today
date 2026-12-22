@@ -389,5 +389,25 @@
         "value": "songmin-studio"
       }
     ]
+  },
+  "zhouyue-s34": {
+    "source": "source-zhouyue.jpg",
+    "serial": "S34",
+    "topic": "分龄生命教育",
+    "doodles": "classroom",
+    "name": "周悦（眀砂）",
+    "bio": "江南大学社会学系教师｜中国人民大学社会学博士\n《生死教育与社会关怀》课程主讲",
+    "socials": [
+      {
+        "label": "小红书",
+        "value": "眀砂"
+      },
+      {
+        "label": "小宇宙",
+        "value": "草地告别会"
+      }
+    ],
+    "personTop": 420,
+    "personHeight": 2060
   }
 }
