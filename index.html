@@ -1113,7 +1113,7 @@ function loadObits(cb){
   if (obitsLoading) return;
   obitsLoading = true;
   sriLoad("data/obits.js", {
-    timeout: 12000,
+    timeout: 30000,
     check: () => !!obitsMap(),
     onload: () => {
       obitsLoading = false; const q = obitsQueue; obitsQueue = []; q.forEach(f => f());
