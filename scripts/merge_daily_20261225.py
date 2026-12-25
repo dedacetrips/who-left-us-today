@@ -85,7 +85,7 @@ PEOPLE = [
       facts=['职业：一级编剧', '任职：北京人民艺术剧院', '代表作：《李白》《南唐遗事》《桃花扇》《司马迁》', '享年：86 岁']),
 
     P('20261224-yin-zhiqiang', '2026-12-24', '殷志强', 'Yin Zhiqiang', '中国', 91,
-      ['科技', '教育'], '我国太阳能热利用领域开拓者、清华大学电子工程系退休教授',
+      ['科技', '教育'], '太阳能热利用领域开拓者、清华大学电子工程系退休教授',
       'Chinese pioneer of solar thermal utilization and retired professor at Tsinghua University',
       '长期任教于清华大学电子工程系，是我国太阳能热利用领域的开拓者之一，参与推动太阳能真空集热管等技术的研发与产业化。2026 年 12 月 24 日因病医治无效在北京逝世。',
       'A retired professor in the Department of Electronic Engineering at Tsinghua University, he was a pioneer of solar thermal utilization in China, contributing to the research and industrialization of evacuated solar collector tubes. He died of illness in Beijing on December 24.',
