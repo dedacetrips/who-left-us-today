@@ -449,10 +449,11 @@
         "value": "生命桌游"
       }
     ],
-    "personTop": 560,
-    "personHeight": 1900,
+    "personTop": 350,
+    "personHeight": 1800,
     "bioFontSize": 38,
     "bioTop": 1490,
-    "socialTop": 1834
+    "socialTop": 1834,
+    "repairCutout": true
   }
 }

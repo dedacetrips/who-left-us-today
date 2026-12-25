@@ -81,6 +81,7 @@ DEFAULTS = {
     "bioFontSize": 42,
     "bioTop": 1510,
     "socialTop": 1690,
+    "repairCutout": False,
 }
 
 
@@ -198,6 +199,21 @@ def get_cutout(gid, g, force=False):
     cut = remove(src, session=session)
     cut.save(cut_path)
     return cut
+
+
+def repair_cutout_alpha(cut, kernel=21):
+    """修补抠图内部破洞（如浅色衣物与背景接近时被误抠），保留原始边缘细节。"""
+    arr = np.array(cut)
+    a = arr[:, :, 3]
+    b = (a > 100).astype(np.uint8) * 255
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kernel, kernel))
+    closed = cv2.morphologyEx(b, cv2.MORPH_CLOSE, k)
+    ff = closed.copy()
+    mask = np.zeros((closed.shape[0] + 2, closed.shape[1] + 2), np.uint8)
+    cv2.floodFill(ff, mask, (0, 0), 255)
+    holes = ((ff == 0) & (closed == 0)).astype(np.uint8) * 255
+    arr[:, :, 3] = np.maximum(a, cv2.bitwise_or(closed, holes))
+    return Image.fromarray(arr)
 
 
 def add_outline(cut, kernel, keep_color=False, outline_color=(255, 255, 255), outline_solid=False):
@@ -970,6 +986,8 @@ def build(gid, g, force=False, tpl=None):
     if n > 6 and "topicFontSize" not in g and not (tpl and "topicFontSize" in tpl):
         cfg["topicFontSize"] = max(110, int(1250 / n))
     cut = get_cutout(gid, g, force)
+    if cfg.get("repairCutout"):
+        cut = repair_cutout_alpha(cut)
     person = add_outline(cut, cfg["outlineKernel"], cfg.get("personColor") == "color",
                          hex_rgb(cfg.get("outlineColor", "#FFFFFF")),
                          cfg.get("outlineSolid", False))
