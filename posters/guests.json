@@ -182,7 +182,9 @@
         "label": "公众号",
         "value": "心灵魔法咖啡屋"
       }
-    ]
+    ],
+    "personTop": 0,
+    "personHeight": 2000
   },
   "bella-editorial": {
     "source": "source-portrait.jpg",
@@ -374,7 +376,9 @@
         "label": "微信",
         "value": "ALXyuyan1431"
       }
-    ]
+    ],
+    "personTop": 400,
+    "personHeight": 1960
   },
   "songmin-s33": {
     "source": "source-songmin.jpg",
@@ -388,7 +392,9 @@
         "label": "微信",
         "value": "songmin-studio"
       }
-    ]
+    ],
+    "personTop": 460,
+    "personHeight": 2080
   },
   "zhouyue-s34": {
     "source": "source-zhouyue.jpg",
@@ -409,5 +415,44 @@
     ],
     "personTop": 420,
     "personHeight": 2060
+  },
+  "yiwei-s35": {
+    "source": "source-yiwei-crop.jpg",
+    "serial": "S35",
+    "topic": "生前葬礼体验",
+    "topicEn": "Live Funeral Experience",
+    "doodles": "farewell",
+    "name": "一苇",
+    "nameEn": "Yi Wei",
+    "bio": "衢州数字游民社区主理人｜乡村生命教育实践者\n发起「移动蓝海」生前葬礼体验工作坊",
+    "socials": [
+      {
+        "label": "微信",
+        "value": "rcfm2026"
+      }
+    ],
+    "personTop": 380,
+    "personHeight": 1500
+  },
+  "guyang-s36": {
+    "source": "source-guyang.jpg",
+    "serial": "S36",
+    "topic": "生命桌游",
+    "topicEn": "Life Board Game",
+    "doodles": "boardgame",
+    "name": "顾洋",
+    "nameEn": "Gu Yang",
+    "bio": "生命桌游创始人、设计师\n华人生死学与生死教育学会理事\n上海市心理学会社区心理健康与发展专业委员会专家组成员\n复旦大学访问学者",
+    "socials": [
+      {
+        "label": "公众号",
+        "value": "生命桌游"
+      }
+    ],
+    "personTop": 560,
+    "personHeight": 1900,
+    "bioFontSize": 38,
+    "bioTop": 1490,
+    "socialTop": 1834
   }
 }

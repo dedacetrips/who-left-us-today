@@ -28,7 +28,7 @@ guests.json 字段：
   theme         主题：dark(默认深底白字) / light(浅底 + textColor 文字)
   bgColor       light 主题底色，默认 #EAE9E5
   textColor     light 主题文字色，默认 #E1D57D
-  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树) / classroom(生日教育·课桌书本上课)
+  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树) / classroom(分龄生命教育·课桌书本上课) / farewell(生前葬礼体验·空椅花束信笺) / boardgame(生命桌游·棋盘骰子棋子卡牌)
   personColor   人物色彩：gray(默认黑白) / color(保留原图彩色)
   outlineColor  人物描边色，默认 #FFFFFF 白色
   outlineSolid  描边是否加实（淡化区域也保持实色），默认 false
@@ -78,6 +78,9 @@ DEFAULTS = {
     "outlineSolid": False,
     "backdrop": "none",
     "backdropColor": "#D0021B",
+    "bioFontSize": 42,
+    "bioTop": 1510,
+    "socialTop": 1690,
 }
 
 
@@ -162,9 +165,9 @@ body { position:relative; background:__BODY_BG__ url('__PORTRAIT__') center/cove
   letter-spacing:2px; color:__NAME_COLOR__; text-shadow:__NAME_SHADOW__; }
 .rule1 { position:absolute; left:60px; top:1480px; width:1480px; height:2px;
   background:__RULE1__; }
-.bio { position:absolute; left:60px; top:1510px; width:1420px; font-size:42px;
+.bio { position:absolute; left:60px; top:__BIO_TOP__px; width:1420px; font-size:__BIO_SIZE__px;
   line-height:1.6; font-weight:400; color:__BIO_COLOR__; letter-spacing:1px; text-shadow:__SHADOW__; }
-.socials { position:absolute; left:60px; top:1690px; font-size:35px; line-height:1.74;
+.socials { position:absolute; left:60px; top:__SOCIAL_TOP__px; font-size:35px; line-height:1.74;
   color:__SOCIAL_COLOR__; letter-spacing:1px; width:max-content;
   border-top:2px solid __RULE2__; padding-top:33px; text-shadow:__SHADOW__; }
 .socials .row { display:flex; }
@@ -626,6 +629,207 @@ def add_classroom_doodles(bg, colors):
     return bg
 
 
+def add_farewell_doodles(bg, colors):
+    """生前葬礼体验主题简笔画：空椅、花束、告别信笺、相框、海浪、心。"""
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def empty_chair(cx, cy, s):
+        """空椅：椅背 + 座面 + 椅腿 + 椅背上的小丝带。cy 为椅背中点。"""
+        # 椅背
+        d.rounded_rectangle([cx-48*s, cy-70*s, cx+48*s, cy+6*s], radius=12*s,
+                            outline=line, width=max(2, int(4*s)))
+        # 椅背竖条
+        d.line([(cx-22*s, cy-62*s), (cx-22*s, cy-2*s)], fill=thin, width=max(2, int(2*s)))
+        d.line([(cx+22*s, cy-62*s), (cx+22*s, cy-2*s)], fill=thin, width=max(2, int(2*s)))
+        # 座面
+        d.line([(cx-58*s, cy+14*s), (cx+58*s, cy+14*s)], fill=line, width=max(2, int(5*s)))
+        # 椅腿
+        d.line([(cx-46*s, cy+16*s), (cx-50*s, cy+86*s)], fill=line, width=max(2, int(4*s)))
+        d.line([(cx+46*s, cy+16*s), (cx+50*s, cy+86*s)], fill=line, width=max(2, int(4*s)))
+        # 椅背上的小丝带（悼念意象）
+        d.line([(cx, cy-70*s), (cx-16*s, cy-92*s)], fill=thin, width=max(2, int(2*s)))
+        d.line([(cx, cy-70*s), (cx+16*s, cy-92*s)], fill=thin, width=max(2, int(2*s)))
+
+    def bouquet(cx, cy, s):
+        """花束：三朵小花 + 花茎 + 束带。cy 为花束中部。"""
+        for dx, dy in [(-26, 0), (0, -18), (26, 0)]:
+            fx, fy = cx + dx*s, cy + dy*s
+            for a in range(0, 360, 60):
+                import math
+                rad = math.radians(a)
+                px, py = fx + 10*s*math.cos(rad), fy + 10*s*math.sin(rad)
+                d.ellipse([px-7*s, py-7*s, px+7*s, py+7*s], outline=line, width=max(2, int(2*s)))
+            d.ellipse([fx-5*s, fy-5*s, fx+5*s, fy+5*s], outline=thin, width=max(2, int(2*s)))
+            d.line([(fx, fy+12*s), (cx, cy+72*s)], fill=thin, width=max(2, int(2*s)))
+        # 束带
+        d.rounded_rectangle([cx-16*s, cy+44*s, cx+16*s, cy+56*s], radius=3*s,
+                            outline=line, width=max(2, int(3*s)))
+
+    def letter(cx, cy, s):
+        """告别信笺：矩形 + 文字横线 + 折角。"""
+        w, h = 58*s, 42*s
+        d.rounded_rectangle([cx-w, cy-h, cx+w, cy+h], radius=6*s, outline=line, width=max(2, int(4*s)))
+        for i in range(3):
+            y = cy - 18*s + i*15*s
+            d.line([(cx-40*s, y), (cx+40*s, y)], fill=thin, width=max(2, int(2*s)))
+        d.line([(cx-w, cy-h), (cx, cy-4*s), (cx+w, cy-h)], fill=line, width=max(2, int(3*s)))
+
+    def frame(cx, cy, s):
+        """纪念相框：外框 + 内框 + 人像剪影。"""
+        d.rounded_rectangle([cx-56*s, cy-66*s, cx+56*s, cy+66*s], radius=5*s,
+                            outline=line, width=max(2, int(4*s)))
+        d.rectangle([cx-42*s, cy-52*s, cx+42*s, cy+36*s], outline=thin, width=max(2, int(2*s)))
+        r = 13*s
+        d.ellipse([cx-r, cy-32*s-r, cx+r, cy-32*s+r], outline=thin, width=max(2, int(2*s)))
+        d.arc([cx-28*s, cy-14*s, cx+28*s, cy+34*s], start=195, end=345,
+              fill=thin, width=max(2, int(2*s)))
+
+    def heart(cx, cy, s):
+        import math
+        pts=[]
+        for i in range(0, 64):
+            t=i/63*2*math.pi
+            x=16*math.sin(t)**3
+            y=13*math.cos(t)-5*math.cos(2*t)-2*math.cos(3*t)-math.cos(4*t)
+            pts.append((cx+x*s, cy-y*s))
+        d.line(pts, fill=line, width=max(2, int(3*s)), joint="curve")
+
+    def waves(cx, cy, s):
+        """移动蓝海：三道海浪线。"""
+        for i in range(3):
+            y = cy + i*20*s
+            pts = [(cx-70*s + j*10*s, y + 7*s*__import__('math').sin(j*.9)) for j in range(15)]
+            d.line(pts, fill=thin if i else line, width=max(2, int(3*s)), joint="curve")
+
+    # 左上：空椅 + 心
+    empty_chair(200, 520, 1.0)
+    heart(200, 700, .65)
+    # 右上：花束
+    bouquet(1380, 520, 1.05)
+    # 左中：告别信笺 + 海浪
+    letter(190, 1020, .95)
+    waves(200, 1210, .9)
+    # 右中：纪念相框 + 心
+    frame(1370, 1040, .95)
+    heart(1370, 1220, .6)
+    d.arc([90, 1220, 300, 1420], start=20, end=170, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
+def add_boardgame_doodles(bg, colors):
+    """生命桌游主题简笔画：方格棋盘、骰子、棋子、卡牌、路径格、心。"""
+    import math
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def grid_board(cx, cy, s, n=4, cell=34):
+        """方格棋盘：n×n 网格，隔格填点，一个大叉。"""
+        w = n * cell * s
+        x0, y0 = cx - w / 2, cy - w / 2
+        for i in range(n + 1):
+            d.line([(x0, y0 + i * cell * s), (x0 + w, y0 + i * cell * s)], fill=line, width=max(2, int(3 * s)))
+            d.line([(x0 + i * cell * s, y0), (x0 + i * cell * s, y0 + w)], fill=line, width=max(2, int(3 * s)))
+        for i in range(n):
+            for j in range(n):
+                if (i + j) % 2 == 0:
+                    px, py = x0 + (i + .5) * cell * s, y0 + (j + .5) * cell * s
+                    d.ellipse([px - 4 * s, py - 4 * s, px + 4 * s, py + 4 * s], fill=thin)
+
+    def die(cx, cy, s, rot=0, faces=5):
+        """骰子：旋转的圆角方框 + 点数。"""
+        r = 44 * s
+        pts = []
+        for k in range(4):
+            a = math.radians(rot + k * 90)
+            pts.append((cx + r * 1.18 * math.cos(a), cy + r * 1.18 * math.sin(a)))
+        d.polygon(pts, outline=line)
+        d.line(pts + [pts[0]], fill=line, width=max(2, int(4 * s)))
+        layout = {
+            1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)],
+            4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+            5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)],
+            6: [(-1, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (1, 1)],
+        }
+        a = math.radians(rot)
+        ca, sa = math.cos(a), math.sin(a)
+        for px, py in layout[faces]:
+            ux, uy = px * 20 * s, py * 20 * s
+            qx, qy = cx + ux * ca - uy * sa, cy + ux * sa + uy * ca
+            d.ellipse([qx - 6 * s, qy - 6 * s, qx + 6 * s, qy + 6 * s], fill=line)
+
+    def meeple(cx, cy, s):
+        """棋子（米宝）：圆头 + 双臂 + 梯形身体。"""
+        d.ellipse([cx - 17 * s, cy - 66 * s, cx + 17 * s, cy - 32 * s], outline=line, width=max(2, int(4 * s)))
+        # 身体 + 双臂
+        d.line([(cx - 10 * s, cy - 32 * s), (cx - 46 * s, cy - 6 * s)], fill=line, width=max(2, int(4 * s)))
+        d.line([(cx + 10 * s, cy - 32 * s), (cx + 46 * s, cy - 6 * s)], fill=line, width=max(2, int(4 * s)))
+        d.line([(cx - 24 * s, cy - 4 * s), (cx - 34 * s, cy + 46 * s), (cx + 34 * s, cy + 46 * s),
+                (cx + 24 * s, cy - 4 * s)], fill=line, width=max(2, int(4 * s)), joint="curve")
+        d.line([(cx - 24 * s, cy - 4 * s), (cx + 24 * s, cy - 4 * s)], fill=line, width=max(2, int(4 * s)))
+
+    def cards(cx, cy, s):
+        """叠放的三张卡牌：错位的圆角矩形 + 牌面点。"""
+        for k in (-1, 0, 1):
+            ox, oy = k * 16 * s, -abs(k) * 10 * s
+            d.rounded_rectangle([cx - 34 * s + ox, cy - 48 * s + oy, cx + 34 * s + ox, cy + 48 * s + oy],
+                                radius=6 * s, outline=line if k == 0 else thin, width=max(2, int(3 * s)))
+        d.ellipse([cx - 10 * s, cy - 10 * s, cx + 10 * s, cy + 10 * s], outline=thin, width=max(2, int(3 * s)))
+
+    def path(cx, cy, s, cells=5):
+        """弯曲路径格：一串小圆角方格。"""
+        for i in range(cells):
+            px = cx - cells * 18 * s + i * 36 * s
+            py = cy + 12 * s * math.sin(i * 1.4)
+            d.rounded_rectangle([px - 12 * s, py - 12 * s, px + 12 * s, py + 12 * s],
+                                radius=4 * s, outline=thin if i else line, width=max(2, int(3 * s)))
+
+    def heart(cx, cy, s):
+        pts = []
+        for i in range(0, 64):
+            t = i / 63 * 2 * math.pi
+            x = 16 * math.sin(t) ** 3
+            y = 13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)
+            pts.append((cx + x * s, cy - y * s))
+        d.line(pts, fill=line, width=max(2, int(3 * s)), joint="curve")
+
+    # 左上：棋盘 + 骰子
+    grid_board(200, 500, 1.0)
+    die(310, 640, .75, rot=18, faces=5)
+    # 右上：棋子 + 卡牌
+    meeple(1330, 500, .95)
+    cards(1430, 610, .7)
+    # 左中：卡牌 + 心
+    cards(170, 1010, .95)
+    heart(190, 1210, .7)
+    # 右中：骰子 + 棋子
+    die(1360, 1010, .85, rot=-12, faces=6)
+    meeple(1340, 1210, .8)
+    # 路径格
+    path(200, 1360, .8)
+    path(1340, 1390, .75)
+    d.arc([90, 1180, 300, 1380], start=20, end=170, fill=thin, width=3)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
 def add_backdrop(bg, cfg):
     """人物下层的几何色块衬底，参考杂志封面做法。"""
     kind = cfg.get("backdrop", "none")
@@ -674,6 +878,10 @@ def build_background(gid, g, person, cfg):
         bg = add_memorial_doodles(bg, theme_colors(cfg))
     elif cfg.get("doodles") == "classroom":
         bg = add_classroom_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "farewell":
+        bg = add_farewell_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "boardgame":
+        bg = add_boardgame_doodles(bg, theme_colors(cfg))
     bg = add_backdrop(bg, cfg)
 
     th = cfg["personHeight"]
@@ -702,6 +910,9 @@ def render(gid, g, bg_path, cfg):
                .replace("__TOPIC__", html.escape(g.get("topic", "")))
                .replace("__NAME__", html.escape(g.get("name", "")))
                .replace("__BIO__", bio)
+               .replace("__BIO_SIZE__", str(int(cfg.get("bioFontSize", 42))))
+               .replace("__BIO_TOP__", str(int(cfg.get("bioTop", 1510))))
+               .replace("__SOCIAL_TOP__", str(int(cfg.get("socialTop", 1690))))
                .replace("__SOCIALS__", socials)
                .replace("__BODY_BG__", c["bodyBg"])
                .replace("__BODY_COLOR__", c["bodyColor"])
