@@ -721,7 +721,9 @@ const OBIT_LEVEL_EN = {
   "官方发布·媒体节选":"Official release · Media excerpt",
   "无公开讣告":"No public obituary",
   "无公开讣告·归档库最小记录":"No public obituary · Minimal archive record",
-  "数据源·生平整理":"Data source · Biography compilation"
+  "数据源·生平整理":"Data source · Biography compilation",
+  "资料汇编·媒体节选":"Compiled reference · Media excerpt",
+  "媒体报道·多方核实":"Media reports · Corroborated"
 };
 function trObitLevel(v){ return isEn() ? (OBIT_LEVEL_EN[v] || v) : v; }
 
@@ -1103,15 +1105,16 @@ let curIdx = -1;
 
 /* ═══════════ 讣告原文（打开详情时按需加载） ═══════════ */
 let obitsLoading = false, obitsQueue = [];
+const obitsMap = () => window.OBITS_DATA || window.OBITS || null;
 
 function loadObits(cb){
-  if (window.OBITS){ cb(); return; }
+  if (obitsMap()){ cb(); return; }
   obitsQueue.push(cb);
   if (obitsLoading) return;
   obitsLoading = true;
   sriLoad("data/obits.js", {
     timeout: 12000,
-    check: () => !!window.OBITS,
+    check: () => !!obitsMap(),
     onload: () => {
       obitsLoading = false; const q = obitsQueue; obitsQueue = []; q.forEach(f => f());
     },
@@ -1204,7 +1207,7 @@ function obitHTML(o){
   flush();
   let src = en ? (o.sourceEn || o.source || "") : (o.source || "");
   if (en && (!src || src.trim() === "（无）")) src = "(none)";
-  return `<div class="obit-body">${out}</div>${src ? `<div class="obit-src">${en?"Source":"来源"}：${escHtml(src)}</div>` : ""}`;
+  return `<div class="obit-body">${out}</div>${src ? `<div class="obit-src">${en?"Source:":"来源："}${escHtml(src)}</div>` : ""}`;
 }
 
 function bindObit(x){
@@ -1228,7 +1231,7 @@ function bindObit(x){
     }
     label.textContent = L.loading;
     loadObits(() => {
-      const o = window.OBITS && window.OBITS[x.id];
+      const o = (obitsMap() || {})[x.id];
       if (!o){ label.textContent = L.unavailable; return; }
       inner.innerHTML = obitHTML(o);
       inner.dataset.ready = "1";

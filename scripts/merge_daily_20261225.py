@@ -17,13 +17,14 @@ def P(id, date, name, orig, country, age, fields, identity, identityEn,
       bio=None, bioEn=None, facts=None, factsEn=None):
     """构造一条完整人物记录；默认由身份+描述生成中英文生平与讣告正文。"""
     m, d = date.split('-')[1:]
-    cn = bio or (f'{name}（{orig}，{age} 岁），{country}{identity}，于 2026 年 {int(m)} 月 {int(d)} 日逝世。\n\n{desc}')
-    en = bioEn or (f'{orig} ({age}), {identityEn} from {country}, died on December {int(d)}, 2026.\n\n{descEn}')
+    who_cn = identity if identity.startswith(country) else country + identity
+    cn = bio or (f'{name}（{orig}，{age} 岁），{who_cn}，于 2026 年 {int(m)} 月 {int(d)} 日逝世。\n\n{desc}')
+    en = bioEn or (f'{orig} ({age}), {identityEn}, died on December {int(d)}, 2026.\n\n{descEn}')
     return dict(
         id=id, date=date, name=name, nameOrig=orig, country=country, age=age,
         fields=fields, identity=identity, identityCN=identity,
         identityEn=identityEn,
-        summary=f'{country}{identity}{orig}，享年{age}岁。',
+        summary=f'{identity}{orig}，享年{age}岁。',
         summaryCN=f'{country}{identity}{name}于 2026 年 12 月 {int(d)} 日逝世，享年 {age} 岁。',
         bio=cn, bioEn=en,
         facts=facts or ['身份：' + identity, '国籍：' + country, '享年：' + str(age) + ' 岁'],
