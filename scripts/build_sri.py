@@ -38,6 +38,13 @@ if os.path.isdir(sdir):
         if re.fullmatch(r"s\d+\.js", fn):
             TARGETS.append("data/source-links/" + fn)
 
+# obits-shards 分片 s0..s15（讣告按需加载）
+sdir = os.path.join(ROOT, "data", "obits-shards")
+if os.path.isdir(sdir):
+    for fn in os.listdir(sdir):
+        if re.fullmatch(r"s\d+\.js", fn):
+            TARGETS.append("data/obits-shards/" + fn)
+
 # 归档索引与 i18n
 for name in ("archive-index.js", "i18n.js"):
     p = os.path.join(ROOT, "archive-data", name)

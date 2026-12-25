@@ -587,25 +587,41 @@ if (loadMoreEl){
 function escHtml(s){ return String(s||"").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function mdInline(s){ return escHtml(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>"); }
 
-/* ── 讣告原文（详情打开时按需加载，与主站一致） ── */
-const OBITS_FILE = "data/obits.js";
-let obitsLoading = false, obitsQueue = [];
-function loadObits(cb){
-  if (window.OBITS){ cb(); return; }
-  obitsQueue.push(cb);
-  if (obitsLoading) return;
-  obitsLoading = true;
-  sriLoad(OBITS_FILE, {
-    timeout: 12000,
-    check: () => !!window.OBITS,
-    onload: () => {
-      obitsLoading = false; const q = obitsQueue; obitsQueue = []; q.forEach(f => f());
-    },
-    onerror: () => {
-      obitsLoading = false; const q = obitsQueue; obitsQueue = [];
-      const btn = $("#obitBtn .obit-btn-t");
-      if (btn) btn.textContent = LANG==="en" ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
-    }
+/* ── 讣告原文（详情打开时按 id 分片按需加载，与主站一致） ── */
+const obitsMap = () => window.OBITS_DATA || window.OBITS || null;
+const OBIT_SHARDS = 16;
+const obitShardState = {};
+function obitShardOf(id){
+  let h = 0x811c9dc5;
+  const bytes = new TextEncoder().encode(String(id));
+  for(let i=0;i<bytes.length;i++){ h ^= bytes[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+  return h % OBIT_SHARDS;
+}
+function loadObits(id, cb){
+  if (obitsMap() && obitsMap()[id]){ cb(); return; }
+  const shard = obitShardOf(id);
+  let st = obitShardState[shard];
+  if (!st){ st = obitShardState[shard] = {loading:false, loaded:false, queue:[], fallback:false}; }
+  if (st.loaded){ cb(); return; }
+  st.queue.push(cb);
+  if (st.loading) return;
+  st.loading = true;
+  const flush = () => { st.loading=false; st.loaded=true; const q=st.queue; st.queue=[]; q.forEach(f=>f()); };
+  const failAll = () => {
+    st.loading=false; const q=st.queue; st.queue=[];
+    const btn = $("#obitBtn .obit-btn-t");
+    if (btn) btn.textContent = LANG==="en" ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
+  };
+  const loadFull = () => {
+    if (st.fallback){ failAll(); return; }
+    st.fallback = true;
+    sriLoad("data/obits.js", { timeout: 30000, check: () => !!obitsMap(), onload: flush, onerror: failAll });
+  };
+  sriLoad("data/obits-shards/s" + shard + ".js", {
+    timeout: 15000,
+    check: () => !!obitsMap(),
+    onload: () => { if (!obitsMap()[id]) loadFull(); else flush(); },
+    onerror: loadFull
   });
 }
 function obitText(o){
@@ -656,8 +672,8 @@ function bindObit(x){
       return;
     }
     label.textContent = LANG==="en" ? "Loading…" : "加载中…";
-    loadObits(() => {
-      const o = window.OBITS && window.OBITS[x.id];
+    loadObits(x.id, () => {
+      const o = (obitsMap() || {})[x.id];
       if (!o){ label.textContent = LANG==="en" ? "Obituary unavailable" : "讣告暂不可用"; return; }
       inner.innerHTML = obitHTML(o);
       inner.dataset.ready = LANG;

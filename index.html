@@ -1103,26 +1103,44 @@ function cardHTML(x){
 const overlay = $("#overlay"), sheet = $("#sheet"), sheetInner = $("#sheetInner");
 let curIdx = -1;
 
-/* ═══════════ 讣告原文（打开详情时按需加载） ═══════════ */
-let obitsLoading = false, obitsQueue = [];
+/* ═══════════ 讣告原文（打开详情时按 id 分片按需加载） ═══════════
+   全量 1.7MB，按 id 哈希切成 16 片，单片约 108KB，只加载当前人物所在片。
+   哈希函数 FNV-1a 32 位，与 scripts/shard_obits.py 保持一致；
+   分片失败时退回全量 data/obits.js。 */
 const obitsMap = () => window.OBITS_DATA || window.OBITS || null;
-
-function loadObits(cb){
-  if (obitsMap()){ cb(); return; }
-  obitsQueue.push(cb);
-  if (obitsLoading) return;
-  obitsLoading = true;
-  sriLoad("data/obits.js", {
-    timeout: 30000,
+const OBIT_SHARDS = 16;
+const obitShardState = {};   /* 片号 -> {loading, loaded, queue, fallback} */
+function obitShardOf(id){
+  let h = 0x811c9dc5;
+  const bytes = new TextEncoder().encode(String(id));
+  for(let i=0;i<bytes.length;i++){ h ^= bytes[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+  return h % OBIT_SHARDS;
+}
+function loadObits(id, cb){
+  if (obitsMap() && obitsMap()[id]){ cb(); return; }
+  const shard = obitShardOf(id);
+  let st = obitShardState[shard];
+  if (!st){ st = obitShardState[shard] = {loading:false, loaded:false, queue:[], fallback:false}; }
+  if (st.loaded){ cb(); return; }
+  st.queue.push(cb);
+  if (st.loading) return;
+  st.loading = true;
+  const flush = () => { st.loading=false; st.loaded=true; const q=st.queue; st.queue=[]; q.forEach(f=>f()); };
+  const failAll = () => {
+    st.loading=false; const q=st.queue; st.queue=[];
+    const btn = $("#obitBtn .obit-btn-t");
+    if (btn) btn.textContent = isEn() ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
+  };
+  const loadFull = () => {
+    if (st.fallback){ failAll(); return; }
+    st.fallback = true;
+    sriLoad("data/obits.js", { timeout: 30000, check: () => !!obitsMap(), onload: flush, onerror: failAll });
+  };
+  sriLoad("data/obits-shards/s" + shard + ".js", {
+    timeout: 15000,
     check: () => !!obitsMap(),
-    onload: () => {
-      obitsLoading = false; const q = obitsQueue; obitsQueue = []; q.forEach(f => f());
-    },
-    onerror: () => {
-      obitsLoading = false; const q = obitsQueue; obitsQueue = [];
-      const btn = $("#obitBtn .obit-btn-t");
-      if (btn) btn.textContent = isEn() ? "Obituary failed to load, tap to retry" : "讣告加载失败，点击重试";
-    }
+    onload: () => { if (!obitsMap()[id]) loadFull(); else flush(); },
+    onerror: loadFull
   });
 }
 
@@ -1230,7 +1248,7 @@ function bindObit(x){
       return;
     }
     label.textContent = L.loading;
-    loadObits(() => {
+    loadObits(x.id, () => {
       const o = (obitsMap() || {})[x.id];
       if (!o){ label.textContent = L.unavailable; return; }
       inner.innerHTML = obitHTML(o);
