@@ -47,7 +47,7 @@ PEOPLE = [
       facts=['职业：公务员、诗人、词作者、编剧', '职务：喀拉拉邦前首席秘书、马拉雅拉姆大学创校副校长', '享年：74 岁']),
 
     P('20261227-nasr-farid-wasil', '2026-12-27', '纳斯尔·法里德·瓦西勒', 'Nasr Farid Wasil', '埃及', 89,
-      ['宗教', '教育'], '伊斯兰学者、埃及前大穆夫提、爱资哈尔大学教授',
+      ['宗教', '教育'], '伊斯兰学者、前大穆夫提、爱资哈尔大学教授',
       'Egyptian Muslim scholar, former Grand Mufti of Egypt and Al-Azhar professor',
       '1937 年生于加尔比耶省米特巴德尔哈拉瓦，长期从事伊斯兰教法学与高等教育。1966 年进入检察系统，后加入爱资哈尔大学，在教法学系任教并兼任系主任，任开罗爱资哈尔教法与法律学院比较教法学教授，并曾在萨那大学、麦地那伊斯兰大学与沙特伊玛目穆罕默德·本·沙特伊斯兰大学任教。1981—1983 年任艾斯尤特教法与法律学院院长，1995 年起在达卡利亚任院长；1996 年 11 月 11 日获任埃及大穆夫提，任职至 2002 年。著有二十余部伊斯兰法专著与论文。死因未公开。',
       'Born in 1937 in Mit Badr Halawa, Gharbia Governorate, he joined the public prosecution in 1966 before teaching Islamic jurisprudence at Al-Azhar University, where he chaired the department and later served as dean in Assiut (1981–1983) and Dakahlia. He also taught at Sana’a University, the Islamic University of Medina and Imam Muhammad ibn Saud Islamic University. Appointed Grand Mufti of Egypt on November 11, 1996, he held the office until 2002 and authored more than 20 books and studies on Islamic law. His cause of death was not publicly confirmed.',
@@ -63,7 +63,7 @@ PEOPLE = [
       facts=['职业：政治人物、语言学家、语文学者', '职务：摩尔多瓦教育部长（1990—1994）', '荣誉：共和国勋章、一级劳动勋章', '享年：86 岁']),
 
     P('20261227-tatiana-tarasova', '2026-12-27', '塔季扬娜·塔拉索娃', 'Tatiana Tarasova', '俄罗斯', 79,
-      ['体育'], '苏联及俄罗斯花样滑冰传奇教练、编舞、俄罗斯国家队顾问',
+      ['体育'], '俄罗斯花样滑冰传奇教练、编舞、苏联功勋教练、国家队顾问',
       'Soviet and Russian figure skating coach, choreographer and national team adviser',
       '1947 年 2 月 13 日生于莫斯科，5 岁起在冰球教练父亲阿纳托利·塔拉索夫引导下接触花样滑冰，毕业于俄罗斯国立体育、运动、青年与旅游大学。她执教并编排的选手共夺得 8 枚冬奥会金牌（横跨四个分项中的三项）以及 41 枚世锦赛与欧锦赛金牌，被誉为培养世界冠军与奥运冠军最多的花样滑冰教练之一，后任俄罗斯国家队顾问。获苏联功勋教练、俄罗斯联邦荣誉艺术工作者、荣誉勋章、三级祖国功勋勋章等荣誉；2008 年入选世界花样滑冰名人堂。她曾在美国康涅狄格州辛斯伯里居住十余年，2006 年返回俄罗斯，丈夫为钢琴家弗拉基米尔·克拉伊涅夫（2011 年去世）。死因未公开。',
       'Born in Moscow on February 13, 1947, she was introduced to the sport at five by her father, ice hockey coach Anatoly Tarasov. Her students won eight Olympic gold medals across three of the four figure skating disciplines and 41 European and World titles, making her one of the most decorated coaches in the sport’s history. She later advised Russia’s national team and was inducted into the World Figure Skating Hall of Fame in 2008. Honours included Merited Coach of the USSR and Honored Art Worker of the Russian Federation. She lived in Simsbury, Connecticut, for over a decade before returning to Russia in 2006. Her cause of death was not publicly confirmed.',
@@ -131,7 +131,7 @@ PEOPLE = [
       facts=['职业：词曲作者、唱片制作人、作家', '代表作：《How Do You Do It?》《I Like It》', '荣誉：两座艾弗·诺韦洛奖', '享年：86 岁']),
 
     P('20261226-john-grant-13th-earl-of-dysart', '2026-12-26', '约翰·格兰特（第十三代戴萨特伯爵）', 'John Grant, 13th Earl of Dysart', '英国', 80,
-      ['政务', '文艺'], '苏格兰贵族、地主、作家、苏格兰皇家动物学会前会长',
+      ['政务', '文艺'], '英国贵族、苏格兰地主、作家、苏格兰皇家动物学会前会长',
       'Scottish peer, landowner, writer and former president of the Royal Zoological Society of Scotland',
       '全名 John Peter Grant，1946 年 10 月 22 日生，又称 Johnnie Grant，2003—2011 年称亨廷托尔勋爵，就读于戈登斯敦学校。1987 年继承父亲在凯恩戈姆山脉的罗斯穆尔查斯庄园，此前一年获任因弗内斯郡副郡尉。1975 年起在合作社、土地管理、自然与保护组织任职，1996—2006 年任苏格兰皇家动物学会会长，获伦敦动物学会银质奖章。死因未公开。',
       'Born John Peter Grant on October 22, 1946, and styled Lord Huntingtower from 2003 to 2011, he was educated at Gordonstoun and succeeded to Rothiemurchus in the Cairngorms in 1987. Appointed a deputy lieutenant of Inverness-shire in 1986, he held roles in cooperative, land management and conservation bodies from 1975 and served as president of the Royal Zoological Society of Scotland from 1996 to 2006, receiving the Zoological Society of London’s Silver Medal. His cause of death was not publicly confirmed.',
