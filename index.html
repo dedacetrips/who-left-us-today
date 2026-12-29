@@ -1134,10 +1134,10 @@ function loadObits(id, cb){
   const loadFull = () => {
     if (st.fallback){ failAll(); return; }
     st.fallback = true;
-    sriLoad("data/obits.js", { timeout: 30000, check: () => !!obitsMap(), onload: flush, onerror: failAll });
+    sriLoad("data/obits.js", { timeout: 60000, check: () => !!obitsMap(), onload: flush, onerror: failAll });
   };
   sriLoad("data/obits-shards/s" + shard + ".js", {
-    timeout: 15000,
+    timeout: 30000,
     check: () => !!obitsMap(),
     onload: () => { if (!obitsMap()[id]) loadFull(); else flush(); },
     onerror: loadFull
@@ -1393,6 +1393,7 @@ function loadFullData(){
   if (window.DEATHS_REST){ mergeFull(); return; }
   fullLoading = true;
   sriLoad("data/deaths-rest.js", {
+    timeout: 60000,
     check: () => !!window.DEATHS_REST,
     onload: () => {
       fullLoading = false;
@@ -1603,7 +1604,7 @@ function openFromParam(){
     const wait = setInterval(() => {
       if (tryOpen() || fullLoaded){ clearInterval(wait); }
     }, 200);
-    setTimeout(() => clearInterval(wait), 15000);
+    setTimeout(() => clearInterval(wait), 90000);
   }
 }
 
