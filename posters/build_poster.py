@@ -945,6 +945,113 @@ def add_hospice_doodles(bg, colors):
     return bg
 
 
+def add_improv_doodles(bg, colors):
+    """死亡即兴主题简笔画：对话气泡、戏剧双面面具、随机卡片与星芒火花。"""
+    import math
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.36)
+    thin = stroke(.26)
+
+    def bubble(cx, cy, w, h, tail=1, s=1):
+        """对话气泡 + 尾部小三角 + 内部即兴波浪线。"""
+        r = 22 * s
+        d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2],
+                            radius=r, outline=line, width=max(2, int(3 * s)))
+        tx = cx + tail * w * .16
+        d.polygon([(tx - 14 * s, cy + h / 2 - 2), (tx + 16 * s, cy + h / 2 - 2),
+                   (tx + tail * 24 * s, cy + h / 2 + 26 * s)], outline=line)
+        d.line([(tx - 14 * s, cy + h / 2 - 2), (tx + tail * 24 * s, cy + h / 2 + 26 * s)],
+               fill=line, width=max(2, int(3 * s)))
+        pts = [(cx - w * .26 + i * w * .52 / 24,
+                cy + 7 * s * math.sin(i * .62)) for i in range(25)]
+        d.line(pts, fill=thin, width=max(2, int(2.5 * s)), joint="curve")
+
+    def mask(cx, cy, s, mood=1):
+        """即兴戏剧面具：椭圆脸 + 眼洞 + 笑弧或泪滴。"""
+        rx, ry = 52 * s, 68 * s
+        d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], outline=line, width=max(2, int(3.5 * s)))
+        for side in (-1, 1):
+            ex = cx + side * 19 * s
+            d.arc([ex - 10 * s, cy - 24 * s, ex + 10 * s, cy - 6 * s],
+                  start=15, end=165, fill=line, width=max(2, int(3 * s)))
+        if mood > 0:
+            d.arc([cx - 26 * s, cy + 4 * s, cx + 26 * s, cy + 36 * s],
+                  start=15, end=165, fill=line, width=max(2, int(3 * s)))
+        else:
+            d.arc([cx - 26 * s, cy + 4 * s, cx + 26 * s, cy + 30 * s],
+                  start=195, end=345, fill=line, width=max(2, int(3 * s)))
+            # 一滴泪
+            tx, ty = cx + 19 * s, cy + 14 * s
+            d.line([(tx, ty), (tx - 5 * s, ty + 11 * s), (tx + 5 * s, ty + 11 * s), (tx, ty)],
+                   fill=thin, width=max(2, int(2 * s)))
+
+    def card(cx, cy, w, h, angle, mark="star", s=1):
+        """飞出的即兴卡片：旋转矩形 + 中心符号。"""
+        rad = math.radians(angle)
+        ca, sa = math.cos(rad), math.sin(rad)
+        def rot(x, y):
+            return (cx + x * ca - y * sa, cy + x * sa + y * ca)
+        corners = [rot(-w / 2, -h / 2), rot(w / 2, -h / 2), rot(w / 2, h / 2), rot(-w / 2, h / 2)]
+        d.line(corners + [corners[0]], fill=line, width=max(2, int(3 * s)), joint="curve")
+        if mark == "star":
+            star(cx, cy, 16 * s)
+        elif mark == "heart":
+            pts = []
+            for i in range(48):
+                t = i / 47 * 2 * math.pi
+                x = 14 * math.sin(t) ** 3
+                y = 13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)
+                pts.append((cx + x * s, cy - y * s))
+            d.line(pts, fill=thin, width=max(2, int(2.5 * s)), joint="curve")
+        else:
+            d.arc([cx - 9 * s, cy - 17 * s, cx + 9 * s, cy - 1 * s], start=190, end=350,
+                  fill=thin, width=max(2, int(2.5 * s)))
+            d.line([(cx, cy - 1 * s), (cx, cy + 9 * s)], fill=thin, width=max(2, int(2.5 * s)))
+            d.ellipse([cx - 2 * s, cy + 13 * s, cx + 2 * s, cy + 17 * s], fill=thin)
+
+    def star(cx, cy, r):
+        pts = []
+        for i in range(8):
+            a = i * math.pi / 4
+            rr = r if i % 2 == 0 else r * .38
+            pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+        d.line(pts + [pts[0]], fill=line, width=max(2, 3), joint="curve")
+
+    def spark(cx, cy, r):
+        d.line([(cx - r, cy), (cx + r, cy)], fill=thin, width=2)
+        d.line([(cx, cy - r), (cx, cy + r)], fill=thin, width=2)
+
+    # 左上：一大一小对话气泡（Yes, and 的即兴对话）
+    bubble(245, 455, 230, 130, tail=1, s=1.0)
+    bubble(420, 635, 140, 82, tail=-1, s=.75)
+    # 右上：一喜一悲双面面具
+    mask(1320, 430, 1.05, +1)
+    mask(1460, 585, .72, -1)
+    # 左中：飞出的卡片与星芒
+    card(190, 980, 90, 126, -16, "star", 1.0)
+    card(320, 1120, 76, 106, 18, "heart", .85)
+    card(110, 1180, 64, 90, -28, "ask", .75)
+    # 右中：即兴流动波浪与火花
+    for k, y0 in enumerate((900, 945, 990)):
+        pts = [(1270 + i * 14, y0 + 12 * math.sin(i * .55 + k * .8)) for i in range(18)]
+        d.line(pts, fill=thin if k else line, width=max(2, 3), joint="curve")
+    star(1410, 1130, 24)
+    spark(1250, 1210, 16)
+    spark(1480, 800, 13)
+    spark(470, 800, 12)
+    for x, y, r in [(350, 720, 4), (1220, 720, 5), (130, 720, 4), (1490, 1240, 4)]:
+        d.ellipse([x - r, y - r, x + r, y + r], fill=thin)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
 def add_backdrop(bg, cfg):
     """人物下层的几何色块衬底，参考杂志封面做法。"""
     kind = cfg.get("backdrop", "none")
@@ -999,6 +1106,8 @@ def build_background(gid, g, person, cfg):
         bg = add_boardgame_doodles(bg, theme_colors(cfg))
     elif cfg.get("doodles") == "hospice":
         bg = add_hospice_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "improv":
+        bg = add_improv_doodles(bg, theme_colors(cfg))
     bg = add_backdrop(bg, cfg)
 
     th = cfg["personHeight"]

@@ -481,5 +481,31 @@
     "bioTop": 1490,
     "socialTop": 1834,
     "repairCutout": true
+  },
+  "tanmengxing-s38": {
+    "source": "source-tanmengxing.jpg",
+    "serial": "S38",
+    "topic": "死亡即兴",
+    "topicEn": "Death Improv",
+    "doodles": "improv",
+    "name": "谭梦醒",
+    "nameEn": "Tan Mengxing",
+    "bio": "死亡即兴发起人 · 即兴引导师\n在全国开展 200 多场不同主题的生命教育活动\n开发《死亡即兴带领人培训》《遗愿清单技术工作坊》《生前葬礼规划师》\n《把电影设计成一场生命教育工作坊》《人生进化论》《用有趣的方式跟孩子聊死亡》\n《生命仪式设计师》等多门系统课程",
+    "socials": [
+      {
+        "label": "公众号",
+        "value": "死亡即兴"
+      },
+      {
+        "label": "小红书",
+        "value": "死亡即兴"
+      }
+    ],
+    "personTop": 280,
+    "personHeight": 1800,
+    "bioFontSize": 36,
+    "bioTop": 1490,
+    "socialTop": 1834,
+    "repairCutout": true
   }
 }
