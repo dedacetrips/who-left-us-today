@@ -28,7 +28,7 @@ guests.json 字段：
   theme         主题：dark(默认深底白字) / light(浅底 + textColor 文字)
   bgColor       light 主题底色，默认 #EAE9E5
   textColor     light 主题文字色，默认 #E1D57D
-  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树) / classroom(分龄生命教育·课桌书本上课) / farewell(生前葬礼体验·空椅花束信笺) / boardgame(生命桌游·棋盘骰子棋子卡牌)
+  doodles       背景简笔画：none(默认) / cafe(咖啡馆) / support(心理支持·围坐咨询) / book(真人图书馆·书本) / memorial(生命终章·纽扣生命树) / classroom(分龄生命教育·课桌书本上课) / farewell(生前葬礼体验·空椅花束信笺) / boardgame(生命桌游·棋盘骰子棋子卡牌) / hospice(安宁疗护·双手烛光十字枝叶)
   personColor   人物色彩：gray(默认黑白) / color(保留原图彩色)
   outlineColor  人物描边色，默认 #FFFFFF 白色
   outlineSolid  描边是否加实（淡化区域也保持实色），默认 false
@@ -846,6 +846,105 @@ def add_boardgame_doodles(bg, colors):
     return bg
 
 
+def add_hospice_doodles(bg, colors):
+    """安宁疗护主题简笔画：托举的双手、烛光、照护十字、心与枝叶。"""
+    import math
+    rgb = colors["texture"]
+    scale = colors["textureScale"]
+    def stroke(alpha):
+        return (*rgb, int(255 * alpha * max(scale, .8)))
+
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    line = stroke(.34)
+    thin = stroke(.26)
+
+    def candle(cx, cy, s):
+        """烛台与烛火：短烛 + 火焰 + 光芒。"""
+        w, h = 26 * s, 78 * s
+        d.rounded_rectangle([cx - w / 2, cy, cx + w / 2, cy + h], radius=5 * s,
+                            outline=line, width=max(2, int(3 * s)))
+        d.line([(cx - w, cy + h), (cx + w, cy + h)], fill=line, width=max(2, int(3 * s)))
+        d.line([(cx, cy + h), (cx, cy + h + 14 * s)], fill=thin, width=max(2, int(3 * s)))
+        # 火焰
+        pts = []
+        for i in range(0, 40):
+            t = i / 39 * 2 * math.pi
+            x = 14 * s * math.sin(t) * (1 - .25 * math.cos(t))
+            y = -22 * s + 22 * s * math.cos(t) - 6 * s * math.sin(2 * t)
+            pts.append((cx + x, cy + y))
+        d.line(pts, fill=line, width=max(2, int(3 * s)), joint="curve")
+        for a in (-60, -30, 0, 30, 60):
+            rad = math.radians(a - 90)
+            d.line([(cx + 26 * s * math.cos(rad), cy - 22 * s + 26 * s * math.sin(rad)),
+                    (cx + 38 * s * math.cos(rad), cy - 22 * s + 38 * s * math.sin(rad))],
+                   fill=thin, width=max(2, int(2 * s)))
+
+    def hands(cx, cy, s):
+        """托举的双手：两条相对弧线 + 指节。"""
+        for side in (-1, 1):
+            pts = []
+            for i in range(0, 24):
+                t = i / 23
+                x = cx + side * (10 + 78 * t) * s
+                y = cy + (34 * t * t - 8 * t) * s
+                pts.append((x, y))
+            d.line(pts, fill=line, width=max(2, int(4 * s)), joint="curve")
+            for k in range(3):
+                fx = cx + side * (34 + k * 18) * s
+                d.line([(fx, cy + (6 + k * 4) * s), (fx + side * 10 * s, cy - (12 - k * 3) * s)],
+                       fill=thin, width=max(2, int(2.5 * s)))
+        # 掌心上方的小心
+        heart(cx, cy - 26 * s, .55 * s)
+
+    def heart(cx, cy, s):
+        pts = []
+        for i in range(0, 64):
+            t = i / 63 * 2 * math.pi
+            x = 16 * math.sin(t) ** 3
+            y = 13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)
+            pts.append((cx + x * s, cy - y * s))
+        d.line(pts, fill=line, width=max(2, int(3 * s)), joint="curve")
+
+    def care_cross(cx, cy, s):
+        """照护十字：圆圈内圆角十字。"""
+        r = 44 * s
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=line, width=max(2, int(3 * s)))
+        d.rounded_rectangle([cx - 8 * s, cy - 24 * s, cx + 8 * s, cy + 24 * s],
+                            radius=3 * s, outline=thin, width=max(2, int(3 * s)))
+        d.rounded_rectangle([cx - 24 * s, cy - 8 * s, cx + 24 * s, cy + 8 * s],
+                            radius=3 * s, outline=thin, width=max(2, int(3 * s)))
+
+    def branch(cx, cy, s, flip=1):
+        """安详枝叶：弯枝 + 对称叶片。"""
+        pts = [(cx + flip * (i * 11) * s, cy + (52 - i * i * 1.5) * s) for i in range(0, 9)]
+        d.line(pts, fill=line, width=max(2, int(3 * s)), joint="curve")
+        for i in range(1, 8):
+            px, py = pts[i]
+            for side in (-1, 1):
+                ex = px + flip * side * 22 * s
+                ey = py - 14 * s
+                d.arc([min(px, ex), min(py, ey) - 6 * s, max(px, ex), max(py, ey) + 6 * s],
+                      start=200 if side < 0 else 340, end=340 if side < 0 else 160,
+                      fill=thin, width=max(2, int(2.5 * s)))
+
+    # 左上：双手托举；右上：烛光
+    hands(220, 480, 1.05)
+    candle(1370, 460, 1.1)
+    # 左中：照护十字 + 枝叶
+    care_cross(170, 980, 1.0)
+    branch(180, 1240, .9, flip=1)
+    # 右中：心 + 枝叶
+    heart(1380, 980, 1.15)
+    branch(1420, 1240, .9, flip=-1)
+    # 底部散点小星
+    for x, y, r in [(330, 720, 5), (1250, 700, 6), (130, 700, 4), (1470, 800, 4)]:
+        d.ellipse([x - r, y - r, x + r, y + r], fill=thin)
+
+    bg.alpha_composite(layer)
+    return bg
+
+
 def add_backdrop(bg, cfg):
     """人物下层的几何色块衬底，参考杂志封面做法。"""
     kind = cfg.get("backdrop", "none")
@@ -898,6 +997,8 @@ def build_background(gid, g, person, cfg):
         bg = add_farewell_doodles(bg, theme_colors(cfg))
     elif cfg.get("doodles") == "boardgame":
         bg = add_boardgame_doodles(bg, theme_colors(cfg))
+    elif cfg.get("doodles") == "hospice":
+        bg = add_hospice_doodles(bg, theme_colors(cfg))
     bg = add_backdrop(bg, cfg)
 
     th = cfg["personHeight"]

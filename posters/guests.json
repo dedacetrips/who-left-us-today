@@ -455,5 +455,31 @@
     "bioTop": 1490,
     "socialTop": 1834,
     "repairCutout": true
+  },
+  "lulin-s37": {
+    "source": "source-lulin.jpg",
+    "serial": "S37",
+    "topic": "安宁疗护",
+    "topicEn": "Palliative Care",
+    "doodles": "hospice",
+    "name": "卢林",
+    "nameEn": "Lu Lin",
+    "bio": "「宁安宁·生命关怀」品牌发起人\n江苏硅基生命科技有限公司｜南京市安宜养老服务中心\n终末期老人一体化服务平台创建者\n新一代殡葬人\n养老社工 · 医务社工 · 殡葬社工模式",
+    "socials": [
+      {
+        "label": "公众号",
+        "value": "宁安宁"
+      },
+      {
+        "label": "小红书",
+        "value": "宁安宁福寿缘"
+      }
+    ],
+    "personTop": 360,
+    "personHeight": 1650,
+    "bioFontSize": 38,
+    "bioTop": 1490,
+    "socialTop": 1834,
+    "repairCutout": true
   }
 }
