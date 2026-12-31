@@ -22,6 +22,10 @@ html,body{margin:0;padding:0;scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.16;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E")}
+.svg-defs{position:absolute;width:0;height:0;overflow:hidden}
+.doodle-wall{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+section{position:relative;isolation:isolate;overflow:hidden}
+.sec-doodle{position:absolute;z-index:-1;pointer-events:none;overflow:visible}
 ::selection{background:var(--sand-deep);color:var(--ink)}
 a{color:inherit;text-decoration:none}
 button{font:inherit}
@@ -46,7 +50,7 @@ button{font:inherit}
 .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 26px}
 section{padding:78px 0;border-bottom:1px solid var(--line)}
 section:last-of-type{border-bottom:0}
-.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin:0 0 20px;position:relative;z-index:1}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,11vw,128px);line-height:1.08;margin:0 0 14px;letter-spacing:.04em}
 h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4.6vw,46px);line-height:1.3;margin:0 0 16px}
 h3{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.5;margin:0 0 10px}
@@ -56,7 +60,7 @@ p{margin:0 0 16px}
 .hero{padding-top:0;padding-bottom:0;border-bottom:0;position:relative;overflow:hidden}
 .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;
   padding:96px 0 90px;position:relative;z-index:1}
-.hero-doodle{position:absolute;right:-40px;top:30px;width:520px;height:520px;opacity:.19;pointer-events:none;z-index:0}
+.hero-doodle{position:absolute;right:-40px;top:30px;width:520px;height:520px;opacity:.85;pointer-events:none;z-index:0}
 .hero-en{font-family:var(--mono);font-size:12px;letter-spacing:.42em;color:var(--ink-3);margin:0 0 22px}
 .hero .lead{font-family:var(--serif);font-size:clamp(21px,3vw,30px);line-height:1.7;color:var(--ink-2);margin:0 0 30px;max-width:26ch}
 .hero-meta{border-top:1px solid var(--line-2);padding-top:22px;display:flex;flex-direction:column;gap:12px}
@@ -149,7 +153,8 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
 
 @media(max-width:980px){
   .hero-inner,.intro-grid,.join-grid{grid-template-columns:1fr;gap:36px;padding:64px 0}
-  .hero-doodle{right:-120px;top:0;width:420px;height:420px}
+  .hero-doodle{right:-120px;top:0;width:420px;height:420px;opacity:.65}
+  .sec-doodle{opacity:.6}
   .poster-grid{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr}
   .qr-box{max-width:300px}
@@ -162,7 +167,8 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
   .wrap{padding:0 18px}
   section{padding:56px 0}
   .hero-inner{padding:52px 0}
-  .hero-doodle{opacity:.10}
+  .hero-doodle{opacity:.36}
+  .sec-doodle{opacity:.18}
   .poster-grid{gap:12px}
   .poster-card{padding:7px 7px 0}
   .poster-meta{padding:10px 2px 12px}
@@ -172,6 +178,133 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
 </style>
 </head>
 <body>
+
+<!-- 海报简笔画元素库：咖啡杯、气泡、心、书、生命树、纽扣、棋盘、骰子、棋子、卡牌、烛光、双手、十字、枝叶、面具、星芒、空椅、花束、信笺、相框、围坐小人 -->
+<svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <g id="d-cup" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="60" cy="92" rx="36" ry="8"/><path d="M32 48 L38 84 Q60 91 82 84 L88 48"/>
+      <ellipse cx="60" cy="48" rx="28" ry="8"/><path d="M86 54 A16 16 0 0 1 86 78"/>
+      <path d="M48 36 q-6 -8 2 -16 q6 -7 0 -14"/><path d="M60 34 q-6 -8 2 -16 q6 -7 0 -14"/><path d="M72 36 q-6 -8 2 -16 q6 -7 0 -14"/>
+    </g>
+    <g id="d-bean" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+      <ellipse cx="60" cy="60" rx="26" ry="15" transform="rotate(-18 60 60)"/>
+      <path d="M39 66 Q60 54 81 54"/>
+    </g>
+    <g id="d-bubble" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="14" y="18" width="92" height="58" rx="16"/><path d="M44 76 L52 95 L67 76"/>
+      <circle cx="42" cy="47" r="3" fill="currentColor" stroke="none"/><circle cx="60" cy="47" r="3" fill="currentColor" stroke="none"/><circle cx="78" cy="47" r="3" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="d-heart" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M60 100 C60 100 16 73 16 46 C16 30 29 20 43 20 C52 20 57 25 60 31 C63 25 68 20 77 20 C91 20 104 30 104 46 C104 73 60 100 60 100 Z"/>
+    </g>
+    <g id="d-book" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M60 32 L15 22 L15 82 L60 96 L105 82 L105 22 Z"/><path d="M60 32 V96"/>
+      <path d="M26 42 L50 46 M26 56 L50 60 M70 46 L94 42 M70 60 L94 56"/>
+    </g>
+    <g id="d-stack" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="18" y="76" width="84" height="16" rx="3"/><rect x="24" y="58" width="76" height="16" rx="3"/><rect x="30" y="40" width="64" height="16" rx="3"/>
+      <path d="M25 84 H95 M31 66 H93 M37 48 H87"/>
+    </g>
+    <g id="d-tree" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="40" cy="42" r="18"/><circle cx="80" cy="42" r="18"/><circle cx="60" cy="26" r="20"/><circle cx="60" cy="54" r="16"/>
+      <path d="M60 66 V110 M60 90 L38 76 M60 84 L82 70"/><path d="M28 110 Q60 122 92 110"/>
+    </g>
+    <g id="d-button" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="60" cy="60" r="38"/><circle cx="60" cy="60" r="27"/>
+      <circle cx="48" cy="48" r="4" fill="currentColor" stroke="none"/><circle cx="72" cy="48" r="4" fill="currentColor" stroke="none"/>
+      <circle cx="48" cy="72" r="4" fill="currentColor" stroke="none"/><circle cx="72" cy="72" r="4" fill="currentColor" stroke="none"/>
+      <path d="M48 48 L72 72 M72 48 L48 72"/>
+    </g>
+    <g id="d-board" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="16" y="16" width="88" height="88"/>
+      <path d="M38 16 V104 M60 16 V104 M82 16 V104 M16 38 H104 M16 60 H104 M16 82 H104"/>
+      <circle cx="27" cy="27" r="3" fill="currentColor" stroke="none"/><circle cx="71" cy="27" r="3" fill="currentColor" stroke="none"/>
+      <circle cx="49" cy="49" r="3" fill="currentColor" stroke="none"/><circle cx="93" cy="49" r="3" fill="currentColor" stroke="none"/>
+      <circle cx="27" cy="71" r="3" fill="currentColor" stroke="none"/><circle cx="71" cy="71" r="3" fill="currentColor" stroke="none"/>
+      <circle cx="49" cy="93" r="3" fill="currentColor" stroke="none"/><circle cx="93" cy="93" r="3" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="d-die" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="26" y="26" width="68" height="68" rx="9" transform="rotate(14 60 60)"/>
+      <g fill="currentColor" stroke="none" transform="rotate(14 60 60)">
+        <circle cx="44" cy="44" r="5"/><circle cx="76" cy="44" r="5"/><circle cx="60" cy="60" r="5"/><circle cx="44" cy="76" r="5"/><circle cx="76" cy="76" r="5"/>
+      </g>
+    </g>
+    <g id="d-meeple" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="60" cy="26" r="13"/><path d="M52 41 L28 58 M68 41 L92 58"/>
+      <path d="M42 58 L34 102 L86 102 L78 58 Z"/>
+    </g>
+    <g id="d-cards" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="30" width="50" height="70" rx="6" transform="rotate(-12 49 65)"/>
+      <rect x="46" y="28" width="50" height="70" rx="6" transform="rotate(12 71 63)"/>
+      <rect x="35" y="24" width="50" height="70" rx="6"/><circle cx="60" cy="59" r="9"/>
+    </g>
+    <g id="d-candle" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="48" y="48" width="24" height="48" rx="4"/><path d="M34 96 H86 M60 96 V108"/>
+      <path d="M60 16 C74 30 72 41 60 44 C48 41 46 30 60 16 Z"/>
+      <path d="M36 28 L28 22 M84 28 L92 22 M28 46 L19 46 M92 46 L101 46"/>
+    </g>
+    <g id="d-hands" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 76 Q38 90 56 78 M108 76 Q82 90 64 78"/>
+      <path d="M32 84 L27 64 M44 87 L42 67 M88 84 L93 64 M76 87 L78 67"/>
+      <path d="M60 64 C60 64 43 53 43 42 C43 35 48 31 54 31 C57 31 59 33 60 36 C61 33 63 31 66 31 C72 31 77 35 77 42 C77 53 60 64 60 64 Z"/>
+    </g>
+    <g id="d-cross" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="60" cy="60" r="38"/><rect x="53" y="36" width="14" height="48" rx="3"/><rect x="36" y="53" width="48" height="14" rx="3"/>
+    </g>
+    <g id="d-branch" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 100 Q58 82 104 18"/>
+      <path d="M36 90 Q26 68 46 64 Q52 78 36 90 M56 78 Q44 54 66 50 Q72 64 56 78 M76 58 Q66 34 88 30 Q94 44 76 58"/>
+      <path d="M44 84 Q64 82 70 94 Q54 100 44 84 M66 64 Q86 62 92 74 Q76 80 66 64"/>
+    </g>
+    <g id="d-mask" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="60" cy="60" rx="36" ry="46"/>
+      <path d="M38 48 Q45 40 52 48 M68 48 Q75 40 82 48"/>
+      <path d="M42 76 Q60 92 78 76"/>
+    </g>
+    <g id="d-star" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M60 14 L68 46 L102 60 L68 74 L60 106 L52 74 L18 60 L52 46 Z"/>
+    </g>
+    <g id="d-chair" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="32" y="22" width="56" height="46" rx="8"/><path d="M48 28 V62 M72 28 V62"/>
+      <path d="M24 76 H96 M34 78 L30 110 M86 78 L90 110"/><path d="M60 22 L48 8 M60 22 L72 8"/>
+    </g>
+    <g id="d-bouquet" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <g><circle cx="42" cy="42" r="5"/><circle cx="42" cy="30" r="5"/><circle cx="42" cy="54" r="5"/><circle cx="30" cy="42" r="5"/><circle cx="54" cy="42" r="5"/></g>
+      <g><circle cx="78" cy="34" r="5"/><circle cx="78" cy="22" r="5"/><circle cx="78" cy="46" r="5"/><circle cx="66" cy="34" r="5"/><circle cx="90" cy="34" r="5"/></g>
+      <g><circle cx="60" cy="62" r="5"/><circle cx="60" cy="50" r="5"/><circle cx="60" cy="74" r="5"/><circle cx="48" cy="62" r="5"/><circle cx="72" cy="62" r="5"/></g>
+      <path d="M42 54 L60 96 M78 46 L60 96 M60 74 L60 96"/><rect x="46" y="88" width="28" height="12" rx="3"/>
+    </g>
+    <g id="d-letter" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="18" y="30" width="84" height="60" rx="6"/><path d="M18 30 L60 60 L102 30"/>
+      <path d="M32 76 H88 M32 84 H72"/>
+    </g>
+    <g id="d-frame" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="16" width="72" height="88" rx="4"/><rect x="32" y="24" width="56" height="64"/>
+      <circle cx="60" cy="48" r="9"/><path d="M42 80 Q60 60 78 80"/>
+    </g>
+    <g id="d-people" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="30" cy="46" r="10"/><path d="M30 56 L34 86 M20 88 L44 88 M16 86 L8 94 M44 86 L52 94"/>
+      <circle cx="90" cy="46" r="10"/><path d="M90 56 L86 86 M76 88 L100 88 M76 86 L68 94 M100 86 L108 94"/>
+      <path d="M60 62 C60 62 48 54 48 46 C48 41 52 38 56 38 C58 38 59 40 60 42 C61 40 62 38 64 38 C68 38 72 41 72 46 C72 54 60 62 60 62 Z"/>
+    </g>
+    <g id="d-waves" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 42 q12 -10 24 0 t24 0 t24 0 t24 0"/><path d="M12 60 q12 -10 24 0 t24 0 t24 0 t24 0"/><path d="M12 78 q12 -10 24 0 t24 0 t24 0 t24 0"/>
+    </g>
+    <pattern id="doodlePattern" width="460" height="460" patternUnits="userSpaceOnUse">
+      <use href="#d-bean" x="20" y="26" width="44" height="44" style="color:#8B7965;opacity:.13"/>
+      <use href="#d-star" x="360" y="30" width="38" height="38" style="color:#B45A3F;opacity:.12"/>
+      <use href="#d-cup" x="185" y="90" width="62" height="62" style="color:#2A2018;opacity:.10"/>
+      <use href="#d-die" x="30" y="185" width="50" height="50" style="color:#8C6A3F;opacity:.11"/>
+      <use href="#d-bubble" x="330" y="190" width="64" height="64" style="color:#4A6B5D;opacity:.11"/>
+      <use href="#d-heart" x="170" y="280" width="46" height="46" style="color:#B45A3F;opacity:.11"/>
+      <use href="#d-book" x="380" y="340" width="60" height="60" style="color:#2A2018;opacity:.09"/>
+      <use href="#d-candle" x="30" y="365" width="52" height="52" style="color:#8C6A3F;opacity:.11"/>
+      <use href="#d-branch" x="215" y="395" width="60" height="60" style="color:#4A6B5D;opacity:.10"/>
+    </pattern>
+  </defs>
+</svg>
+<svg class="doodle-wall" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#doodlePattern)"/></svg>
 
 <header class="topbar">
   <div class="brand">
@@ -192,12 +325,15 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
 
 <main class="wrap">
   <section class="hero">
-    <svg class="hero-doodle" viewBox="0 0 520 520" fill="none" stroke="#2A2018" stroke-width="2" aria-hidden="true">
-      <circle cx="360" cy="160" r="120"/><path d="M360 60v200M260 160h200"/>
-      <path d="M90 250h120a20 20 0 0 1 20 20v50a20 20 0 0 1-20 20h-65l-30 26v-26H90a20 20 0 0 1-20-20v-50a20 20 0 0 1 20-20z"/>
-      <path d="M125 285h70M125 310h45"/>
-      <path d="M300 380c-14 0-26 10-26 24 0 18 26 34 26 34s26-16 26-34c0-14-12-24-26-24z"/>
-      <path d="M420 350l10 22 24 3-18 16 4 24-20-12-20 12 4-24-18-16 24-3z"/>
+    <svg class="hero-doodle" viewBox="0 0 520 520" aria-hidden="true">
+      <use href="#d-bubble" x="20" y="28" width="200" height="200" style="color:#2A2018;opacity:.34"/>
+      <use href="#d-mask" x="310" y="10" width="160" height="160" style="color:#5B6B8A;opacity:.30"/>
+      <use href="#d-die" x="46" y="240" width="116" height="116" style="color:#8C6A3F;opacity:.30"/>
+      <use href="#d-bubble" x="245" y="200" width="118" height="118" style="color:#B45A3F;opacity:.28"/>
+      <use href="#d-cards" x="335" y="335" width="130" height="130" style="color:#4A6B5D;opacity:.28"/>
+      <use href="#d-heart" x="155" y="378" width="96" height="96" style="color:#B45A3F;opacity:.30"/>
+      <use href="#d-star" x="425" y="250" width="76" height="76" style="color:#B45A3F;opacity:.32"/>
+      <use href="#d-bean" x="8" y="170" width="52" height="52" style="color:#8B7965;opacity:.28"/>
     </svg>
     <div class="hero-inner">
       <div>
@@ -227,6 +363,16 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
   <div class="hero-band" aria-hidden="true"></div>
 
   <section id="about">
+    <svg class="sec-doodle" style="left:-24px;top:24px;width:260px;height:260px" viewBox="0 0 260 260" aria-hidden="true">
+      <use href="#d-book" x="0" y="0" width="126" height="126" style="color:#2A2018;opacity:.15"/>
+      <use href="#d-stack" x="130" y="115" width="102" height="102" style="color:#8C6A3F;opacity:.14"/>
+      <use href="#d-bubble" x="6" y="148" width="94" height="94" style="color:#B45A3F;opacity:.14"/>
+    </svg>
+    <svg class="sec-doodle" style="right:-16px;bottom:10px;width:270px;height:270px" viewBox="0 0 270 270" aria-hidden="true">
+      <use href="#d-tree" x="130" y="0" width="136" height="136" style="color:#4A6B5D;opacity:.16"/>
+      <use href="#d-button" x="0" y="18" width="92" height="92" style="color:#8C6A3F;opacity:.14"/>
+      <use href="#d-letter" x="18" y="150" width="126" height="126" style="color:#2A2018;opacity:.13"/>
+    </svg>
     <p class="kicker">01 / ABOUT / 关于活动</p>
     <div class="intro-grid">
       <div class="intro-copy">
@@ -252,6 +398,26 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
   </section>
 
   <section id="guests">
+    <svg class="sec-doodle" style="left:-28px;top:16px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-board" x="0" y="0" width="124" height="124" style="color:#8C6A3F;opacity:.15"/>
+      <use href="#d-die" x="132" y="26" width="86" height="86" style="color:#8C6A3F;opacity:.14"/>
+      <use href="#d-meeple" x="30" y="136" width="92" height="92" style="color:#B45A3F;opacity:.14"/>
+    </svg>
+    <svg class="sec-doodle" style="right:-24px;top:24px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-candle" x="140" y="0" width="96" height="96" style="color:#B45A3F;opacity:.15"/>
+      <use href="#d-hands" x="0" y="40" width="136" height="136" style="color:#4A6B5D;opacity:.15"/>
+      <use href="#d-cross" x="110" y="136" width="92" height="92" style="color:#4A6B5D;opacity:.13"/>
+    </svg>
+    <svg class="sec-doodle" style="left:-20px;bottom:10px;width:240px;height:240px" viewBox="0 0 240 240" aria-hidden="true">
+      <use href="#d-chair" x="0" y="0" width="110" height="110" style="color:#2A2018;opacity:.14"/>
+      <use href="#d-bouquet" x="116" y="72" width="116" height="116" style="color:#B45A3F;opacity:.14"/>
+      <use href="#d-cup" x="16" y="126" width="96" height="96" style="color:#8B7965;opacity:.14"/>
+    </svg>
+    <svg class="sec-doodle" style="right:-20px;bottom:8px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-mask" x="0" y="6" width="116" height="116" style="color:#5B6B8A;opacity:.15"/>
+      <use href="#d-cards" x="128" y="34" width="104" height="104" style="color:#4A6B5D;opacity:.13"/>
+      <use href="#d-star" x="46" y="136" width="86" height="86" style="color:#B45A3F;opacity:.15"/>
+    </svg>
     <p class="kicker">02 / GUESTS / 分享嘉宾海报</p>
     <div class="section-head">
       <h2>八位嘉宾，八张海报</h2>
@@ -261,6 +427,16 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
   </section>
 
   <section id="how">
+    <svg class="sec-doodle" style="left:-26px;top:26px;width:240px;height:240px" viewBox="0 0 240 240" aria-hidden="true">
+      <use href="#d-die" x="0" y="0" width="98" height="98" style="color:#8C6A3F;opacity:.14"/>
+      <use href="#d-meeple" x="118" y="30" width="96" height="96" style="color:#B45A3F;opacity:.14"/>
+      <use href="#d-waves" x="10" y="132" width="160" height="90" style="color:#5B6B8A;opacity:.14"/>
+    </svg>
+    <svg class="sec-doodle" style="right:-18px;bottom:12px;width:230px;height:230px" viewBox="0 0 230 230" aria-hidden="true">
+      <use href="#d-people" x="0" y="0" width="126" height="126" style="color:#2A2018;opacity:.14"/>
+      <use href="#d-star" x="132" y="26" width="88" height="88" style="color:#B45A3F;opacity:.14"/>
+      <use href="#d-heart" x="46" y="126" width="86" height="86" style="color:#B45A3F;opacity:.13"/>
+    </svg>
     <p class="kicker">03 / HOW TO JOIN / 参加方式</p>
     <div class="section-head">
       <h2>不需要报名，搜索就能看</h2>
@@ -287,6 +463,15 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
   </section>
 
   <section id="wechat">
+    <svg class="sec-doodle" style="left:-22px;top:22px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-people" x="0" y="0" width="136" height="136" style="color:#4A6B5D;opacity:.15"/>
+      <use href="#d-bubble" x="122" y="42" width="112" height="112" style="color:#B45A3F;opacity:.14"/>
+    </svg>
+    <svg class="sec-doodle" style="right:-16px;bottom:10px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-branch" x="0" y="0" width="130" height="130" style="color:#4A6B5D;opacity:.15"/>
+      <use href="#d-candle" x="136" y="20" width="98" height="98" style="color:#B45A3F;opacity:.14"/>
+      <use href="#d-heart" x="54" y="138" width="92" height="92" style="color:#B45A3F;opacity:.14"/>
+    </svg>
     <p class="kicker">04 / COMMUNITY / 活动交流微信群</p>
     <div class="join-grid">
       <div class="join-copy">
@@ -302,7 +487,7 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
       </div>
       <div>
         <div class="qr-box">
-          <img src="assets/life-night-group-qr.png" alt="生命之夜·生命教育｜死亡议题活动 微信群二维码" loading="lazy">
+          <img src="assets/life-night-group-qr.png" alt="生命之夜·生命教育｜死亡议题活动 微信群二维码">
           <p class="qr-cap">生命之夜·生命教育｜死亡议题活动</p>
         </div>
       </div>
