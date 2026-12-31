@@ -119,6 +119,25 @@ p{margin:0 0 16px}
 .step-note{margin-top:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--sand);
   font-family:var(--serif);font-size:14px;line-height:1.9;color:var(--ink-2)}
 
+/* ── 共创传播 ── */
+.co-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.co-main h3{font-size:24px;margin-bottom:16px}
+.co-lead{font-family:var(--serif);font-size:16px;line-height:2;color:var(--ink-2)}
+.co-tags{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 22px}
+.co-tags span{border:1px solid var(--line-2);background:var(--paper-2);padding:6px 13px;font-size:12px;color:var(--ink-2);letter-spacing:.03em}
+.co-note{font-size:13px;line-height:1.9;color:var(--ink-3);border-top:1px solid var(--line);padding-top:16px}
+.co-note strong{color:var(--accent-2);font-weight:600}
+.co-card{border:1px solid var(--line-2);background:var(--paper-2);padding:28px 26px;box-shadow:10px 12px 0 rgba(42,32,24,.06)}
+.co-card-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--accent);margin-bottom:12px}
+.co-card-title{font-family:var(--serif);font-size:22px;line-height:1.45;margin-bottom:20px}
+.co-drive{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:14px}
+.co-drive-k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--ink-3)}
+.co-drive code{font-family:var(--mono);font-size:12px;line-height:1.7;color:var(--ink);word-break:break-all}
+.co-pwd{font-size:12px;line-height:1.8;color:var(--ink-3);margin:0 0 20px}
+.co-pwd strong{color:var(--ink);font-family:var(--mono);letter-spacing:.1em}
+.co-actions{display:flex;flex-wrap:wrap;gap:10px}
+.co-actions .btn{font-size:12px;padding:10px 16px;cursor:pointer}
+
 /* ── 微信群 ── */
 .join-grid{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}
 .join-copy .lead{font-family:var(--serif);font-size:clamp(20px,2.6vw,28px);line-height:1.65;margin:0 0 18px;color:var(--ink)}
@@ -152,7 +171,8 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
 .toast.show{opacity:1}
 
 @media(max-width:980px){
-  .hero-inner,.intro-grid,.join-grid{grid-template-columns:1fr;gap:36px;padding:64px 0}
+  .hero-inner,.intro-grid,.join-grid,.co-grid{grid-template-columns:1fr;gap:36px;padding:64px 0}
+  .co-grid{gap:32px;padding-top:56px;padding-bottom:56px}
   .hero-doodle{right:-120px;top:0;width:420px;height:420px;opacity:.65}
   .sec-doodle{opacity:.6}
   .poster-grid{grid-template-columns:repeat(2,1fr)}
@@ -348,6 +368,7 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
         <div class="hero-actions">
           <a class="btn primary" href="#how">怎么参加 ↓</a>
           <a class="btn" href="#guests">八位嘉宾海报</a>
+          <a class="btn" href="#cocreate">共创传播</a>
           <a class="btn" href="#wechat">活动交流微信群</a>
         </div>
       </div>
@@ -462,6 +483,46 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
     <p class="step-note">你可以只看一晚，也可以加入讨论；可以转发一张海报，也可以剪一段属于自己的生命之夜。</p>
   </section>
 
+  <section id="cocreate">
+    <svg class="sec-doodle" style="left:-26px;top:20px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-bubble" x="0" y="0" width="128" height="128" style="color:#B45A3F;opacity:.15"/>
+      <use href="#d-star" x="138" y="20" width="94" height="94" style="color:#8C6A3F;opacity:.14"/>
+    </svg>
+    <svg class="sec-doodle" style="right:-22px;bottom:10px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
+      <use href="#d-cards" x="0" y="0" width="112" height="112" style="color:#4A6B5D;opacity:.14"/>
+      <use href="#d-book" x="120" y="90" width="120" height="120" style="color:#2A2018;opacity:.13"/>
+      <use href="#d-heart" x="26" y="140" width="82" height="82" style="color:#B45A3F;opacity:.14"/>
+    </svg>
+    <p class="kicker">04 / CO-CREATE / 共创传播</p>
+    <div class="section-head">
+      <h2>任何人关注生命教育议题，都欢迎加入共创传播</h2>
+      <p class="desc">一次转发、一条笔记、一段视频，都可能让更多人开始认真谈论生命。让生命教育议题被更多人看见。</p>
+    </div>
+    <div class="co-grid">
+      <div class="co-main">
+        <h3>用你的账号，把这一晚带到更多人面前</h3>
+        <p class="co-lead">您可以用您的自媒体账号发布本次活动素材（已得到嘉宾授权），下载素材，上传到您的社交媒体。</p>
+        <div class="co-tags">
+          <span>公众号</span><span>小红书</span><span>抖音</span><span>微博</span><span>小宇宙</span><span>B站</span>
+        </div>
+        <p class="co-note">发布时带上 <strong>#生命之夜</strong>，也欢迎把内容同步到活动交流微信群。不限粉丝量，也不限形式，愿意让更多人关注生命教育议题，就已经是共创的一部分。</p>
+      </div>
+      <div class="co-card">
+        <div class="co-card-label">ACTIVITY KIT / 活动素材下载</div>
+        <div class="co-card-title">生命之夜·去中心…</div>
+        <div class="co-drive">
+          <span class="co-drive-k">百度网盘分享链接</span>
+          <code>https://pan.baidu.com/s/1nB6oAqVN_A4eluuqBPfC4Q?pwd=d1w9</code>
+        </div>
+        <p class="co-pwd">提取码：<strong>d1w9</strong><br>复制这段内容打开「百度网盘APP 即可获取」</p>
+        <div class="co-actions">
+          <a class="btn primary" href="https://pan.baidu.com/s/1nB6oAqVN_A4eluuqBPfC4Q?pwd=d1w9" target="_blank" rel="noopener">打开百度网盘 ↗</a>
+          <button type="button" class="btn" data-copy="活动素材百度网盘分享的文件：生命之夜·去中心… 链接:https://pan.baidu.com/s/1nB6oAqVN_A4eluuqBPfC4Q?pwd=d1w9 复制这段内容打开「百度网盘APP 即可获取」">复制分享文案</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="wechat">
     <svg class="sec-doodle" style="left:-22px;top:22px;width:250px;height:250px" viewBox="0 0 250 250" aria-hidden="true">
       <use href="#d-people" x="0" y="0" width="136" height="136" style="color:#4A6B5D;opacity:.15"/>
@@ -472,7 +533,7 @@ footer a:hover{color:var(--ink);border-bottom-color:var(--ink)}
       <use href="#d-candle" x="136" y="20" width="98" height="98" style="color:#B45A3F;opacity:.14"/>
       <use href="#d-heart" x="54" y="138" width="92" height="92" style="color:#B45A3F;opacity:.14"/>
     </svg>
-    <p class="kicker">04 / COMMUNITY / 活动交流微信群</p>
+    <p class="kicker">05 / COMMUNITY / 活动交流微信群</p>
     <div class="join-grid">
       <div class="join-copy">
         <h2>进来聊聊，一起把这一晚过完</h2>
@@ -558,13 +619,14 @@ document.addEventListener('keydown', e=>{
 
 const toast = document.getElementById('toast');
 function copyTag(txt){
-  const done = ()=>{ toast.textContent='已复制 '+txt; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),1800); };
+  const label = txt.length > 30 ? '已复制网盘分享文案' : '已复制 '+txt;
+  const done = ()=>{ toast.textContent=label; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),1800); };
   if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(txt).then(done).catch(fallback); }
   else fallback();
   function fallback(){
     const ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0';
     document.body.appendChild(ta); ta.select();
-    try{ document.execCommand('copy'); done(); }catch(err){ toast.textContent='请手动复制 '+txt; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),2200); }
+    try{ document.execCommand('copy'); done(); }catch(err){ toast.textContent=txt.length > 30 ? '请手动复制网盘分享文案' : '请手动复制 '+txt; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),2200); }
     ta.remove();
   }
 }
