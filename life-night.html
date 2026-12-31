@@ -186,7 +186,7 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   <section id="guests">
     <p class="kicker" id="guestKicker">02 / 分享嘉宾</p>
     <h2 id="guestTitle">已完成海报的分享嘉宾</h2>
-    <p class="desc" id="guestDesc">按话题编号排序，空缺编号暂不展示。</p>
+    <p class="desc" id="guestDesc">按活动发布顺序排列，空缺编号暂不展示。</p>
     <div class="guest-grid" id="guestGrid"></div>
     <p class="guest-more" id="guestMore">更多嘉宾邀约中</p>
   </section>
@@ -306,16 +306,16 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
   ];
 
   const GUESTS = [
-    {sid:"S03", topic:"死亡咖啡馆", topicEn:"Death Cafe", name:"Bella（小刘）", nameEn:"Bella (Xiao Liu)", poster:"posters/bella-final-poster.png"},
-    {sid:"S06", topic:"真人图书馆", topicEn:"Human Library", name:"高娜（语嫣）", nameEn:"Gao Na (Yuyan)", poster:"posters/gaona-poster.png"},
-    {sid:"S16", topic:"心理精神社会支持", topicEn:"Psychological & Social Support", name:"高娜（语嫣）", nameEn:"Gao Na (Yuyan)", poster:"posters/gaona-s16-poster.png"},
     {sid:"S33", topic:"生命终章工作坊", topicEn:"Life's Final Chapter Workshop", name:"宋敏", nameEn:"Song Min", poster:"posters/songmin-s33-poster.png"},
-    {sid:"S34", topic:"分龄生命教育", topicEn:"Age-Specific Life Education", name:"周悦（眀砂）", nameEn:"Zhou Yue (Mingsha)", poster:"posters/zhouyue-s34-poster.png"},
-    {sid:"S35", topic:"生前葬礼体验", topicEn:"Live Funeral Experience", name:"一苇", nameEn:"Yi Wei", poster:"posters/yiwei-s35-poster.png"},
     {sid:"S02", topic:"生命桌游", topicEn:"Life Board Game", name:"顾洋", nameEn:"Gu Yang", poster:"posters/guyang-s36-poster.png"},
+    {sid:"S16", topic:"心理精神社会支持", topicEn:"Psychological & Social Support", name:"高娜（语嫣）", nameEn:"Gao Na (Yuyan)", poster:"posters/gaona-s16-poster.png"},
+    {sid:"S38", topic:"死亡即兴", topicEn:"Death Improv", name:"谭梦醒", nameEn:"Tan Mengxing", poster:"posters/tanmengxing-s38-poster.png"},
+    {sid:"S34", topic:"分龄生命教育", topicEn:"Age-Specific Life Education", name:"周悦（眀砂）", nameEn:"Zhou Yue (Mingsha)", poster:"posters/zhouyue-s34-poster.png"},
     {sid:"S37", topic:"安宁疗护", topicEn:"Palliative Care", name:"卢林", nameEn:"Lu Lin", poster:"posters/lulin-s37-poster.png"},
-    {sid:"S38", topic:"死亡即兴", topicEn:"Death Improv", name:"谭梦醒", nameEn:"Tan Mengxing", poster:"posters/tanmengxing-s38-poster.png"}
-  ].sort((a,b)=>Number(a.sid.replace(/\D/g,""))-Number(b.sid.replace(/\D/g,"")));
+    {sid:"S03", topic:"死亡咖啡馆", topicEn:"Death Cafe", name:"Bella（小刘）", nameEn:"Bella (Xiao Liu)", poster:"posters/bella-final-poster.png"},
+    {sid:"S35", topic:"生前葬礼体验", topicEn:"Live Funeral Experience", name:"一苇", nameEn:"Yi Wei", poster:"posters/yiwei-s35-poster.png"},
+    {sid:"S06", topic:"真人图书馆", topicEn:"Human Library", name:"高娜（语嫣）", nameEn:"Gao Na (Yuyan)", poster:"posters/gaona-poster.png"}
+  ];
 
   const P = {
     zh: [
@@ -351,7 +351,7 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
       storyQuote:"每年过年的最后一天，\n本来就是该想一想下一年怎么过的日子。",
       storyName:"所以我给它取名——生命之夜。",
       storyFoot:"一个晚上，让我了解：生命教育 · 生前规划 · 安宁疗护 · 临终陪伴 · 殡葬服务 · 哀伤支持",
-      guestKicker:"02 / 分享嘉宾", guestTitle:"已完成海报的分享嘉宾", guestDesc:"按话题编号排序，空缺编号暂不展示。", guestMore:"更多嘉宾邀约中",
+      guestKicker:"02 / 分享嘉宾", guestTitle:"已完成海报的分享嘉宾", guestDesc:"按活动发布顺序排列，空缺编号暂不展示。", guestMore:"更多嘉宾邀约中",
       speakerKicker:"03 / 招募讲者", speakerTitle:"关于死亡，我们或许需要知道的32件事。",
       speakerDesc:"如果你正在从事32件事之一，希望您可以与我们分享故事、经历、经验。",
       serviceNote:"S1—S32，等你来领其中一张。",
@@ -387,7 +387,7 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
       storyQuote:"The last day of the year is, after all, a day for thinking about how to live the next one.",
       storyName:"So I gave it a name — Life Night.",
       storyFoot:"In one evening, let me understand: life education · advance planning · palliative care · end-of-life companionship · funeral services · grief support",
-      guestKicker:"02 / SHARING GUESTS", guestTitle:"Sharing guests with finished posters", guestDesc:"Ordered by topic number; vacant numbers are omitted.", guestMore:"More guests are being invited",
+      guestKicker:"02 / SHARING GUESTS", guestTitle:"Sharing guests with finished posters", guestDesc:"Ordered as published for Life Night; vacant numbers are omitted.", guestMore:"More guests are being invited",
       speakerKicker:"03 / SPEAKERS", speakerTitle:"Thirty-two things we may need to know about death.",
       speakerDesc:"If you are working on one of these thirty-two things, we hope you can share your story, experience and lessons with us.",
       serviceNote:"S1—S32. Come and claim one of them.",
