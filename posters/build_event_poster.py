@@ -39,11 +39,8 @@ def make_background(bp, cfg):
     bg = bp.add_texture(bg, cfg['texture'], cfg)
     bg = bp.add_grain(bg.convert('RGB'), cfg['grain']).convert('RGBA')
     colors = bp.theme_colors(cfg)
-    colors['textureScale'] = 0.65
+    colors['textureScale'] = 1.0
     bg = bp.add_boardgame_doodles(bg, colors)
-    bg = bp.add_hospice_doodles(bg, colors)
-    bg = bp.add_improv_doodles(bg, colors)
-    bg = bp.add_cafe_doodles(bg, colors)
     return bg
 
 
@@ -62,69 +59,69 @@ def build_html(bg_uri, group_uri, web_uri, pan_uri):
 html,body{{width:1600px;height:2133px;overflow:hidden}}
 body{{font-family:"Noto Serif CJK SC","Songti SC",serif;color:#2A2018;
   background:#EDE0C8 url("{bg_uri}") center/cover no-repeat}}
-.sheet{{position:relative;width:1600px;height:2133px;padding:64px 78px 52px;display:flex;flex-direction:column}}
+.sheet{{position:relative;width:1600px;height:2133px;padding:48px 70px 44px;display:flex;flex-direction:column}}
 .serif{{font-family:"Noto Serif CJK SC","Songti SC",serif}}
 .mono{{font-family:"Noto Sans Mono CJK SC",Menlo,Consolas,monospace}}
 .sans{{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif}}
 
-.top-mark{{display:flex;justify-content:space-between;align-items:center;font-size:20px;
-  letter-spacing:.28em;color:#8B7965;border-bottom:1px solid #C7B294;padding-bottom:16px}}
-.top-mark .right{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:18px;letter-spacing:.14em}}
-.title{{text-align:center;margin:34px 0 10px}}
+.top-mark{{display:flex;justify-content:space-between;align-items:center;font-size:23px;
+  letter-spacing:.26em;color:#8B7965;border-bottom:1px solid #C7B294;padding-bottom:12px}}
+.top-mark .right{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:20px;letter-spacing:.14em}}
+.title{{text-align:center;margin:18px 0 6px}}
 .title h1{{font-family:"Ma Shan Zheng","Noto Serif CJK SC",cursive;font-weight:400;
-  font-size:168px;line-height:1.05;letter-spacing:18px;color:#2A2018}}
-.title .en{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:19px;letter-spacing:.42em;
-  color:#8B7965;margin-top:14px}}
-.date-line{{text-align:center;font-size:30px;letter-spacing:.14em;color:#8C4630;margin:22px 0 26px;font-weight:600}}
-.hash-row{{display:flex;align-items:center;justify-content:center;gap:26px;margin-bottom:26px}}
+  font-size:204px;line-height:1.03;letter-spacing:20px;color:#2A2018}}
+.title .en{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:22px;letter-spacing:.4em;
+  color:#8B7965;margin-top:10px}}
+.date-line{{text-align:center;font-size:36px;letter-spacing:.12em;color:#8C4630;margin:16px 0 20px;font-weight:600}}
+.hash-row{{display:flex;align-items:center;justify-content:center;gap:28px;margin-bottom:20px}}
 .hash{{background:#B45A3F;color:#FFF9F0;font-family:"Noto Sans Mono CJK SC",monospace;
-  font-size:38px;letter-spacing:.08em;padding:10px 30px}}
-.hash-note{{font-family:"Noto Sans CJK SC",sans-serif;font-size:24px;color:#57483A;letter-spacing:.04em}}
-.lead{{background:rgba(247,241,229,.74);border-left:3px solid #B45A3F;padding:24px 30px;
-  font-size:28px;line-height:1.9;color:#57483A;margin-bottom:34px}}
+  font-size:44px;letter-spacing:.08em;padding:10px 34px}}
+.hash-note{{font-family:"Noto Sans CJK SC",sans-serif;font-size:28px;color:#57483A;letter-spacing:.04em}}
+.lead{{background:rgba(247,241,229,.80);border-left:4px solid #B45A3F;padding:22px 28px;
+  font-size:33px;line-height:1.8;color:#57483A;margin-bottom:28px}}
 .lead em{{font-style:normal;color:#2A2018;font-weight:600}}
 
-.sec-head{{display:flex;align-items:baseline;gap:18px;margin-bottom:16px}}
-.sec-head .k{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:18px;letter-spacing:.22em;color:#B45A3F}}
-.sec-head h2{{font-size:36px;font-weight:600;letter-spacing:.06em;color:#2A2018}}
+.sec-head{{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}}
+.sec-head .k{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:21px;letter-spacing:.22em;color:#B45A3F}}
+.sec-head h2{{font-size:42px;font-weight:600;letter-spacing:.06em;color:#2A2018}}
 .sec-head .rule{{flex:1;height:1px;background:#C7B294}}
 
-.steps{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:36px}}
-.step{{background:rgba(247,241,229,.78);border:1px solid #C7B294;padding:24px 22px 26px;min-height:204px}}
-.step .no{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:17px;letter-spacing:.16em;color:#B45A3F;margin-bottom:10px}}
-.step h3{{font-size:26px;font-weight:600;margin-bottom:8px;color:#2A2018}}
-.step p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:20px;line-height:1.65;color:#57483A}}
+.steps{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:26px}}
+.step{{background:rgba(247,241,229,.84);border:1px solid #C7B294;padding:22px 22px 24px;min-height:205px}}
+.step .no{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:19px;letter-spacing:.16em;color:#B45A3F;margin-bottom:8px}}
+.step h3{{font-size:30px;font-weight:600;margin-bottom:8px;color:#2A2018}}
+.step p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:23px;line-height:1.6;color:#57483A}}
 .step strong{{color:#8C4630}}
 
-.cards{{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:34px}}
-.card{{background:rgba(247,241,229,.80);border:1px solid #C7B294;padding:26px 26px;display:flex;gap:20px;align-items:center}}
+.cards{{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:22px}}
+.card{{background:rgba(247,241,229,.84);border:1px solid #C7B294;padding:22px 28px;display:flex;gap:26px;align-items:center}}
 .card .txt{{flex:1;min-width:0}}
-.card .txt h3{{font-size:29px;font-weight:600;margin-bottom:10px;color:#2A2018}}
-.card .txt p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:20px;line-height:1.7;color:#57483A;margin-bottom:8px}}
-.card .txt .small{{font-size:17px;line-height:1.6;color:#8B7965;margin-bottom:0}}
-.qr{{width:214px;height:214px;flex:0 0 214px;background:#fff;border:1px solid #C7B294;padding:8px}}
+.card .txt h3{{font-size:36px;font-weight:600;margin-bottom:10px;color:#2A2018}}
+.card .txt p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:24px;line-height:1.65;color:#57483A;margin-bottom:8px}}
+.card .txt .small{{font-size:20px;line-height:1.6;color:#8B7965;margin-bottom:0}}
+.qr{{width:244px;height:244px;flex:0 0 244px;background:#fff;border:1px solid #C7B294;padding:8px}}
 .qr img{{width:100%;height:100%;display:block}}
-.qr-cap{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:15px;letter-spacing:.08em;
+.qr-cap{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:17px;letter-spacing:.06em;
   color:#8B7965;text-align:center;margin-top:6px}}
-.qr-wrap{{flex:0 0 214px}}
-.tags{{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}}
-.tags span{{border:1px solid #C7B294;background:#FFFDF8;padding:3px 9px;font-family:"Noto Sans CJK SC",sans-serif;
-  font-size:16px;color:#57483A}}
-.drive{{border-top:1px solid #DCCBB1;padding-top:10px;margin-top:8px}}
-.drive code{{display:block;font-family:"Noto Sans Mono CJK SC",monospace;font-size:14px;
-  line-height:1.55;color:#2A2018;white-space:nowrap}}
-.drive .pwd{{font-family:"Noto Sans CJK SC",sans-serif;font-size:17px;color:#8C4630;margin-top:4px}}
+.qr-wrap{{flex:0 0 244px}}
+.tags{{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}}
+.tags span{{border:1px solid #C7B294;background:#FFFDF8;padding:4px 12px;font-family:"Noto Sans CJK SC",sans-serif;
+  font-size:19px;color:#57483A}}
+.drive{{border-top:1px solid #DCCBB1;padding-top:8px;margin-top:6px}}
+.drive code{{display:block;font-family:"Noto Sans Mono CJK SC",monospace;font-size:17px;
+  line-height:1.5;color:#2A2018;white-space:nowrap}}
+.drive .pwd{{font-family:"Noto Sans CJK SC",sans-serif;font-size:20px;color:#8C4630;margin-top:3px}}
 
-.web-band{{background:rgba(247,241,229,.84);border:1px solid #C7B294;padding:24px 28px;
-  display:flex;align-items:center;gap:26px}}
-.web-band .qr{{width:210px;height:210px;flex:0 0 210px}}
-.web-band .info h3{{font-size:30px;font-weight:600;margin-bottom:10px;color:#2A2018}}
-.web-band .info p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:21px;line-height:1.7;color:#57483A}}
-.web-band .info .url{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:18px;color:#8C4630;margin-top:8px}}
+.web-band{{background:rgba(247,241,229,.88);border:1px solid #C7B294;padding:20px 28px;
+  display:flex;align-items:center;gap:28px}}
+.web-band .qr{{width:208px;height:208px;flex:0 0 208px}}
+.web-band .info h3{{font-size:36px;font-weight:600;margin-bottom:8px;color:#2A2018}}
+.web-band .info p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:24px;line-height:1.6;color:#57483A}}
+.web-band .info .url{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:20px;color:#8C4630;margin-top:6px}}
 
 .foot{{display:flex;justify-content:space-between;align-items:center;margin-top:auto;
-  padding-top:14px;border-top:1px solid #C7B294;font-size:18px;color:#8B7965;letter-spacing:.06em}}
-.foot .names{{font-size:16px;letter-spacing:.04em}}
+  padding-top:12px;border-top:1px solid #C7B294;font-size:20px;color:#8B7965;letter-spacing:.06em}}
+.foot .names{{font-size:18px;letter-spacing:.03em}}
 </style></head>
 <body><div class="sheet">
 
@@ -143,8 +140,7 @@ body{{font-family:"Noto Serif CJK SC","Songti SC",serif;color:#2A2018;
 
   <div class="lead">
     今天又到了一年最后一天了，可是一些伙伴却永远停留在了 2026 年。<br>
-    忙忙碌碌的一年，我们是时候想一想：<em>我是谁？我们从哪里来，我们终将到哪里去？</em><br>
-    面对生命，到底有哪些问题值得讨论？把这些分享连在一起，就是今晚的「生命之夜」。
+    忙忙碌碌的一年，我们是时候想一想：<em>我是谁？我们从哪里来，我们终将到哪里去？</em>
   </div>
 
   <div class="sec-head"><span class="k">01</span><h2>参与方式</h2><div class="rule"></div></div>
