@@ -174,11 +174,11 @@ body{{font-family:"Noto Serif CJK SC","Songti SC",serif;color:#2A2018;
         <div class="tags"><span>公众号</span><span>小红书</span><span>抖音</span><span>微博</span><span>小宇宙</span><span>B站</span></div>
         <div class="drive">
           <code>pan.baidu.com/s/1nB6oAqVN_A4eluuqBPfC4Q?pwd=d1w9</code>
-          <div class="pwd">提取码 d1w9 · 扫码或复制分享文案打开百度网盘 APP</div>
+          <div class="pwd">提取码 d1w9 · 有效期至 2027-01-30 · 微信长按识别获取文件</div>
         </div>
       </div>
       <div class="qr-wrap"><div class="qr"><img src="{pan_uri}" alt="百度网盘素材二维码"></div>
-        <div class="qr-cap">扫码下载活动素材</div></div>
+        <div class="qr-cap">微信长按识别获取素材</div></div>
     </div>
   </div>
 
