@@ -14,7 +14,9 @@ ARTIFACT = Path('/root/.codebuddy/artifact/2f8a7d30-9c21-4f0b-1d7d-d7f7e664a000'
 OUT = ROOT / 'life-night-event-poster.png'
 WEB_QR = SITE / 'assets' / 'life-night-web-qr.png'
 GROUP_QR = SITE / 'assets' / 'life-night-group-qr.png'
+PAN_QR = SITE / 'assets' / 'life-night-pan-qr.png'
 INVITE_URL = 'https://www.wholeftus.today/life-night-invite.html'
+PAN_URL = 'https://pan.baidu.com/s/1nB6oAqVN_A4eluuqBPfC4Q?pwd=d1w9'
 
 
 def load_poster_lib():
@@ -51,7 +53,7 @@ def data_uri(path):
     return 'data:image/' + mime + ';base64,' + base64.b64encode(path.read_bytes()).decode()
 
 
-def build_html(bg_uri, group_uri, web_uri):
+def build_html(bg_uri, group_uri, web_uri, pan_uri):
     return f'''<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
@@ -100,16 +102,16 @@ body{{font-family:"Noto Serif CJK SC","Songti SC",serif;color:#2A2018;
 .card .txt h3{{font-size:29px;font-weight:600;margin-bottom:10px;color:#2A2018}}
 .card .txt p{{font-family:"Noto Sans CJK SC",sans-serif;font-size:20px;line-height:1.7;color:#57483A;margin-bottom:8px}}
 .card .txt .small{{font-size:17px;line-height:1.6;color:#8B7965;margin-bottom:0}}
-.qr{{width:262px;height:262px;flex:0 0 262px;background:#fff;border:1px solid #C7B294;padding:8px}}
+.qr{{width:214px;height:214px;flex:0 0 214px;background:#fff;border:1px solid #C7B294;padding:8px}}
 .qr img{{width:100%;height:100%;display:block}}
 .qr-cap{{font-family:"Noto Sans Mono CJK SC",monospace;font-size:15px;letter-spacing:.08em;
   color:#8B7965;text-align:center;margin-top:6px}}
-.qr-wrap{{flex:0 0 262px}}
-.tags{{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}}
-.tags span{{border:1px solid #C7B294;background:#FFFDF8;padding:3px 10px;font-family:"Noto Sans CJK SC",sans-serif;
-  font-size:17px;color:#57483A}}
+.qr-wrap{{flex:0 0 214px}}
+.tags{{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}}
+.tags span{{border:1px solid #C7B294;background:#FFFDF8;padding:3px 9px;font-family:"Noto Sans CJK SC",sans-serif;
+  font-size:16px;color:#57483A}}
 .drive{{border-top:1px solid #DCCBB1;padding-top:10px;margin-top:8px}}
-.drive code{{display:block;font-family:"Noto Sans Mono CJK SC",monospace;font-size:15px;
+.drive code{{display:block;font-family:"Noto Sans Mono CJK SC",monospace;font-size:14px;
   line-height:1.55;color:#2A2018;white-space:nowrap}}
 .drive .pwd{{font-family:"Noto Sans CJK SC",sans-serif;font-size:17px;color:#8C4630;margin-top:4px}}
 
@@ -172,9 +174,11 @@ body{{font-family:"Noto Serif CJK SC","Songti SC",serif;color:#2A2018;
         <div class="tags"><span>公众号</span><span>小红书</span><span>抖音</span><span>微博</span><span>小宇宙</span><span>B站</span></div>
         <div class="drive">
           <code>pan.baidu.com/s/1nB6oAqVN_A4eluuqBPfC4Q?pwd=d1w9</code>
-          <div class="pwd">百度网盘素材 · 提取码 d1w9 · 复制分享文案打开百度网盘 APP</div>
+          <div class="pwd">提取码 d1w9 · 扫码或复制分享文案打开百度网盘 APP</div>
         </div>
       </div>
+      <div class="qr-wrap"><div class="qr"><img src="{pan_uri}" alt="百度网盘素材二维码"></div>
+        <div class="qr-cap">扫码下载活动素材</div></div>
     </div>
   </div>
 
@@ -203,7 +207,7 @@ def main():
     bg_path = ARTIFACT / 'event-poster-bg.png'
     bg.save(bg_path)
     make_web_qr()
-    html = build_html(data_uri(bg_path), data_uri(GROUP_QR), data_uri(WEB_QR))
+    html = build_html(data_uri(bg_path), data_uri(GROUP_QR), data_uri(WEB_QR), data_uri(PAN_QR))
     html_path = ARTIFACT / 'event-poster.html'
     html_path.write_text(html)
     with sync_playwright() as pw:
