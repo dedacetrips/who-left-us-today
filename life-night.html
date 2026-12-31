@@ -138,6 +138,16 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
   .join{grid-template-columns:1fr}
   .qr-card{max-width:320px;margin:0 auto}
 }
+/* ── 背景音乐 ── */
+.bgm-toggle{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:8px;
+  background:var(--paper-2);border:1px solid var(--line-2);color:var(--ink);padding:9px 14px;
+  font-size:12px;letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.45);transition:.2s}
+.bgm-toggle:hover{border-color:#EDE0C8;color:#EDE0C8}
+.bgm-icon{font-size:15px;line-height:1;display:inline-block}
+.bgm-toggle.on .bgm-icon{animation:bgmPulse 2.2s ease-in-out infinite}
+@keyframes bgmPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.bgm-toggle.on .bgm-icon{animation:none}}
+@media(max-width:640px){.bgm-toggle{right:14px;bottom:14px;padding:8px 12px}}
 </style>
 </head>
 <body>
@@ -243,6 +253,10 @@ footer p{color:var(--ink-4);font-size:12px;margin:0 0 8px}
 
 <script src="assets/site-lang.js"></script>
 <script src="data/services-i18n.js"></script>
+<audio id="bgmAudio" loop preload="auto" src="assets/life-night-bg.mp3"></audio>
+<button type="button" id="bgmToggle" class="bgm-toggle" aria-pressed="false" aria-label="背景音乐开关">
+  <span class="bgm-icon" aria-hidden="true">♪</span><span class="bgm-label">音乐关</span>
+</button>
 <script>
 (function(){
   const $ = s => document.querySelector(s);
@@ -490,6 +504,28 @@ S32:'<path d="M20.5 5v5h-5"/><path d="M3.5 19v-5h5"/><path d="M20.2 10a8.5 8.5 0
   window.addEventListener("site:langchange", e => { LANG = e.detail.lang === "en" ? "en" : "zh"; render(); });
   render();
 })();
+
+const bgm=document.getElementById('bgmAudio'), bgmBtn=document.getElementById('bgmToggle');
+let bgmUserOff=false;
+bgm.volume=0.32;
+function bgmUI(on){bgmBtn.classList.toggle('on',on);bgmBtn.setAttribute('aria-pressed',String(on));bgmBtn.querySelector('.bgm-label').textContent=on?'音乐开':'音乐关';}
+function bgmStart(){
+  if(bgmUserOff) return;
+  const p=bgm.play();
+  if(p && p.then) p.then(()=>bgmUI(true)).catch(()=>bgmUI(false));
+  else bgmUI(!bgm.paused);
+}
+bgmStart();
+['click','touchstart','keydown'].forEach(ev=>document.addEventListener(ev,e=>{
+  if(bgmUserOff || !bgm.paused) return;
+  if(e.target && e.target.closest && e.target.closest('#bgmToggle')) return;
+  bgmStart();
+},{passive:true}));
+bgmBtn.addEventListener('click',e=>{
+  e.stopPropagation();
+  if(bgm.paused){ bgmUserOff=false; bgmStart(); }
+  else { bgmUserOff=true; bgm.pause(); bgmUI(false); }
+});
 </script>
 </body>
 </html>
